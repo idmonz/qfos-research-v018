@@ -1,0 +1,47 @@
+{
+  "L3": "BLOCKED_CLOCK_POWER",
+  "blocked": [
+    {
+      "cell": "av_60000",
+      "reason": "power",
+      "valid": 220
+    },
+    {
+      "cell": "av_300000",
+      "reason": "power",
+      "valid": 46
+    },
+    {
+      "cell": "av_900000",
+      "reason": "power",
+      "valid": 14
+    },
+    {
+      "cell": "T_60000",
+      "reason": "power",
+      "valid": 238
+    },
+    {
+      "cell": "T_300000",
+      "reason": "power",
+      "valid": 46
+    },
+    {
+      "cell": "T_900000",
+      "reason": "power",
+      "valid": 14
+    }
+  ],
+  "calendar_days": 1,
+  "tca": {
+    "attempts": 28676,
+    "means": {
+      "arrival_cost_bp": 5.0067793500140345,
+      "fill": 0.9978564788329519,
+      "markout_net_bp": -5.006779382687195,
+      "walk_incl_halfspread": 0.0067793538198776095
+    },
+    "partial": 112,
+    "usable": 27968
+  }
+}

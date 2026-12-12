@@ -1,0 +1,85 @@
+{
+  "schema": "QFOS/ASTRA/v020/1",
+  "authority": 0,
+  "scope": "consumed history, isolated research only, no official T1 or selection; fixed grid, no rescue",
+  "parents": [
+    "789ae30801ad418b672cb60fbb31553d378726b9",
+    "46e16087ea35553f88b4c80037a1a28b4d886b20"
+  ],
+  "daily": {
+    "cases": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        40,
+        0
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "timing": "C8 eight perp markets. 2024-01-01 to 2026-12-01 exclusive, open to open, 10000 USDT. Prior-close C7 target lagged 0 or 1 day, contemporaneous sizing on open. Settlement (open,next], terminal close. Round trip bps / 20000 one way. No double netting.",
+    "caps": "fully reserved gross <=1, forecast <=.06 under signal-date C7 trailing 60d covariance, no upscaling in matches",
+    "baselines": [
+      "CASH",
+      "T30",
+      "EQ1",
+      "EQ2",
+      "FAM_EW",
+      "ERC_SAFE",
+      "BAND_EQ1",
+      "BAND_EQ2",
+      "BAND_FAM_EW"
+    ],
+    "candidates": [
+      "EDGE_EQ1",
+      "EDGE_EQ2",
+      "EDGE_FAM_EW",
+      "PARTIAL",
+      "SHRINK",
+      "ROBUST",
+      "MPC"
+    ],
+    "rules": "Edge=.005 to nearest boundary same-sign else full, in band quantity unchanged subject to cap, exact Python weights. Partial 50% daily toward EQ1. SHRINK caps EQ1 also with 25% diagonal shrinkage to retain correlations. ROBUST multiplies SHRINK by train-only positive return reliability. MPC uses EQ1 reverse utility implied mean 100*S_shrink*w scaled by reliability, 2d half life, H=3, daily risk aversion 100, linear one-way fee, quadratic impact coefficient .001, absolute holding uncertainty 0.00001, 25% instrument cap, gross 1 and both cov constraints. Rolling prior target as trade anchor. No model tuning. Impact stress applied separately.",
+    "training": "Causal warmup then expanding 90d outer blocks. Inner completed 30d blocks of lagged EQ1 net training returns ending at least 2 days before signal. If <6 blocks use 0.5, else mean/(abs(mean)+SE) floored at 0. No choice among folds. Diagnostics include whole historical and post-warmup.",
+    "comparisons": "Each candidate vs cash and four raw references plus its own family band (EQ1 default) and ERC_SAFE. Daily min forecast risk and min gross (also reserved capital) downscale and resimulate except cash. Treat band/edge matched as fixed shadow weights after matching. HAC14, 999 circular block14 resamples, two-sided Holm across all daily contrasts. Tail 5%, year stability, BTC+alt-BTC+X+FUND+REV HAC factor.",
+    "accept": "No promotion. WATCH only if positive vs EQ1 in raw and both matches under 10,40 and lag1, positive annual raw deltas each year, Holm <.05 and 5% ES deterioration <=.0002. Independent prospective and global multiplicity unresolved, otherwise inconclusive or retain negative."
+  },
+  "micro": {
+    "sample": "First four consecutive batches of the Q19 frozen November root, 239 complete UTC minutes, no cherry-picking. No joins to investor daily panel.",
+    "horizons_ms": [
+      100,
+      1000,
+      5000,
+      30000,
+      60000,
+      300000,
+      900000
+    ],
+    "clocks": [
+      "av",
+      "T"
+    ],
+    "support": "av primary, T oracle diagnostics only. Mask endpoints older than 1000 ms, current and future. nonoverlap UTC grid. >=240 samples and >=30 per fold. 40% initial then 3x20% expanding with 2-bin gap. No directional labels. 1 day insufficient for L3.",
+    "target": "next log top20 combined depth. last state persistence, ridge 1% after train-only scaling. state, lagged return, normalized OFI, MLOFI, signed MARKET-only plus depletion and refill, shuffled and 10-bin block roll. Primary loss MSE vs state. 999 circular time blocks at least 60s and 5 bins. Holm all horizons, clocks and variants. No tuning or nonlinear fits.",
+    "tca": "both sides 0.1 BTC every 1s, 100ms receive latency, five displayed levels max, 5bp each side, partial fill, next 1s markout, no queue inference."
+  },
+  "carry": {
+    "parent": "C01/C04, C8 BTC perp and Coinbase BTC-USD converted by USDT-USD, diagnostic only",
+    "rule": "equal BTC long spot short perp, daily reset .4 combined target gross, 60d prior paired return risk cap 6%, no borrowing, half capital per venue, reject cash deficit. No signals, so lag invariant. 0/10/20/40bp round trip both legs, FX bundled, 10bp per side extra stress and 2% haircut on perp collateral. No venue transfers.",
+    "accept": "no promotion; non-executable candles, missing explicit intraday margin and joint quote truth"
+  },
+  "seed": 20261212,
+  "prospective": "Future Quant approval required before start; new UTC day after approval plus 365 complete days, separate snapshot and ledger, no access or scoring now. No existing holdout reuse."
+}

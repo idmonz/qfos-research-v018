@@ -1,0 +1,7 @@
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+clarabel==0.11.1
+sortedcontainers==2.4.0
+orjson==3.13.0
+pyarrow==24.0.0

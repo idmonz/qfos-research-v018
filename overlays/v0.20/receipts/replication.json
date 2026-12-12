@@ -1,0 +1,40 @@
+{
+  "initial_q18_import_errors": [
+    "c10_attribution",
+    "c12_portfolio"
+  ],
+  "packages": {
+    "clarabel": "0.11.1",
+    "numpy": "2.4.6",
+    "orjson": "3.13.0",
+    "pandas": "2.3.3",
+    "pyarrow": "24.0.0",
+    "scipy": "1.17.1",
+    "sortedcontainers": "2.4.0"
+  },
+  "python": "3.14.5",
+  "remedy": "Set PYTHONPATH to disposable code directory. No original edited.",
+  "repeat": {
+    "attribution.csv": "8ae2a8ab47fae96b78ae8287334f07535ba799139ab9d614892cdafc1ea93aa4",
+    "carry.csv": "b6894dab34fc2ef57423698f0ca7205a5a7bb5dbcfdfda25b498363f2ec53207",
+    "comparison.csv": "245be5b1f3e41b9c57a1cf8c33b03f6d346e8abe5cdc8c135773bfc00540c65d",
+    "metrics.csv": "31da95183f3408bb4b8285763a3f790c9385ee015b3a5852c05ed7ba70c2de4c",
+    "micro.csv": "6e686b5d2b67f6440c3d8f225b032b860a51e0a29d1d22e8c359139d30be890a",
+    "micro_gate.json": "d76694cc8e70c2eb54172ed7817da56ab0b6e49f2bc7cc60d1f1dc3871b8c04e",
+    "solver.json": "ad02491248a29211fdfe906d04b66102ea597731dd5f6dc1f3a32d4cd818ae46"
+  },
+  "tests": {
+    "v18_repeat": {
+      "count": 92,
+      "log_sha256": "570c8ce856977e609909951fe84c522b38298ed66b414a21c8832f972d7cdf69"
+    },
+    "v19": {
+      "count": 7,
+      "log_sha256": "54388aa101d87e4744c27dbbf60454253f45736c14593f16c6a54f320dba43af"
+    },
+    "v20": {
+      "count": 13,
+      "log_sha256": "935be7b01719c642b520d8b92d89b2c6dd50463bf67d72396953023f741a2d62"
+    }
+  }
+}

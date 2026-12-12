@@ -1,0 +1,146 @@
+{
+  "agg_complete_groups": 254488,
+  "agg_complete_mBTC": 34398376,
+  "agg_id_coverage": {
+    "0": {
+      "MARKET": 1,
+      "NA00": 1816
+    },
+    "1": {
+      "MARKET": 675571,
+      "NA00": 171
+    }
+  },
+  "agg_qty_diff_groups": 0,
+  "archive_rows": 675572,
+  "by_batch": {
+    "MARKET": {
+      "0": 254833,
+      "1": 129684,
+      "2": 137304,
+      "3": 153751
+    },
+    "NA00": {
+      "0": 455,
+      "1": 529,
+      "2": 572,
+      "3": 431
+    }
+  },
+  "classes": {
+    "MARKET": 675572,
+    "NA00": 1987
+  },
+  "clock_ms": {
+    "book": {
+      "E_T": [
+        1.0,
+        1.0,
+        4.0,
+        5.0,
+        25.0
+      ],
+      "T_reversals": 0,
+      "rx_E": [
+        16.0,
+        61.0,
+        1102.0,
+        12221.279999999999,
+        23739.0
+      ]
+    },
+    "markers": {
+      "E_T": [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "T_reversals": 0,
+      "rx_E": [
+        17.0,
+        63.0,
+        1687.099999999994,
+        14109.979999999974,
+        23469.0
+      ]
+    },
+    "trades": {
+      "E_T": [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        25.0
+      ],
+      "T_reversals": 0,
+      "rx_E": [
+        16.0,
+        170.0,
+        6842.0,
+        16843.0,
+        23727.0
+      ]
+    }
+  },
+  "decimal_checks": 2151,
+  "extra_archive_ids": 0,
+  "first": 1793768520000,
+  "marker_maker": 1105,
+  "market_field_mismatches": 0,
+  "market_mBTC": 34398381,
+  "market_same_range_mBTC": 34398376,
+  "matched_archive": {
+    "absent": {
+      "MARKET": 0,
+      "NA00": 1987
+    },
+    "positive": {
+      "MARKET": 675572,
+      "NA00": 0
+    }
+  },
+  "minute_QA": {
+    "conditional_observable": 239,
+    "markers_by_activity_half": [
+      1000,
+      980
+    ],
+    "official_unmasked": 0,
+    "old_masked": 239
+  },
+  "minutes": 239,
+  "missing_ids": 0,
+  "pilot": {
+    "root": {
+      "absolute_BTC": 1439.25,
+      "norm": -10.375849553407349,
+      "ofi_BTC": -113.262,
+      "updates": 586
+    },
+    "rotation": {
+      "absolute_BTC": 1849.977,
+      "norm": -9.3101254212685,
+      "ofi_BTC": -100.221,
+      "updates": 588
+    }
+  },
+  "vision_mBTC": 34398381,
+  "windows": {
+    "root": {
+      "checkpoint_rows": 2575,
+      "end_ms": 1793768580000,
+      "flagged_invalid_trade_rows": 7,
+      "rows": 3359,
+      "start_ms": 1793768520000
+    },
+    "rotation": {
+      "checkpoint_rows": 24779,
+      "end_ms": 1793772120000,
+      "flagged_invalid_trade_rows": 2,
+      "rows": 3560,
+      "start_ms": 1793772060000
+    }
+  }
+}

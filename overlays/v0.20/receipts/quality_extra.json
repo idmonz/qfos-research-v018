@@ -1,0 +1,52 @@
+{
+  "C15A_sign_disagree": 17,
+  "C15B_normalized_OFI_using_mean_depth": -20.751699106814698,
+  "F2_delay_min": [
+    50.7875,
+    103.2875,
+    155.7875
+  ],
+  "bad_market": 0,
+  "days_in_state_model": 1,
+  "marker_regime_counts": {
+    "deep": 983,
+    "fringe": 7,
+    "thin": 997
+  },
+  "next_15m": 0,
+  "recovery_hazard": {
+    "a20": {
+      "100": {
+        "at_risk": 1413,
+        "recovered": 52
+      },
+      "1000": {
+        "at_risk": 1361,
+        "recovered": 410
+      },
+      "5000": {
+        "at_risk": 951,
+        "recovered": 475
+      }
+    },
+    "b20": {
+      "100": {
+        "at_risk": 1431,
+        "recovered": 60
+      },
+      "1000": {
+        "at_risk": 1371,
+        "recovered": 422
+      },
+      "5000": {
+        "at_risk": 949,
+        "recovered": 512
+      }
+    }
+  },
+  "rx_minus_E_above_1s": {
+    "book": 7389,
+    "trade": 113898
+  },
+  "unknown": 0
+}

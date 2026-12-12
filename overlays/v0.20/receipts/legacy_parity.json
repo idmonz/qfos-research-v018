@@ -1,0 +1,288 @@
+{
+  "cells": [
+    {
+      "case": "0bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ1",
+      "policy": "base"
+    },
+    {
+      "case": "0bp_lag0",
+      "fields": 9585,
+      "max_abs": 7.275957614183426e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "EQ1",
+      "policy": "band"
+    },
+    {
+      "case": "0bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ2",
+      "policy": "base"
+    },
+    {
+      "case": "0bp_lag0",
+      "fields": 9585,
+      "max_abs": 7.460698725481052e-14,
+      "max_return": 0.0,
+      "name": "EQ2",
+      "policy": "band"
+    },
+    {
+      "case": "0bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "FAM_EW",
+      "policy": "base"
+    },
+    {
+      "case": "0bp_lag0",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "FAM_EW",
+      "policy": "band"
+    },
+    {
+      "case": "0bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "T30",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ1",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag0",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "EQ1",
+      "policy": "band"
+    },
+    {
+      "case": "10bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ2",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag0",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "EQ2",
+      "policy": "band"
+    },
+    {
+      "case": "10bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "FAM_EW",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag0",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "FAM_EW",
+      "policy": "band"
+    },
+    {
+      "case": "10bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "T30",
+      "policy": "base"
+    },
+    {
+      "case": "20bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ1",
+      "policy": "base"
+    },
+    {
+      "case": "20bp_lag0",
+      "fields": 9585,
+      "max_abs": 3.637978807091713e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "EQ1",
+      "policy": "band"
+    },
+    {
+      "case": "20bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ2",
+      "policy": "base"
+    },
+    {
+      "case": "20bp_lag0",
+      "fields": 9585,
+      "max_abs": 6.750155989720952e-14,
+      "max_return": 0.0,
+      "name": "EQ2",
+      "policy": "band"
+    },
+    {
+      "case": "20bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "FAM_EW",
+      "policy": "base"
+    },
+    {
+      "case": "20bp_lag0",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "FAM_EW",
+      "policy": "band"
+    },
+    {
+      "case": "20bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "T30",
+      "policy": "base"
+    },
+    {
+      "case": "40bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ1",
+      "policy": "base"
+    },
+    {
+      "case": "40bp_lag0",
+      "fields": 9585,
+      "max_abs": 5.4569682106375694e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "EQ1",
+      "policy": "band"
+    },
+    {
+      "case": "40bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ2",
+      "policy": "base"
+    },
+    {
+      "case": "40bp_lag0",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "EQ2",
+      "policy": "band"
+    },
+    {
+      "case": "40bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "FAM_EW",
+      "policy": "base"
+    },
+    {
+      "case": "40bp_lag0",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "FAM_EW",
+      "policy": "band"
+    },
+    {
+      "case": "40bp_lag0",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "T30",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag1",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ1",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag1",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 0.0,
+      "name": "EQ1",
+      "policy": "band"
+    },
+    {
+      "case": "10bp_lag1",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "EQ2",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag1",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "EQ2",
+      "policy": "band"
+    },
+    {
+      "case": "10bp_lag1",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "FAM_EW",
+      "policy": "base"
+    },
+    {
+      "case": "10bp_lag1",
+      "fields": 9585,
+      "max_abs": 1.8189894035458565e-12,
+      "max_return": 2.220446049250313e-16,
+      "name": "FAM_EW",
+      "policy": "band"
+    },
+    {
+      "case": "10bp_lag1",
+      "fields": 18105,
+      "max_abs": 0.0,
+      "max_return": 0.0,
+      "name": "T30",
+      "policy": "base"
+    }
+  ],
+  "legacy_CAGR": 3.427758277376247,
+  "original_js_trace": "unavailable",
+  "reported_magnitude_pp": 0.0014570696548643625,
+  "zero_cancellation_sites": 3
+}
