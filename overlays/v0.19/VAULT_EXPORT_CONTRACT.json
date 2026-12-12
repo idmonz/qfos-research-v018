@@ -1,0 +1,37 @@
+{
+  "schema": "qfos-research-vault-export/v1",
+  "authority": 0,
+  "mode": "OUTCOME_BLIND_DATA_ONLY",
+  "source": "M3 and F2 immutable R2 GET bytes linked to their manifest SHA-256",
+  "raw_exports_location": "owner-only Private Research Vault and local private staging outside Git",
+  "canonical": {
+    "encoding": "UTF-8 without BOM or trailing newline",
+    "keys": "Sort objects by UTF-16 code units, including numeric-looking keys. Retain array order.",
+    "types": "null, booleans, strings with valid Unicode, integers within the JavaScript safe range, arrays and objects",
+    "strings": "Quote with JSON escaping. Emit Unicode directly and preserve source decimal strings.",
+    "non_integer_numeric_tokens": "F2 JSON number lexical tokens are decoded to strings before projection. M3 originals retain their decoded field types.",
+    "sha256": "Shard payload hash covers canonical bytes without sha256. Separately hash the complete shard, ordered dataset rows, original gzip and original source manifest.",
+    "duplicate_keys_allowed": false,
+    "max_rows_per_shard": 100,
+    "max_bytes_per_shard": 65536,
+    "offsets": "Zero-based shard and raw ordinals. Each new offset equals the number of preceding dataset rows."
+  },
+  "time": {
+    "source_time": "Digits are integer Unix milliseconds. Keep event, exchange transaction, receive, derived causality bound and actual export clocks separate.",
+    "decision_rule": "Use records only when their evidence-specific availability is strictly earlier than the decision cutoff.",
+    "projection_preexistence": "Observed causal input bounds do not establish that these retrospective joins and features had been materialized historically."
+  },
+  "projections": {
+    "M3_RAW_PILOT": "Two fixed complete UTC minute windows. The first begins after the verified root bridge, and the second encloses the first verified storage rotation. Original decoded rows, source hash and exact zero-based original ordinal. Invalid trade amounts are flagged with the original event retained.",
+    "M3_BOOK_CHECKPOINT": "Verified state immediately before each selected minute. Proven prefix from V3 root and V4 continuity establishes known returned depth levels. The checkpoint includes the prior raw row and final depth update ID.",
+    "M3_STATE_1M": "Complete half-open UTC minutes inside the proven chain. Latest known book state at the minute close, spread in bps, mid in USDT, BTC depth by side and top N, unitless imbalance, and masks. Trade intensity is null if an invalid price or quantity is observed in the minute. No imputation or OFI.",
+    "F2_PIT_15M": "Exact 15-minute opening-time intersection. Preserve the original observed-at, venue rows and three recorded availability clocks. Joined availability equals their maximum. Revision is null when the source supplies none. No historic REST relabeling."
+  },
+  "publication": {
+    "git": "Code, manifest metadata and aggregate verification receipts only, including original C13 summary evidence.",
+    "raw_rows_in_git": false,
+    "derived_market_rows_in_git": false,
+    "labels_or_returns_for_M3_or_F2": false,
+    "sealed_evidence_access": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "authority": 0,
+  "comparison": "C13 original archived full-precision aggregate summaries only",
+  "abs_tol": 1e-8,
+  "rel_tol": 1e-10,
+  "integer_fields": ["bp", "lag", "n", "active", "resetFail", "ntCashFail", "ntMarginFail"],
+  "symbols": ["BTCUSDT", "ETHUSDT"],
+  "cases": [[0, false, 0], [10, false, 0], [40, false, 0], [0, true, 0], [10, true, 0], [40, true, 0], [10, true, 1]],
+  "intervals_per_cell": 1065,
+  "remote_daily_ledger_available": false
+}

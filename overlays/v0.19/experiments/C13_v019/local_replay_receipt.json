@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "authority": 0,
+  "scope": "C13 original archived full-precision aggregate summaries only",
+  "original_JS_sha256": "8322616ca877f03c7fc46cd6a67548b327b8b5c343da570bc6dc8e734d5f2a67",
+  "source_array_digests": {
+    "BTCUSDT": {
+      "hashes": {
+        "klines": "46483c14f459d820e11e4a91f10f9ab0f126395cd52558932c499b1b33a132d2",
+        "funding": "55e63f8afc8dbbefc0844f33992c7fb48fbbf6224e260b5c1fbd8e8b57be0378",
+        "spot": "931dd906a4fb32936d7c9d5726133e1b3483b55f1e2c56bd9db71656021f4245",
+        "mark": "2e85a3f73a2737530deee37cc7b5f1ff3b2140c766bb975dadc7fe6080ad7233"
+      },
+      "used_funding": 3195
+    },
+    "ETHUSDT": {
+      "hashes": {
+        "klines": "d2bb09be163a885ec486a0ab14054540728c5c6dec66b12f304fde20396cb823",
+        "funding": "cd78d65be8d554d381e0b8ad8bb92b54987965437a0b46abb5faf8d1efda9c19",
+        "spot": "50548170e67d31f011cc4f9f0042e0e32f7cc3203ab36581fda6cfb4d3ba96a1",
+        "mark": "b81befcd933928949a869122bbfd7dcde30ae377b5bd2cdc7038c45acf3b36be"
+      },
+      "used_funding": 3195
+    }
+  },
+  "cells": 14,
+  "numeric_and_identity_fields_compared": 294,
+  "max_abs_error": 0,
+  "remote_daily_ledger": "UNVERIFIED",
+  "intervals": 14910,
+  "targeted_checks_passed": 8,
+  "reports": [
+    {
+      "symbol": "BTCUSDT",
+      "bp": 0,
+      "gate": false,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999898063893555,
+      "max_accounting_abs_error": 3.8198777474462986e-11
+    },
+    {
+      "symbol": "BTCUSDT",
+      "bp": 10,
+      "gate": false,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.4999989806389355,
+      "max_accounting_abs_error": 3.456079866737127e-11
+    },
+    {
+      "symbol": "BTCUSDT",
+      "bp": 40,
+      "gate": false,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999898063893555,
+      "max_accounting_abs_error": 3.2741809263825417e-11
+    },
+    {
+      "symbol": "BTCUSDT",
+      "bp": 0,
+      "gate": true,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999898063893555,
+      "max_accounting_abs_error": 2.7284841053187847e-11
+    },
+    {
+      "symbol": "BTCUSDT",
+      "bp": 10,
+      "gate": true,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.4999989806389355,
+      "max_accounting_abs_error": 8.731149137020111e-11
+    },
+    {
+      "symbol": "BTCUSDT",
+      "bp": 40,
+      "gate": true,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999898063893555,
+      "max_accounting_abs_error": 3.2741809263825417e-11
+    },
+    {
+      "symbol": "BTCUSDT",
+      "bp": 10,
+      "gate": true,
+      "lag": 1,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.4999989806389355,
+      "max_accounting_abs_error": 5.093170329928398e-11
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bp": 0,
+      "gate": false,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.4999990337828175,
+      "max_accounting_abs_error": 4.3655745685100555e-11
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bp": 10,
+      "gate": false,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999903378281757,
+      "max_accounting_abs_error": 2.9103830456733704e-11
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bp": 40,
+      "gate": false,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999903378281746,
+      "max_accounting_abs_error": 6.730260793119669e-11
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bp": 0,
+      "gate": true,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.4999990337828175,
+      "max_accounting_abs_error": 1.8189894035458565e-11
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bp": 10,
+      "gate": true,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999903378281757,
+      "max_accounting_abs_error": 3.2741809263825417e-11
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bp": 40,
+      "gate": true,
+      "lag": 0,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999903378281746,
+      "max_accounting_abs_error": 8.913048077374697e-11
+    },
+    {
+      "symbol": "ETHUSDT",
+      "bp": 10,
+      "gate": true,
+      "lag": 1,
+      "intervals": 1065,
+      "max_abs_error": 0,
+      "max_gross": 0.49999903378281757,
+      "max_accounting_abs_error": 2.546585164964199e-11
+    }
+  ]
+}

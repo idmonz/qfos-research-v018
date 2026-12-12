@@ -1,0 +1,12 @@
+test_canonical_order_and_numeric_strings (test_v019_vault.TestVaultExport.test_canonical_order_and_numeric_strings) ... ok
+test_f2_rejects_future_and_preclose_availability (test_v019_vault.TestVaultExport.test_f2_rejects_future_and_preclose_availability) ... ok
+test_hash_and_duplicate_fails (test_v019_vault.TestVaultExport.test_hash_and_duplicate_fails) ... ok
+test_invalid_trade_flag_does_not_rewrite_decimal (test_v019_vault.TestVaultExport.test_invalid_trade_flag_does_not_rewrite_decimal) ... ok
+test_missing_root_and_depth_sequence_gap (test_v019_vault.TestVaultExport.test_missing_root_and_depth_sequence_gap) ... ok
+test_oversized_row_fails (test_v019_vault.TestVaultExport.test_oversized_row_fails) ... ok
+test_shards_contiguous_and_complete (test_v019_vault.TestVaultExport.test_shards_contiguous_and_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.040s
+
+OK

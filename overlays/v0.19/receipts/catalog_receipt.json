@@ -1,0 +1,2177 @@
+{
+  "authority": 0,
+  "status": "PASS",
+  "catalog_archive_sha256": "8effcee75688ce6a37982dfaa5c048d1716b64264525027a4a4c8b01b2cea623",
+  "historical_git_blobs_verified": {
+    "M3_CATALOG.json": "4cc82ab0bcb01e3ee7467f2f1ba90506e75b82f4",
+    "M3_BOUNDARY_CONTINUITY_LEDGER.json": "b4dc37447c3ce89878200bfec73463c3ecaed2cf",
+    "FOUNDATION_DATA_REGISTRY_V2.json": "39cb1b44e5f58b6802178982ad7a5b5d86116a8f"
+  },
+  "pinned_upstream_commit": "cc7b6c056b9133d07e2832c2b2ab5f942cd7a103",
+  "pinned_module_sha256": {
+    "m3_r2_manifest_v3.py": "c7f5f1c243b368fafd7191ad01b7796d2145ab828f3a9efc46ba8b4ccf082342",
+    "sync_f2_status_from_r2.py": "835756ee70fc75863ea9321991258b915a3bdc921d39ca00dfe8415f2a8b7433",
+    "sync_m3_r2_catalog.py": "776a3c6fb1b79724dacf4d5f1a08ea9d363e6dea872cb708d7b3981e25fbe66b",
+    "sync_m3_r2_catalog_v4.py": "35d513b966e90ebbbfb55499c09aae222727df49605a405fb6aebf294c9719b0"
+  },
+  "git_catalog_snapshot": {
+    "observed_at_utc": "2026-11-04T09:31:31.532477Z",
+    "manifests": 1924,
+    "eligible": 1905
+  },
+  "deployed_checkout_catalog_snapshot": {
+    "observed_at_utc": "2026-08-17T09:21:35.269210Z",
+    "manifests": 17
+  },
+  "m3_current_metadata": {
+    "status": "PASS",
+    "authority": 0,
+    "scope": "R2 list plus GET of M3 manifests; raw objects revalidated for the fixed pilot only",
+    "listed_and_get_verified": 3004,
+    "manifest_list_sha256": "c7ea2435cf9d8a09c20a97ca7b7802bef3cc87c442d44b5ae7069de0d16dd896",
+    "research_eligible": 2960,
+    "proof_counts": {
+      "BOUNDARY_CONTINUITY_REJECT": 44,
+      "ROOT_SNAPSHOT_ACCEPTED": 222,
+      "BOUNDARY_CONTINUITY_PASS": 2738
+    },
+    "proven_clean_union_hours": 2795.360254166667,
+    "proven_utc_days": 119,
+    "last_proven_event_utc": "2026-12-12T03:54:52.874000+00:00",
+    "last_proven_event_age_seconds_at_read": 3330.486,
+    "read_completed_at_utc": "2026-12-12T04:50:23.360653+00:00"
+  },
+  "foundation_registry_observed_at_utc": "2026-11-04T09:31:37.554781Z",
+  "foundation_registry_states": {
+    "F0.BTC_SPOT_PERP_15M_FOUNDATION_V2": "READY",
+    "F1.BTC_DERIVATIVES_STATE_FOUNDATION_V1": "READY_PARTIAL_FOUNDATION",
+    "F2.BTC_CROSS_VENUE_PIT_FOUNDATION_V1": "PLANNED",
+    "F3.BTC_M3_MICROSTRUCTURE_FOUNDATION_V1": "READY_FOR_T0_FEASIBILITY",
+    "F4.BTC_OPTIONS_SURFACE_PIT_FOUNDATION_V1": "ACCUMULATING",
+    "F5.BTC_VINTAGE_MACRO_EVENT_FOUNDATION_V1": "BLOCKED_PROVIDER_QUERY_PATH"
+  },
+  "f0": {
+    "manifest_sha256": "afd762d0189bc93170fc6a10806ac1cb6e8f3fc2257490c9da4b8ada88a192e1",
+    "schema": "qfos-market-foundation-manifest/v1",
+    "coverage": {
+      "aligned_rows": 160603,
+      "alignment_share": 0.9999688683004583,
+      "cross_market_exact_alias_rows": 0,
+      "cross_market_exact_alias_share": 0.0,
+      "first_open_time_ms": 1640995200000,
+      "last_open_time_ms": 1785541500000,
+      "spot_only_rows": 0,
+      "um_only_rows": 5
+    },
+    "interval": "15m",
+    "created_at_utc": "2026-08-20T11:01:14.240234Z",
+    "availability_semantics": {
+      "feature_bar_available_at": "max(spot_close_time,um_close_time)+1ms",
+      "future_labels_included": false,
+      "performance_metrics_included": false,
+      "spot_timestamp_normalization": "microseconds_to_milliseconds_when_needed"
+    }
+  },
+  "f1": {
+    "manifest_sha256": "b2272a98e2916ccdcbe8f36bfe26d8b827d27509994c305e0e23e6ec01b447e3",
+    "schema": "qfos-derivatives-state-foundation-manifest/v1",
+    "capabilities": {
+      "BASIS": {
+        "formula": "(mark_close/index_close-1)*10000",
+        "state": "DERIVABLE_FROM_MARK_AND_INDEX"
+      },
+      "CAUSAL_OPEN_INTEREST": {
+        "reason": "DO_NOT_IMPUTE_HISTORICAL_OI_FROM_CURRENT_OR_NON_PIT_SOURCES",
+        "state": "PLANNED_SEPARATE_PROVENANCE"
+      },
+      "FUNDING": {
+        "capability_id": "F1B.BTC_FUNDING_SETTLEMENTS_V1",
+        "causal_semantics": "SETTLED_FUNDING_VALUE_AVAILABLE_AT_SETTLEMENT_TIMESTAMP_FOR_COST_ACCOUNTING",
+        "event_count": 5019,
+        "output": {
+          "bytes": 44996,
+          "path": "automation/foundation/F1_BTC_DERIVATIVES_STATE_V1/funding_settlements.csv.gz",
+          "sha256": "080d5b59e5742df46dddab56c2906b9dd41e9c5de4d9d6af169dd1b2de1e6a04"
+        },
+        "source": "BINANCE_PUBLIC_DATA_CHECKSUM_VERIFIED_MONTHLY_FUNDINGRATE_ARCHIVES",
+        "source_records": [
+          {
+            "bytes": 906,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-01.zip",
+            "market": "USD_M",
+            "month": "2022-01",
+            "records": 93,
+            "sha256": "22ee19079b620f5c6d820e7d7f8bafa7fde866d89bd664863b8bd527749c12cb",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-01.zip"
+          },
+          {
+            "bytes": 890,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-02.zip",
+            "market": "USD_M",
+            "month": "2022-02",
+            "records": 84,
+            "sha256": "fa95088258a905c79ab79e8984d2f6f66933ec2e814dbab4ef9da89b01ab484a",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-02.zip"
+          },
+          {
+            "bytes": 904,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-03.zip",
+            "market": "USD_M",
+            "month": "2022-03",
+            "records": 93,
+            "sha256": "4cf0883bc07f4ed4cdd3b0d8c0d166b4d15d21e666ab752f9f44401af4d6172f",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-03.zip"
+          },
+          {
+            "bytes": 926,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-04.zip",
+            "market": "USD_M",
+            "month": "2022-04",
+            "records": 90,
+            "sha256": "57e2776cc68b3169fc9f8632dad67278f470cd453407a8ebe6c87963c8a31357",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-04.zip"
+          },
+          {
+            "bytes": 915,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-05.zip",
+            "market": "USD_M",
+            "month": "2022-05",
+            "records": 93,
+            "sha256": "bced8a5013d09742b96682e6fd01ad4456213515a03d7586ec2b1f2689af5255",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-05.zip"
+          },
+          {
+            "bytes": 966,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-06.zip",
+            "market": "USD_M",
+            "month": "2022-06",
+            "records": 90,
+            "sha256": "0cd0708f8903829eb46f98cf60f4b2516c986e1ccddf6620a5912b48e16baf93",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-06.zip"
+          },
+          {
+            "bytes": 917,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-07.zip",
+            "market": "USD_M",
+            "month": "2022-07",
+            "records": 93,
+            "sha256": "29d58cce0cd45f74c6a112039835c6d9ee5a7e60e7c38c2503beb7930453a4fe",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-07.zip"
+          },
+          {
+            "bytes": 997,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-08.zip",
+            "market": "USD_M",
+            "month": "2022-08",
+            "records": 93,
+            "sha256": "6f4f0c6c84c05694b4b4a5c085776730fd4059723eecd98ee6ffeb3fde4da811",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-08.zip"
+          },
+          {
+            "bytes": 960,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-09.zip",
+            "market": "USD_M",
+            "month": "2022-09",
+            "records": 90,
+            "sha256": "d62cd4e13009de37add446dc4f63ead4c56dcc4955a1e60f6726bcadc5a68fa9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-09.zip"
+          },
+          {
+            "bytes": 950,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-10.zip",
+            "market": "USD_M",
+            "month": "2022-10",
+            "records": 93,
+            "sha256": "ad9efed10d4ca1567b865d7a158790977cec1b925395634217069df6696c8bc9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-10.zip"
+          },
+          {
+            "bytes": 1000,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-11.zip",
+            "market": "USD_M",
+            "month": "2022-11",
+            "records": 90,
+            "sha256": "8febe5bec1a029e993bbf27490761f8c47c32849bf7dd13441b2b2f6ec1ffb51",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-11.zip"
+          },
+          {
+            "bytes": 982,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2022-12.zip",
+            "market": "USD_M",
+            "month": "2022-12",
+            "records": 93,
+            "sha256": "4218c78331bcc4dbeb5768fa112242a880971c1f2cfd1d3f32aaa26ca34069af",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2022-12.zip"
+          },
+          {
+            "bytes": 863,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-01.zip",
+            "market": "USD_M",
+            "month": "2023-01",
+            "records": 93,
+            "sha256": "05e3df32f28d0d50f4c5a280adee9368b4a66fc68c6ddca1b3277087ac0d19f5",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-01.zip"
+          },
+          {
+            "bytes": 808,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-02.zip",
+            "market": "USD_M",
+            "month": "2023-02",
+            "records": 84,
+            "sha256": "5227accd9aaa59f71f5e682abffb58be5f99573ed208ab968b1704c81ac11345",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-02.zip"
+          },
+          {
+            "bytes": 956,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-03.zip",
+            "market": "USD_M",
+            "month": "2023-03",
+            "records": 93,
+            "sha256": "ab022adff9b853d2f33cf80154e77c770f57c3392f0bbc36564b2e2cdbd0e872",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-03.zip"
+          },
+          {
+            "bytes": 952,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-04.zip",
+            "market": "USD_M",
+            "month": "2023-04",
+            "records": 90,
+            "sha256": "2931039d26818edc65d4faefba84945fd1ba52989dd58fb127dc3cd7a12c7fbf",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-04.zip"
+          },
+          {
+            "bytes": 983,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-05.zip",
+            "market": "USD_M",
+            "month": "2023-05",
+            "records": 93,
+            "sha256": "5d026fece46df86293054c8c56c2c8de575d30161b82979b11831831217a246e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-05.zip"
+          },
+          {
+            "bytes": 845,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-06.zip",
+            "market": "USD_M",
+            "month": "2023-06",
+            "records": 90,
+            "sha256": "3ffdde6f1dc9c3c065d77ae43f3ba64d19d4cb76512d4bc1d541933d4fb2e6f7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-06.zip"
+          },
+          {
+            "bytes": 861,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-07.zip",
+            "market": "USD_M",
+            "month": "2023-07",
+            "records": 93,
+            "sha256": "0304baed9fd407293a8a8040b30a1b68bd344803b630d33530375b421733a930",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-07.zip"
+          },
+          {
+            "bytes": 846,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-08.zip",
+            "market": "USD_M",
+            "month": "2023-08",
+            "records": 93,
+            "sha256": "516a8f50631c6ede6a9642f6d1590b6a22c33ba09935501d2ace8dc1396501fd",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-08.zip"
+          },
+          {
+            "bytes": 914,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-09.zip",
+            "market": "USD_M",
+            "month": "2023-09",
+            "records": 90,
+            "sha256": "3fd9df6fd1eef33cf5fe625c27012359bc6d64a68c109305d7b44a0354f533c2",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-09.zip"
+          },
+          {
+            "bytes": 865,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-10.zip",
+            "market": "USD_M",
+            "month": "2023-10",
+            "records": 93,
+            "sha256": "03105cc140150bffca834bcccbddc6cfee245e079d2df1759653243bd6e92448",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-10.zip"
+          },
+          {
+            "bytes": 696,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-11.zip",
+            "market": "USD_M",
+            "month": "2023-11",
+            "records": 90,
+            "sha256": "8015d2997f8d5e757ff3707ee87800ca30a74da0129daa747b64117f07bcc186",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-11.zip"
+          },
+          {
+            "bytes": 810,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2023-12.zip",
+            "market": "USD_M",
+            "month": "2023-12",
+            "records": 93,
+            "sha256": "8f02fdd2a2da261bbf13ab301c74bdb57fae005f19d5088e9ece5f8824c1a2a7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2023-12.zip"
+          },
+          {
+            "bytes": 696,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-01.zip",
+            "market": "USD_M",
+            "month": "2024-01",
+            "records": 93,
+            "sha256": "3e0d30870672aa8f0f937881056e3cfd55913ae5c780cd50b33f2763aa0ba58e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-01.zip"
+          },
+          {
+            "bytes": 776,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-02.zip",
+            "market": "USD_M",
+            "month": "2024-02",
+            "records": 87,
+            "sha256": "daf1e4901e3d6436d82ad60f90d007eb5300be8047cfef121007203a7212cde6",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-02.zip"
+          },
+          {
+            "bytes": 939,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-03.zip",
+            "market": "USD_M",
+            "month": "2024-03",
+            "records": 93,
+            "sha256": "711dcaf2a341aedfd06447b4117b540f60adb0784c5e64a313c718e4cf092bc3",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-03.zip"
+          },
+          {
+            "bytes": 842,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-04.zip",
+            "market": "USD_M",
+            "month": "2024-04",
+            "records": 90,
+            "sha256": "6d220b8e2815362a11d294d35dbca28568370d8295351937eceec10f2b359b85",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-04.zip"
+          },
+          {
+            "bytes": 830,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-05.zip",
+            "market": "USD_M",
+            "month": "2024-05",
+            "records": 93,
+            "sha256": "aef8c5fdce1493fd570b5829a72f2f17c7e459483390f25544d16c2a30be592e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-05.zip"
+          },
+          {
+            "bytes": 721,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-06.zip",
+            "market": "USD_M",
+            "month": "2024-06",
+            "records": 90,
+            "sha256": "43fc4473820d1fb4fe340d1b1951a87555f6841aa352e684fa95d6adffce04c6",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-06.zip"
+          },
+          {
+            "bytes": 847,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-07.zip",
+            "market": "USD_M",
+            "month": "2024-07",
+            "records": 93,
+            "sha256": "acab0593c1452660ce74a6c239fb215c1192b0a9c6e8c1689e6495de40a0174b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-07.zip"
+          },
+          {
+            "bytes": 904,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-08.zip",
+            "market": "USD_M",
+            "month": "2024-08",
+            "records": 93,
+            "sha256": "7003d29a43dd5f9357f838da8766834954939e22c1d80af682d9f33984f67b71",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-08.zip"
+          },
+          {
+            "bytes": 924,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-09.zip",
+            "market": "USD_M",
+            "month": "2024-09",
+            "records": 90,
+            "sha256": "6ef23b02392b481ef9c3855434bf3644289fb6e228b4f7d9a0dfc6d3cdff1116",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-09.zip"
+          },
+          {
+            "bytes": 801,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-10.zip",
+            "market": "USD_M",
+            "month": "2024-10",
+            "records": 93,
+            "sha256": "26db65ac8020d80ece35df79c254c5f7e24427529bcceeb2972748c4fe2d2707",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-10.zip"
+          },
+          {
+            "bytes": 746,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-11.zip",
+            "market": "USD_M",
+            "month": "2024-11",
+            "records": 90,
+            "sha256": "e1b19cccfe2cdcba48b022790789b7b01edd86c075f39bc152e44c267d43bd51",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-11.zip"
+          },
+          {
+            "bytes": 808,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2024-12.zip",
+            "market": "USD_M",
+            "month": "2024-12",
+            "records": 93,
+            "sha256": "069409f525ebf6370ee1c7defe475167de4b97284c5ac8e68768652968cd3dc9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-12.zip"
+          },
+          {
+            "bytes": 825,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-01.zip",
+            "market": "USD_M",
+            "month": "2025-01",
+            "records": 93,
+            "sha256": "df725010d55458866eb5a47e9ee708c6796c9d7e77b14c38342cea11f381815e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-01.zip"
+          },
+          {
+            "bytes": 854,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-02.zip",
+            "market": "USD_M",
+            "month": "2025-02",
+            "records": 84,
+            "sha256": "e918b90fb33df3a3317feea13807a892047f1ec86eeac100bdb7b3dd83285d46",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-02.zip"
+          },
+          {
+            "bytes": 938,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-03.zip",
+            "market": "USD_M",
+            "month": "2025-03",
+            "records": 93,
+            "sha256": "a3b95cfb315641fbfddc61eb32adf2a2588afb7a3973a61f464aca007ad43e3f",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-03.zip"
+          },
+          {
+            "bytes": 929,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-04.zip",
+            "market": "USD_M",
+            "month": "2025-04",
+            "records": 90,
+            "sha256": "01dbb7bd0135f98bd63bdde6b943cde1accc1770cabf92f68a1ec0653ced3888",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-04.zip"
+          },
+          {
+            "bytes": 943,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-05.zip",
+            "market": "USD_M",
+            "month": "2025-05",
+            "records": 93,
+            "sha256": "e7355e2775b88009c984db1783bb8ed6b5f24ede2b52bb764151b5722d6a5e42",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-05.zip"
+          },
+          {
+            "bytes": 946,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-06.zip",
+            "market": "USD_M",
+            "month": "2025-06",
+            "records": 90,
+            "sha256": "a1f4a40953740fa83ee9ad97776ff8325d1958654a67f1325614071a983819d4",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-06.zip"
+          },
+          {
+            "bytes": 796,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-07.zip",
+            "market": "USD_M",
+            "month": "2025-07",
+            "records": 93,
+            "sha256": "b097dff828f6e43fece23db0d3cb98042a9d7bc19693b8cbfd051d88eb973b7b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-07.zip"
+          },
+          {
+            "bytes": 927,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-08.zip",
+            "market": "USD_M",
+            "month": "2025-08",
+            "records": 93,
+            "sha256": "1180129860b6e196e8d70bb9719e81573aa6b4acb423ba5ee7f82f10c836f7ab",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-08.zip"
+          },
+          {
+            "bytes": 941,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-09.zip",
+            "market": "USD_M",
+            "month": "2025-09",
+            "records": 90,
+            "sha256": "21dc6570fc6bffad0e7b5f9e99211b82ad07c95ab4f18c3a2daa3b95ec98344c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-09.zip"
+          },
+          {
+            "bytes": 944,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-10.zip",
+            "market": "USD_M",
+            "month": "2025-10",
+            "records": 93,
+            "sha256": "9ecdedab6344fc4cdb154763266b8e09627a71c3cc5574cf868158b541c259c2",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-10.zip"
+          },
+          {
+            "bytes": 941,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-11.zip",
+            "market": "USD_M",
+            "month": "2025-11",
+            "records": 90,
+            "sha256": "23735400405627d610123e3a43db3e98ae7addb93459cd670e65a7659a5f081b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-11.zip"
+          },
+          {
+            "bytes": 963,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2025-12.zip",
+            "market": "USD_M",
+            "month": "2025-12",
+            "records": 93,
+            "sha256": "35318b789f020b0e04c9043112480743855554e52e1d188437cbdaa67246d51d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-12.zip"
+          },
+          {
+            "bytes": 965,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2026-01.zip",
+            "market": "USD_M",
+            "month": "2026-01",
+            "records": 93,
+            "sha256": "fcdc796484f395830d418588a34a26baed8849dbef0ff2b56173247e493ff51f",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-01.zip"
+          },
+          {
+            "bytes": 937,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2026-02.zip",
+            "market": "USD_M",
+            "month": "2026-02",
+            "records": 84,
+            "sha256": "80df1dd669dc1e3afc360c9da8b9a949a127fce088eedbf5bf708bd37b0a1f58",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-02.zip"
+          },
+          {
+            "bytes": 1008,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2026-03.zip",
+            "market": "USD_M",
+            "month": "2026-03",
+            "records": 93,
+            "sha256": "5c069d5e9597a44fd0e213395082e59ff223fb99c9eab3a2a5a2a5622ba7867c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-03.zip"
+          },
+          {
+            "bytes": 960,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2026-04.zip",
+            "market": "USD_M",
+            "month": "2026-04",
+            "records": 90,
+            "sha256": "51cdeb4de7d5ef1d4eece80b6115e391bdf7a2d0803bf9ad8371ab23340b22d3",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-04.zip"
+          },
+          {
+            "bytes": 980,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2026-05.zip",
+            "market": "USD_M",
+            "month": "2026-05",
+            "records": 93,
+            "sha256": "445b65fd6b17bfcfb5e4d035db29fad34f729fa078f0449024db42621be84e6e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-05.zip"
+          },
+          {
+            "bytes": 964,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2026-06.zip",
+            "market": "USD_M",
+            "month": "2026-06",
+            "records": 90,
+            "sha256": "cff97ce688329592bccbbf5873b5c7021649e093f5f5806e332c5b4fb7fd6a00",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-06.zip"
+          },
+          {
+            "bytes": 914,
+            "capability": "FUNDING_SETTLEMENT",
+            "filename": "BTCUSDT-fundingRate-2026-07.zip",
+            "market": "USD_M",
+            "month": "2026-07",
+            "records": 93,
+            "sha256": "e36fcc66f493d7d9ec348c852fc22e9f318c79cf7adae17398a3994ae0adc41e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-07.zip"
+          }
+        ],
+        "state": "READY_FOR_COST_ACCOUNTING_AND_RESEARCH_FEATURE_DESIGN"
+      },
+      "MARK_INDEX_PREMIUM": {
+        "aligned_rows": 159357,
+        "capability_id": "F1A.BTC_MARK_INDEX_PREMIUM_15M_V1",
+        "causal_semantics": "BAR_VALUE_AVAILABLE_AFTER_ALL_THREE_COMPLETED_BARS_CLOSE",
+        "first_open_time_ms": 1640995200000,
+        "last_open_time_ms": 1785541500000,
+        "missing_against_union_by_plane": {
+          "index": 961,
+          "mark": 97,
+          "premium": 2
+        },
+        "output": {
+          "bytes": 11715157,
+          "path": "automation/foundation/F1_BTC_DERIVATIVES_STATE_V1/price_reference_15m.csv.gz",
+          "sha256": "2ab233087455dc2968b2667103c7c8d23cb0bed6c023e636a5846a285516bcd9"
+        },
+        "source": "BINANCE_PUBLIC_DATA_CHECKSUM_VERIFIED_MONTHLY_ARCHIVES",
+        "source_records": [
+          {
+            "bytes": 92579,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-01.zip",
+            "market": "USD_M",
+            "month": "2022-01",
+            "sha256": "0350f9fa5e33701bf0def8eb254bb041c8e61b5c1df90c2b285812cd13eda602",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-01.zip"
+          },
+          {
+            "bytes": 108502,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-01.zip",
+            "market": "USD_M",
+            "month": "2022-01",
+            "sha256": "2e2b97d88e0c0fdedb74e75fc839caa99112b38676892e4a005060cfc385ce3e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-01.zip"
+          },
+          {
+            "bytes": 65713,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-01.zip",
+            "market": "USD_M",
+            "month": "2022-01",
+            "sha256": "1b356221e65b14b7a68aedbc7ca924b9e9f965e345caa6719f88f3de336d9bb7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-01.zip"
+          },
+          {
+            "bytes": 81222,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-02.zip",
+            "market": "USD_M",
+            "month": "2022-02",
+            "sha256": "d22530553220679a2e52a4ce2a35a13399a98adef08db9bb4fc20916a3f2ae4b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-02.zip"
+          },
+          {
+            "bytes": 97876,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-02.zip",
+            "market": "USD_M",
+            "month": "2022-02",
+            "sha256": "56f8f3498968c67861ae75f2d977d4787382ee9f47403341e8c2db5d13d8ac56",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-02.zip"
+          },
+          {
+            "bytes": 59311,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-02.zip",
+            "market": "USD_M",
+            "month": "2022-02",
+            "sha256": "656e0bf8d65d05120204875d53662620fea418037e6afda3797af090368728a3",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-02.zip"
+          },
+          {
+            "bytes": 87735,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-03.zip",
+            "market": "USD_M",
+            "month": "2022-03",
+            "sha256": "d1a2a1bc268d2a7d4f3e20bc08d7efa8985c639d82e9cc8ac033f433dbebe5d1",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-03.zip"
+          },
+          {
+            "bytes": 107516,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-03.zip",
+            "market": "USD_M",
+            "month": "2022-03",
+            "sha256": "87a722fa232e9ccfd91f3bc56257d98c41e7bb72e9fab3e4e0c7a7779e60f863",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-03.zip"
+          },
+          {
+            "bytes": 65353,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-03.zip",
+            "market": "USD_M",
+            "month": "2022-03",
+            "sha256": "5c64c46cb6329fbd9a7390a8a82e896b9c57cb2ef26686b96fa5aed916121314",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-03.zip"
+          },
+          {
+            "bytes": 84041,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-04.zip",
+            "market": "USD_M",
+            "month": "2022-04",
+            "sha256": "d065b9c799edc8b04c50c6618abea27532d2784a1cc4d96126577c506aa862ee",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-04.zip"
+          },
+          {
+            "bytes": 100195,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-04.zip",
+            "market": "USD_M",
+            "month": "2022-04",
+            "sha256": "3d86d9990be92d2af134624ac0c59e7a086e287a65645341ad317ae708f8830b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-04.zip"
+          },
+          {
+            "bytes": 63244,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-04.zip",
+            "market": "USD_M",
+            "month": "2022-04",
+            "sha256": "36bc58c000acdbb65fe4e8e2b632e898fbeb7d2f561cb3072cb890e608077980",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-04.zip"
+          },
+          {
+            "bytes": 89326,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-05.zip",
+            "market": "USD_M",
+            "month": "2022-05",
+            "sha256": "5b4d09ee30b1002e6573de6dba5b43c2882c8568cd242da85707fcc444d21ac9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-05.zip"
+          },
+          {
+            "bytes": 107437,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-05.zip",
+            "market": "USD_M",
+            "month": "2022-05",
+            "sha256": "198e3f36df1429b9fb45d2bcf9665a19419ebc5f19d36bc6ad0e618c2f02b150",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-05.zip"
+          },
+          {
+            "bytes": 65734,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-05.zip",
+            "market": "USD_M",
+            "month": "2022-05",
+            "sha256": "39ce72bb28ec1c01924034ce491b192798456ecb04dda6b54e5d33b369fe283d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-05.zip"
+          },
+          {
+            "bytes": 84989,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-06.zip",
+            "market": "USD_M",
+            "month": "2022-06",
+            "sha256": "98dede19969b73963e0bdaed0cf29ded9b086c614cd086be88d7ac8767aef543",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-06.zip"
+          },
+          {
+            "bytes": 104277,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-06.zip",
+            "market": "USD_M",
+            "month": "2022-06",
+            "sha256": "0103d33214c93066f475167aefd0caf032991a53bbfbda6caa6ae68051d58e30",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-06.zip"
+          },
+          {
+            "bytes": 63905,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-06.zip",
+            "market": "USD_M",
+            "month": "2022-06",
+            "sha256": "e7d13a87f04924053ac5891d854d96bea3022b176b3a72580d30e20f8cdd2db2",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-06.zip"
+          },
+          {
+            "bytes": 84979,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-07.zip",
+            "market": "USD_M",
+            "month": "2022-07",
+            "sha256": "74f17381ea278153afd675b8409bbd70f496e9f7c24b8c89690ff1754184a2eb",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-07.zip"
+          },
+          {
+            "bytes": 87393,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-07.zip",
+            "market": "USD_M",
+            "month": "2022-07",
+            "sha256": "f8f92c607fa8c286bddfd4117308acbffb6871b6785ea59eff4377b267b8df43",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-07.zip"
+          },
+          {
+            "bytes": 65741,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-07.zip",
+            "market": "USD_M",
+            "month": "2022-07",
+            "sha256": "b1e2b0540cfe7b35165492ef749bc906a9afd919fe5e83383d82fc38525a5689",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-07.zip"
+          },
+          {
+            "bytes": 84827,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-08.zip",
+            "market": "USD_M",
+            "month": "2022-08",
+            "sha256": "abddac4d42620870ea9d09565ba494e3ab2a7eaba3351b0e894338aa677b8cbb",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-08.zip"
+          },
+          {
+            "bytes": 106834,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-08.zip",
+            "market": "USD_M",
+            "month": "2022-08",
+            "sha256": "3bb8c3b0cc7f7605e1052fc523f070ce02ede6747e66b6cbbdaa7748eb7e5fb8",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-08.zip"
+          },
+          {
+            "bytes": 65139,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-08.zip",
+            "market": "USD_M",
+            "month": "2022-08",
+            "sha256": "38b649896c369e9a9f3f0522b44147700ecdf6943450177371b0656424db353f",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-08.zip"
+          },
+          {
+            "bytes": 81743,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-09.zip",
+            "market": "USD_M",
+            "month": "2022-09",
+            "sha256": "5966f922c4b23494dcc004dd4c7c58a94b7ba090ab5c99d835830aae552c81ec",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-09.zip"
+          },
+          {
+            "bytes": 103355,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-09.zip",
+            "market": "USD_M",
+            "month": "2022-09",
+            "sha256": "40c98a5a1cb359100fc449d077473ef1a043bf7fc50e950eb52faef2f5d67b6a",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-09.zip"
+          },
+          {
+            "bytes": 63275,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-09.zip",
+            "market": "USD_M",
+            "month": "2022-09",
+            "sha256": "e4ee86aa6423e350f3451fd89158ddc33f571536bb16eff8d1b3f1401ea97f19",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-09.zip"
+          },
+          {
+            "bytes": 79907,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-10.zip",
+            "market": "USD_M",
+            "month": "2022-10",
+            "sha256": "1e118bcd1aabba4374beff493dc20da1662599e9517d6efbc670f42a82748e5d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-10.zip"
+          },
+          {
+            "bytes": 101548,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-10.zip",
+            "market": "USD_M",
+            "month": "2022-10",
+            "sha256": "d1b8aec36fba0a1aa6759a16a0cfc492276d75812907caa68a062e562e407296",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-10.zip"
+          },
+          {
+            "bytes": 62387,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-10.zip",
+            "market": "USD_M",
+            "month": "2022-10",
+            "sha256": "4b7ff1bae01f92c186eef48a70661396581d0fc10819e0b63f4d53c117705799",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-10.zip"
+          },
+          {
+            "bytes": 81285,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-11.zip",
+            "market": "USD_M",
+            "month": "2022-11",
+            "sha256": "1e0739bb5693750c4008925435872118d8d6afafac3be4ba6e0e1226c2c90aad",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-11.zip"
+          },
+          {
+            "bytes": 102469,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-11.zip",
+            "market": "USD_M",
+            "month": "2022-11",
+            "sha256": "5a49bb902ee3ffcca72495c330dae237cbd27affa061dc6649fdca58aa1ea5b8",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-11.zip"
+          },
+          {
+            "bytes": 62977,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-11.zip",
+            "market": "USD_M",
+            "month": "2022-11",
+            "sha256": "4d886b102a2cab46ab0ddb4d11a225eddb75dae5381847a296120fe168090400",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-11.zip"
+          },
+          {
+            "bytes": 80972,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2022-12.zip",
+            "market": "USD_M",
+            "month": "2022-12",
+            "sha256": "590addd6f3a896d3eef9ee3f75492699c025fafed0f88e1212c19eef6c7b7e52",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-12.zip"
+          },
+          {
+            "bytes": 100811,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2022-12.zip",
+            "market": "USD_M",
+            "month": "2022-12",
+            "sha256": "82cbfce247f7bd1b1c1c7721acb040a7143a1c29d5c404132d85b5d727d0b40d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2022-12.zip"
+          },
+          {
+            "bytes": 63544,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2022-12.zip",
+            "market": "USD_M",
+            "month": "2022-12",
+            "sha256": "d07120680d527b9d7b86b02e7523e87e811d84703f6c34c673a4f67b79806957",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2022-12.zip"
+          },
+          {
+            "bytes": 85764,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-01.zip",
+            "market": "USD_M",
+            "month": "2023-01",
+            "sha256": "fdb3ed021855551bb5047072965319f1e40e10eed6c466e487f5eb888c888b9e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-01.zip"
+          },
+          {
+            "bytes": 103853,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-01.zip",
+            "market": "USD_M",
+            "month": "2023-01",
+            "sha256": "db3b24d18efa17175d91567d04c5bbb5be9acc5466e32d41c43a4b52c1982bef",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-01.zip"
+          },
+          {
+            "bytes": 64597,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-01.zip",
+            "market": "USD_M",
+            "month": "2023-01",
+            "sha256": "a5dac010e3e1b84926ba99e036d5d7283db5327d307ae06e37ffc955fdcc63bf",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-01.zip"
+          },
+          {
+            "bytes": 75679,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-02.zip",
+            "market": "USD_M",
+            "month": "2023-02",
+            "sha256": "fe22c79e61fa72b17e64d58209d6cc890ae752c7b8ae8d8b5594379f3f516fe7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-02.zip"
+          },
+          {
+            "bytes": 88656,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-02.zip",
+            "market": "USD_M",
+            "month": "2023-02",
+            "sha256": "2222c04899d0840f5efa5c0d98bcdda90eecfacc21d6c8bd398ee7c52a913fda",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-02.zip"
+          },
+          {
+            "bytes": 56522,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-02.zip",
+            "market": "USD_M",
+            "month": "2023-02",
+            "sha256": "96253b85a067a65e9adeda9257daf38f5fc34a8ad747569e3920789aa9ddacd5",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-02.zip"
+          },
+          {
+            "bytes": 85685,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-03.zip",
+            "market": "USD_M",
+            "month": "2023-03",
+            "sha256": "40336862e8e8a5097c5a4113adb81ebffefb31a489c4c4966ce6aa9f9b210601",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-03.zip"
+          },
+          {
+            "bytes": 97946,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-03.zip",
+            "market": "USD_M",
+            "month": "2023-03",
+            "sha256": "c90f0cad419d403589a624fdd6ef74820f5eab234a20141868fb7998820f0f9e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-03.zip"
+          },
+          {
+            "bytes": 65776,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-03.zip",
+            "market": "USD_M",
+            "month": "2023-03",
+            "sha256": "cd83439900aee956fecc85cf03840b65f5e7110afea36e3fb1d6234b1a0c05d7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-03.zip"
+          },
+          {
+            "bytes": 76406,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-04.zip",
+            "market": "USD_M",
+            "month": "2023-04",
+            "sha256": "514bd65df49b55ec1e038d2a792d063bccbb1f8eb154cddc0fe8300f5bb26772",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-04.zip"
+          },
+          {
+            "bytes": 71774,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-04.zip",
+            "market": "USD_M",
+            "month": "2023-04",
+            "sha256": "d6c57717f2fcfab132a327b208d96255a91fa8043024096d6db621ff2596c687",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-04.zip"
+          },
+          {
+            "bytes": 62619,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-04.zip",
+            "market": "USD_M",
+            "month": "2023-04",
+            "sha256": "f967a66912c1761d8d500284eb5fac99bb808f47cf68634096cc2b153dc5488a",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-04.zip"
+          },
+          {
+            "bytes": 80000,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-05.zip",
+            "market": "USD_M",
+            "month": "2023-05",
+            "sha256": "e0156dce8b6a42eac03a0e46709fcdec9a5537b997b68ee5579b32b0488c3d75",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-05.zip"
+          },
+          {
+            "bytes": 81043,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-05.zip",
+            "market": "USD_M",
+            "month": "2023-05",
+            "sha256": "335d124d6dc433b5e40c6d68294d2f8bb15ef1c1bb2d000f114d968c55231891",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-05.zip"
+          },
+          {
+            "bytes": 64699,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-05.zip",
+            "market": "USD_M",
+            "month": "2023-05",
+            "sha256": "980f8c53f0cfdd7c25171d18f31b05e49ac6d3c33ae7db4ec7e742456da7ee54",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-05.zip"
+          },
+          {
+            "bytes": 77742,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-06.zip",
+            "market": "USD_M",
+            "month": "2023-06",
+            "sha256": "06f22871cf4b82f364aadb84d5ca50671fcd853efc3af037d4168750afea1777",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-06.zip"
+          },
+          {
+            "bytes": 79119,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-06.zip",
+            "market": "USD_M",
+            "month": "2023-06",
+            "sha256": "f7c01acea57fdc8ed99003297fd8daf115f2c4ed8096a0cae7f7ca4693f572ee",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-06.zip"
+          },
+          {
+            "bytes": 62785,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-06.zip",
+            "market": "USD_M",
+            "month": "2023-06",
+            "sha256": "dcf14e57f1205e3b61279c06760f93a88baf623f882d759c94e82b79e6bb4824",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-06.zip"
+          },
+          {
+            "bytes": 78203,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-07.zip",
+            "market": "USD_M",
+            "month": "2023-07",
+            "sha256": "dd2aec59c5e48cfdf316296dfb1aaf9de45dc5064e714cac4e082b2d47add62d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-07.zip"
+          },
+          {
+            "bytes": 80586,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-07.zip",
+            "market": "USD_M",
+            "month": "2023-07",
+            "sha256": "ca25b73a551fa36ce66ba7ddfd2e82b4c59c7ddad83a38c4a71312781db81a27",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-07.zip"
+          },
+          {
+            "bytes": 63697,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-07.zip",
+            "market": "USD_M",
+            "month": "2023-07",
+            "sha256": "cc5744c7e0d6d533692ee5648e76c45dbedcaa487c84c79633f9d26f43835184",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-07.zip"
+          },
+          {
+            "bytes": 78141,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-08.zip",
+            "market": "USD_M",
+            "month": "2023-08",
+            "sha256": "d2a56ce8417f92bc903953d8c8f4635b211ed47ca904932603819e571b99cc9c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-08.zip"
+          },
+          {
+            "bytes": 81090,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-08.zip",
+            "market": "USD_M",
+            "month": "2023-08",
+            "sha256": "7aa1576a622a914a81c5a3e8440411a657a5c098b6085dc696f211ac315c8984",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-08.zip"
+          },
+          {
+            "bytes": 63625,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-08.zip",
+            "market": "USD_M",
+            "month": "2023-08",
+            "sha256": "4896d309e15ffd88a9b256caa73edb547ac6f29613e84d4fd4c5715e32f4b2d7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-08.zip"
+          },
+          {
+            "bytes": 74777,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-09.zip",
+            "market": "USD_M",
+            "month": "2023-09",
+            "sha256": "a600291b3109e0eeb783947dbffd550354b24dd3f9fac2612f1d76ef215d50e0",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-09.zip"
+          },
+          {
+            "bytes": 77740,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-09.zip",
+            "market": "USD_M",
+            "month": "2023-09",
+            "sha256": "02ca46d993ffcedd1b2f996379198e50fdf7ee275cbc17a26e370870b3f7d525",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-09.zip"
+          },
+          {
+            "bytes": 61576,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-09.zip",
+            "market": "USD_M",
+            "month": "2023-09",
+            "sha256": "881c4000a589a0f4ad517b7d13336f140a0b971b2c220586a5f6b136ecf4e3cd",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-09.zip"
+          },
+          {
+            "bytes": 80975,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-10.zip",
+            "market": "USD_M",
+            "month": "2023-10",
+            "sha256": "25e235ee566fda3cc24261aea3667ff33376c21774b3428fe34a4d7274a7bc59",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-10.zip"
+          },
+          {
+            "bytes": 83242,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-10.zip",
+            "market": "USD_M",
+            "month": "2023-10",
+            "sha256": "db68d15e38daf96c9c0f88e0cd92c16cfae136e330378e23d9b95f50ba093aa6",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-10.zip"
+          },
+          {
+            "bytes": 64403,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-10.zip",
+            "market": "USD_M",
+            "month": "2023-10",
+            "sha256": "a264138ffc55ea26bae344c5213ccc6ccb7fb3de6f30c90644ba136b9bcfd0ff",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-10.zip"
+          },
+          {
+            "bytes": 81024,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-11.zip",
+            "market": "USD_M",
+            "month": "2023-11",
+            "sha256": "b6b090c627a53849db3ba6657e0ad767cd15e1fdef5f15465b273d0c2584f74f",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-11.zip"
+          },
+          {
+            "bytes": 82326,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-11.zip",
+            "market": "USD_M",
+            "month": "2023-11",
+            "sha256": "298afc3199b0ea71883ff7c4213387d1866fecf837f15faba7e39c1234565a57",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-11.zip"
+          },
+          {
+            "bytes": 62853,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-11.zip",
+            "market": "USD_M",
+            "month": "2023-11",
+            "sha256": "72e839c08fcfbef44ff70158689ead325cd40a14192cfc375ac3aa3b4c82a32b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-11.zip"
+          },
+          {
+            "bytes": 81673,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2023-12.zip",
+            "market": "USD_M",
+            "month": "2023-12",
+            "sha256": "f1c827e6dd177777eda8a1db09829d84732f708223a18890766f2b47740a88f8",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-12.zip"
+          },
+          {
+            "bytes": 82456,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2023-12.zip",
+            "market": "USD_M",
+            "month": "2023-12",
+            "sha256": "9e194f21ded2f5abd704af1ea92ed2eb91d743a9bf5fe3490aec1dac16342ea4",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2023-12.zip"
+          },
+          {
+            "bytes": 65146,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2023-12.zip",
+            "market": "USD_M",
+            "month": "2023-12",
+            "sha256": "27f08a66166323a6f58236ed57cdeccb4762a51a9350c311e120307bb14281e7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2023-12.zip"
+          },
+          {
+            "bytes": 88267,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-01.zip",
+            "market": "USD_M",
+            "month": "2024-01",
+            "sha256": "aa64b8b765a37c28f11235f2f2ff59f8558b9ff62251315de8b789a22698c926",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-01.zip"
+          },
+          {
+            "bytes": 82799,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-01.zip",
+            "market": "USD_M",
+            "month": "2024-01",
+            "sha256": "fec580941e04cec0f9ccf74b44ebfce88838f70b14370a75e40c25dfbc5b0639",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-01.zip"
+          },
+          {
+            "bytes": 65379,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-01.zip",
+            "market": "USD_M",
+            "month": "2024-01",
+            "sha256": "08c0080628dfa0a5d6b217eb6022c7d1335185d43f68af31a4bc298c03412276",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-01.zip"
+          },
+          {
+            "bytes": 76532,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-02.zip",
+            "market": "USD_M",
+            "month": "2024-02",
+            "sha256": "ce4966e1db0c8f9336cdb2420941d4586ec8b0d6f51878b3d94e231fd86ff1e0",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-02.zip"
+          },
+          {
+            "bytes": 77804,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-02.zip",
+            "market": "USD_M",
+            "month": "2024-02",
+            "sha256": "f107628039009db7b8f9b3386c500e743ccc9cae13f49a190510cefda79a9c88",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-02.zip"
+          },
+          {
+            "bytes": 60946,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-02.zip",
+            "market": "USD_M",
+            "month": "2024-02",
+            "sha256": "954f16c76e82f3f90c84b8b15acefb1728cb4323f5730675ca634392cef25f22",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-02.zip"
+          },
+          {
+            "bytes": 83648,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-03.zip",
+            "market": "USD_M",
+            "month": "2024-03",
+            "sha256": "0997a2ca7eb4651c01e3e1c5f31e2a469587da9633d41295fa60338cbd8a8791",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-03.zip"
+          },
+          {
+            "bytes": 86677,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-03.zip",
+            "market": "USD_M",
+            "month": "2024-03",
+            "sha256": "850d548433e6d4c22a4217d5d2bbe19c60a67634677588990674df4e6e180f2d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-03.zip"
+          },
+          {
+            "bytes": 66015,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-03.zip",
+            "market": "USD_M",
+            "month": "2024-03",
+            "sha256": "1f836c8dd5f24b430c65c74d72bb78a40cf15c81bf2af5b67aa263a2c1557fb9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-03.zip"
+          },
+          {
+            "bytes": 80678,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-04.zip",
+            "market": "USD_M",
+            "month": "2024-04",
+            "sha256": "d4d2205a569ceae45cd38462f3ac479d8f5e6380b9657f1db8e20dae9a7e9c76",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-04.zip"
+          },
+          {
+            "bytes": 82293,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-04.zip",
+            "market": "USD_M",
+            "month": "2024-04",
+            "sha256": "1d84ef2273d4fbc6936ccbe7487dc52f595cf2291122b323fc17223a0b26a64b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-04.zip"
+          },
+          {
+            "bytes": 63564,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-04.zip",
+            "market": "USD_M",
+            "month": "2024-04",
+            "sha256": "aa5a25bcccb3a8dd11eeaa08d9130b3f0bb4b2e5f1ef144d350af3a68f8e7f19",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-04.zip"
+          },
+          {
+            "bytes": 80550,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-05.zip",
+            "market": "USD_M",
+            "month": "2024-05",
+            "sha256": "d71f9a11587b79d3a31ea4b2ea1fa57c157506336c70b14e5e6cec0aff4413a1",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-05.zip"
+          },
+          {
+            "bytes": 83376,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-05.zip",
+            "market": "USD_M",
+            "month": "2024-05",
+            "sha256": "6c9110564ac80a395ea0338ec6099613ea2f66a89a0a0ef773671c354cd4b426",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-05.zip"
+          },
+          {
+            "bytes": 64780,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-05.zip",
+            "market": "USD_M",
+            "month": "2024-05",
+            "sha256": "f3187a720799efb356a569a424293559b92c78eeb422ee06fb48190029794edc",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-05.zip"
+          },
+          {
+            "bytes": 78119,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-06.zip",
+            "market": "USD_M",
+            "month": "2024-06",
+            "sha256": "0a65196979a76e7f4661b25fdff365f490870216ecc7b44bd34cf7e6e4a78cec",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-06.zip"
+          },
+          {
+            "bytes": 79160,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-06.zip",
+            "market": "USD_M",
+            "month": "2024-06",
+            "sha256": "fa4c4dd3d88ce0b62eb26812cb5326a8be1cac791dbf368eab0b108217146eee",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-06.zip"
+          },
+          {
+            "bytes": 62103,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-06.zip",
+            "market": "USD_M",
+            "month": "2024-06",
+            "sha256": "b1c3fe167c1eb92abb2125e7471f32e4ab3c1bd37e90b5ca8ed57f9e93dd899b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-06.zip"
+          },
+          {
+            "bytes": 82229,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-07.zip",
+            "market": "USD_M",
+            "month": "2024-07",
+            "sha256": "b288ce4ae420cbe03c8f41737a84872c8a0640bec87a03c325984ce95fa7ad6b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-07.zip"
+          },
+          {
+            "bytes": 84202,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-07.zip",
+            "market": "USD_M",
+            "month": "2024-07",
+            "sha256": "06c54fe727e3a3bfaf4e737b834127bfc9dc40752940dddd8c4db288b7dd4867",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-07.zip"
+          },
+          {
+            "bytes": 64897,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-07.zip",
+            "market": "USD_M",
+            "month": "2024-07",
+            "sha256": "d345038fe0be43427b418e5c1c3615948e5205171e803d2848380315d408b9bb",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-07.zip"
+          },
+          {
+            "bytes": 81718,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-08.zip",
+            "market": "USD_M",
+            "month": "2024-08",
+            "sha256": "3c4664c4b75e98a85ec8b619062e94a71dcec77a4062f120a9988d1ae1ee9ed2",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-08.zip"
+          },
+          {
+            "bytes": 84347,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-08.zip",
+            "market": "USD_M",
+            "month": "2024-08",
+            "sha256": "e3b45eff94c3b6b13042ba79ba121cc132c04f26c8c92131100af3b6993aa2b9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-08.zip"
+          },
+          {
+            "bytes": 65028,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-08.zip",
+            "market": "USD_M",
+            "month": "2024-08",
+            "sha256": "d288fd97da7a13ae0bbb9ed6cefb4d7c2a94be326964667f9373d5e9055de890",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-08.zip"
+          },
+          {
+            "bytes": 77797,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-09.zip",
+            "market": "USD_M",
+            "month": "2024-09",
+            "sha256": "eca5dcacc7bf7ac6118c72bc19c2826893463ff5bcef6b0246fe20230da658c7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-09.zip"
+          },
+          {
+            "bytes": 80354,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-09.zip",
+            "market": "USD_M",
+            "month": "2024-09",
+            "sha256": "c4a28b49aa85add1eb89013662bc55da66659038e7d189b4dc4958e889992129",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-09.zip"
+          },
+          {
+            "bytes": 62236,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-09.zip",
+            "market": "USD_M",
+            "month": "2024-09",
+            "sha256": "426490ba2bab838eca835438c706cdf9425c0213219fdc10ada8ec42332891c0",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-09.zip"
+          },
+          {
+            "bytes": 81249,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-10.zip",
+            "market": "USD_M",
+            "month": "2024-10",
+            "sha256": "41150843f1eb21da5ec8cab9ac788118d0349b8558ec267bf3f954328b659f34",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-10.zip"
+          },
+          {
+            "bytes": 82902,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-10.zip",
+            "market": "USD_M",
+            "month": "2024-10",
+            "sha256": "42364dbac172e5a7deb3e9acfc742e0fa8e6e1398a89204f2c80ae98cb9c9468",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-10.zip"
+          },
+          {
+            "bytes": 64523,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-10.zip",
+            "market": "USD_M",
+            "month": "2024-10",
+            "sha256": "6e49d720930560fc01e2c2ff9bf651e332c7594dc38cd895ac6934c8595935f1",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-10.zip"
+          },
+          {
+            "bytes": 81368,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-11.zip",
+            "market": "USD_M",
+            "month": "2024-11",
+            "sha256": "625ed7ceb449a248ff68265558152349090e42178611642faabca5ebd5537a30",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-11.zip"
+          },
+          {
+            "bytes": 82567,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-11.zip",
+            "market": "USD_M",
+            "month": "2024-11",
+            "sha256": "f0dac533884208da63c01f9d59e9c9bfc642c1f56c6ce42eecd6faa4ea8b0e3c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-11.zip"
+          },
+          {
+            "bytes": 63387,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-11.zip",
+            "market": "USD_M",
+            "month": "2024-11",
+            "sha256": "1fec2c70d9f900e55848571b9b81686aa5f55a32ecf63ef1b4799a5a6d3f034b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-11.zip"
+          },
+          {
+            "bytes": 83855,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2024-12.zip",
+            "market": "USD_M",
+            "month": "2024-12",
+            "sha256": "d17f87eb0fbbd3c8928cb295515b8d65982a813affd7e1574268ad97ee14085e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-12.zip"
+          },
+          {
+            "bytes": 85580,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2024-12.zip",
+            "market": "USD_M",
+            "month": "2024-12",
+            "sha256": "1b8ab3faa462ca31d2944a1432c4ed775f61e98d30dc283e75b16ebcf5fa1c6b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2024-12.zip"
+          },
+          {
+            "bytes": 65018,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2024-12.zip",
+            "market": "USD_M",
+            "month": "2024-12",
+            "sha256": "978ae405b372e1acc43a7369e407e23e0e789804dc6579eca9fb3b8f13c81ef1",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2024-12.zip"
+          },
+          {
+            "bytes": 82374,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-01.zip",
+            "market": "USD_M",
+            "month": "2025-01",
+            "sha256": "0a8b80bc10afa49680aee80bc6c562e3d2b3ac011ab0848c3cdf9a46e17fea97",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-01.zip"
+          },
+          {
+            "bytes": 84758,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-01.zip",
+            "market": "USD_M",
+            "month": "2025-01",
+            "sha256": "a34fc04afe4641566b8ed8b734a39cd55c048fd21084ef62161b2e3449cabd5c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-01.zip"
+          },
+          {
+            "bytes": 64663,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-01.zip",
+            "market": "USD_M",
+            "month": "2025-01",
+            "sha256": "3e72028f4d1167daf3803aec61791bde437e5ee76c363f6ed5d9ebad1b4692f3",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-01.zip"
+          },
+          {
+            "bytes": 73012,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-02.zip",
+            "market": "USD_M",
+            "month": "2025-02",
+            "sha256": "37863bb5ee4367dfc0d33683a5809ba223ae95d57c8524ce52edf5cdf48a5a1c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-02.zip"
+          },
+          {
+            "bytes": 74828,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-02.zip",
+            "market": "USD_M",
+            "month": "2025-02",
+            "sha256": "c10c379753df03c941c0065695767a2169872565cd398b0560e0f1148985ffcd",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-02.zip"
+          },
+          {
+            "bytes": 58183,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-02.zip",
+            "market": "USD_M",
+            "month": "2025-02",
+            "sha256": "34c436491a81405caf0b1fb9f87ec7151a8eb288100e527d85f15ad32e26ff41",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-02.zip"
+          },
+          {
+            "bytes": 81483,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-03.zip",
+            "market": "USD_M",
+            "month": "2025-03",
+            "sha256": "c7580a81a08e9b27b1b5fa68f6ffdcb1f0bfd35f7e5b156c7b82874157b7397c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-03.zip"
+          },
+          {
+            "bytes": 83452,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-03.zip",
+            "market": "USD_M",
+            "month": "2025-03",
+            "sha256": "0c3d28a6e4ede9cffa210e5291bd264ffc655e08d51578bfe453d7404e556136",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-03.zip"
+          },
+          {
+            "bytes": 64525,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-03.zip",
+            "market": "USD_M",
+            "month": "2025-03",
+            "sha256": "6a1d22f958f0edc08bfa317381c44c1f79f62c572364355e7e21bd2fe54f8169",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-03.zip"
+          },
+          {
+            "bytes": 78148,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-04.zip",
+            "market": "USD_M",
+            "month": "2025-04",
+            "sha256": "216f041a965d568836572907c178789683fb4816224838a219ba7746b38248a7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-04.zip"
+          },
+          {
+            "bytes": 80305,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-04.zip",
+            "market": "USD_M",
+            "month": "2025-04",
+            "sha256": "397ce411dc41041977694b2ebcd1f6e08c18c15cad304e6d673bfa9e7dd0f37f",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-04.zip"
+          },
+          {
+            "bytes": 62460,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-04.zip",
+            "market": "USD_M",
+            "month": "2025-04",
+            "sha256": "02855a46f9c58f25d6f2423329c4b477423e0b705e5c02968868a80e633a0a0e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-04.zip"
+          },
+          {
+            "bytes": 81722,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-05.zip",
+            "market": "USD_M",
+            "month": "2025-05",
+            "sha256": "6e7f672cadaaf8da91411021242b0321b804eda9c1e162b5abb56361ec2d8731",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-05.zip"
+          },
+          {
+            "bytes": 83173,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-05.zip",
+            "market": "USD_M",
+            "month": "2025-05",
+            "sha256": "fb8fc835c3e480c9f3688548c742ab80e8b78c81640b21073f0efd059d9b4bff",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-05.zip"
+          },
+          {
+            "bytes": 64348,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-05.zip",
+            "market": "USD_M",
+            "month": "2025-05",
+            "sha256": "e8b51d2030a2bb6d76f8a14b7fd4d6f8eb1c57339587f3c1c6d3732c1b272a4d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-05.zip"
+          },
+          {
+            "bytes": 79311,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-06.zip",
+            "market": "USD_M",
+            "month": "2025-06",
+            "sha256": "7721fb960b5e117d7229b06b911a07e47c54bb3091fa45333e7512ced4b16204",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-06.zip"
+          },
+          {
+            "bytes": 79966,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-06.zip",
+            "market": "USD_M",
+            "month": "2025-06",
+            "sha256": "cf19cf4f18dd73af105ff10cee7a6e4b4dc0d196a66a8295487abb3a058c3599",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-06.zip"
+          },
+          {
+            "bytes": 61896,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-06.zip",
+            "market": "USD_M",
+            "month": "2025-06",
+            "sha256": "64f19317f9466b60d03f982e1aaf4ed2f3786918f6bcc41101900b98c1854b62",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-06.zip"
+          },
+          {
+            "bytes": 83011,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-07.zip",
+            "market": "USD_M",
+            "month": "2025-07",
+            "sha256": "5ba4d7745d1094246935d52656cf1d028ffb742b7d55124ef9f2b13625595116",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-07.zip"
+          },
+          {
+            "bytes": 82304,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-07.zip",
+            "market": "USD_M",
+            "month": "2025-07",
+            "sha256": "4c23cd7e1411a3ba8ff95895dfbe2c428083a6f670e6ab3285e1535a93858bbc",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-07.zip"
+          },
+          {
+            "bytes": 64118,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-07.zip",
+            "market": "USD_M",
+            "month": "2025-07",
+            "sha256": "f3d223fc123eee3e51865ebe9cc224ac0b599336b77744fa50924ba437157c14",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-07.zip"
+          },
+          {
+            "bytes": 82541,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-08.zip",
+            "market": "USD_M",
+            "month": "2025-08",
+            "sha256": "f5f08e7a9f93ca235f7715f207e82423fa6dedba0870b929849545a133c24368",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-08.zip"
+          },
+          {
+            "bytes": 82755,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-08.zip",
+            "market": "USD_M",
+            "month": "2025-08",
+            "sha256": "0a2f97208c1821977916dfbc754a4ef795396917fb1462c5f9d49859e1659f35",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-08.zip"
+          },
+          {
+            "bytes": 63874,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-08.zip",
+            "market": "USD_M",
+            "month": "2025-08",
+            "sha256": "4d3f085186ac2a9f22f4067c5fd3e7d09e9236f9a60e244343ed520295d9511e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-08.zip"
+          },
+          {
+            "bytes": 78096,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-09.zip",
+            "market": "USD_M",
+            "month": "2025-09",
+            "sha256": "aff2eaafbcb3fe9ab554070c36d39799d0577d8b5047d7058c00914ebfb13a53",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-09.zip"
+          },
+          {
+            "bytes": 79026,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-09.zip",
+            "market": "USD_M",
+            "month": "2025-09",
+            "sha256": "4e7c7e3b691337c18363082899cbd7c60cd3709cc59b8398fddff408c2526d23",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-09.zip"
+          },
+          {
+            "bytes": 61394,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-09.zip",
+            "market": "USD_M",
+            "month": "2025-09",
+            "sha256": "ecf344dcf664ae96524a14723f3e9f48e1f13e4db841896d98b3d351c41a279d",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-09.zip"
+          },
+          {
+            "bytes": 82190,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-10.zip",
+            "market": "USD_M",
+            "month": "2025-10",
+            "sha256": "a18366cc56ae5f7d801df4096e0a244998e4f61f7eb8e8e77ea302183d47946e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-10.zip"
+          },
+          {
+            "bytes": 84322,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-10.zip",
+            "market": "USD_M",
+            "month": "2025-10",
+            "sha256": "94e832221b68765fc5ecdbeb5bbe1bfc20f94513d004b5c995afff2547b9dac0",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-10.zip"
+          },
+          {
+            "bytes": 64651,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-10.zip",
+            "market": "USD_M",
+            "month": "2025-10",
+            "sha256": "dacb9bbc74055aa3c2d8178c373c591c4b98804436c18ac8c58c128f6c520350",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-10.zip"
+          },
+          {
+            "bytes": 79959,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-11.zip",
+            "market": "USD_M",
+            "month": "2025-11",
+            "sha256": "42d47470a5c07f0f18549a479d6fa456e2fe486f1ba439a1cf5ed341b2c32a9c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-11.zip"
+          },
+          {
+            "bytes": 81942,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-11.zip",
+            "market": "USD_M",
+            "month": "2025-11",
+            "sha256": "036ec8145898db81728f69aea8a216bfba54afef861ef470e9b7d9f957db81a1",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-11.zip"
+          },
+          {
+            "bytes": 62786,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-11.zip",
+            "market": "USD_M",
+            "month": "2025-11",
+            "sha256": "3abdf122cd4abaaf25a2bda46e6e404869c200cb43b8f9b773945bf298329df7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-11.zip"
+          },
+          {
+            "bytes": 80611,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2025-12.zip",
+            "market": "USD_M",
+            "month": "2025-12",
+            "sha256": "3de7151c68db1bc4e46f318c935b52b73bd5a52620078ed8a59dc9ec71082e7c",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-12.zip"
+          },
+          {
+            "bytes": 82284,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2025-12.zip",
+            "market": "USD_M",
+            "month": "2025-12",
+            "sha256": "b2c4a3d44d3e430f3a7209b88456383813e4361e7e07e40fe5c19c8bd60c4900",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2025-12.zip"
+          },
+          {
+            "bytes": 64606,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2025-12.zip",
+            "market": "USD_M",
+            "month": "2025-12",
+            "sha256": "fbad462115c044597051b6c65374f8fb20291956d0264393871106a5ed4c6808",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2025-12.zip"
+          },
+          {
+            "bytes": 80665,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2026-01.zip",
+            "market": "USD_M",
+            "month": "2026-01",
+            "sha256": "3a4eed87e9c9e2e8a358929c968a45153daf1587401a339982821482db45fdb9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-01.zip"
+          },
+          {
+            "bytes": 81836,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2026-01.zip",
+            "market": "USD_M",
+            "month": "2026-01",
+            "sha256": "6c70f2c94aafd80bd6a8d3a01fc9b4b61d91906d87d13d6df19338df5c458db9",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-01.zip"
+          },
+          {
+            "bytes": 63845,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2026-01.zip",
+            "market": "USD_M",
+            "month": "2026-01",
+            "sha256": "eb3d72ac2483d26bc4b3177daa00631c32d5744a35f08985996dff1bb2043c83",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2026-01.zip"
+          },
+          {
+            "bytes": 75333,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2026-02.zip",
+            "market": "USD_M",
+            "month": "2026-02",
+            "sha256": "a1f67c6af5fdf9b5b82351ee635ef0faf3f304a9b9e21c7cc96a84a23f4b3a2b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-02.zip"
+          },
+          {
+            "bytes": 76465,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2026-02.zip",
+            "market": "USD_M",
+            "month": "2026-02",
+            "sha256": "5d5c4ae80300f8f78ba7c3065e7918acf41b40b48ef95bd7ab35763e7c06baa7",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-02.zip"
+          },
+          {
+            "bytes": 58711,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2026-02.zip",
+            "market": "USD_M",
+            "month": "2026-02",
+            "sha256": "0afed3b560c50e678801b0c774a904cc41737c8ab09c21ad2b940bbf57e05e01",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2026-02.zip"
+          },
+          {
+            "bytes": 83881,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2026-03.zip",
+            "market": "USD_M",
+            "month": "2026-03",
+            "sha256": "79edfb409a35630cfb8894b883c2bcc4d5a3d6f78bf4d449585cc9e6e8f475e3",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-03.zip"
+          },
+          {
+            "bytes": 85063,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2026-03.zip",
+            "market": "USD_M",
+            "month": "2026-03",
+            "sha256": "151f9846b2b372014bbb73879af174526af9bd2955bd9bb13047f6891156d44e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-03.zip"
+          },
+          {
+            "bytes": 66165,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2026-03.zip",
+            "market": "USD_M",
+            "month": "2026-03",
+            "sha256": "879f01014b94490e7e927e5f043936cd38f58cf259b2fd9a346185f94cc2ec67",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2026-03.zip"
+          },
+          {
+            "bytes": 78686,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2026-04.zip",
+            "market": "USD_M",
+            "month": "2026-04",
+            "sha256": "6ef410191ddaf997e80df3499b15220871ef220eebfd879cc73216e9a0c09a3e",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-04.zip"
+          },
+          {
+            "bytes": 79433,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2026-04.zip",
+            "market": "USD_M",
+            "month": "2026-04",
+            "sha256": "b7497a220678c7e058934b731ce3427e78132aac0eefe6fd2fb6ac74e1895548",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-04.zip"
+          },
+          {
+            "bytes": 62308,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2026-04.zip",
+            "market": "USD_M",
+            "month": "2026-04",
+            "sha256": "f4acfadb1092672e785754c2a804c3f13d20897aec52dbae181ac74e7a568497",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2026-04.zip"
+          },
+          {
+            "bytes": 80652,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2026-05.zip",
+            "market": "USD_M",
+            "month": "2026-05",
+            "sha256": "68aed519485ae8e61f9fe9febbb766958b2cfaefc49be87eb079e04842cc8a8b",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-05.zip"
+          },
+          {
+            "bytes": 81468,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2026-05.zip",
+            "market": "USD_M",
+            "month": "2026-05",
+            "sha256": "232baa88c26b1633c39aafb175cdc924ef9724c0d54ddc7abaaf339c580653bc",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-05.zip"
+          },
+          {
+            "bytes": 63805,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2026-05.zip",
+            "market": "USD_M",
+            "month": "2026-05",
+            "sha256": "d62577dd4f12d31e9bbf48543cfdcb0610c2c90e0c4a52c92e6155f06c8cb000",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2026-05.zip"
+          },
+          {
+            "bytes": 76917,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2026-06.zip",
+            "market": "USD_M",
+            "month": "2026-06",
+            "sha256": "81826f38cc91b1e7537831ffadfad9c8629401ef06925dd414d21dc5848187a6",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-06.zip"
+          },
+          {
+            "bytes": 77635,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2026-06.zip",
+            "market": "USD_M",
+            "month": "2026-06",
+            "sha256": "9084aba5bf5d18fa859b391e2a0f6d7fc64230934a7f258de6d65cf2f3f2ed94",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-06.zip"
+          },
+          {
+            "bytes": 60811,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2026-06.zip",
+            "market": "USD_M",
+            "month": "2026-06",
+            "sha256": "3be00c0164f09729b840784e949f627cb47388b1b72f74f6677c6d0ec9e43f55",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2026-06.zip"
+          },
+          {
+            "bytes": 79413,
+            "capability": "MARK",
+            "filename": "BTCUSDT-15m-2026-07.zip",
+            "market": "USD_M",
+            "month": "2026-07",
+            "sha256": "6605e9b4bdfa6effd569f31cef331765c3dbe3836402f9aae77cc19da7be0b25",
+            "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-07.zip"
+          },
+          {
+            "bytes": 80689,
+            "capability": "INDEX",
+            "filename": "BTCUSDT-15m-2026-07.zip",
+            "market": "USD_M",
+            "month": "2026-07",
+            "sha256": "950d5772746372e9ada1dffb715bff8a39f824e89e9a944b365b400dd8526253",
+            "url": "https://data.binance.vision/data/futures/um/monthly/indexPriceKlines/BTCUSDT/15m/BTCUSDT-15m-2026-07.zip"
+          },
+          {
+            "bytes": 63595,
+            "capability": "PREMIUM",
+            "filename": "BTCUSDT-15m-2026-07.zip",
+            "market": "USD_M",
+            "month": "2026-07",
+            "sha256": "ea7063df142107f399d8212845bed1def91e19ec65f660daace175c6bd3fea71",
+            "url": "https://data.binance.vision/data/futures/um/monthly/premiumIndexKlines/BTCUSDT/15m/BTCUSDT-15m-2026-07.zip"
+          }
+        ],
+        "state": "READY"
+      }
+    },
+    "interval": "15m",
+    "created_at_utc": "2026-08-17T08:07:41.548508Z",
+    "availability_semantics": {
+      "archive_retrieval_is_later_than_market_event": true,
+      "future_labels_included": false,
+      "historical_bar_feature_availability_uses_event_close_not_archive_download_time": true,
+      "performance_metrics_included": false
+    }
+  },
+  "f2_archived_readiness": {
+    "observed_at_utc": "2026-11-03T23:02:40.599119Z",
+    "status": "FOUNDATION_DATA_READY_FOR_OUTCOME_FREE_T0",
+    "policy_id": "QFOS_F2_BTC_CROSS_VENUE_FOUNDATION_READINESS_V1",
+    "minimum_unique_exact_aligned_bars": 605,
+    "reference_expected_intervals": 672,
+    "unique_exact_aligned_bars": 672,
+    "minimum_distinct_utc_days": 7,
+    "distinct_utc_days": 7
+  }
+}

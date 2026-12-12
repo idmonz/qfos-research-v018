@@ -1,0 +1,137 @@
+{
+  "schema": "qfos-research-vault-export/v1-draft",
+  "authority": 0,
+  "mode": "OUTCOME_BLIND_DATA_ONLY",
+  "source_commit": "cc7b6c056b9133d07e2832c2b2ab5f942cd7a103",
+  "source_blob_shas": {
+    "automation/state/M3_CATALOG.json": "4cc82ab0bcb01e3ee7467f2f1ba90506e75b82f4",
+    "automation/state/M3_BOUNDARY_CONTINUITY_LEDGER.json": "b4dc37447c3ce89878200bfec73463c3ecaed2cf",
+    "automation/state/FOUNDATION_DATA_REGISTRY_V2.json": "39cb1b44e5f58b6802178982ad7a5b5d86116a8f"
+  },
+  "catalog_observed_at": "2026-11-04T09:31:31.532477Z",
+  "selection": "latest catalog roundtrip verified target, walk exact proof chain to ROOT_SNAPSHOT_ACCEPTED; no return/label selection",
+  "pilot_chain": [
+    {
+      "batch_key": "m3/BTCUSDT/batches/2026/11/04/BTCUSDT_m3_20261104T050151Z.jsonl.gz",
+      "batch_sha256": "158b51835bfca4169b05f447b4903be1c854ae59a3eefee7f02054076199497c",
+      "bootstrap_id": "61a92684f8b04edcb5c229b90b39a66c:segment:1",
+      "collector_incarnation_id": "61a92684f8b04edcb5c229b90b39a66c",
+      "first_depth_U": 12007885118881,
+      "first_depth_pu": 12007885118663,
+      "first_depth_u": 12007885125081,
+      "last_depth_u": 12008412228365,
+      "manifest_key": "m3/BTCUSDT/manifests/2026/11/04/BTCUSDT_m3_20261104T050151Z.jsonl.gz.manifest.json",
+      "manifest_sha256": "249d0ae66d63d2f9c6c37a9c4f7705286a13021d8e179e7937214e65ea7a92bf",
+      "segment_id": 1,
+      "snapshot_count": 1
+    },
+    {
+      "batch_key": "m3/BTCUSDT/batches/2026/11/04/BTCUSDT_m3_20261104T060151Z.jsonl.gz",
+      "batch_sha256": "fcf09ec2772d7acf70728093290612dccaa20d4d4f932c27e669e4e45e5000e5",
+      "bootstrap_id": "61a92684f8b04edcb5c229b90b39a66c:segment:1",
+      "collector_incarnation_id": "61a92684f8b04edcb5c229b90b39a66c",
+      "first_depth_U": 12008412228590,
+      "first_depth_pu": 12008412228365,
+      "first_depth_u": 12008412239766,
+      "last_depth_u": 12008827523765,
+      "manifest_key": "m3/BTCUSDT/manifests/2026/11/04/BTCUSDT_m3_20261104T060151Z.jsonl.gz.manifest.json",
+      "manifest_sha256": "4c3b4dd60e95bda1a739211264b771b768e669a518ec19310bb77ee5f42db3f3",
+      "segment_id": 1,
+      "snapshot_count": 0
+    },
+    {
+      "batch_key": "m3/BTCUSDT/batches/2026/11/04/BTCUSDT_m3_20261104T070151Z.jsonl.gz",
+      "batch_sha256": "03db6ee3827697d7543817834cd9eac9e4e351237e22f3d5de5649b28dfbdac4",
+      "bootstrap_id": "61a92684f8b04edcb5c229b90b39a66c:segment:1",
+      "collector_incarnation_id": "61a92684f8b04edcb5c229b90b39a66c",
+      "first_depth_U": 12008827523795,
+      "first_depth_pu": 12008827523765,
+      "first_depth_u": 12008827542311,
+      "last_depth_u": 12009188754424,
+      "manifest_key": "m3/BTCUSDT/manifests/2026/11/04/BTCUSDT_m3_20261104T070151Z.jsonl.gz.manifest.json",
+      "manifest_sha256": "0cd47031aaafd021d3a9879104c4b70bddc0b006130b0f56b93c3e7b6972db3a",
+      "segment_id": 1,
+      "snapshot_count": 0
+    },
+    {
+      "batch_key": "m3/BTCUSDT/batches/2026/11/04/BTCUSDT_m3_20261104T080152Z.jsonl.gz",
+      "batch_sha256": "52f1f52cf4becb023cc991b0dd5a9357adca52319b52be543f8a080e9182ad71",
+      "bootstrap_id": "61a92684f8b04edcb5c229b90b39a66c:segment:1",
+      "collector_incarnation_id": "61a92684f8b04edcb5c229b90b39a66c",
+      "first_depth_U": 12009188754485,
+      "first_depth_pu": 12009188754424,
+      "first_depth_u": 12009188778615,
+      "last_depth_u": 12009575491592,
+      "manifest_key": "m3/BTCUSDT/manifests/2026/11/04/BTCUSDT_m3_20261104T080152Z.jsonl.gz.manifest.json",
+      "manifest_sha256": "9db5ecc89a39f3bf1c1bd4e10b7d32ba850d46833f0840f3f73ab3be467e91ad",
+      "segment_id": 1,
+      "snapshot_count": 0
+    }
+  ],
+  "raw_truth": "private R2 immutable .jsonl.gz + original manifest bytes; no raw Git",
+  "transport": "read-only local/VPS export; private ChatGPT Vault bounded JSON blocks; no public bucket, no tokens or signed URLs in receipts",
+  "projections": [
+    {
+      "name": "M3_RAW_PILOT",
+      "semantics": "original decoded event objects in persisted order, no truncation within chosen complete window; include replay anchor or full prefix, exact source offsets, raw hash and lineage",
+      "limit": "start with at most one complete 60s interval after verified snapshot bridge, then a fixed complete 60s window spanning a proven rotation if feasible; no future labels",
+      "fields": [
+        "type",
+        "segment_id",
+        "collector_incarnation_id",
+        "bootstrap_id",
+        "received_at_ms",
+        "original exchange event payload and event sequence IDs",
+        "source batch identity",
+        "row ordinal"
+      ]
+    },
+    {
+      "name": "M3_STATE_1M",
+      "semantics": "causal state-only full clean minute grid; gap mask; no interpolation; retain level definition and units; raw trades != OFI",
+      "fields": [
+        "symbol",
+        "interval_start_ms",
+        "interval_end_ms",
+        "feature_available_at_ms",
+        "source_max_received_at_ms",
+        "exported_at_ms",
+        "segment/bootstrap identity",
+        "source_manifest_hashes",
+        "spread_bps",
+        "midprice",
+        "depth_bid_ask_1_5_10_20",
+        "imbalance_1_5_10_20",
+        "trade_intensity",
+        "missing_mask",
+        "quality_flags"
+      ]
+    },
+    {
+      "name": "F2_PIT_15M",
+      "semantics": "preserve original observed_at and all three venue availabilities, exact join, no historical REST relabeling; verify F2 current status and schema",
+      "fields": [
+        "open_time_ms",
+        "available_at_ms",
+        "venue rows",
+        "source identities",
+        "revision",
+        "missing_mask"
+      ]
+    }
+  ],
+  "shards": {
+    "max_rows": 100,
+    "max_utf8_bytes": 65536,
+    "format": "JSON object in standalone fenced block with dataset_id, schema_version, kind, chunk_index, offset, rows, source_manifest_ids, row_count, sha256 (exact UTF-8 canonical JSON payload defined separately)",
+    "hash": "SHA256 of exact UTF-8 stored payload bytes; separately hash raw gzip and original manifest bytes. Do not hash reserialized floats or use Git blob hash as SHA256.",
+    "acceptance": "exact chunk offsets, row counts, no missing/duplicate chunk, source hashes, source availability, strict as-of, independent readback; metadata-only records not raw data"
+  },
+  "limitations": [
+    "No R2 object GET in current session",
+    "Current catalog snapshot is 2026-11-04, not December live state",
+    "72 proofs are excerpt of 1924, not full ledger",
+    "Projection schema draft, not yet validated against actual M3 raw event bytes",
+    "No performance trial or OOS access authorized"
+  ]
+}

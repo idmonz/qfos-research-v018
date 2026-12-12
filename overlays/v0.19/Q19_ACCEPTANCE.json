@@ -1,0 +1,29 @@
+{
+  "status": "PASS_RESEARCH_VAULT_BRIDGE",
+  "authority": 0,
+  "q18_parent_files_preserved": 557,
+  "m3_raw_verified_batches": 4,
+  "m3_metadata_manifests_verified": 3004,
+  "m3_raw_pilot_events": 6919,
+  "m3_mins_with_verified_order_book": 239,
+  "m3_trade_intensity": "UNAVAILABLE_ALL_239_MINUTES",
+  "f2_verified_aligned_bars": 8,
+  "vault_readback_files": 17,
+  "verified_shards": 443,
+  "c13_parity": {
+    "local_cells": 14,
+    "intervals": 14910,
+    "field_comparisons": 294,
+    "max_abs_error": 0,
+    "remote_daily_ledger": "UNVERIFIED"
+  },
+  "regression_tests": {
+    "q18": 92,
+    "v019": 7,
+    "c13_replay_checks": 8
+  },
+  "trading_enabled": false,
+  "sealed_outcomes_accessed": false,
+  "m3_f2_performance_trial_consumed": false,
+  "raw_or_projected_rows_in_git": false
+}
