@@ -1,0 +1,7 @@
+{
+  "command": [
+    "python",
+    "tools/materialize_exports.py"
+  ],
+  "exit_code": 0
+}

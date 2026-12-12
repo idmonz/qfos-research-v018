@@ -1,0 +1,11 @@
+test_additive_shapley (test_c10.C10.test_additive_shapley) ... ok
+test_cap (test_c10.C10.test_cap) ... ok
+test_hac_zero (test_c10.C10.test_hac_zero) ... ok
+test_holm (test_c10.C10.test_holm) ... ok
+test_interaction_shapley (test_c10.C10.test_interaction_shapley) ... ok
+test_replay_terminal (test_c10.C10.test_replay_terminal) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK

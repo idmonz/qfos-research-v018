@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "code/run_c7_v11.py",
+    "datasets/C8/perp",
+    "results/C7_full"
+  ],
+  "started_utc": "2026-12-11T17:38:40.535777+00:00",
+  "stdout": "logs/c7.stdout",
+  "stderr": "logs/c7.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:39:42.194409+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "tools/run_regression.py",
+    "../.qfos_v014_work/regression_final"
+  ],
+  "started_utc": "2026-12-11T17:45:41.102039+00:00",
+  "stdout": "logs/regression_verified.stdout",
+  "stderr": "logs/regression_verified.stderr",
+  "exit_code": 1,
+  "ended_utc": "2026-12-11T17:45:46.315229+00:00"
+}

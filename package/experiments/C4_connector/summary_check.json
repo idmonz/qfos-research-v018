@@ -1,0 +1,7 @@
+{
+  "rows": 70,
+  "max_pnl_error_pp": 1.0000000028043132e-06,
+  "max_cagr_error_pp": 6.314814058328011e-07,
+  "max_year_compound_error_pp": 1.4645113814992783e-06,
+  "scope": "rounded summary transcription only"
+}

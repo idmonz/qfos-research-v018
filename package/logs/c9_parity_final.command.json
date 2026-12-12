@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "code/verify_c9_v13.py",
+    "results/C9_local"
+  ],
+  "started_utc": "2026-12-11T17:45:41.102520+00:00",
+  "stdout": "logs/c9_parity_final.stdout",
+  "stderr": "logs/c9_parity_final.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:45:41.784038+00:00"
+}

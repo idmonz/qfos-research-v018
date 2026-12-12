@@ -1,0 +1,9 @@
+{
+  "command": [
+    "python",
+    "code/lake_v12.py",
+    "parquet",
+    "datasets/C8"
+  ],
+  "exit_code": 0
+}

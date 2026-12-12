@@ -1,0 +1,15 @@
+test_accounting (test_v09.C5.test_accounting) ... ok
+test_c4_preserved (test_v09.C5.test_c4_preserved) ... ok
+test_diagnostics (test_v09.C5.test_diagnostics) ... ok
+test_erc (test_v09.C5.test_erc) ... ok
+test_flow_validation (test_v09.C5.test_flow_validation) ... ok
+test_gross_match (test_v09.C5.test_gross_match) ... ok
+test_lag (test_v09.C5.test_lag) ... ok
+test_models (test_v09.C5.test_models) ... ok
+test_prefix_mutation (test_v09.C5.test_prefix_mutation) ... ok
+test_risk_match (test_v09.C5.test_risk_match) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.063s
+
+OK

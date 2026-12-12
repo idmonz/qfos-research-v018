@@ -1,0 +1,6 @@
+{
+  "rows": 48,
+  "max_attribution_abs_pp": 1.0000000004728449e-06,
+  "max_cagr_abs_pp": 1.9682262930587058e-06,
+  "scope": "arithmetic consistency only, not independent replay"
+}

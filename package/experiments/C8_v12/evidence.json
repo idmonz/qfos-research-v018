@@ -1,0 +1,232 @@
+{
+  "authority": 0,
+  "status": "PARTIAL_RESEARCH_RELEASE",
+  "raw_audit": {
+    "page": "page_8533330902148191afcb20f76ee89e53",
+    "records": 44248,
+    "prior_match": 16,
+    "new_sha": 4,
+    "local_full": false
+  },
+  "loao": {
+    "pages": {
+      "BTCUSDT": "page_18ee213c97388191b51b058fa751b6ff",
+      "ETHUSDT": "page_c39170fb10a481919aaf4cf2d97703de",
+      "SOLUSDT": "page_444ee59a491881918fdb634301e68b42",
+      "BNBUSDT": "page_aee7db58cafc819189f0cc454fa5d22d",
+      "XRPUSDT": "page_b2d0a1f97cc88191b039e2df3786284e",
+      "ADAUSDT": "page_602ff4dd79448191a1c800d405d5dda9",
+      "DOGEUSDT": "page_198bd59c969c8191a4c93c6780e76242",
+      "LINKUSDT": "page_395be58f8644819197f4115e790b38d2"
+    },
+    "cells": 416,
+    "returns": 443040,
+    "full_cells": 52,
+    "full_parity_max": 1.1102230246251565e-15,
+    "nav_reconciliation_max": 1.8189894035458565e-12,
+    "original_v10_long": false
+  },
+  "governance": {
+    "page": "page_b36b192e5d988191b2d3855c3ff182a9",
+    "family": 24,
+    "days": 1065,
+    "winner": "EQ1",
+    "annual_sharpe": 1.484433049532517,
+    "skew": 1.2415723001688073,
+    "kurtosis": 14.38946831026215,
+    "dsr": [
+      {
+        "assumed_trials": 24,
+        "threshold": 1.030414563946116,
+        "value": 0.7900327841196835
+      },
+      {
+        "assumed_trials": 100,
+        "threshold": 1.3171072594049456,
+        "value": 0.6168596517201153
+      },
+      {
+        "assumed_trials": 684,
+        "threshold": 1.6371607343055183,
+        "value": 0.3930759982262566
+      }
+    ],
+    "pbo": [
+      {
+        "blocks": 8,
+        "splits": 70,
+        "value": 0.5857142857142857
+      },
+      {
+        "blocks": 10,
+        "splits": 252,
+        "value": 0.5992063492063492
+      },
+      {
+        "blocks": 12,
+        "splits": 924,
+        "value": 0.6699134199134199
+      }
+    ],
+    "spa": {
+      "T30": {
+        "best": "EQ1",
+        "lower": 0.21052631578947367,
+        "consistent": 0.2564956695536309,
+        "upper": 0.2564956695536309
+      },
+      "FAM_EW": {
+        "best": "EQ2",
+        "lower": 0.17788141239173885,
+        "consistent": 0.21319120586275817,
+        "upper": 0.21918720852764823
+      }
+    },
+    "global_complete": false
+  },
+  "pairs": {
+    "cells": [
+      {
+        "cost": 10,
+        "lag": 0,
+        "cagr": -4.6045337809525355,
+        "mdd": 34.97922386626826,
+        "vol_population": 12.912665078495781,
+        "trade_days": 481
+      },
+      {
+        "cost": 10,
+        "lag": 1,
+        "cagr": -3.830308746296851,
+        "mdd": 33.26543356681286,
+        "vol_population": 12.942549153311985,
+        "trade_days": 480
+      },
+      {
+        "cost": 40,
+        "lag": 0,
+        "cagr": -6.455473689177271,
+        "mdd": 37.02285302030328,
+        "vol_population": 12.911073172591436,
+        "trade_days": null
+      },
+      {
+        "cost": 40,
+        "lag": 1,
+        "cagr": -5.700127453938276,
+        "mdd": 35.37600320286509,
+        "vol_population": 12.94307971666877,
+        "trade_days": null
+      }
+    ],
+    "ledger_rows": 4260
+  },
+  "conditional": {
+    "page": "page_07d4791fa4308191ad9228eec5a80067",
+    "cells": [
+      {
+        "model": "EW",
+        "cagr": 2.3127109298716864
+      },
+      {
+        "model": "SIMPLE",
+        "lag": 0,
+        "extra_fee_bp": 0,
+        "cagr": 2.4174477815259943
+      },
+      {
+        "model": "SIMPLE",
+        "lag": 0,
+        "extra_fee_bp": 5,
+        "cagr": 2.282339579662662
+      },
+      {
+        "model": "SIMPLE",
+        "lag": 0,
+        "extra_fee_bp": 20,
+        "cagr": 1.8780605580700938
+      },
+      {
+        "model": "SIMPLE",
+        "lag": 1,
+        "extra_fee_bp": 0,
+        "cagr": 2.4424338305031545
+      },
+      {
+        "model": "SIMPLE",
+        "lag": 1,
+        "extra_fee_bp": 5,
+        "cagr": 2.3073978993537025
+      },
+      {
+        "model": "SIMPLE",
+        "lag": 1,
+        "extra_fee_bp": 20,
+        "cagr": 1.903334303076809
+      },
+      {
+        "model": "HMM",
+        "lag": 0,
+        "extra_fee_bp": 0,
+        "cagr": 2.365049263461727
+      },
+      {
+        "model": "HMM",
+        "lag": 0,
+        "extra_fee_bp": 5,
+        "cagr": 2.2858884706089544
+      },
+      {
+        "model": "HMM",
+        "lag": 0,
+        "extra_fee_bp": 20,
+        "cagr": 2.0487678656127883
+      },
+      {
+        "model": "HMM",
+        "lag": 1,
+        "extra_fee_bp": 0,
+        "cagr": 2.364260222549186
+      },
+      {
+        "model": "HMM",
+        "lag": 1,
+        "extra_fee_bp": 5,
+        "cagr": 2.2851820246067245
+      },
+      {
+        "model": "HMM",
+        "lag": 1,
+        "extra_fee_bp": 20,
+        "cagr": 2.048308451868186
+      }
+    ],
+    "days": 1065,
+    "simple_ci_5bp": [
+      -0.19955449077375384,
+      0.1403544046555909
+    ],
+    "hmm_ci_5bp": [
+      -0.15406811868056158,
+      0.10132917516884388
+    ]
+  },
+  "prior_carry": {
+    "page": "page_d82bc87acff08191ae9958c30fab4759",
+    "cells": 48,
+    "breach_cells": 28
+  },
+  "snapshots": {
+    "page": "page_410cdc2f9fc881919a9f8d82fa2f5350",
+    "l2_bids": 100,
+    "l2_asks": 100,
+    "lastUpdateId": 12415494992831,
+    "option_chain_total": 1868,
+    "btc_symbols": 778,
+    "strike": 47000,
+    "expiry": "2027-01-01",
+    "mark_iv": 0.664,
+    "historical_l2": false,
+    "historical_options": false
+  }
+}

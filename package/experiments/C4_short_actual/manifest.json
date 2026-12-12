@@ -1,0 +1,63 @@
+{
+  "status": "EXPLORATORY_ACTUAL_SHORT_REPLAY_SUMMARY_MATCH_NO_RAW",
+  "data_start": "2026-02-22",
+  "eval_start": "2026-08-15",
+  "end": "2026-12-01",
+  "days": 108,
+  "calls": 16,
+  "bars": 2264,
+  "funding": 6776,
+  "cells": 84,
+  "computed_rows": 9156,
+  "repeat_cells": 28,
+  "new_loo_cells": 56,
+  "matching_summary_fields_per_cell": 9,
+  "max_v07_summary_error": {
+    "total": 0.0,
+    "mdd": 0.0,
+    "vol": 0.0,
+    "sharpe": 0.0,
+    "turnover": 0.0,
+    "price": 0.0,
+    "funding": 0.0,
+    "fee": 0.0,
+    "avgGross": 0.0
+  },
+  "matching_noncryptographic_fingerprints": 24,
+  "max_pnl_error_pp": 1.0000000005838672e-06,
+  "loo_omits_one_and_reranks": true,
+  "long_loo": false,
+  "independent_actual_full_replay": false,
+  "authority": 0,
+  "ranges": {
+    "A_LSCVOL6": [
+      5.556811,
+      8.060236
+    ],
+    "B_EQTOP2_6": [
+      4.422434,
+      6.325035
+    ],
+    "CORE6": [
+      -0.433859,
+      2.067494
+    ],
+    "C_STATIC": [
+      1.936436,
+      3.713497
+    ],
+    "EQ6": [
+      3.392433,
+      6.089696
+    ],
+    "LSC": [
+      5.274472,
+      7.6152
+    ],
+    "T30": [
+      3.810878,
+      4.907173
+    ]
+  },
+  "top2_beats_top1_loo_count": 6
+}

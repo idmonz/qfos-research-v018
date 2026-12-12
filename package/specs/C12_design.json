@@ -1,0 +1,44 @@
+{
+  "status": "ISOLATED_CONSUMED_HISTORY_DIAGNOSTIC_NOT_FORMAL_T1",
+  "authority": 0,
+  "parent_dataset_id": "05ff57fa0df1b1114cbd7c9e5adaaac086432cac20d17984331c348815869509",
+  "projection_sha256": "56c6c864330ba58c7d5b4c83a1a6811ab8fb6769e21b4bbab2799abe8ff2eb3f",
+  "c11_source_sha256": "59fc357263d59a0203b9aa3368291f9698b1b62ebe9ee13b5980a2df3521baa2",
+  "evaluation": "2024-01-01 UTC open to 2026-12-01 UTC terminal open; 1065 intervals; consumed history",
+  "rules": {
+    "LV": "CV sample std / mean over 60 daily |log close return|/quote volume; rank long top 2 short bottom 2, equal per side, daily",
+    "LV_RESID": "same rank after same-date cross-sectional OLS of CV on intercept and log 60d mean illiquidity, log 60d realized volatility, log 60d mean quote volume; diagnostic only",
+    "VCR_LOW": "score = -daily log return, active if completed quote volume < prior 20-day median; demean on active set and normalize L1 to 1; <2 names or zero dispersion -> cash",
+    "VCR_HIGH": "identical but volume >= median; negative control",
+    "VCR_ALL": "identical but all active; ungated control",
+    "controls": "ILL_MEAN, VOL, LOW_DVOL rank high illiq/high volatility/low mean volume top2 vs bottom2",
+    "caps": "same C7 sample covariance 60d, 365 annualization, forecast vol <=6%, gross <=1; no volatility floor or scaling up",
+    "blend": "80% original target +20% capped candidate, then C7 cap; LV and VCR_LOW only. FAM replacement = 4 existing capped family targets + VCR_LOW instead of F_REV, /5",
+    "matching": "each blend and FAM replacement, LV residual vs raw, LV vs each level/risk control, VCR low vs high/all: scale both to minimum paired forecast vol or gross at decision; no scaling up",
+    "cases": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        40,
+        0
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "accounting": "C7 open to open, completed prior day, lag1 sensitivity, exact funding, roundtrip bp/2 per side, fixed point entry and terminal liquidation",
+    "inference": "all paired contrasts across five cases; two-sided HAC Bartlett lag14, Holm across all; no selection on performance",
+    "scope": "No protected R6 or fastbot holdout, no formal T1 or promotion; global ancestry unresolved; no actual slippage, market impact, margin, PIT membership or independent OOS. 20% is research counterfactual."
+  }
+}

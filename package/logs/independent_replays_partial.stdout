@@ -1,0 +1,276 @@
+{
+  "status": "PASS",
+  "authority": 0,
+  "C7": {
+    "status": "PASS",
+    "cells": 260,
+    "interval_rows": 276900,
+    "days": 1065,
+    "max_errors": {
+      "price_pnl": 1.1368683772161603e-13,
+      "funding_pnl": 1.3322676295501878e-15,
+      "nav_accounting": 1.8189894035458565e-12,
+      "daily_return": 0.0,
+      "gross": 3.3306690738754696e-16,
+      "entry_fee": 7.105427357601002e-15,
+      "terminal_close_fee": 1.7763568394002505e-15,
+      "turnover": 0.0,
+      "terminal_nav_accounting": 8.003553375601768e-11,
+      "summary_cagr": 0.0,
+      "summary_vol": 0.0,
+      "summary_mdd": 0.0,
+      "summary_price": 0.0,
+      "summary_funding": 0.0,
+      "summary_fees": 0.0,
+      "summary_final": 0.0
+    },
+    "models": [
+      "AB_EW",
+      "ACTIVE_gross_base",
+      "ACTIVE_gross_test",
+      "ACTIVE_risk_base",
+      "ACTIVE_risk_test",
+      "ADDBN_gross_base",
+      "ADDBN_gross_test",
+      "ADDBN_risk_base",
+      "ADDBN_risk_test",
+      "ADD_BN",
+      "ADD_RESID",
+      "ADD_gross_base",
+      "ADD_gross_test",
+      "ADD_risk_base",
+      "ADD_risk_test",
+      "A_LSCVOL",
+      "BN_gross_base",
+      "BN_gross_test",
+      "BN_risk_base",
+      "BN_risk_test",
+      "C_STATIC",
+      "EQ1",
+      "EQ2",
+      "ERC_ACTIVE",
+      "ERC_CAP",
+      "ERC_RAW",
+      "ERC_SAFE",
+      "FAM_EW",
+      "F_FUND",
+      "F_REV",
+      "F_SHOCK",
+      "F_TREND",
+      "F_X",
+      "LSC",
+      "REPLACE_REV",
+      "REPLACE_gross_base",
+      "REPLACE_gross_test",
+      "REPLACE_risk_base",
+      "REPLACE_risk_test",
+      "RESID_BN",
+      "RESID_REV",
+      "REV",
+      "REV_BN",
+      "SAFE_gross_base",
+      "SAFE_gross_test",
+      "SAFE_risk_base",
+      "SAFE_risk_test",
+      "T30",
+      "TOP_gross_base",
+      "TOP_gross_test",
+      "TOP_risk_base",
+      "TOP_risk_test"
+    ],
+    "reference_primary_metrics": 102,
+    "reference_primary_max_errors": {
+      "cagr": 4.65877008082316e-08,
+      "vol": 4.763039118671486e-08,
+      "mdd": 4.157815514105323e-08,
+      "final": 3.42843122780323e-08,
+      "price": 4.9420918912801426e-08,
+      "funding": 4.7757374943557807e-08,
+      "fees": 4.960560318068019e-08
+    },
+    "reference_matched_point_estimates": 14,
+    "reference_matched_max_errors": {
+      "cagr_diff_pct_point": 4.834451061697109e-09,
+      "annual_mean_diff_pct_point": 4.244880846826504e-08
+    },
+    "bootstrap_scope": [
+      {
+        "label": "SAFE_risk",
+        "local_p_70_contrasts": 0.5754748417194269,
+        "remote_p_7_contrasts": 0.3152283,
+        "local_ci_70_contrasts": [
+          -0.27857435423389226,
+          1.1162691847094435
+        ],
+        "remote_ci_7_contrasts": [
+          -0.1961334,
+          1.0338283
+        ]
+      },
+      {
+        "label": "ACTIVE_risk",
+        "local_p_70_contrasts": 0.4111962679106964,
+        "remote_p_7_contrasts": 0.23158947,
+        "local_ci_70_contrasts": [
+          -0.25077178780685966,
+          1.31507336564458
+        ],
+        "remote_ci_7_contrasts": [
+          -0.1737468,
+          1.2380484
+        ]
+      },
+      {
+        "label": "ADD_risk",
+        "local_p_70_contrasts": 0.979673442185938,
+        "remote_p_7_contrasts": 0.73442186,
+        "local_ci_70_contrasts": [
+          -1.1375580577161273,
+          2.1565384349502223
+        ],
+        "remote_ci_7_contrasts": [
+          -0.9024751,
+          1.9214554
+        ]
+      },
+      {
+        "label": "ADDBN_risk",
+        "local_p_70_contrasts": 0.9976674441852715,
+        "remote_p_7_contrasts": 0.87404199,
+        "local_ci_70_contrasts": [
+          -1.5249658116392704,
+          2.3342306630424874
+        ],
+        "remote_ci_7_contrasts": [
+          -1.2404882,
+          2.0497531
+        ]
+      },
+      {
+        "label": "REPLACE_risk",
+        "local_p_70_contrasts": 0.9263578807064312,
+        "remote_p_7_contrasts": 0.6751083,
+        "local_ci_70_contrasts": [
+          -0.9965080698165629,
+          2.2652115849189465
+        ],
+        "remote_ci_7_contrasts": [
+          -0.7762626,
+          2.0449662
+        ]
+      },
+      {
+        "label": "TOP_risk",
+        "local_p_70_contrasts": 0.9996667777407531,
+        "remote_p_7_contrasts": 0.90203266,
+        "local_ci_70_contrasts": [
+          -4.603584510887854,
+          3.4936031780867434
+        ],
+        "remote_ci_7_contrasts": [
+          -4.1529438,
+          3.0429625
+        ]
+      },
+      {
+        "label": "BN_risk",
+        "local_p_70_contrasts": 1.0,
+        "remote_p_7_contrasts": 0.90203266,
+        "local_ci_70_contrasts": [
+          -7.340551722583318,
+          6.6624538646477385
+        ],
+        "remote_ci_7_contrasts": [
+          -6.1894011,
+          5.5113032
+        ]
+      }
+    ]
+  },
+  "C8": {
+    "status": "PASS",
+    "cells": 468,
+    "loao_cells": 416,
+    "interval_rows": 498420,
+    "reference_selected_cagr": 80,
+    "max_errors": {
+      "price_pnl": 1.1368683772161603e-13,
+      "funding_pnl": 1.3322676295501878e-15,
+      "nav_accounting": 1.8189894035458565e-12,
+      "daily_return": 0.0,
+      "gross": 3.3306690738754696e-16,
+      "entry_fee": 2.6645352591003757e-15,
+      "terminal_close_fee": 8.881784197001252e-16,
+      "turnover": 0.0,
+      "terminal_nav_accounting": 9.822542779147625e-11,
+      "summary_cagr": 0.0,
+      "summary_vol": 0.0,
+      "summary_mdd": 0.0,
+      "summary_price": 0.0,
+      "summary_funding": 0.0,
+      "summary_fees": 0.0,
+      "summary_final": 0.0,
+      "loao_cagr": 6.661338147750939e-14
+    },
+    "governance_candidates": 24,
+    "full_c7_daily_parity": true
+  },
+  "C9": {
+    "status": "PASS",
+    "cells": 39,
+    "interval_rows": 41535,
+    "reference_summary_cells": 33,
+    "reference_numeric_comparisons": 330,
+    "reference_max_abs_error": 7.71171926317038e-09,
+    "remote_daily_ledger": "UNVERIFIED",
+    "conditional": [
+      {
+        "case": "10bp_lag0",
+        "conditional_cagr": 2.7534449390563376,
+        "net_cagr": 2.681477574268465,
+        "cagr_difference_pp": 0.07196736478787269,
+        "fee_difference": 2.3277747794658126
+      },
+      {
+        "case": "10bp_lag1",
+        "conditional_cagr": 2.531876327121396,
+        "net_cagr": 2.525110678987774,
+        "cagr_difference_pp": 0.006765648133622015,
+        "fee_difference": 2.052910434297246
+      },
+      {
+        "case": "40bp_lag0",
+        "conditional_cagr": 0.7499081059322066,
+        "net_cagr": 0.6975768239152025,
+        "cagr_difference_pp": 0.0523312820170041,
+        "fee_difference": 8.6326140469223
+      }
+    ],
+    "cases": [
+      "10bp_lag0",
+      "10bp_lag1",
+      "40bp_lag0"
+    ],
+    "moved_funding_boundary_events": 3016,
+    "max_errors": {
+      "price_pnl": 1.1368683772161603e-13,
+      "funding_pnl": 1.3322676295501878e-15,
+      "nav_accounting": 1.8189894035458565e-12,
+      "daily_return": 0.0,
+      "gross": 3.3306690738754696e-16,
+      "entry_fee": 5.329070518200751e-15,
+      "terminal_close_fee": 1.7763568394002505e-15,
+      "turnover": 1.6653345369377348e-16,
+      "terminal_nav_accounting": 6.366462912410498e-11,
+      "summary_cagr": 0.0,
+      "summary_vol": 0.0,
+      "summary_mdd": 0.0,
+      "summary_price": 0.0,
+      "summary_funding": 0.0,
+      "summary_fees": 0.0,
+      "summary_final": 0.0,
+      "segregated_sleeve_quantity": 2.7284841053187847e-12,
+      "segregated_virtual_gross": 1.6653345369377348e-16
+    }
+  }
+}

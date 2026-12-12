@@ -1,0 +1,73 @@
+test_actual_fixture_audit (test_v08.Tests.test_actual_fixture_audit) ... /mnt/data/qfos12/QFOS_Research_v0.11_R1/tests/test_v08.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/mnt/data/qfos12/QFOS_Research_v0.11_R1/experiments/C4_connector/actual_sample_audit.json' mode='r' encoding='utf-8'>
+  a=json.load(open(ROOT/'experiments/C4_connector/actual_sample_audit.json'));self.assertEqual(a['rows'],10);self.assertLess(max(a['max_absolute_errors'].values()),1e-8)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_block (test_v08.Tests.test_block) ... ok
+test_boundary_funding (test_v08.Tests.test_boundary_funding) ... ok
+test_cond_calendar (test_v08.Tests.test_cond_calendar) ... ok
+test_cov_inactive (test_v08.Tests.test_cov_inactive) ... ok
+test_duplicate (test_v08.Tests.test_duplicate) ... ok
+test_erc_correlated (test_v08.Tests.test_erc_correlated) ... ok
+test_erc_diagonal (test_v08.Tests.test_erc_diagonal) ... ok
+test_erc_singular (test_v08.Tests.test_erc_singular) ... ok
+test_factor (test_v08.Tests.test_factor) ... ok
+test_future_signal (test_v08.Tests.test_future_signal) ... ok
+test_hmm_prefix (test_v08.Tests.test_hmm_prefix) ... ok
+test_missing_mark (test_v08.Tests.test_missing_mark) ... ok
+test_pit (test_v08.Tests.test_pit) ... ok
+test_pit_absent (test_v08.Tests.test_pit_absent) ... ok
+test_accounting (test_v09.C5.test_accounting) ... ok
+test_c4_preserved (test_v09.C5.test_c4_preserved) ... ok
+test_diagnostics (test_v09.C5.test_diagnostics) ... ok
+test_erc (test_v09.C5.test_erc) ... ok
+test_flow_validation (test_v09.C5.test_flow_validation) ... ok
+test_gross_match (test_v09.C5.test_gross_match) ... ok
+test_lag (test_v09.C5.test_lag) ... ok
+test_models (test_v09.C5.test_models) ... ok
+test_prefix_mutation (test_v09.C5.test_prefix_mutation) ... ok
+test_risk_match (test_v09.C5.test_risk_match) ... ok
+test_actual_sample (test_v10.C6.test_actual_sample) ... ok
+test_alt_pit (test_v10.C6.test_alt_pit) ... ok
+test_archive (test_v10.C6.test_archive) ... ok
+test_beta (test_v10.C6.test_beta) ... ok
+test_censored_margin (test_v10.C6.test_censored_margin) ... ok
+test_factor_evidence (test_v10.C6.test_factor_evidence) ... ok
+test_full_lag (test_v10.C6.test_full_lag) ... ok
+test_hmm_prefix (test_v10.C6.test_hmm_prefix) ... ok
+test_market_fallback (test_v10.C6.test_market_fallback) ... ok
+test_match (test_v10.C6.test_match) ... ok
+test_mock_rest_resume (test_v10.C6.test_mock_rest_resume) ... ok
+test_models_accounting (test_v10.C6.test_models_accounting) ... ok
+test_netting (test_v10.C6.test_netting) ... ok
+test_queue (test_v10.C6.test_queue) ... ok
+test_rank (test_v10.C6.test_rank) ... ok
+test_sparse (test_v10.C6.test_sparse) ... ok
+test_actual_sample_import_and_tamper (test_v11.R1.test_actual_sample_import_and_tamper) ... ok
+test_bad_hash (test_v11.R1.test_bad_hash) ... ok
+test_c7_full_panel (test_v11.R1.test_c7_full_panel) ... ok
+test_html_markdown (test_v11.R1.test_html_markdown) ... ok
+test_interval (test_v11.R1.test_interval) ... ok
+test_inventory (test_v11.R1.test_inventory) ... ok
+test_missing_mark (test_v11.R1.test_missing_mark) ... ok
+test_prefix (test_v11.R1.test_prefix) ... ok
+test_stepdown (test_v11.R1.test_stepdown) ... ok
+test_t30_ddof (test_v11.R1.test_t30_ddof) ... ok
+test_transfer_pending (test_v11.R1.test_transfer_pending) ... ok
+test_conditional (test_v12.V12.test_conditional) ... ok
+test_depth_gap (test_v12.V12.test_depth_gap) ... ok
+test_digest (test_v12.V12.test_digest) ... ok
+test_governance (test_v12.V12.test_governance) ... ok
+test_governance_fail (test_v12.V12.test_governance_fail) ... ok
+test_lake_actual_short (test_v12.V12.test_lake_actual_short) ... ok
+test_margin (test_v12.V12.test_margin) ... ok
+test_order_filter (test_v12.V12.test_order_filter) ... ok
+test_pair (test_v12.V12.test_pair) ... ok
+test_pca (test_v12.V12.test_pca) ... ok
+test_straddle (test_v12.V12.test_straddle) ... ok
+test_vrp (test_v12.V12.test_vrp) ... ok
+
+----------------------------------------------------------------------
+Ran 64 tests in 14.846s
+
+OK
+{'status': 'ACTUAL_LOCAL_PREFIX_PARITY_ONLY', 'authority': 0, 'structured_sha256': 'faf217f99058c9dc2e475c0f5341943ccc1fdd51825361a89e02bc53da734cc6', 'price_rows': 36, 'funding_rows': 30, 'compared_rows': 4, 'numeric_comparisons': 63, 'max_abs_error': 3.637978807091713e-12, 'local_terminal_rows': 5, 'limitations': ['structured response manually reserialized, not wire bytes', 'endpoint funding last event 8h before end in short query; not historical schedule proof', 'only prefix 4 rows; not full long replay']}

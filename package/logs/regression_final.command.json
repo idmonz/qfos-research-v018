@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool \u00d7 Quant Alpha Local Bootstrap \u00d7 BTC Deterministic Trader\\QFOS_Research_v0.14_P0P1/tools/run_regression.py",
+    "C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool \u00d7 Quant Alpha Local Bootstrap \u00d7 BTC Deterministic Trader\\.qfos_v014_work\\regression_final"
+  ],
+  "started_utc": "2026-12-11T17:44:19.236123+00:00",
+  "stdout": "logs/regression_final.stdout",
+  "stderr": "logs/regression_final.stderr",
+  "exit_code": 2,
+  "ended_utc": "2026-12-11T17:44:19.443690+00:00"
+}

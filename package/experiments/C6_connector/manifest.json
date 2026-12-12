@@ -1,0 +1,88 @@
+{
+  "status": "ACTUAL_CONNECTOR_SUMMARY_ONLY",
+  "authority": 0,
+  "windows": {
+    "2024": [
+      "2023-11-01",
+      "2024-01-27",
+      "2024-09-27"
+    ],
+    "2026": [
+      "2026-01-04",
+      "2026-04-01",
+      "2026-12-01"
+    ]
+  },
+  "cells": 222,
+  "primary_full_metrics": 74,
+  "stress_core_metrics": 148,
+  "paired": 16,
+  "holding_intervals": 244,
+  "ledger_rows_computed": 54390,
+  "calls": 32,
+  "bars": 5312,
+  "funding": 15904,
+  "raw_persisted": false,
+  "ledger_persisted": false,
+  "complete_global_trials": false,
+  "scope": "fixed survivors, two separated historical windows, not prospective or 2024-26 continuous replay",
+  "allocation": {
+    "2024": {
+      "raw": [
+        0.1536985,
+        0.1702782,
+        0.1802735,
+        0.1588778,
+        0.3368721
+      ],
+      "safe": [
+        0.2128819,
+        0.2284076,
+        0.2367285,
+        0.2295028,
+        0.05
+      ],
+      "meanCash": 0.0424792,
+      "maxSafe": 0.25,
+      "lastCounts": [
+        60,
+        60,
+        60,
+        60,
+        2
+      ]
+    },
+    "2026": {
+      "raw": [
+        0.1688122,
+        0.1682363,
+        0.1618224,
+        0.1750448,
+        0.3260842
+      ],
+      "safe": [
+        0.2257199,
+        0.2244452,
+        0.2232385,
+        0.2342441,
+        0.05
+      ],
+      "meanCash": 0.0423523,
+      "maxSafe": 0.25,
+      "lastCounts": [
+        60,
+        60,
+        60,
+        60,
+        6
+      ]
+    }
+  },
+  "notes": [
+    "all 222 model-condition keys and CAGR/vol/Sharpe/MDD/turnover recorded; 148 stress rows only core metrics transcribed",
+    "FNV1a32 structured receipt fingerprint not SHA256 raw",
+    "actual connector branch no HMM, B_SOFT or actual LOAO this version",
+    "C6 ERC_RAW differs from C5 shadow label accounting and clock",
+    "actual historical sample reused, no claim of independence of research decisions"
+  ]
+}

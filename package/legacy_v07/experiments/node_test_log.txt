@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: 12 models, 109 rows each, terminal flat
+ok 1 - 12 models, 109 rows each, terminal flat
+  ---
+  duration_ms: 1.078422
+  type: 'test'
+  ...
+# Subtest: post-fee gross cap and positive nav
+ok 2 - post-fee gross cap and positive nav
+  ---
+  duration_ms: 1.30376
+  type: 'test'
+  ...
+# Subtest: per-symbol accounting and cumulative identity
+ok 3 - per-symbol accounting and cumulative identity
+  ---
+  duration_ms: 1.466235
+  type: 'test'
+  ...
+# Subtest: cash baseline exactly zero
+ok 4 - cash baseline exactly zero
+  ---
+  duration_ms: 0.165048
+  type: 'test'
+  ...
+# Subtest: future mutation does not alter prefix
+ok 5 - future mutation does not alter prefix
+  ---
+  duration_ms: 112.260722
+  type: 'test'
+  ...
+# Subtest: truncated true prefix excluding forced liquidation row
+ok 6 - truncated true prefix excluding forced liquidation row
+  ---
+  duration_ms: 78.218458
+  type: 'test'
+  ...
+# Subtest: invalid missing bar or funding gap fails closed
+ok 7 - invalid missing bar or funding gap fails closed
+  ---
+  duration_ms: 5.160741
+  type: 'test'
+  ...
+# Subtest: gross control and conditional budget bounds
+ok 8 - gross control and conditional budget bounds
+  ---
+  duration_ms: 0.674674
+  type: 'test'
+  ...
+# Subtest: shadow labels include fee ownership and exclude terminal fees from prior holding label
+ok 9 - shadow labels include fee ownership and exclude terminal fees from prior holding label
+  ---
+  duration_ms: 0.513482
+  type: 'test'
+  ...
+# Subtest: replay deterministic
+ok 10 - replay deterministic
+  ---
+  duration_ms: 88.08129
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 690.714644

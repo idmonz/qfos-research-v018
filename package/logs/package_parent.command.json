@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "tools/build_release.py",
+    "parent"
+  ],
+  "started_utc": "2026-12-11T17:48:58.542615+00:00",
+  "stdout": "logs/package_parent.stdout",
+  "stderr": "logs/package_parent.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:48:59.115662+00:00"
+}

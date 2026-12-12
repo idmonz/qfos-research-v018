@@ -1,0 +1,18 @@
+WARNING: Cache entry deserialization failed, entry ignored
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting numpy<3,>=2.0 (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp314-cp314-win_amd64.whl.metadata (6.6 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting scipy<2,>=1.13 (from -r requirements.txt (line 2))
+  Downloading scipy-1.18.1-cp314-cp314-win_amd64.whl.metadata (61 kB)
+Downloading numpy-2.5.5-cp314-cp314-win_amd64.whl (12.7 MB)
+   ---------------------------------------- 12.7/12.7 MB 24.6 MB/s  0:00:00
+Downloading scipy-1.18.1-cp314-cp314-win_amd64.whl (37.4 MB)
+   ---------------------------------------- 37.4/37.4 MB 30.1 MB/s  0:00:01
+Installing collected packages: numpy, scipy
+
+Successfully installed numpy-2.5.5 scipy-1.18.1
+
+[notice] A new release of pip is available: 26.1.1 -> 26.3.1
+[notice] To update, run: C:\Users\chansoo\Desktop\Pine Alpha Pool �� Quant Alpha Local Bootstrap �� BTC Deterministic Trader\.qfos_v014_work\.venv\Scripts\python.exe -m pip install --upgrade pip
+exit_code=0

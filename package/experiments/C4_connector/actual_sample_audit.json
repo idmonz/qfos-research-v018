@@ -1,0 +1,16 @@
+{
+  "status": "PASS_ACTUAL_SAMPLE_ACCOUNTING_ONLY",
+  "rows": 10,
+  "checks": 60,
+  "bar_rows": 24,
+  "funding_events": 64,
+  "max_absolute_errors": {
+    "nav": 1.92639102364263e-12,
+    "q": 4.677293576324257e-13,
+    "price": 5.139615633378387e-13,
+    "fund": 9.427916843047996e-15,
+    "fee": 4.363598755915386e-14,
+    "chain": 1.6659854727088172e-12
+  },
+  "limitations": "transcribed projection and target weights; no raw HTTP body, no independent signal reconstruction, no full actual ledger"
+}

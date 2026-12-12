@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python",
+    "tools/write_acceptance.py"
+  ],
+  "started_utc": "2026-12-11T18:00:13.652439+00:00",
+  "stdout": "logs/acceptance.stdout",
+  "stderr": "logs/acceptance.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T18:00:13.855447+00:00"
+}

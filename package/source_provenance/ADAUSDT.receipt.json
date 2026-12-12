@@ -1,0 +1,331 @@
+{
+  "name": "ADAUSDT",
+  "symbol": "ADAUSDT",
+  "page_id": "page_7d35ff6376e48191bc1101c3f9babe2b",
+  "page_block_count": 53,
+  "html_sha256": "3e4dcc903e017fd04600ef99602b4e936ddff5e503147482e9aa34ba9136ac00",
+  "html_bytes": 632100,
+  "html_reference": "visualize:fde1_bGliZmlsZV92eGNfa1d6aTBQdFNXek13cU1iZzN3_FileDrive_dcceca44b1288191b4253788a595c1fc",
+  "html_parent": "page_7f1d5805e0c081919da7068c2c4c7802",
+  "local_html": "source_provenance/ADAUSDT.html",
+  "arrays": {
+    "klines": {
+      "rows": 1250,
+      "exact_ordered_json_match": true,
+      "chunks": [
+        {
+          "offset": 0,
+          "rows": 100,
+          "block_id": "4ef36c8e-dad0-4e30-8715-ddbdf89af500",
+          "page_block_hash": "a8cec02774c654886015c2abf751750132dfb36fa6d33cbeccd44615c5fb12a3"
+        },
+        {
+          "offset": 100,
+          "rows": 100,
+          "block_id": "7b3a755f-a446-4ba2-a06a-537861795419",
+          "page_block_hash": "3a849aa94e1e3657eb9a4819148400099a64e164d895c82ec9b4b45378f0a59a"
+        },
+        {
+          "offset": 200,
+          "rows": 100,
+          "block_id": "0b779243-fe1b-4009-9b59-6e4f9e3b7ced",
+          "page_block_hash": "dd6af611c0b74752ae33cb49c2c3d53e03f507ec26ac4a637e28f2aa513a2c9a"
+        },
+        {
+          "offset": 300,
+          "rows": 100,
+          "block_id": "5b12f136-cd64-4a52-8c1d-e73c5b668a8f",
+          "page_block_hash": "4cee54a873ac4d4db6ce37982c4fd1fcab802b8acb9de3a6e18f94328b14e40f"
+        },
+        {
+          "offset": 400,
+          "rows": 100,
+          "block_id": "4c1b1bcf-291f-4f2c-994c-296be556619c",
+          "page_block_hash": "bd25b185d8ffe16919b4292eb52e2396bbc93b490e92b5041caa48ea3f192d5d"
+        },
+        {
+          "offset": 500,
+          "rows": 100,
+          "block_id": "3e41a8d6-b86a-4395-bbd3-f0a2a06a92f7",
+          "page_block_hash": "eebd4bb57dceb6bae9774347d5cfe44fff105580cbfc8319f1dfb48e9da5b625"
+        },
+        {
+          "offset": 600,
+          "rows": 100,
+          "block_id": "a645bee3-79f8-4634-9a1b-68ea24afd18f",
+          "page_block_hash": "a31c6e539747f9bd5eba8cb5f339879bd95fb1f954bed35de50b8a08f11f9146"
+        },
+        {
+          "offset": 700,
+          "rows": 100,
+          "block_id": "c0581d40-b5dc-41b0-878f-9945d6fb0e05",
+          "page_block_hash": "958822728ad43dc5bd9b4d6569f6fe64947687b29eb4c5326398e319f6fcff27"
+        },
+        {
+          "offset": 800,
+          "rows": 100,
+          "block_id": "a2ace586-805a-4ca0-848a-a432f45bd624",
+          "page_block_hash": "e23e2a64883d2c3b7d97f7b24fb9f3cd921ceb4234355bf7f4ceb6a9e36f9100"
+        },
+        {
+          "offset": 900,
+          "rows": 100,
+          "block_id": "eaf23d9b-47e2-4e39-b79c-a7260d0ae4dc",
+          "page_block_hash": "9c8bb5e0c6710bf1dd0099e5680ed9b179ae628fd23ddf39e7d9b8d4c6fe2ad2"
+        },
+        {
+          "offset": 1000,
+          "rows": 100,
+          "block_id": "8aea953c-2ef4-460b-964e-6608f8721b3e",
+          "page_block_hash": "ea1f5e4458ff0b7e579bb14e240c0daf4209d21d979ebe0d128a1023b7d78d92"
+        },
+        {
+          "offset": 1100,
+          "rows": 100,
+          "block_id": "8559b19c-09ba-4e2d-8c6b-b70da82d8dda",
+          "page_block_hash": "61a87df6a1c23f38edd9e099c9202221cef64a8c9519c0ca5440569364b01e32"
+        },
+        {
+          "offset": 1200,
+          "rows": 50,
+          "block_id": "8b6634b0-a6f2-49e3-afd1-f263ea62bc9f",
+          "page_block_hash": "91305924364761236b658a081497d4ce2f2243c65c627ad9b80da4b64e1e6281"
+        }
+      ]
+    },
+    "funding": {
+      "rows": 3748,
+      "exact_ordered_json_match": true,
+      "chunks": [
+        {
+          "offset": 0,
+          "rows": 100,
+          "block_id": "578d76e7-d448-4219-a8c5-819e10db63dc",
+          "page_block_hash": "839267f8b09b43789d38d8d33dd2e26dbc60c4c0d69d2750a663656ed0fc3f9f"
+        },
+        {
+          "offset": 100,
+          "rows": 100,
+          "block_id": "c4236cf5-e030-4576-9ea8-58a389097140",
+          "page_block_hash": "d2c8beb2d4226d43e19ad0c0455f2c23ada7088e801dd01b8646c3847f7d5a71"
+        },
+        {
+          "offset": 200,
+          "rows": 100,
+          "block_id": "10a78edd-fb2d-4a8b-b9af-06553e2a33fe",
+          "page_block_hash": "ae1eece94d9450d888b2869ce6491f80907ac1a2557bf1e14972549ebdcd8d11"
+        },
+        {
+          "offset": 300,
+          "rows": 100,
+          "block_id": "9f67c080-0084-46cf-8a8d-83e151d6cbdb",
+          "page_block_hash": "24e820e447edc66cb254a3221d2983590cbba2135ae24894fb6468615cf3981f"
+        },
+        {
+          "offset": 400,
+          "rows": 100,
+          "block_id": "0503d829-f9be-458e-b5a7-04f7c24f69d4",
+          "page_block_hash": "5a9af2d58f6679597d222df945982674ec99ebf5f0615fede66199037e15cc7d"
+        },
+        {
+          "offset": 500,
+          "rows": 100,
+          "block_id": "0f578522-f39c-47dc-bb54-7bd20f28f679",
+          "page_block_hash": "d8012dc52c0fd9ed7d08948fc800a019928042536c71304763393a981d5ff06c"
+        },
+        {
+          "offset": 600,
+          "rows": 100,
+          "block_id": "9580c957-ddb0-4d30-8979-0180c3de363e",
+          "page_block_hash": "3ba9397e3811422f53fb89c19ba4277720cf61f682fc4d8ce2ae978d9780e8ab"
+        },
+        {
+          "offset": 700,
+          "rows": 100,
+          "block_id": "4799acb3-2148-489f-b7a0-22aeb42d6f68",
+          "page_block_hash": "17cc25850b8f4a18905ad57ed4608756b86274862402db0b43a3e507b73e12e3"
+        },
+        {
+          "offset": 800,
+          "rows": 100,
+          "block_id": "b02962e1-f978-463d-a670-fc98e7b97719",
+          "page_block_hash": "e4d8a10e6da0e03d8be2f836070a293eeb6526975eb41c10980b4ae40c088085"
+        },
+        {
+          "offset": 900,
+          "rows": 100,
+          "block_id": "be512035-4fac-4ccd-b751-ba204686f0ef",
+          "page_block_hash": "32e4ebb7261500c0de7d0a1b27a2f410c6a45961cebc1c94d6d7d25e22458a84"
+        },
+        {
+          "offset": 1000,
+          "rows": 100,
+          "block_id": "09029e17-34e1-40d0-ab45-0a78cc63de35",
+          "page_block_hash": "b922f253094596ae0aa166f208c32cc64869a7e164793ecd8ec08bafffd78fbe"
+        },
+        {
+          "offset": 1100,
+          "rows": 100,
+          "block_id": "d1fd0c80-50e8-4f70-9284-bb96d477896e",
+          "page_block_hash": "e640b6a5e193343558b04b8f1e71018750ea9a1e822b1ba86790132b84cb8545"
+        },
+        {
+          "offset": 1200,
+          "rows": 100,
+          "block_id": "08dab841-a4dd-4389-b5da-d1b3a415f190",
+          "page_block_hash": "57f54f5c4f31fbc4c4b31e1e235723d1240acba3b8fae2eb665b9d1523a4c182"
+        },
+        {
+          "offset": 1300,
+          "rows": 100,
+          "block_id": "3789b571-b8da-42f9-8c2d-c85a9ea03ede",
+          "page_block_hash": "a8536438476d4620c6f09da7024f0c0fd50f14cdef2f163ab36322bbc95301ea"
+        },
+        {
+          "offset": 1400,
+          "rows": 100,
+          "block_id": "f7e0097d-6b1c-479f-8250-b6976cd62f72",
+          "page_block_hash": "94ecc92710428f63311fc47062c65e046005184fc7d9dc5e88eb17af60d0ebae"
+        },
+        {
+          "offset": 1500,
+          "rows": 100,
+          "block_id": "397e75a5-aa77-4831-89f8-9387c1ff5987",
+          "page_block_hash": "1ed9a56d870bca57939c9e0da6faf955cc5dc7166dc989dd2823ef031c342b17"
+        },
+        {
+          "offset": 1600,
+          "rows": 100,
+          "block_id": "f62550b1-3358-4ce3-9016-be8fe8125f63",
+          "page_block_hash": "50b77da7c28a8e868eeba6a48186174db9f70fcc4b24013b94911bb93c9794b3"
+        },
+        {
+          "offset": 1700,
+          "rows": 100,
+          "block_id": "92ff5515-e6c5-48d9-87d0-d4541fc9136c",
+          "page_block_hash": "c75fceef450d6e8e9d1cc449c6115e23d4346b6e7a99bbf39af23a954609b8b5"
+        },
+        {
+          "offset": 1800,
+          "rows": 100,
+          "block_id": "602d0e9b-9a18-4564-b087-8cf3830c2388",
+          "page_block_hash": "c4deeac077643a513dcb866cdd2a96e587973761a6203c6655e17ad11a201b74"
+        },
+        {
+          "offset": 1900,
+          "rows": 100,
+          "block_id": "0d388efe-5d9b-49ef-baa0-7fd11df25da2",
+          "page_block_hash": "53a7e9213145675f2cb6afd302db399ec13dd7d0352db4a71b53b29c743a6096"
+        },
+        {
+          "offset": 2000,
+          "rows": 100,
+          "block_id": "c73b1ec3-fb76-4ff3-a960-6fb09bbcb9c8",
+          "page_block_hash": "6caa8288d5e568809804aef674ae5c3e0b702a6e73141fe820219f2b4d7b8c13"
+        },
+        {
+          "offset": 2100,
+          "rows": 100,
+          "block_id": "ca38cbe6-b638-4df8-9e2b-158fafdd9816",
+          "page_block_hash": "597100bfa3378234d742a5d867b95fed126d7287bdb7a6f78bb3bef61dafbeda"
+        },
+        {
+          "offset": 2200,
+          "rows": 100,
+          "block_id": "d89f6b58-46d2-4d44-bc99-5ebb3ca84814",
+          "page_block_hash": "2783637598d693f32b971da5a7ff3c3d58c484917534fc9d5982805d0cf94001"
+        },
+        {
+          "offset": 2300,
+          "rows": 100,
+          "block_id": "3d0341b3-3b92-491e-9a1d-0a4a2af1744d",
+          "page_block_hash": "e2726c3ea24a110d8bbfe72c7b0ac460ac78e1f78bde829e2aaff49e537c292d"
+        },
+        {
+          "offset": 2400,
+          "rows": 100,
+          "block_id": "28a0a68a-e42f-4586-9688-36195dbf98c1",
+          "page_block_hash": "4c4b71314fa3fbe401eeaa2a18f571295f9e7b3e5d029074947af1586123b86f"
+        },
+        {
+          "offset": 2500,
+          "rows": 100,
+          "block_id": "c3ac1f15-f0d2-4667-8b50-4b8134c46b74",
+          "page_block_hash": "c6ce8638d9c05ca7076adf486ac5276acc19c052689c604504d6c3e3c6d2dc97"
+        },
+        {
+          "offset": 2600,
+          "rows": 100,
+          "block_id": "614bfd53-5a32-4e5f-9500-ef717e2627a1",
+          "page_block_hash": "8e4f0369470e3cd7fb03bd070029c071684d6da34047ec57620fab24660bea2d"
+        },
+        {
+          "offset": 2700,
+          "rows": 100,
+          "block_id": "c03a3b77-2c63-41ed-8fb7-cf226e86977a",
+          "page_block_hash": "55e9fc686acf0ea28fe9452109e605e39d30bb8763f40f625cb3531853459cae"
+        },
+        {
+          "offset": 2800,
+          "rows": 100,
+          "block_id": "5378ffcb-5968-456c-a3c5-a4865aa60a96",
+          "page_block_hash": "a1a2b6a7035acb3e3af574211bb62eede444e0d27e681a101a434fc5f6b96a7c"
+        },
+        {
+          "offset": 2900,
+          "rows": 100,
+          "block_id": "92ce9002-1c81-4c6b-b22c-121e2a0e023a",
+          "page_block_hash": "f2824529d688f4fd9b1fdccf9659f722e97863b7ee331fc841888106be9ef041"
+        },
+        {
+          "offset": 3000,
+          "rows": 100,
+          "block_id": "a6f30acb-240e-4b5d-8c16-ee6aaf3ead2e",
+          "page_block_hash": "56077768d90bea2902bdacc8b79c908d5ea0c94bf45129936c063550b3979253"
+        },
+        {
+          "offset": 3100,
+          "rows": 100,
+          "block_id": "3d427387-8d88-4105-96f7-f23dcbaabda4",
+          "page_block_hash": "5c9bd9f1f556d040c08690713c4bf0aa1af61ebeb1b92df33577862ab1f2ccc4"
+        },
+        {
+          "offset": 3200,
+          "rows": 100,
+          "block_id": "2acf6ce8-bc29-489d-af72-fd81dc026b3c",
+          "page_block_hash": "e101c5c4e8a33f5dee7d145763718e2b859d4202d3bab240a79bb405676be490"
+        },
+        {
+          "offset": 3300,
+          "rows": 100,
+          "block_id": "7de2962f-710c-4053-a0c6-5ecc7b3fd769",
+          "page_block_hash": "9c92eb9cd12dc159bd9278bcce22e0a45606161ea299d9cfd91f89f63a7f283f"
+        },
+        {
+          "offset": 3400,
+          "rows": 100,
+          "block_id": "399bf7e7-0d5c-4c85-81fb-828775ebd711",
+          "page_block_hash": "87a9f08b7b0df23f8115585781311e2653441b64b82164b3e2c63911de3bb149"
+        },
+        {
+          "offset": 3500,
+          "rows": 100,
+          "block_id": "5163ec78-3894-4238-ac7f-ac86a9062edc",
+          "page_block_hash": "4619c658d215b796ccd79a405408477efe89b832cb01f5bf8f5f8667755a4c1d"
+        },
+        {
+          "offset": 3600,
+          "rows": 100,
+          "block_id": "58bde299-670d-49ec-86d8-4f903da9a941",
+          "page_block_hash": "54eeb64027fa9bb822e8899b75863f5ae782f362d3a7d8104c669af55d7a7766"
+        },
+        {
+          "offset": 3700,
+          "rows": 48,
+          "block_id": "88c02e95-960a-4059-88d8-bb9c1b486f5c",
+          "page_block_hash": "99ceb9128aed2d371ab1674627515805ff26e47cd9d4d6387b9c080d508ecfb5"
+        }
+      ]
+    }
+  }
+}

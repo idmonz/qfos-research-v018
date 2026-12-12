@@ -1,0 +1,62 @@
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting pyarrow>=15 (from -r requirements_v12_optional.txt (line 1))
+  Downloading pyarrow-26.0.1-cp314-cp314-win_amd64.whl.metadata (3.0 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting DuckDB>=1.0 (from -r requirements_v12_optional.txt (line 2))
+  Downloading duckdb-2.0.1-cp312-abi3-win_amd64.whl.metadata (4.1 kB)
+Collecting arch>=7 (from -r requirements_v12_optional.txt (line 3))
+  Downloading arch-9.0.0-cp314-cp314-win_amd64.whl.metadata (12 kB)
+Requirement already satisfied: numpy<3,>=1.22.3 in C:\Users\chansoo\Desktop\Pine Alpha Pool �� Quant Alpha Local Bootstrap �� BTC Deterministic Trader\.qfos_v014_work\.venv\Lib\site-packages (from arch>=7->-r requirements_v12_optional.txt (line 3)) (2.5.5)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting pandas>=1.4.0 (from arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading pandas-3.1.2-cp314-cp314-win_amd64.whl.metadata (16 kB)
+Requirement already satisfied: scipy>=1.8 in C:\Users\chansoo\Desktop\Pine Alpha Pool �� Quant Alpha Local Bootstrap �� BTC Deterministic Trader\.qfos_v014_work\.venv\Lib\site-packages (from arch>=7->-r requirements_v12_optional.txt (line 3)) (1.18.1)
+Collecting statsmodels>=0.13.1 (from arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading statsmodels-0.15.0-cp314-cp314-win_amd64.whl.metadata (9.6 kB)
+Collecting packaging (from arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting python-dateutil>=2.9.0 (from pandas>=1.4.0->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting tzdata (from pandas>=1.4.0->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting patsy>=0.5.6 (from statsmodels>=0.13.1->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading patsy-1.0.3-py2.py3-none-any.whl.metadata (3.7 kB)
+Collecting formulaic>=1.1.0 (from statsmodels>=0.13.1->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading formulaic-1.2.2-py3-none-any.whl.metadata (7.0 kB)
+Collecting interface-meta>=1.2.0 (from formulaic>=1.1.0->statsmodels>=0.13.1->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading interface_meta-2.0.1-py3-none-any.whl.metadata (6.4 kB)
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting narwhals>=1.17 (from formulaic>=1.1.0->statsmodels>=0.13.1->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Collecting typing-extensions>=4.2.0 (from formulaic>=1.1.0->statsmodels>=0.13.1->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting wrapt>=1.17.0rc1 (from formulaic>=1.1.0->statsmodels>=0.13.1->arch>=7->-r requirements_v12_optional.txt (line 3))
+  Downloading wrapt-2.6.0.dev1-cp314-cp314-win_amd64.whl.metadata (7.8 kB)
+Downloading pyarrow-26.0.1-cp314-cp314-win_amd64.whl (29.8 MB)
+   ---------------------------------------- 29.8/29.8 MB 28.2 MB/s  0:00:01
+Downloading duckdb-2.0.1-cp312-abi3-win_amd64.whl (16.1 MB)
+   ---------------------------------------- 16.1/16.1 MB 29.0 MB/s  0:00:00
+Downloading arch-9.0.0-cp314-cp314-win_amd64.whl (1.4 MB)
+   ---------------------------------------- 1.4/1.4 MB 23.6 MB/s  0:00:00
+Downloading pandas-3.1.2-cp314-cp314-win_amd64.whl (10.8 MB)
+   ---------------------------------------- 10.8/10.8 MB 29.5 MB/s  0:00:00
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading statsmodels-0.15.0-cp314-cp314-win_amd64.whl (11.3 MB)
+   ---------------------------------------- 11.3/11.3 MB 29.1 MB/s  0:00:00
+Downloading formulaic-1.2.2-py3-none-any.whl (118 kB)
+Downloading interface_meta-2.0.1-py3-none-any.whl (15 kB)
+Downloading narwhals-2.31.0-py3-none-any.whl (510 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading patsy-1.0.3-py2.py3-none-any.whl (233 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading wrapt-2.6.0.dev1-cp314-cp314-win_amd64.whl (106 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: wrapt, tzdata, typing-extensions, pyarrow, packaging, narwhals, interface-meta, DuckDB, python-dateutil, patsy, pandas, formulaic, statsmodels, arch
+
+Successfully installed DuckDB-2.0.1 arch-9.0.0 formulaic-1.2.2 interface-meta-2.0.1 narwhals-2.31.0 packaging-26.4 pandas-3.1.2 patsy-1.0.3 pyarrow-26.0.1 python-dateutil-4.0.0 statsmodels-0.15.0 typing-extensions-4.16.0 tzdata-2026.6 wrapt-2.6.0.dev1
+
+[notice] A new release of pip is available: 26.1.1 -> 26.3.1
+[notice] To update, run: C:\Users\chansoo\Desktop\Pine Alpha Pool �� Quant Alpha Local Bootstrap �� BTC Deterministic Trader\.qfos_v014_work\.venv\Scripts\python.exe -m pip install --upgrade pip
+exit_code=0

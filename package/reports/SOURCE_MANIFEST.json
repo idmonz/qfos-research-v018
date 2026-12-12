@@ -1,0 +1,374 @@
+{
+  "01_Local_MultiAgent_Quant_Research_Architecture.txt": {
+    "index": "01",
+    "title_ko": "로컬 멀티에이전트 퀀트 연구 시스템 설계",
+    "sha256": "81c5f0563249eec3d9b3d609e000b50febf2deb8b6d6da52a5bb31214b34b2bc",
+    "bytes": 28480,
+    "sources": [
+      "upload:로컬 멀티에이전트 퀀트 시스템.txt"
+    ]
+  },
+  "02_Independent_Alpha_Research_II.txt": {
+    "index": "02",
+    "title_ko": "독립 알파 실증 연구 II",
+    "sha256": "78641f6c5ff97de7e56a4b4935758bb232c644fd61ceae51970f882bea4f630f",
+    "bytes": 31710,
+    "sources": [
+      "upload:붙여넣은 텍스트(2)(2)(6).txt",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/reports/Independent_Alpha_II.txt"
+    ]
+  },
+  "03_Alpha_Discovery_III_Long_Short_Cash.txt": {
+    "index": "03",
+    "title_ko": "알파 발굴 III — 방향성·레버리지·대체 위험 프리미엄",
+    "sha256": "2c282e51b2762cd6be73fe1fe187bd7f54b23082b4a797248522028dec70cdcc",
+    "bytes": 41384,
+    "sources": [
+      "upload:붙여넣은 텍스트(3)(1)(6).txt",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/reports/Alpha_Discovery_III.txt"
+    ]
+  },
+  "04_Alpha_Discovery_IV_Regime_Ensemble.txt": {
+    "index": "04",
+    "title_ko": "알파 발굴 IV — 국면형 멀티전략 앙상블",
+    "sha256": "f5b2a3af73e25d3aabff368889cbdab785c0385802c5cf30ace9927e00da0971",
+    "bytes": 26470,
+    "sources": [
+      "upload:붙여넣은 텍스트(4)(5).txt",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/reports/Alpha_Discovery_IV.txt"
+    ]
+  },
+  "05_Deep_Research_Research_Memory_and_Model_Lineage.md": {
+    "index": "05",
+    "title_ko": "심층 자료조사 — 영구 연구 자산·모델 계보",
+    "sha256": "0f7f30937b10a96a54ee501de2a6f21da4daa354ffb58b6a89ddc8fa082997bf",
+    "bytes": 17041,
+    "sources": [
+      "upload:deep-research-report (4).md"
+    ]
+  },
+  "06_v0.2_Independent_Research_and_Registry.txt": {
+    "index": "06",
+    "title_ko": "v0.2 독립 연구·모델 레지스트리 구축",
+    "sha256": "457a880f23a1b2e35b4be97e2b2042f7c4f536ff2689dde733b35cbc0f095bd0",
+    "bytes": 26658,
+    "sources": [
+      "upload:붙여넣은 텍스트(5).txt"
+    ]
+  },
+  "07_v0.2_Package_Report.md": {
+    "index": "07",
+    "title_ko": "v0.2 패키지 공식 연구 보고서",
+    "sha256": "e4c1808c5856c660076c1428ffb492ea7a7a97d12d04f9123654f59bc8cfbdc9",
+    "bytes": 24620,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/QFOS_Research_v0.5_original.zip!QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/archive/QFOS_Research_v0.3_original.zip!QFOS_Research_v0.3/archive/QFOS_Research_v0.2_original.zip!QFOS_Research_v0.2/REPORT_KO.md",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/legacy/QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/archive/QFOS_Research_v0.3_original.zip!QFOS_Research_v0.3/archive/QFOS_Research_v0.2_original.zip!QFOS_Research_v0.2/REPORT_KO.md"
+    ]
+  },
+  "08_Deep_Research_v0.3_Independent_Alpha_and_HMOE.md": {
+    "index": "08",
+    "title_ko": "v0.3 심층 연구 — 독립 수익원·HMOE 재설계",
+    "sha256": "6207b405743f48808d4e6682835fc1fd971d6f430451a7b6890c4f2b80b284d8",
+    "bytes": 40771,
+    "sources": [
+      "upload:deep-research-report(1).md"
+    ]
+  },
+  "09_v0.3_Alpha_Discovery_Reform.txt": {
+    "index": "09",
+    "title_ko": "v0.3 알파 탐색 개혁과 실증 연구",
+    "sha256": "3c0f59f88a615822549f06e74597775881fa6d4fcdc3a2e21a6e7b0565f60df5",
+    "bytes": 29409,
+    "sources": [
+      "upload:붙여넣은 텍스트(4)(6).txt"
+    ]
+  },
+  "10_v0.3_Package_Report.md": {
+    "index": "10",
+    "title_ko": "v0.3 패키지 공식 연구 보고서",
+    "sha256": "2c78b3790ef73188455f8870c5f3b3101113111d65c2ba7c010577c2bc288158",
+    "bytes": 8117,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/QFOS_Research_v0.5_original.zip!QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/archive/QFOS_Research_v0.3_original.zip!QFOS_Research_v0.3/REPORT_KO.md",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/legacy/QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/archive/QFOS_Research_v0.3_original.zip!QFOS_Research_v0.3/REPORT_KO.md"
+    ]
+  },
+  "11_Deep_Research_v0.4_Low_Correlation_Alpha.md": {
+    "index": "11",
+    "title_ko": "v0.4 심층 연구 — 저상관 수익원",
+    "sha256": "c16e3e3875e95e06012603ac255925f32c3f593223b9b77db9cbb777803945bb",
+    "bytes": 26761,
+    "sources": [
+      "upload:deep-research-report (1)(1).md"
+    ]
+  },
+  "12_v0.4_PreLive_Empirical_Development.txt": {
+    "index": "12",
+    "title_ko": "v0.4 실거래 준비 실증 개발",
+    "sha256": "c2b414d43891f9dbecc2c18b3a977d4c517acdf455baf2a15768218d6a96b26e",
+    "bytes": 24241,
+    "sources": [
+      "upload:붙여넣은 텍스트(3)(2).txt"
+    ]
+  },
+  "13_v0.4_Package_Report.md": {
+    "index": "13",
+    "title_ko": "v0.4 패키지 공식 연구 보고서",
+    "sha256": "91953c11ffcf4fa6eefe4d00ad81ee9486447ac8d61abe960fda954dff831131",
+    "bytes": 14859,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/QFOS_Research_v0.5_original.zip!QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/REPORT_KO.md",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/legacy/QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/REPORT_KO.md"
+    ]
+  },
+  "14_v0.4_PreLive_Handoff.md": {
+    "index": "14",
+    "title_ko": "v0.4 Pre-Live 인계 계약",
+    "sha256": "d80b5b78d0587b9c94ba1ef263b172ed4aa474b60e134b4c1dabe147a4a7e4d5",
+    "bytes": 6983,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/QFOS_Research_v0.5_original.zip!QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/PRELIVE_HANDOFF_KO.md",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/legacy/QFOS_Research_v0.5/archive/QFOS_Research_v0.4_original.zip!QFOS_Research_v0.4/PRELIVE_HANDOFF_KO.md"
+    ]
+  },
+  "15_Deep_Research_P0_P7_Cumulative_Alpha_PreLive.md": {
+    "index": "15",
+    "title_ko": "P0–P7 심층 연구 — 누적 알파·데이터 인프라·Pre-Live",
+    "sha256": "0f8f489bdbc30bc06fdf20a806324588e41ee9d4fae5c444126be5949c42621a",
+    "bytes": 24433,
+    "sources": [
+      "upload:deep-research-report (3).md"
+    ]
+  },
+  "16_Archived_P0_P7_Research_Original.txt": {
+    "index": "16",
+    "title_ko": "P0–P7 패키지 내 원본 별도 판본",
+    "sha256": "da365c3eba6759b773942657f9a5b1bbcfb26ebafd14e9051ee1370f88b8521d",
+    "bytes": 24731,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/QFOS_Research_v0.5_original.zip!QFOS_Research_v0.5/archive/DEEP_RESEARCH_P0_P7.txt",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/legacy/QFOS_Research_v0.5/archive/DEEP_RESEARCH_P0_P7.txt"
+    ]
+  },
+  "17_v0.5_Cumulative_Alpha_and_PreLive.txt": {
+    "index": "17",
+    "title_ko": "v0.5 누적 알파 복원과 실거래 준비",
+    "sha256": "fed9a72c8634eb50290ae0a5401591193aae052ddea19480e1080e3d0cf1aefb",
+    "bytes": 26278,
+    "sources": [
+      "upload:붙여넣은 텍스트(2)(4)(2).txt",
+      "upload:붙여넣은 텍스트(2)(5).txt",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/reports/V05_Report.txt"
+    ]
+  },
+  "18_v0.5_Package_Report.md": {
+    "index": "18",
+    "title_ko": "v0.5 패키지 공식 연구 보고서",
+    "sha256": "8828780da65a110a22500b35d23b4cd72649feaa9e0de898ecc7ab9133262b84",
+    "bytes": 4895,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/QFOS_Research_v0.5_original.zip!QFOS_Research_v0.5/REPORT_KO.md",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/legacy/QFOS_Research_v0.5/REPORT_KO.md"
+    ]
+  },
+  "19_v0.5_PreLive_Handoff.md": {
+    "index": "19",
+    "title_ko": "v0.5 실행 인계 계약",
+    "sha256": "843d49c31f585c60627be3fb75efd48b3a1d038bc9d343426510871c67697473",
+    "bytes": 4336,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/QFOS_Research_v0.5_original.zip!QFOS_Research_v0.5/HANDOFF_KO.md",
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/archive/legacy/QFOS_Research_v0.5/HANDOFF_KO.md"
+    ]
+  },
+  "20_Deep_Research_Conditional_MultiStrategy.md": {
+    "index": "20",
+    "title_ko": "조건부 멀티전략 포트폴리오 심층 연구",
+    "sha256": "de8f0e19865c1380c43c201799760e1edaffa035d84e3a67d6ae848078147fef",
+    "bytes": 46533,
+    "sources": [
+      "upload:deep-research-report (2).md"
+    ]
+  },
+  "21_Archived_Conditional_Research_Original.txt": {
+    "index": "21",
+    "title_ko": "조건부 연구 패키지 내 원본 별도 판본",
+    "sha256": "c2bc95c8ef3bd4c54f11d9ad627abeb6c5a445d9e26b65a256ada9a966a3548d",
+    "bytes": 47544,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/reports/Conditional_Deep_Research.txt"
+    ]
+  },
+  "22_v0.6_Conditional_Portfolio_Empirical_Development.txt": {
+    "index": "22",
+    "title_ko": "v0.6 조건부 멀티전략 실증 개발",
+    "sha256": "c68e92f8de1fb9796e94b584b5c82b01fad2c1d963aefe41e93909e107df552d",
+    "bytes": 28962,
+    "sources": [
+      "upload:붙여넣은 텍스트(1)(20261211-112149).txt"
+    ]
+  },
+  "23_v0.6_Package_Report.md": {
+    "index": "23",
+    "title_ko": "v0.6 패키지 공식 연구 보고서",
+    "sha256": "d39fc647b1c7ef934c545109957d805ddea14adcc40b8143f42a8833a4681ad0",
+    "bytes": 12187,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/REPORT_KO.md"
+    ]
+  },
+  "24_v0.6_Research_Handoff.md": {
+    "index": "24",
+    "title_ko": "v0.6 실행 인계 계약",
+    "sha256": "d082d4231b753fa258e2cc2e7b0f45e36e0f16f315788ca53b022a4bc64f311e",
+    "bytes": 3550,
+    "sources": [
+      "archive/QFOS_Research_v0.6_original.zip!QFOS_Research_v0.6/HANDOFF_KO.md"
+    ]
+  },
+  "25_Deep_Research_v0.7_EQTOP2_LSCVOL_Regime_Allocation.md": {
+    "index": "25",
+    "title_ko": "v0.7 심층 연구 — EQ-TOP2·LSC-VOL·조건부 배분",
+    "sha256": "be1c98c28d244a10f74603664f2992dd9b800e677b79c922569faf956c9b01d0",
+    "bytes": 11991,
+    "sources": [
+      "upload:deep-research-report (5).md"
+    ]
+  },
+  "26_v0.7_Empirical_Research_and_Portfolio_Development.md": {
+    "index": "26",
+    "title_ko": "v0.7 독립 전략 경제성 검증 및 조건부 포트폴리오 개발",
+    "sha256": "c75484c6c20b9b8887aa5f8288bf2656e79d35d8fff1250c378d54a4b6be3d63",
+    "bytes": 12958,
+    "sources": [
+      "generated:v0.7:2026-12-11"
+    ]
+  },
+  "27_v0.7_Source_Critical_Audit_and_Research_Corrections.md": {
+    "index": "27",
+    "title_ko": "v0.7 딥리서치 출처·방법론 교정",
+    "sha256": "e207f9ae8bdd175e243fd2b1a99f9a916c05d642b139f12272e46208c0378379",
+    "bytes": 5060,
+    "sources": [
+      "generated:v0.7:2026-12-11"
+    ]
+  },
+  "28_v0.7_Execution_Handoff_and_Acceptance_Gates.md": {
+    "index": "28",
+    "title_ko": "v0.7 실행 인계 및 검수 계약",
+    "sha256": "8c3bb2a2c015a1a3efc88a9e1d839e35eb31165bf3e2fbc0b013bc7118167d23",
+    "bytes": 5630,
+    "sources": [
+      "generated:v0.7:2026-12-11"
+    ]
+  },
+  "29_QFOS_v0.8-v0.10_Full_Evidence_Economic_Families_and_PreLive_Deep_Research.md": {
+    "index": "29",
+    "title_ko": "v0.8–v0.10 심층 연구 및 Pre-Live 설계",
+    "sha256": "41aed579f8645f155848898acddcbd3471fccfd81c9bb50605f7c2c3dfed882b",
+    "bytes": 25763,
+    "sources": [
+      "upload:붙여넣은 텍스트(1)(20261211-120804).txt"
+    ]
+  },
+  "30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md": {
+    "index": "30",
+    "title_ko": "v0.8 장기 실증 재구축 및 독립 재생",
+    "sha256": "92cff6a690aef0754f92ba420aeefecae53eb26852cdde6377ec8c2777fa2503",
+    "bytes": 10742,
+    "sources": [
+      "v0.8 generated"
+    ]
+  },
+  "31_v0.8_Research_Method_Corrections_and_Economic_Family_Prototypes.md": {
+    "index": "31",
+    "title_ko": "v0.8 방법론 교정 및 경제적 전략군 구성요소",
+    "sha256": "2427c69d9e20e1687e83beabc485b3778f604e67d5bb6e587f7c560035328873",
+    "bytes": 4824,
+    "sources": [
+      "v0.8 generated"
+    ]
+  },
+  "32_v0.8_Reproduction_Handoff_and_Acceptance_Contract.md": {
+    "index": "32",
+    "title_ko": "v0.8 실행 인계 및 수용 계약",
+    "sha256": "d1f6473b4e82cff73cf6b916602437b6153dd957065f84cebd97b0fe51794441",
+    "bytes": 4161,
+    "sources": [
+      "v0.8 generated"
+    ]
+  },
+  "33_Deep_Research_v0.9_Economic_Family_and_Incremental_Alpha_Original.md": {
+    "index": "33",
+    "title_ko": "**QFOS v0.9–v0.10: 독립 알파 검증 및 경제가중 포트폴리오 심층 연구**",
+    "sha256": "0f1d5eb36750de267408b461ed91b9fb43e85b40aa2e7e078566fd1c7d403415",
+    "bytes": 28317,
+    "sources": [
+      "upload:붙여넣은 텍스트(1)(20261211-124703).txt"
+    ]
+  },
+  "34_v0.9_Economic_Family_Empirical_Development.md": {
+    "index": "34",
+    "title_ko": "34 — v0.9 경제적 전략군 및 동일위험 실증 개발",
+    "sha256": "c8d76b057dae3c9adf969f75afaa543faf72657ab3413792fd514dbade21785f",
+    "bytes": 8488,
+    "sources": [
+      "v0.9 research development"
+    ]
+  },
+  "35_v0.9_Expanded_Strategy_Discovery_and_Community_Evidence.md": {
+    "index": "35",
+    "title_ko": "35 — 신규 전략 심층 탐색 및 경제적 수익원 확장",
+    "sha256": "ecba98e8397c0ad8f5a970feb6a2cf32faa0d5fb88bb3c82dc0779b22ded6c6e",
+    "bytes": 8855,
+    "sources": [
+      "v0.9 research development"
+    ]
+  },
+  "36_v0.9_Execution_Handoff_and_Acceptance_Gates.md": {
+    "index": "36",
+    "title_ko": "36 — v0.9 실행 인계 및 원래 계획 복귀",
+    "sha256": "d00392a9b4135c9abcf3f733de0c3ecd827a241008bf28ab0bf892d9b765336b",
+    "bytes": 4596,
+    "sources": [
+      "v0.9 research development"
+    ]
+  },
+  "37_Deep_Research_v0.10_Roadmap_Original.md": {
+    "index": "37",
+    "title_ko": "v0.10 제공 딥리서치 원문",
+    "sha256": "105c7c869c7121f0c713dfcc13dad3541d43d6bb6b3fe275bba0580c4c251497",
+    "bytes": 20422,
+    "sources": [
+      "upload:붙여넣은 텍스트(1)(20261211-133912).txt"
+    ]
+  },
+  "38_v0.10_Activity_Aware_Allocation_and_Two_Window_Empirical_Development.md": {
+    "index": "38",
+    "title_ko": "희소위험 배분 및 두 역사구간 실증",
+    "sha256": "683eb7dcd9f8ab5bd02c1692b89f8ec525f7986c42d6048c9f74adfa01a7a84d",
+    "bytes": 6529,
+    "sources": [
+      "C6 experimental artifacts and code; original report 37; C5 preserved"
+    ]
+  },
+  "39_v0.10_Capital_Aware_Carry_Execution_and_Source_Corrections.md": {
+    "index": "39",
+    "title_ko": "캐리 담보 회계·실행·출처 교정",
+    "sha256": "f2008991c781aad55f8709b5a50b2d945619c19d54826f003efad380ae5e8aad",
+    "bytes": 7143,
+    "sources": [
+      "C6 experimental artifacts and code; original report 37; C5 preserved"
+    ]
+  },
+  "40_v0.10_Reproducible_Research_Handoff_and_Acceptance.md": {
+    "index": "40",
+    "title_ko": "재현 실행 인계 및 수용 계약",
+    "sha256": "ac63727822190bed941c593311c4cd057ed4cedc2617f268c70615dd0344213e",
+    "bytes": 5928,
+    "sources": [
+      "C6 experimental artifacts and code; original report 37; C5 preserved"
+    ]
+  }
+}

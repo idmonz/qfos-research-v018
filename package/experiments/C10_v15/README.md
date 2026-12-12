@@ -1,0 +1,2 @@
+# QFOS v0.15 C10 delta
+Requires immutable QFOS v0.14 P0P1 parent (ZIP SHA-256 in audit_receipt.json). No need to replace or copy its datasets. See REPORT_KO.md for commands and limits. All results are historical, research only, authority 0. `results/daily.json.gz` contains synchronized net returns and attribution per subset, not the original exchange records or a fill ledger. All 480 cells retained, including cash controls; no strategy selection. 

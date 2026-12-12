@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 459, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 451, in main
+    c9 = c9_audit(symbols, dataset, lake["lake_id"], sleeves)
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 291, in c9_audit
+    a = interval_accounting(audit, rows, symbols, cost, f"C9/{case}/{model}", net=True, separate=separate)
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 116, in interval_accounting
+    require(a.shape == (INTERVALS, prefix+len(symbols)) and np.isfinite(a).all(),
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            f"{context}: interval grid/finite")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_sources.py", line 19, in require
+    raise ValueError(message)
+ValueError: C9/10bp_lag0/conditional_net: interval grid/finite

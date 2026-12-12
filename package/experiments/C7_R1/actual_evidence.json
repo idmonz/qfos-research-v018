@@ -1,0 +1,17 @@
+{
+  "authority": 0,
+  "evaluation_start": "2024-01-01",
+  "evaluation_end": "2026-12-01",
+  "days": 1065,
+  "data": {"raw_page_records":39984,"bars":10000,"funding":29984,"warmup_missing_marks":2936,"evaluation_missing_marks":0,"carry_spot_mark_records":4264,"total_connector_records":44248,"vault":"https://chatgpt.com/space/page_7f1d5805e0c081919da7068c2c4c7802","manifest":"https://chatgpt.com/space/page_888b5cbf69f08191a7c5e614dc23a027","carry_pages":["https://chatgpt.com/space/page_29705a9552b48191b7078a900bbcfd52","https://chatgpt.com/space/page_2178c198dc10819191e29573901024ed"],"local_long_raw_included":false,"type":"persisted connector projection, not HTTP wire bytes"},
+  "independent_return_parity":{"cells":260,"passed":260,"observations":276900,"max_daily_error":1.1102230246251565e-15,"max_nav_reconciliation_error":2.922107000813412e-12,"T30_ledger_items":18105,"T30_nav_max_abs_error":2.7284841053187847e-10,"page":"https://chatgpt.com/space/page_ebd59490e5cc8191ae0821458c5cb004","definition":"C7 independent implementation in connector JS runtime; not full v0.10 source parity"},
+  "T30_covariance_convention":{"population_cagr":3.7791954,"population_final_nav":11143.1188809061,"sample_cagr":3.7507481,"sample_final_nav":11134.2088273171},
+  "original_C7_results":"https://chatgpt.com/space/page_40b934c2cee081919e0f1f054b03bdeb",
+  "original_C7_source":"https://chatgpt.com/space/page_597f322e5e008191ac88271ce1493bab",
+  "initial_R1_15_model_exploratory_variant":"https://chatgpt.com/space/page_33a995d26520819199e53904630dba3f",
+  "multiple_testing":{"method":"two-sided circular moving block bootstrap, fixed bootstrap SD, Romano-Wolf-style stepdown, shared resamples","cells":70,"block_days":14,"replicates":3000,"nominal_lt_005":2,"adjusted_lt_005":0,"min_adjusted_p":0.431856,"page":"https://chatgpt.com/space/page_8bd5805270bc8191bb6a9bbeef7090b5","complete_global_trial_history":false},
+  "dynamic_factor":{"models":11,"n":1035,"rolling_window":180,"realized_residual_rows":855,"HAC_lags":7,"page":"https://chatgpt.com/space/page_74e66b9666248191a5b2c804dc424036"},
+  "carry":{"cells":48,"daily_returns":51120,"terminal_nav_recomputed_max_error":9.46e-11,"gross_breach_cells":28,"hypothetical_margin_breach_cells":0,"blocked_rebalance_cells":2,"max_gross":1.4531833,"page":"https://chatgpt.com/space/page_d82bc87acff08191ae9958c30fab4759","limitations":"existing historical C7 carry stress results, terminal-return audit this turn, not full independent position replay; no historic actual tier proof"},
+  "HMM":{"days":1065,"refits":36,"failed_refits":0,"uncertain_days":27,"prefix_max_difference":0,"mean_log_likelihood_gain_vs_single_Gaussian":-0.28375,"page":"https://chatgpt.com/space/page_e14082735bac819184c547a8cf75b1a2","status":"prior actual feature diagnostic only; portfolio PnL not verified"},
+  "local_tests":{"parent":41,"added":11,"total_passed":52,"full_long_Python_run":false,"C7_full_panel_test":"SYNTHETIC 52 x 108 intervals"}
+}

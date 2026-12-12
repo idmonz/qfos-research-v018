@@ -1,0 +1,53 @@
+{
+  "version": "0.6",
+  "execution_authority": 0,
+  "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+  "c0": {
+    "calls": 32,
+    "bars": 6336,
+    "funding": 18992,
+    "cells": 126,
+    "start": "2025-07-01",
+    "end": "2026-12-01",
+    "days": 518,
+    "data_start": "2024-10-01",
+    "training_start": "2025-01-01",
+    "raw_preserved": false,
+    "full_ledger_preserved": false,
+    "python_actual_parity": false
+  },
+  "c2": {
+    "calls": 16,
+    "bars": 2208,
+    "funding": 6608,
+    "cells": 88,
+    "start": "2026-07-14",
+    "end": "2026-12-01",
+    "days": 140,
+    "data_start": "2026-03-01",
+    "training_start": "2026-05-15",
+    "raw_preserved": false,
+    "full_ledger_preserved": false,
+    "python_actual_parity": false,
+    "LOAO": "8 removals at 10bp"
+  },
+  "pilot": {
+    "calls": 4,
+    "bars": 18,
+    "funding": 50,
+    "row_numeric_parity": true,
+    "scope": "actual projection, synthetic quantity fixture"
+  },
+  "r0": "BLOCKED_NO_ORIGINAL_RAW_AND_DNS",
+  "new_tests": 11,
+  "legacy_tests": 9,
+  "PIT_universe": false,
+  "liquidation": false,
+  "prospective": false,
+  "promotion": 0,
+  "repo_changes": false,
+  "data_counts_include_repeat_observations": true,
+  "trial_counts": "214 new model x scenario cells; no claim total historical trial count complete",
+  "assumptions": "research-only, no approved trade configuration",
+  "manual_transcription": "126 primary and 42 base attribution; 88 C2 primary; unexported stress detailed metrics not fabricated"
+}

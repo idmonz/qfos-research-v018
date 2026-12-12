@@ -1,0 +1,100 @@
+{
+  "C10/coalitions.csv": {
+    "rows": 480,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C10/attribution.csv": {
+    "rows": 75,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C10/daily.json.gz": {
+    "numeric_values": 911640,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C10/receipt.json": {
+    "numeric_values": 49,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12/metrics.csv": {
+    "rows": 350,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12/comparisons.csv": {
+    "rows": 195,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12/correlations.csv": {
+    "rows": 120,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12/annual.csv": {
+    "rows": 270,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12/parity.csv": {
+    "rows": 15,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12/daily.json.gz": {
+    "numeric_values": 3355815,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12/receipt.json": {
+    "numeric_values": 8,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12B/execution_band.csv": {
+    "rows": 15,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12B/execution_daily.json.gz": {
+    "numeric_values": 143775,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  },
+  "C12B/execution_receipt.json": {
+    "numeric_values": 4,
+    "max_abs_error": 0.0,
+    "bad_count": 0,
+    "examples": [],
+    "byte_identical": true
+  }
+}

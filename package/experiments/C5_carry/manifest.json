@@ -1,0 +1,16 @@
+{
+  "status": "ACTUAL_CONNECTOR_SUMMARY_ONLY_MARGIN_BLOCKED",
+  "authority": 0,
+  "successful_calls": 14,
+  "days": 1065,
+  "bar_rows": 4508,
+  "funding_rows": 6758,
+  "executed": 36,
+  "returned": 36,
+  "raw_export": false,
+  "ledger_export": false,
+  "actual_parity": false,
+  "capital": "gross target 0.8 at reset; not collateral accounting",
+  "gross_breach_cells": 33,
+  "end_open": "2026-12-01"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "ISOLATED_P3B_EXECUTION_POLICY_DIAGNOSTIC",
+  "authority": 0,
+  "dataset_id": "05ff57fa0df1b1114cbd7c9e5adaaac086432cac20d17984331c348815869509",
+  "cells": 15,
+  "intervals": 15975,
+  "design_sha256": "efebdab126c522df85057c5cf99d22049d29c68d4762b9074488e58ce1f6cb6c",
+  "code_sha256": "1274af8be18066f9ccc73c96066c0729439d14e7b876a6f5e6ebbc5cd8305000",
+  "significant_holm": 0
+}

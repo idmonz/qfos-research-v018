@@ -1,0 +1,776 @@
+Role: 로컬 멀티에이전트 퀀트 리서치 시스템 아키텍트
+
+가능합니다. 다만 목표를 정확히 잡아야 합니다. 링크 글의 본질은 **“LLM이 매매 판단을 대신한다”**가 아니라, **“알파 리서치 생산공정 자체를 자동화해서 상관 낮은 전략 후보를 대량 생성·검증·편입하는 로컬/하이브리드 연구공장”**입니다. 공개 글 기준으로 저자는 ① 리서치 에이전트, ② 백테스트 코드 생성 에이전트, ③ 둘을 지휘하는 팀장 에이전트, ④ 과거 리서치와 웹을 분석해 새 가설을 내는 인사이트 에이전트, ⑤ 메모리와 회고를 개선하는 HR/피드백 에이전트 구조를 설명합니다. 또한 목표는 단일 “holy grail”이 아니라 **상관 낮은 다수의 크립토 mid-frequency/stat-arb 알파풀**을 만드는 것입니다. ([linkedin.com](https://www.linkedin.com/pulse/ko-managing-real-life-portfolio-based-multi-agent-llms-yeachan-heo-fcmac?utm_campaign=share_via&utm_medium=member_ios&utm_source=share))
+
+아래 설계는 이 공개 아이디어를 당신의 `quant alpha` 프로젝트에 맞게 **로컬 Python 리서치 엔진 + Codex 개발 워크플로 + TradingView/Pine 전략 수출 가능 구조**로 재구성한 것입니다. 실거래 자동화는 마지막 단계이며, 먼저 로컬 검증·페이퍼트레이딩·리스크 게이트를 통과해야 합니다.
+
+---
+
+## 1. 핵심 결론
+
+당신이 로컬에서 만들어야 할 것은 다음 6개 시스템입니다.
+
+1. **Data Factory**  
+   Binance Futures/Spot, OI, funding, volume, CVD proxy, BTC beta, sector basket 데이터를 Parquet/DuckDB로 저장.
+
+2. **Alpha Research Factory**  
+   LLM이 아이디어를 내되, 최종 알파는 반드시 수식/규칙/파라미터로 구조화해서 재현 가능하게 저장.
+
+3. **Backtest & Validation Lab**  
+   vectorbt/Numba/Polars 기반 고속 백테스트, 수수료·슬리피지·펀딩·turnover·capacity 반영.
+
+4. **Multi-Agent Orchestrator**  
+   PM Agent, Research Agent, Backtest Agent, Validation Agent, Portfolio Agent, Risk Agent, Memory Agent를 LangGraph로 연결.
+
+5. **Memory / Experiment Registry**  
+   모든 아이디어, 실패, 개선, 백테스트 결과, 상관관계, 파라미터, 코드 diff를 저장. 실패한 아이디어도 중복 방지용 자산으로 취급.
+
+6. **Deployment Bridge**  
+   검증된 알파를 ① Python paper/live trading, ② TradingView Pine strategy, ③ webhook alert payload 형태로 내보내는 구조.
+
+---
+
+## 2. 참고해야 할 논문·사례 축
+
+이 프로젝트는 단순히 “LLM 여러 개 붙이기”가 아니라, 다음 연구 축을 결합해야 합니다.
+
+### A. 멀티에이전트 금융 의사결정
+
+`TradingAgents`는 실제 트레이딩 조직처럼 fundamental analyst, sentiment analyst, technical analyst, bull/bear researcher, trader, risk manager를 분리해 토론과 리스크 검토를 거쳐 의사결정하는 구조를 제안합니다. 이 구조는 당신의 시스템에서 “팀장-리서처-검증자-리스크매니저” 구조의 직접적인 참고 사례가 됩니다. ([tradingagents-ai.github.io](https://tradingagents-ai.github.io/?utm_source=chatgpt.com))
+
+`FINCON`은 manager-analyst 계층과 “conceptual verbal reinforcement”를 통해 금융 의사결정 경험을 메모리화하고, 단일 종목·포트폴리오 관리 작업에 적용하는 멀티에이전트 프레임워크입니다. 당신의 시스템에서는 “회고/HR Agent + 실패 원인 메모리 + 다음 실험 제약”으로 번역할 수 있습니다. ([openreview.net](https://openreview.net/forum?id=dG1HwKMYbC&noteId=lCPXezaagn&utm_source=chatgpt.com))
+
+크립토 포트폴리오에 특화된 2025년 논문은 상위 30개 암호화폐를 대상으로 데이터 분석, 문헌 통합, 투자 판단 에이전트를 팀 단위로 구성하고, intrateam/interteam collaboration으로 예측을 보정하는 구조를 제안합니다. 당신의 프로젝트는 이 구조를 더 실무적으로 바꿔 “데이터 팀, 알파 팀, 검증 팀, 포트폴리오 팀”으로 분리하면 됩니다. ([arxiv.org](https://arxiv.org/abs/2501.00826?utm_source=chatgpt.com))
+
+### B. LLM 트레이딩 검증의 한계
+
+`StockBench`는 LLM 에이전트를 실제 시장과 유사한 다개월 순차 매매 환경에서 평가해야 한다고 주장하며, 누적수익률, MDD, Sortino 등을 사용합니다. 중요한 점은 “정적 금융지식 점수”가 “트레이딩 성과”로 바로 이어지지 않는다는 것입니다. 즉, LLM에게 매매 버튼을 맡기기보다 **검증 가능한 알파 후보 생성과 코드 자동화**에 먼저 써야 합니다. ([arxiv.org](https://arxiv.org/abs/2510.02209?utm_source=chatgpt.com))
+
+### C. 알파 대량 생산과 낮은 상관
+
+`101 Formulaic Alphas`는 실제 정량 알파 101개를 수식/코드 형태로 공개했고, 평균 보유기간이 약 0.6~6.4일이며 알파 간 평균 pairwise correlation이 낮았다고 보고합니다. 링크 글의 “상관 낮은 다수 알파풀” 목표는 이 계열의 사고방식과 맞닿아 있습니다. ([arxiv.org](https://arxiv.org/abs/1601.00991?utm_source=chatgpt.com))
+
+`AlphaForge`는 formulaic alpha mining과 factor combination을 결합하는 2단계 프레임워크를 제안합니다. 당신의 시스템에서는 “LLM이 아이디어를 내고, symbolic DSL이 수식화하고, validation lab이 조합·가중치를 평가하는 구조”로 구현하면 됩니다. ([arxiv.org](https://arxiv.org/html/2406.18394v5?utm_source=chatgpt.com))
+
+### D. 과최적화 방지
+
+백테스트 자동화는 과최적화 공장이 될 위험이 큽니다. PBO, Deflated Sharpe Ratio, CSCV/CPCV 계열 검증을 반드시 넣어야 하며, 최근 연구도 Combinatorial Purged CV가 walk-forward보다 과최적화 완화에 유리할 수 있음을 보고합니다. ([papers.ssrn.com](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4686376&utm_source=chatgpt.com))
+
+---
+
+## 3. 로컬 환경 아키텍처
+
+### 3.1 전체 구조
+
+```text id="ekwhmj"
+quant-alpha-agentic-lab/
+├─ AGENTS.md
+├─ README.md
+├─ pyproject.toml
+├─ .env.example
+├─ configs/
+│  ├─ universe.yaml
+│  ├─ data_sources.yaml
+│  ├─ backtest.yaml
+│  ├─ risk_policy.yaml
+│  ├─ model_config.yaml
+│  └─ agent_roles.yaml
+├─ data/
+│  ├─ raw/
+│  ├─ interim/
+│  ├─ features/
+│  └─ warehouse.duckdb
+├─ research/
+│  ├─ hypotheses/
+│  ├─ experiment_queue.md
+│  ├─ alpha_registry.parquet
+│  ├─ validation_matrix.parquet
+│  └─ postmortems/
+├─ src/
+│  ├─ data/
+│  │  ├─ binance_ingest.py
+│  │  ├─ ccxt_ingest.py
+│  │  ├─ normalize.py
+│  │  └─ feature_store.py
+│  ├─ alpha/
+│  │  ├─ dsl.py
+│  │  ├─ operators.py
+│  │  ├─ templates.py
+│  │  ├─ alpha_codegen.py
+│  │  └─ pine_exporter.py
+│  ├─ backtest/
+│  │  ├─ engine_vectorbt.py
+│  │  ├─ costs.py
+│  │  ├─ metrics.py
+│  │  ├─ cpcv.py
+│  │  └─ stress.py
+│  ├─ portfolio/
+│  │  ├─ correlation_cluster.py
+│  │  ├─ allocator.py
+│  │  ├─ beta_neutral.py
+│  │  └─ risk_overlay.py
+│  ├─ agents/
+│  │  ├─ graph.py
+│  │  ├─ pm_agent.py
+│  │  ├─ research_agent.py
+│  │  ├─ backtest_agent.py
+│  │  ├─ validation_agent.py
+│  │  ├─ portfolio_agent.py
+│  │  ├─ risk_agent.py
+│  │  ├─ memory_agent.py
+│  │  └─ review_agent.py
+│  ├─ memory/
+│  │  ├─ sqlite_store.py
+│  │  ├─ pgvector_store.py
+│  │  └─ retrieval.py
+│  ├─ execution/
+│  │  ├─ paper_trader.py
+│  │  ├─ broker_adapter_ccxt.py
+│  │  └─ kill_switch.py
+│  └─ utils/
+├─ tests/
+├─ notebooks/
+├─ reports/
+└─ scripts/
+   ├─ run_data_sync.py
+   ├─ run_research_cycle.py
+   ├─ run_backtest_batch.py
+   ├─ run_portfolio_build.py
+   └─ export_pine.py
+```
+
+### 3.2 기술 스택
+
+**오케스트레이션**은 LangGraph를 기본으로 잡는 것이 좋습니다. LangGraph는 long-running, stateful workflow/agent를 위한 저수준 인프라를 제공하고, 프롬프트나 아키텍처를 과도하게 추상화하지 않는다는 점이 이 프로젝트에 맞습니다. ([docs.langchain.com](https://docs.langchain.com/oss/python/langgraph/overview?utm_source=chatgpt.com))
+
+**로컬 LLM 실행**은 두 단계로 나눕니다. 실험 초기에는 Ollama가 Windows/macOS/Linux에서 빠르게 로컬 모델을 실행하고, 기본 API가 localhost에서 제공되므로 시작 장벽이 낮습니다. 동시 요청과 throughput이 필요해지면 vLLM의 OpenAI-compatible server로 전환합니다. ([docs.ollama.com](https://docs.ollama.com/quickstart?utm_source=chatgpt.com))
+
+**Codex**는 구현 담당으로 사용합니다. OpenAI 공식 문서 기준 Codex CLI는 로컬 터미널에서 실행되는 코딩 에이전트이며, 선택한 디렉터리의 코드를 읽고 수정하고 실행할 수 있습니다. 또한 Codex는 `AGENTS.md`를 읽어 프로젝트별 지침을 적용하므로, 이 프로젝트에서는 `AGENTS.md`를 개발 헌장처럼 둬야 합니다. ([developers.openai.com](https://developers.openai.com/codex/cli?utm_source=chatgpt.com))
+
+**데이터 수집**은 Binance 공식 public data, Binance Futures REST API, CCXT를 조합합니다. Binance Futures는 klines와 open interest endpoint를 제공하고, Binance public data는 일/월 단위 파일을 제공합니다. CCXT는 여러 거래소의 market data, trading, backtesting 관련 개발에 쓰이는 Python/JS/PHP 라이브러리입니다. ([developers.binance.com](https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Kline-Candlestick-Data?utm_source=chatgpt.com))
+
+**백테스트**는 초기에는 vectorbt가 적합합니다. vectorbt는 pandas/NumPy 객체 기반이고 Numba/Rust 가속으로 다수 전략을 빠르게 분석하는 접근을 취합니다. 더 엄격한 멀티에셋/실거래형 엔진이 필요하면 QuantConnect LEAN CLI를 보조로 붙일 수 있습니다. ([vectorbt.dev](https://vectorbt.dev/?utm_source=chatgpt.com))
+
+---
+
+## 4. 에이전트 설계
+
+### 4.1 PM Agent
+
+목적: 연구 사이클 전체 지휘.
+
+입력:
+- 현재 alpha registry
+- 실패한 실험 목록
+- validation matrix
+- 시장 국면 요약
+- 사용자가 지정한 연구 목표
+
+출력:
+- 이번 cycle의 실험 queue
+- 각 agent에게 넘길 task spec
+- 최종 승인/보류/폐기 판정
+
+핵심 규칙:
+- 이미 실패한 아이디어를 반복하지 않는다.
+- 새 알파는 기존 알파와 correlation이 낮아야 한다.
+- validation gate를 통과하지 못한 후보는 portfolio로 넘기지 않는다.
+
+### 4.2 Insight Agent
+
+목적: 새 가설 생성.
+
+소스:
+- 과거 실험 로그
+- 시장 구조 리포트
+- 논문/블로그 요약
+- 실패 알파 postmortem
+- 사용자가 제공한 Pine indicator들
+
+예시 출력:
+
+```yaml id="he1j0w"
+hypothesis_id: HYP_2026_00031
+theme: funding_oi_momentum_exhaustion
+market: Binance USD-M futures
+timeframe: 15m
+intuition: "OI expansion with weakening return momentum may identify crowded continuation failure."
+candidate_formula:
+  signal: "z(oi_delta, 96) > 1.5 and z(ret_4, 96) < 0 and funding_z > 1"
+expected_holding_bars: 8-48
+risk_notes:
+  - "Fails in strong trend continuation."
+  - "Needs BTC beta filter."
+novelty_check:
+  nearest_existing_alpha: ALPHA_00012
+  expected_corr: "low_to_medium"
+```
+
+### 4.3 Research Agent
+
+목적: 가설의 경제적 타당성 검토.
+
+검토 항목:
+- 이 알파가 어떤 행동/수급/미시구조를 포착하는가
+- 왜 지속 가능할 수 있는가
+- 어떤 시장 regime에서 깨지는가
+- 유사 논문/사례가 있는가
+- 단순 curve fit 가능성은 얼마나 큰가
+
+### 4.4 Backtest Agent
+
+목적: 가설을 실행 가능한 Python 코드로 변환.
+
+출력:
+- deterministic alpha function
+- entry/exit logic
+- parameter grid
+- cost/slippage model
+- test script
+- artifact path
+
+중요: LLM이 바로 live execution 코드를 만들지 못하게 해야 합니다. 항상 research/backtest 디렉터리에서만 후보 코드를 만들고, execution으로 넘어가는 것은 별도 승인 gate 뒤에 둡니다.
+
+### 4.5 Validation Agent
+
+목적: 통계적 생존성 평가.
+
+필수 metric:
+- gross/net CAGR
+- Sharpe, Sortino, Calmar
+- max drawdown
+- hit rate, payoff ratio
+- turnover
+- average holding time
+- fee/slippage sensitivity
+- funding sensitivity
+- BTC beta
+- IC / RankIC
+- subperiod stability
+- asset breadth
+- regime별 성과
+- correlation to existing alpha pool
+- PBO / DSR / CPCV score
+
+### 4.6 Portfolio Agent
+
+목적: 알파풀 조합.
+
+로직:
+- correlation clustering
+- beta-neutral weighting
+- volatility targeting
+- drawdown throttle
+- turnover budget
+- alpha decay monitoring
+- weekly rebalance candidate list
+
+### 4.7 Risk Agent
+
+목적: 실거래 전 차단.
+
+Kill-switch:
+- daily loss limit
+- weekly loss limit
+- MDD breach
+- exchange/API error
+- spread widening
+- liquidity collapse
+- funding spike
+- abnormal fill slippage
+- regime shock
+- model drift
+
+### 4.8 Memory / HR Agent
+
+목적: 반복 실수 방지.
+
+기록:
+- 어떤 아이디어가 왜 실패했는가
+- 어떤 prompt가 환각을 만들었는가
+- 어떤 검증이 누락되었는가
+- 어떤 agent가 너무 낙관적인가
+- 다음 cycle에서 금지할 패턴은 무엇인가
+
+---
+
+## 5. 로컬 하드웨어 설계
+
+### 최소 PoC
+
+- CPU: 8~16 core
+- RAM: 32GB 이상
+- GPU: 12GB VRAM급 NVIDIA GPU 또는 CPU-only Ollama
+- Storage: NVMe 1~2TB
+- 용도: 소수 심볼, 15m~1h 데이터, 하루 수십 개 후보 검증
+
+### 권장 연구용
+
+- CPU: Ryzen 7950X / Threadripper / EPYC 계열
+- RAM: 128GB
+- GPU: RTX 4090 24GB 또는 3090 24GB 1~2장
+- Storage: NVMe 4TB 이상
+- 용도: 수백~수천개 후보 백테스트, 로컬 30B급 모델, 병렬 리서치
+
+### 확장형
+
+- GPU 서버: 2~4 GPU
+- Inference: vLLM
+- Storage: NAS + Parquet lake
+- DB: PostgreSQL + pgvector + DuckDB
+- Queue: Redis/RQ 또는 Prefect
+- 용도: 에이전트 병렬 실행, 대량 알파 후보 생성, 주간 알파풀 업데이트
+
+---
+
+## 6. 개발 단계
+
+### Phase 0 — Codex-ready Repository 구축
+
+목표:
+- `AGENTS.md`
+- `README.md`
+- config
+- src/test/report 디렉터리
+- 개발 규칙
+- 실거래 금지 기본값
+
+완료 기준:
+- `pytest` 통과
+- `.env.example` 존재
+- API key가 repo에 저장되지 않음
+- 모든 실행 스크립트가 dry-run 기본값
+
+### Phase 1 — Data Factory
+
+목표:
+- Binance futures OHLCV
+- open interest
+- funding rate
+- volume
+- spot/futures basis
+- BTC benchmark
+- symbol universe
+- Parquet 저장
+
+완료 기준:
+- `scripts/run_data_sync.py --symbols BTCUSDT,ETHUSDT --tf 15m`
+- DuckDB query 가능
+- missing data report 생성
+
+### Phase 2 — Deterministic Alpha DSL
+
+목표:
+- LLM이 임의 코드를 뱉는 대신 제한된 DSL로 알파를 표현.
+- 예: `zscore`, `rank`, `ts_corr`, `delta`, `rolling_mean`, `vol_adj`, `beta_neutral`.
+
+완료 기준:
+- DSL → Python function 변환
+- DSL → Pine Script 일부 변환 가능
+- operator별 unit test
+
+### Phase 3 — Backtest Lab
+
+목표:
+- vectorbt 기반 빠른 백테스트
+- fee/slippage/funding 반영
+- walk-forward, CPCV, stress test
+
+완료 기준:
+- 결과가 `validation_matrix.parquet`에 저장
+- alpha별 HTML/Markdown report 생성
+- 실패 원인 자동 태깅
+
+### Phase 4 — Multi-Agent Loop
+
+목표:
+- LangGraph로 PM → Insight → Research → Backtest → Validation → Memory cycle 구현.
+
+완료 기준:
+- `scripts/run_research_cycle.py --budget 10`
+- 10개 후보 생성
+- 최소 1개 후보가 validation report까지 생성
+- 실패 후보도 memory에 저장
+
+### Phase 5 — Portfolio Construction
+
+목표:
+- 상관 낮은 후보만 편입
+- beta/vol/capacity 제한
+- weekly rebalance report
+
+완료 기준:
+- alpha correlation heatmap
+- allocation proposal
+- risk budget report
+
+### Phase 6 — Paper Trading
+
+목표:
+- 실거래 전 paper execution
+- 실시간 데이터와 백테스트 signal 일치성 확인
+- latency/fill/slippage 추정
+
+완료 기준:
+- 2~4주 paper log
+- live-vs-backtest divergence report
+- kill-switch 검증
+
+### Phase 7 — Live Trading 제한 배포
+
+목표:
+- 극소 자본
+- human approval
+- max loss 제한
+- API key 권한 최소화
+- trade log 불변 저장
+
+완료 기준:
+- daily report
+- emergency flat button
+- exchange outage 대응
+- 실거래 성과와 paper 성과 괴리 추적
+
+---
+
+## 7. 당신의 기존 TradingView/Pine 프로젝트와 연결하는 방법
+
+당신은 이미 Pine 기반 `quant alpha` 프로젝트를 운영하고 있으므로, 이 시스템은 두 갈래로 가야 합니다.
+
+첫째, **Python Research Factory**에서 대량 후보를 검증합니다. Pine은 대량 실험·CPCV·상관행렬·포트폴리오 조합에 불리하므로 research backend는 Python이 맡아야 합니다.
+
+둘째, 검증된 소수 알파만 **TradingView Pine strategy**로 export합니다. 이때 기존 Pine 품질 헌장에 맞춰 `request.security lookahead_off`, bar close semantics, alert JSON, EPS guard, repaint 방지, compile claim guard를 적용합니다.
+
+즉, 구조는 다음과 같습니다.
+
+```text id="zll4lm"
+LLM/Agents
+   ↓
+Alpha Hypothesis
+   ↓
+Python DSL / Backtest / Validation
+   ↓
+Portfolio Selection
+   ↓
+[1] Python paper/live execution
+[2] Pine strategy export
+[3] TradingView webhook automation
+```
+
+---
+
+## 8. Codex에게 시킬 최종 프롬프트
+
+아래를 그대로 Codex에 넣으면 됩니다. 로컬 경로는 당신 환경에 맞게 수정하십시오.
+
+```text id="4yvoql"
+Role: Senior Quant Research Platform Engineer + Multi-Agent LLM Systems Architect + Crypto Stat-Arb Researcher
+
+Project:
+Build a local-first multi-agent alpha research factory for crypto mid-frequency/stat-arb research. The system must automate the loop:
+hypothesis generation → research justification → deterministic alpha DSL → backtest code generation → validation → portfolio correlation check → memory/postmortem update → optional Pine strategy export.
+
+Local root:
+C:\Users\chansoo\Desktop\TV 창업 스크립트\quant alpha
+
+Existing context:
+- docs/ and main/ already exist.
+- The user has Pine indicators and strategy research documents that must be treated as source material for alpha idea generation, but all live trading features must remain disabled by default.
+- The final system must be able to support TradingView/Pine export later, but the core research and validation engine must be Python-based.
+
+Primary objective:
+Create a professional repository structure and implement the first working local PoC of an agentic quant alpha research lab.
+
+Non-negotiable safety constraints:
+1. No live trading by default.
+2. No real API key stored in the repository.
+3. All execution modules must default to dry_run=true.
+4. Every generated alpha must be deterministic, reproducible, and stored in an alpha registry.
+5. LLM output must never be accepted directly as a trade signal without validation.
+6. Backtest reports must include fee/slippage/funding assumptions.
+7. Validation must record failed experiments as well as successful experiments.
+8. Any candidate alpha must be rejected if it lacks economic rationale, has unstable subperiod performance, excessive turnover, or high correlation to existing alpha pool.
+9. Preserve clear separation between research, backtest, portfolio, and execution code.
+10. Add tests for all core modules.
+
+Build the following repository structure:
+- AGENTS.md
+- README.md
+- pyproject.toml
+- .env.example
+- configs/
+  - universe.yaml
+  - data_sources.yaml
+  - backtest.yaml
+  - risk_policy.yaml
+  - model_config.yaml
+  - agent_roles.yaml
+- data/
+  - raw/
+  - interim/
+  - features/
+- research/
+  - hypotheses/
+  - postmortems/
+  - experiment_queue.md
+  - alpha_registry.parquet placeholder creation logic
+  - validation_matrix.parquet placeholder creation logic
+- src/
+  - data/
+  - alpha/
+  - backtest/
+  - portfolio/
+  - agents/
+  - memory/
+  - execution/
+  - utils/
+- tests/
+- scripts/
+- reports/
+
+Implement Phase 0 and Phase 1 first.
+
+Phase 0 requirements:
+1. Write AGENTS.md with strict project rules for Codex:
+   - deterministic code
+   - no hidden network calls outside explicit data sync
+   - no live trading
+   - no secrets
+   - full tests before completion
+   - all assumptions documented
+2. Write README.md explaining:
+   - purpose
+   - architecture
+   - local setup
+   - data sync
+   - backtest flow
+   - research cycle flow
+   - safety gates
+3. Create pyproject.toml with dependencies:
+   - pandas
+   - numpy
+   - polars
+   - duckdb
+   - pyarrow
+   - pydantic
+   - pydantic-settings
+   - pyyaml
+   - httpx
+   - ccxt
+   - vectorbt or optional vectorbt fallback
+   - scipy
+   - scikit-learn
+   - statsmodels
+   - matplotlib
+   - plotly
+   - pytest
+   - ruff
+   - mypy
+   - langgraph
+   - langchain-core
+   - openai
+4. Add .env.example with placeholders only.
+
+Phase 1 data requirements:
+1. Implement src/data/binance_ingest.py:
+   - public Binance USD-M futures kline downloader
+   - open interest downloader
+   - funding rate downloader if endpoint is available
+   - strict rate-limit handling
+   - no API key required for public data
+   - save Parquet partitioned by symbol/timeframe/data_type
+2. Implement src/data/normalize.py:
+   - canonical OHLCV schema
+   - timestamp normalization to UTC
+   - duplicate detection
+   - missing bar report
+3. Implement src/data/feature_store.py:
+   - DuckDB registration
+   - query helpers
+   - load feature matrix
+4. Implement scripts/run_data_sync.py:
+   - CLI args: symbols, timeframe, start, end, output_dir
+   - default dry run prints plan
+   - --execute actually downloads public data
+5. Implement tests for:
+   - schema validation
+   - timestamp normalization
+   - duplicate handling
+   - feature store query
+
+Phase 2 scaffolding:
+Create placeholder files with TODOs but do not implement fully yet:
+- src/alpha/dsl.py
+- src/alpha/operators.py
+- src/alpha/templates.py
+- src/alpha/alpha_codegen.py
+- src/alpha/pine_exporter.py
+- src/backtest/engine_vectorbt.py
+- src/backtest/costs.py
+- src/backtest/metrics.py
+- src/backtest/cpcv.py
+- src/backtest/stress.py
+- src/agents/graph.py
+- src/agents/pm_agent.py
+- src/agents/research_agent.py
+- src/agents/backtest_agent.py
+- src/agents/validation_agent.py
+- src/agents/portfolio_agent.py
+- src/agents/risk_agent.py
+- src/agents/memory_agent.py
+
+Documentation requirements:
+Create docs/LOCAL_AGENTIC_ALPHA_LAB_PLAN.md with:
+1. System architecture.
+2. Agent roles.
+3. Research cycle.
+4. Validation gates.
+5. Future Pine export plan.
+6. Paper trading plan.
+7. Live trading restrictions.
+
+Acceptance criteria:
+- `python -m pytest` passes.
+- `ruff check .` passes or reports only documented TODO exceptions.
+- `python scripts/run_data_sync.py --symbols BTCUSDT --timeframe 15m --start 2025-01-01 --end 2025-01-03` performs dry-run by default.
+- `python scripts/run_data_sync.py --symbols BTCUSDT --timeframe 15m --start 2025-01-01 --end 2025-01-03 --execute` downloads and stores Parquet if internet is available.
+- No real trading function can place orders.
+- README explains exactly how to proceed to Phase 2.
+
+Important:
+Do not over-engineer. Build the smallest correct foundation first. Favor clean interfaces and reproducible artifacts over flashy agent demos.
+```
+
+---
+
+## 9. `AGENTS.md`에 반드시 넣을 규칙
+
+Codex가 프로젝트를 망치지 않게 하려면 `AGENTS.md`가 중요합니다. 공식 문서상 Codex는 작업 전 `AGENTS.md`를 읽어 프로젝트 지침으로 사용합니다. ([developers.openai.com](https://developers.openai.com/codex/guides/agents-md?utm_source=chatgpt.com))
+
+```md id="iai4ux"
+# AGENTS.md
+
+## Mission
+This repository is a local-first crypto quant alpha research factory. The goal is not to create a live trading bot first. The goal is to create reproducible alpha research, validation, and portfolio construction infrastructure.
+
+## Hard Safety Rules
+- Never enable live trading by default.
+- Never store secrets, API keys, exchange keys, or account identifiers.
+- All execution modules must default to dry_run=true.
+- No generated alpha can be promoted without validation artifacts.
+- Failed experiments must be recorded.
+- All assumptions must be written into the corresponding report.
+- Do not silently change data schemas.
+- Do not use lookahead leakage.
+- Do not use future data in features, labels, portfolio construction, or validation.
+- Do not claim TradingView/Pine compilation unless actually compiled externally or clearly marked as unverified.
+
+## Development Rules
+- Use Python 3.11+.
+- Prefer pydantic models for config and experiment specs.
+- Prefer deterministic pure functions in alpha/backtest modules.
+- Store research artifacts in research/.
+- Store reports in reports/.
+- Store raw/interim/features data separately.
+- Every module must have tests where practical.
+- Keep live execution isolated under src/execution/.
+- Avoid unnecessary dependencies.
+
+## Quant Validation Rules
+Every alpha candidate must include:
+- economic rationale
+- formula or deterministic rule
+- universe
+- timeframe
+- holding period
+- cost model
+- net performance
+- turnover
+- drawdown
+- subperiod performance
+- stress test
+- correlation to existing alpha pool
+- reason for accept/reject
+
+## Agent Rules
+- PM Agent assigns tasks and decides promotion.
+- Research Agent creates hypotheses and rationale.
+- Backtest Agent writes deterministic testable code only.
+- Validation Agent is adversarial and must try to reject weak alphas.
+- Portfolio Agent only sees validated candidates.
+- Risk Agent can veto promotion.
+- Memory Agent records lessons and prevents repeated failed patterns.
+```
+
+---
+
+## 10. 알파 검증 게이트
+
+이 프로젝트가 실제로 쓸만해지려면 아래 게이트가 핵심입니다.
+
+### Gate 1 — No Leakage
+
+- feature 계산에 미래 데이터 사용 금지
+- rolling window shift 확인
+- signal timestamp와 execution timestamp 분리
+
+### Gate 2 — Cost Realism
+
+- taker/maker fee
+- spread
+- slippage
+- funding
+- borrow/short constraints
+- turnover penalty
+
+### Gate 3 — Robustness
+
+- parameter perturbation
+- subperiod split
+- symbol split
+- bull/bear/chop/shock regime split
+- liquidity bucket split
+
+### Gate 4 — Overfit Control
+
+- PBO
+- Deflated Sharpe
+- CPCV
+- multiple testing penalty
+- trial count 기록
+
+### Gate 5 — Portfolio Fit
+
+- 기존 알파와 correlation 낮음
+- BTC beta 과도하지 않음
+- 특정 한두 종목에만 성과 집중되지 않음
+- turnover budget 내 편입 가능
+
+### Gate 6 — Deployment Safety
+
+- paper trading 통과
+- live/paper divergence 낮음
+- kill-switch 작동 확인
+- exchange API error handling 확인
+
+---
+
+## 11. 당신에게 가장 현실적인 진행 순서
+
+현재 당신의 프로젝트 수준을 고려하면 바로 “1000개 알파 자동 생성”으로 가면 실패할 가능성이 큽니다. 순서는 이렇게 가야 합니다.
+
+1. **1주차:** 로컬 repo + data factory + Binance 15m/1h 데이터 수집  
+2. **2주차:** alpha DSL + 10개 baseline alpha 구현  
+3. **3주차:** vectorbt 백테스트 + validation matrix  
+4. **4주차:** PM/Research/Backtest/Validation Agent의 1-cycle 자동화  
+5. **5~6주차:** 실패 메모리 + 중복 가설 방지 + correlation clustering  
+6. **7~8주차:** 50~100개 후보 자동 생성, 상위 5~10개 paper trading  
+7. **이후:** 검증된 알파만 Pine export 또는 Python paper/live bridge로 이동
+
+---
+
+## 12. 최종 판단
+
+이 링크의 작업은 당신도 로컬에서 방향성은 충분히 재현할 수 있습니다. 다만 “LLM이 알아서 돈 버는 시스템”이 아니라, **LLM을 리서처·코더·검증 보조자로 쓰고, 통계 검증과 리스크 게이트를 시스템의 중심에 두는 알파 생산공장**으로 만들어야 합니다.
+
+가장 중요한 첫 작업은 **Codex에게 위 프롬프트로 Phase 0~1을 만들게 하는 것**입니다. 그 다음 단계에서 당신이 업로드한 Pine indicator들을 “아이디어 소스”로 읽히고, Python DSL로 재표현한 뒤, 백테스트와 상관검증을 통과한 일부만 TradingView 전략으로 수출하는 방식이 가장 안정적입니다.

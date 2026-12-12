@@ -1,0 +1,35 @@
+{
+  "release": "QFOS_Research_v0.18_reconstructed",
+  "status": "PASS_RECONSTRUCTED_RESEARCH_PACKAGE",
+  "authority": 0,
+  "parent_files_preserved": 495,
+  "source_manifest_files_verified": 532,
+  "delta_files_integrated": 41,
+  "replay": {
+    "cells": 845,
+    "cell_intervals": 899925,
+    "byte_identical_outputs": 14,
+    "C11_receipt_equal": true,
+    "tests_passed": 92,
+    "tests_failed": 0
+  },
+  "lineage": {
+    "parent_zip_bound_to_C10": true,
+    "C11_catalog_lineage_hash_match": true,
+    "C12_C11_source_hash_match": true,
+    "C10_C12_registry_keys_match": true
+  },
+  "global_trial_count": "UNRESOLVED",
+  "formal_t0": false,
+  "formal_t1": false,
+  "pit_universe_verified": false,
+  "prospective_oos": false,
+  "live_trading": false,
+  "limitations": [
+    "Original Q18 not supplied; reconstruction only",
+    "Q13 ZIP and original exchange wire bytes not supplied",
+    "Q14 entire historical experiment pipeline not rerun",
+    "External source review and remote ancestry not independently repeated",
+    "Historical diagnostics only, not independent OOS or live execution"
+  ]
+}

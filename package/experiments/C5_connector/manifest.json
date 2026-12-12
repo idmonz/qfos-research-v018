@@ -1,0 +1,39 @@
+{
+  "status": "ACTUAL_CONNECTOR_SUMMARY_ONLY",
+  "authority": 0,
+  "start": "2026-01-04",
+  "eval": "2026-04-01",
+  "end_open": "2026-12-01",
+  "days": 244,
+  "bar_rows": 2656,
+  "funding_rows": 7952,
+  "successful_calls": 16,
+  "executed_main": 210,
+  "returned_main": 102,
+  "unreturned_main": 108,
+  "executed_loo": 96,
+  "returned_loo": 96,
+  "loo_exports": "CAGR and Sharpe only",
+  "raw_export": false,
+  "ledger_export": false,
+  "actual_local_parity": false,
+  "source_fingerprint": "FNV1a32 noncryptographic over connector structured arrays",
+  "erc_avg": [
+    0.16695634379681573,
+    0.1680364658790705,
+    0.1604117540788651,
+    0.17506712949084072,
+    0.3295283067544081
+  ],
+  "erc_max_rc_error": 1.0852430065710905e-14,
+  "failed_attempts": [
+    "2023-07 full 8: tool call ceiling",
+    "2025-02 full 8: tool call ceiling"
+  ],
+  "notes": [
+    "244 holding intervals, 245 rows incl terminal",
+    "all historical, fixed survivor list",
+    "transcribed returned summaries, no invented missing cells",
+    "factor regressions and bootstrap not independently replayed"
+  ]
+}

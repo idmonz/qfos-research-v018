@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "tools/v010_parallel.py",
+    "compute",
+    "../.qfos_v014_work/v010_parallel",
+    "--workers",
+    "3"
+  ],
+  "started_utc": "2026-12-11T17:48:15.730756+00:00",
+  "stdout": "logs/v010_parallel.stdout",
+  "stderr": "logs/v010_parallel.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:58:01.555045+00:00"
+}

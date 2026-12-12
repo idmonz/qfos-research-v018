@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 459, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 450, in main
+    c8 = c8_audit(symbols, dataset, c7_summary)
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 221, in c8_audit
+    m = manifest(folder, "HISTORICAL_NOT_PROMOTED", dataset, "output_hashes")
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_replays.py", line 86, in manifest
+    require(result["authority"] == 0 and result["status"] == status and "error" not in result,
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            f"{folder.name}: manifest status/authority")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\tools\audit_sources.py", line 19, in require
+    raise ValueError(message)
+ValueError: C8_loao: manifest status/authority

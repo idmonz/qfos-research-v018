@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "tools/audit_replays.py",
+    "--without-v010"
+  ],
+  "started_utc": "2026-12-11T17:46:47.487505+00:00",
+  "stdout": "logs/independent_actual_c7_c8_c9.stdout",
+  "stderr": "logs/independent_actual_c7_c8_c9.stderr",
+  "exit_code": 1,
+  "ended_utc": "2026-12-11T17:47:06.969381+00:00"
+}

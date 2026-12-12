@@ -1,0 +1,1643 @@
+{
+  "release": "QFOS_Research_v0.14_P0P1",
+  "status": "PASS",
+  "authority": 0,
+  "execution_prompt": {
+    "original_location": "C:/Users/chansoo/Downloads/QFOS_P0_P1_Codex_Execution_Prompt.md",
+    "sha256": "81c3f8a3d228a8400a9b62e5f4a7d411f894c42aa29049f3dbcfdd1809b94670"
+  },
+  "evaluation": {
+    "start_utc": "2024-01-01",
+    "end_utc": "2026-12-01",
+    "historical": true,
+    "prospective_oos": false,
+    "pit_universe_verified": false
+  },
+  "gates": {
+    "original_zip_preservation": {
+      "status": "PASS",
+      "evidence": {
+        "original": {
+          "original_path": "C:\\Users\\chansoo\\Downloads\\QFOS_Research_v0.13_R1.zip",
+          "zip_sha256": "39220242a042cc7c6f02465dee8ab26a493a5e0519bfc3242269728ac13d73ed",
+          "listed": 230,
+          "matched": 230,
+          "zip_crc_bad_member": null
+        },
+        "release_parent_diff": {
+          "checked": 230,
+          "unchanged": 229,
+          "patched_parent_files": [
+            {
+              "path": "code/economic_diagnostics.py",
+              "original": "9cef7d98d9fe720d46fba38d0b9d96d87e3d26a1ee28049677de2e80a653af10",
+              "release": "c29f3bc7c3e26c38cf62c496392863be83f8f4f9d32d8bbda39177d276ef8485"
+            }
+          ]
+        },
+        "details": "logs/original_verification.json"
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "tools/build_release.py",
+            "parent"
+          ],
+          "started_utc": "2026-12-11T17:48:58.542615+00:00",
+          "stdout": "logs/package_parent.stdout",
+          "stderr": "logs/package_parent.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:48:59.115662+00:00",
+          "receipt": "logs/package_parent.command.json"
+        }
+      ]
+    },
+    "isolated_environment": {
+      "status": "PASS",
+      "evidence": {
+        "lock": "environment.lock.txt",
+        "python": "3.14.5",
+        "dependencies": [
+          {
+            "command": [
+              "python",
+              "-m",
+              "pip",
+              "install",
+              "--only-binary=:all:",
+              "-r",
+              "requirements.txt"
+            ],
+            "exit_code": 0,
+            "log": "logs/pip_314_core.log"
+          },
+          {
+            "command": [
+              "python",
+              "-m",
+              "pip",
+              "install",
+              "--only-binary=:all:",
+              "-r",
+              "requirements_v12_optional.txt"
+            ],
+            "exit_code": 0,
+            "log": "logs/pip_314_optional.log"
+          }
+        ]
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "-m",
+            "pip",
+            "check"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/pip_check.command.json",
+          "stdout": "logs/pip_check.stdout",
+          "stderr": "logs/pip_check.stderr"
+        }
+      ]
+    },
+    "regression": {
+      "status": "PASS",
+      "evidence": {
+        "original_passed": 76,
+        "post_patch_passed": 79,
+        "added": 3,
+        "test": "tests/test_v014_erc.py",
+        "isolated_copies": true
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests",
+            "-v"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/regression_baseline.command.json",
+          "stdout": "logs/regression_baseline.stdout",
+          "stderr": "logs/regression_baseline.stderr"
+        },
+        {
+          "command": [
+            "python",
+            "tools/run_regression.py",
+            "C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\regression_complete"
+          ],
+          "started_utc": "2026-12-11T17:46:29.088532+00:00",
+          "stdout": "logs/regression_complete.stdout",
+          "stderr": "logs/regression_complete.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:47:11.144608+00:00",
+          "receipt": "logs/regression_complete.command.json"
+        }
+      ]
+    },
+    "erc_repair": {
+      "status": "PASS",
+      "evidence": {
+        "failed_run": {
+          "command": [
+            "python",
+            "code/run_v11.py",
+            "datasets/C8/perp",
+            "results/v010_long",
+            "--loo"
+          ],
+          "started_utc": "2026-12-11T17:38:40.642120+00:00",
+          "stdout": "logs/v010.stdout",
+          "stderr": "logs/v010.stderr",
+          "exit_code": 1,
+          "ended_utc": "2026-12-11T17:39:17.077062+00:00",
+          "receipt": "logs/v010.command.json"
+        },
+        "failed_diagnostic": {
+          "command": [
+            "python",
+            "tools/diagnose_erc.py"
+          ],
+          "started_utc": "2026-12-11T17:41:17.500375+00:00",
+          "stdout": "logs/erc_failure_diagnostic.stdout",
+          "stderr": "logs/erc_failure_diagnostic.stderr",
+          "exit_code": 1,
+          "ended_utc": "2026-12-11T17:41:43.727814+00:00",
+          "receipt": "logs/erc_failure_diagnostic.command.json"
+        },
+        "details": {
+          "covariance": [
+            [
+              2.2526383359550465e-05,
+              4.453322491612564e-06,
+              -2.6042727045828543e-06,
+              -3.7617108406086667e-06
+            ],
+            [
+              4.453322491612564e-06,
+              1.84353080166737e-05,
+              -2.205892001422511e-06,
+              -4.835506339355323e-06
+            ],
+            [
+              -2.6042727045828543e-06,
+              -2.205892001422511e-06,
+              9.100461566930848e-06,
+              2.478672041759151e-06
+            ],
+            [
+              -3.7617108406086667e-06,
+              -4.835506339355323e-06,
+              2.478672041759151e-06,
+              1.8316833559217383e-05
+            ]
+          ],
+          "eigvalsh": [
+            8.211771065824139e-06,
+            1.3515414426493628e-05,
+            1.709525825458372e-05,
+            2.9556542755470917e-05
+          ],
+          "active_count": 4,
+          "budget_counts": [
+            60,
+            60,
+            60,
+            60,
+            5
+          ],
+          "cost": 0,
+          "lag": 0,
+          "optimizer": {
+            "status": 2,
+            "message": "ABNORMAL: ",
+            "success": false,
+            "iterations": 9,
+            "max_gradient": 3.407653603737515e-10,
+            "x": [
+              0.4727678453666758,
+              0.5460080891134319,
+              0.7455067232731782,
+              0.5582783887447446
+            ]
+          },
+          "max_rc_error": 1.753097111922841e-10,
+          "date_ms": 1725235200000,
+          "decision_ms": 1725235200000
+        },
+        "incomplete_manifest": "results/v010_legacy_incomplete/manifest.json",
+        "patch": "patches/erc-certified-result.patch",
+        "existing_rc_tolerance": 1e-06,
+        "c7_c8_c9_prepatch_output_hash_parity": "logs/patch_scope.stdout"
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "tools/build_release.py",
+            "prepatch"
+          ],
+          "started_utc": "2026-12-11T17:48:59.305654+00:00",
+          "stdout": "logs/patch_scope.stdout",
+          "stderr": "logs/patch_scope.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:48:59.508279+00:00",
+          "receipt": "logs/patch_scope.command.json"
+        }
+      ]
+    },
+    "p0_exact_exports_and_raw_lake": {
+      "status": "PASS",
+      "evidence": {
+        "status": "PASS",
+        "authority": 0,
+        "rows": 44248,
+        "arrays": 20,
+        "export_files": 10,
+        "details": {
+          "BTCUSDT/klines": {
+            "rows": 1250,
+            "sha256": "46483c14f459d820e11e4a91f10f9ab0f126395cd52558932c499b1b33a132d2",
+            "export": "BTCUSDT.json",
+            "export_sha256": "936831a6fc75576fa4259f8bf04acd1262dc9cd0e14df17b07aca6b940de8c03",
+            "derived_export_sha256": "b9e68496a13695d8db346f2036fb51c02484c4b9e142d963a854ab88e9802632",
+            "partition_sha256": "40ff061e486d37a092b5556e752e605c04a9aae0e34b5742dea1ab12d0050445",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "BTCUSDT/funding": {
+            "rows": 3748,
+            "sha256": "55e63f8afc8dbbefc0844f33992c7fb48fbbf6224e260b5c1fbd8e8b57be0378",
+            "export": "BTCUSDT.json",
+            "export_sha256": "936831a6fc75576fa4259f8bf04acd1262dc9cd0e14df17b07aca6b940de8c03",
+            "derived_export_sha256": "b9e68496a13695d8db346f2036fb51c02484c4b9e142d963a854ab88e9802632",
+            "partition_sha256": "35a21d3fe09808c025c04e799ed454fe9f928c5e440f21fa59f76ac27ddfe4fd",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "ETHUSDT/klines": {
+            "rows": 1250,
+            "sha256": "d2bb09be163a885ec486a0ab14054540728c5c6dec66b12f304fde20396cb823",
+            "export": "ETHUSDT.json",
+            "export_sha256": "197fddb1ad78abb9795a71408ca21c70fc74225482a344b16f8fe4e8e9bf94f5",
+            "derived_export_sha256": "06f8e7fabd8be27e1845aa6c21ea86c7d448c23d419942e3c34f2bd08127184e",
+            "partition_sha256": "d265a63fa2972405d7a7732c13b34be282d1dfd934fcb4c05dd57f43267d7e99",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "ETHUSDT/funding": {
+            "rows": 3748,
+            "sha256": "cd78d65be8d554d381e0b8ad8bb92b54987965437a0b46abb5faf8d1efda9c19",
+            "export": "ETHUSDT.json",
+            "export_sha256": "197fddb1ad78abb9795a71408ca21c70fc74225482a344b16f8fe4e8e9bf94f5",
+            "derived_export_sha256": "06f8e7fabd8be27e1845aa6c21ea86c7d448c23d419942e3c34f2bd08127184e",
+            "partition_sha256": "10c0721b0229cd08d7d0ec4c9c9934895eef0432bc2f7ebfb1769f0cbac05877",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "SOLUSDT/klines": {
+            "rows": 1250,
+            "sha256": "9cf3f64354a5ddf61c18076b886c1a0f9f66064929158240ada3567e091d3387",
+            "export": "SOLUSDT.json",
+            "export_sha256": "1c2711108d02e215134b3dc4e40e896fb465850aff513c5c9f7c220d42a5eeec",
+            "derived_export_sha256": "b391f4a9188dda5b42b27f04604fe83f99a1fdefc42a60f3fe902c2aa050c9e3",
+            "partition_sha256": "1dc71fceba982d4e46e675e1db030037c3dee1b7ca97038677cca854efebd458",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "SOLUSDT/funding": {
+            "rows": 3748,
+            "sha256": "52c382793fa3d570f9437610ef0e1b87cdaebfe8fbde1ccf00a16d81cfda57c5",
+            "export": "SOLUSDT.json",
+            "export_sha256": "1c2711108d02e215134b3dc4e40e896fb465850aff513c5c9f7c220d42a5eeec",
+            "derived_export_sha256": "b391f4a9188dda5b42b27f04604fe83f99a1fdefc42a60f3fe902c2aa050c9e3",
+            "partition_sha256": "da1124be1c5d35dc5fc719d82a0933407564c7afe0dd03bbfaee635de92121b4",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "BNBUSDT/klines": {
+            "rows": 1250,
+            "sha256": "b9a13da216e896012e3be4b98549de9f7169bff02225a52ad1a1a0639481da9e",
+            "export": "BNBUSDT.json",
+            "export_sha256": "e1a04c3c8887c047284cfb01a4a8ecffc61dc77759924d5f49ebc19489b6386b",
+            "derived_export_sha256": "07089127035689cc2b05476c14b84023df71a8b89a22c363b849de5e17eef8d2",
+            "partition_sha256": "079f6a919dff6b8608eccd466302ee69364e0052b5a9d106e9ce8a0bd4ff5933",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "BNBUSDT/funding": {
+            "rows": 3748,
+            "sha256": "2cff4dc72aed32211da27a0e65198098c078d0e29e1e44e6cc5f68c9635d4cef",
+            "export": "BNBUSDT.json",
+            "export_sha256": "e1a04c3c8887c047284cfb01a4a8ecffc61dc77759924d5f49ebc19489b6386b",
+            "derived_export_sha256": "07089127035689cc2b05476c14b84023df71a8b89a22c363b849de5e17eef8d2",
+            "partition_sha256": "dcfa658d86dca05468049eb417465e34c628d0960ddfeb01884ff35963b3a5f8",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "XRPUSDT/klines": {
+            "rows": 1250,
+            "sha256": "35a4c525f475e0ae601799c3ae12d50cab59d4c7a53a3455ba723ab93f929fdf",
+            "export": "XRPUSDT.json",
+            "export_sha256": "e9dfb8c2b50d5f0b5ef8145956c5e1558c058eff3504f1be2e19045b512192c6",
+            "derived_export_sha256": "d820b53d3d48f9a4e698b902f608c0a891d183b57d29b77811ac5ca2f912b7f4",
+            "partition_sha256": "908e97ad909221981fec96f1ef3f7bc52f3a3361cbd1ce59b92b43f4eeb6b15b",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "XRPUSDT/funding": {
+            "rows": 3748,
+            "sha256": "c741fb4f797404f3ed0de587504f4466191a032245662a7577677ba38e59c355",
+            "export": "XRPUSDT.json",
+            "export_sha256": "e9dfb8c2b50d5f0b5ef8145956c5e1558c058eff3504f1be2e19045b512192c6",
+            "derived_export_sha256": "d820b53d3d48f9a4e698b902f608c0a891d183b57d29b77811ac5ca2f912b7f4",
+            "partition_sha256": "5b72d42452b4eb12a7466b736ded87bd1add1c666c4e7559b887df91f7537d7a",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "ADAUSDT/klines": {
+            "rows": 1250,
+            "sha256": "77b15885992927c61c8ac758d5f0710696f1cd27e304f86e50bdc62d0b65f0f7",
+            "export": "ADAUSDT.json",
+            "export_sha256": "7fb9d2f247e0751d0b5c380f4b21f3e0ec5c786ff4449bb16d61126299d8d557",
+            "derived_export_sha256": "dee1db282eca32d3fa1fb2da429234c38ace6e7301f3ce994217e250217f039c",
+            "partition_sha256": "3c2f0668158832a9e48d03122f66439f688a7585c8516cd175b25b9ba6cab9fb",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "ADAUSDT/funding": {
+            "rows": 3748,
+            "sha256": "3996e67896c036da17e61081f50911eaf3650caa27dab7ac5c5ea4ccc9a6c0da",
+            "export": "ADAUSDT.json",
+            "export_sha256": "7fb9d2f247e0751d0b5c380f4b21f3e0ec5c786ff4449bb16d61126299d8d557",
+            "derived_export_sha256": "dee1db282eca32d3fa1fb2da429234c38ace6e7301f3ce994217e250217f039c",
+            "partition_sha256": "dbe13a239a712ed18d7876a0b0eb9e84fc2f8acd0d7c22069be17b9e4a5e74db",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "DOGEUSDT/klines": {
+            "rows": 1250,
+            "sha256": "edda1a9059dbbce0eae50ddd51ba8e63bfc9e3e79a6c470f17c52516400e714c",
+            "export": "DOGEUSDT.json",
+            "export_sha256": "6cc10261eb8e6024c037ecaa301730fabac3ac3c52e2cfc8c94e2c75778d0fe3",
+            "derived_export_sha256": "8df07f38765716a05c552fa3ce9cfe750bf4ecc54e0cfc87929f16981a85ea26",
+            "partition_sha256": "75209b2dcd9053106fc0ca2fe7616fb6a6e1132d893b69d6b23f76252e57ae26",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "DOGEUSDT/funding": {
+            "rows": 3748,
+            "sha256": "5c5533bacca4a1ef81b0659e6293038f38ce850950b58fb450c4c7890ac67c46",
+            "export": "DOGEUSDT.json",
+            "export_sha256": "6cc10261eb8e6024c037ecaa301730fabac3ac3c52e2cfc8c94e2c75778d0fe3",
+            "derived_export_sha256": "8df07f38765716a05c552fa3ce9cfe750bf4ecc54e0cfc87929f16981a85ea26",
+            "partition_sha256": "8d16632d29ff541d80a8ed19039876e531b69dafed9990b8b9c34e5138d07d75",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "LINKUSDT/klines": {
+            "rows": 1250,
+            "sha256": "b7e226694474d5ba27ddde286c1b27b845a9ec8c1c9c16a88c85960d90a82893",
+            "export": "LINKUSDT.json",
+            "export_sha256": "8ed4d89be8bfa8c93782c282c7b2c5ec6e7545f727988200cb608a8263bd0138",
+            "derived_export_sha256": "74fa18f90bc1fe978cc8e30ef963719a1b94da30c0e62c8cd047f094165598aa",
+            "partition_sha256": "0e50ec575a8c30a4095069ca96956b7137cc2695d377c824528d2a136ec73a1b",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "LINKUSDT/funding": {
+            "rows": 3748,
+            "sha256": "8830433dad749b02e0b086f69701e7a715bbb3e477194cf2b7533f110ed3f8e2",
+            "export": "LINKUSDT.json",
+            "export_sha256": "8ed4d89be8bfa8c93782c282c7b2c5ec6e7545f727988200cb608a8263bd0138",
+            "derived_export_sha256": "74fa18f90bc1fe978cc8e30ef963719a1b94da30c0e62c8cd047f094165598aa",
+            "partition_sha256": "4da0d496bf86a38955a5eb218adf9233b859d5899176e1cdee34366a24131bb6",
+            "first_ms": 1688169600000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 367,
+            "max_gap_ms": 28800016
+          },
+          "BTCUSDT/spot": {
+            "rows": 1066,
+            "sha256": "931dd906a4fb32936d7c9d5726133e1b3483b55f1e2c56bd9db71656021f4245",
+            "export": "BTCUSDT_carry.json",
+            "export_sha256": "5e4017209094b4a5f27648d32b05218709e5495eda4b32572ec02724a3d1e4b2",
+            "derived_export_sha256": "b9e68496a13695d8db346f2036fb51c02484c4b9e142d963a854ab88e9802632",
+            "partition_sha256": "3a1b23ea71bc65254e1383015ba2903e6c8f450db001770aa7eed05e778bcbac",
+            "first_ms": 1704067200000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "BTCUSDT/mark": {
+            "rows": 1066,
+            "sha256": "2e85a3f73a2737530deee37cc7b5f1ff3b2140c766bb975dadc7fe6080ad7233",
+            "export": "BTCUSDT_carry.json",
+            "export_sha256": "5e4017209094b4a5f27648d32b05218709e5495eda4b32572ec02724a3d1e4b2",
+            "derived_export_sha256": "b9e68496a13695d8db346f2036fb51c02484c4b9e142d963a854ab88e9802632",
+            "partition_sha256": "1806ee28ade85b4a77d1f040a08f124982a0eed48633344011928adc83165b34",
+            "first_ms": 1704067200000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "ETHUSDT/spot": {
+            "rows": 1066,
+            "sha256": "50548170e67d31f011cc4f9f0042e0e32f7cc3203ab36581fda6cfb4d3ba96a1",
+            "export": "ETHUSDT_carry.json",
+            "export_sha256": "fa8add8ac99cba53044ae71ca92481b9e4b5392be9e0709bdc4c2bb90cbd3967",
+            "derived_export_sha256": "06f8e7fabd8be27e1845aa6c21ea86c7d448c23d419942e3c34f2bd08127184e",
+            "partition_sha256": "ff309a7df81e10cd948c77282d2e02d10deca513148adfac047b4ce1c275d248",
+            "first_ms": 1704067200000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          },
+          "ETHUSDT/mark": {
+            "rows": 1066,
+            "sha256": "b81befcd933928949a869122bbfd7dcde30ae377b5bd2cdc7038c45acf3b36be",
+            "export": "ETHUSDT_carry.json",
+            "export_sha256": "fa8add8ac99cba53044ae71ca92481b9e4b5392be9e0709bdc4c2bb90cbd3967",
+            "derived_export_sha256": "06f8e7fabd8be27e1845aa6c21ea86c7d448c23d419942e3c34f2bd08127184e",
+            "partition_sha256": "4d97eb1086a14397dccd28f24f6587cc67c1f35124257df77c23678bf5d9743c",
+            "first_ms": 1704067200000,
+            "last_ms": 1796083200000,
+            "warmup_missing_marks": 0,
+            "max_gap_ms": 86400000
+          }
+        },
+        "warmup_missing_marks": 2936,
+        "stage_manifest_sha256": "43b8aa28e44cb299dae6419d8e36e38aded0a574aa62370a2b3e9204bbc5833f",
+        "lake_id": "d91b37338ad80765e6021dd950f53f41efbbb829e11d2e8b6cfa747677fe5be9",
+        "perp_dataset_id": "05ff57fa0df1b1114cbd7c9e5adaaac086432cac20d17984331c348815869509",
+        "source_dataset_id": "c6fb5223f732d579cc2eb17b49572a96176e3d5cd53196d42ad0f364cdb8942a",
+        "projection_sha256": "56c6c864330ba58c7d5b4c83a1a6811ab8fb6769e21b4bbab2799abe8ff2eb3f",
+        "evaluation_missing_marks": 0
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "tools/materialize_exports.py"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/materialize_exports.command.json",
+          "stdout": "logs/materialize_exports.stdout",
+          "stderr": "logs/materialize_exports.stderr"
+        },
+        {
+          "command": [
+            "python",
+            "code/stage_v13.py",
+            "stage",
+            "datasets/C9_stage",
+            "--exports",
+            "exports"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/stage.command.json",
+          "stdout": "logs/stage.stdout",
+          "stderr": "logs/stage.stderr"
+        },
+        {
+          "command": [
+            "python",
+            "code/stage_v13.py",
+            "finalize",
+            "datasets/C9_stage",
+            "--lake",
+            "datasets/C8"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/finalize.command.json",
+          "stdout": "logs/finalize.stdout",
+          "stderr": "logs/finalize.stderr"
+        },
+        {
+          "command": [
+            "python",
+            "code/lake_v12.py",
+            "verify",
+            "datasets/C8"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/lake_verify.command.json",
+          "stdout": "logs/lake_verify.stdout",
+          "stderr": "logs/lake_verify.stderr"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_sources.py"
+          ],
+          "started_utc": "2026-12-11T17:40:21.289791+00:00",
+          "stdout": "logs/independent_sources.stdout",
+          "stderr": "logs/independent_sources.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:40:23.515078+00:00",
+          "receipt": "logs/independent_sources.command.json"
+        }
+      ]
+    },
+    "p0_parquet_roundtrip": {
+      "status": "PASS",
+      "evidence": {
+        "partitions": 20,
+        "rows": 44248,
+        "duckdb_verified": true,
+        "array_rows_and_hashes_verified": true,
+        "parquet_manifest": "datasets/C8/parquet/d91b37338ad80765e6021dd950f53f41efbbb829e11d2e8b6cfa747677fe5be9/manifest.json"
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "code/lake_v12.py",
+            "parquet",
+            "datasets/C8"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/parquet.command.json",
+          "stdout": "logs/parquet.stdout",
+          "stderr": "logs/parquet.stderr"
+        },
+        {
+          "command": [
+            "python",
+            "code/lake_v12.py",
+            "verify",
+            "datasets/C8"
+          ],
+          "exit_code": 0,
+          "receipt": "logs/lake_verify_after_parquet.command.json",
+          "stdout": "logs/lake_verify_after_parquet.stdout",
+          "stderr": "logs/lake_verify_after_parquet.stderr"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_sources.py"
+          ],
+          "started_utc": "2026-12-11T17:40:21.289791+00:00",
+          "stdout": "logs/independent_sources.stdout",
+          "stderr": "logs/independent_sources.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:40:23.515078+00:00",
+          "receipt": "logs/independent_sources.command.json"
+        }
+      ]
+    },
+    "p1_v010": {
+      "status": "PASS",
+      "evidence": {
+        "status": "PASS",
+        "jobs": 13,
+        "model_cells": 533,
+        "economic_intervals": 1065,
+        "total_ledger_rows": 568178,
+        "all_final_quantities_zero": true,
+        "max_errors": {
+          "sampled_HMM_posterior": 5.898059818321144e-17,
+          "quantity_chain": 0.0,
+          "prices": 0.0,
+          "orders": 0.0,
+          "priceByAsset": 0.0,
+          "fundByAsset": 8.881784197001252e-16,
+          "feeByAsset": 8.881784197001252e-16,
+          "price": 0.0,
+          "fund": 1.3322676295501878e-15,
+          "fee": 7.105427357601002e-15,
+          "turnover": 4.440892098500626e-16,
+          "ret": 0.0,
+          "target": 5.551115123125783e-17,
+          "gross": 3.3306690738754696e-16,
+          "nav_accounting": 3.637978807091713e-12,
+          "terminal_nav": 1.724401954561472e-09,
+          "initial_no_pnl": 0.0,
+          "summary_cagr": 0.0,
+          "summary_total": 0.0,
+          "summary_vol": 1.7763568394002505e-15,
+          "summary_turnover": 1.4210854715202004e-14,
+          "summary_mdd": 0.0,
+          "price_pnl": 2.842170943040401e-14,
+          "funding_pnl": 8.881784197001252e-16,
+          "daily_return": 0.0,
+          "entry_fee": 3.3306690738754696e-16,
+          "terminal_close_fee": 0.0,
+          "terminal_nav_accounting": 2.3646862246096134e-11
+        },
+        "job_details": [
+          {
+            "run_id": "0817132bb57848708983c1d9a625713fa11c2d0ffa0db1a24df6b355ae20fd92",
+            "sha256": "ab0165b6e958e864aa6754759cf4478499bb40b1cb4784db725b8fead90384fb",
+            "job": {
+              "cost": 10,
+              "group": "LOO_DOGEUSDT",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 952
+          },
+          {
+            "run_id": "0930d5f5f0b19589b4dd04aa8ff8652327c3dc2f3b928d492bcedf0369005ad7",
+            "sha256": "e481e8b3932e624f905472e5f83aa107f76aec1c96230a0fb6952ff1fb967c7c",
+            "job": {
+              "cost": 0,
+              "group": "ALL",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 948
+          },
+          {
+            "run_id": "09d63e8b6327c3ac17ff15d56bb7f7c330b0df991ce68872104dcc709daec62c",
+            "sha256": "73ced18d2d5372d66ed18f68e96c479c2cc6bfb73e4f402568ce8544fe33c75a",
+            "job": {
+              "cost": 10,
+              "group": "LOO_ADAUSDT",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 944
+          },
+          {
+            "run_id": "2e6f50be70eb412ad989bb4ddbd767f669524a0bf2a344daeb29334890a0873e",
+            "sha256": "6957e0af89ba5effd3fa457beef09c2c99c09f06a777ce0784e9cdd4720e53d5",
+            "job": {
+              "cost": 10,
+              "group": "ALL",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 948
+          },
+          {
+            "run_id": "3908e18ebe0c7a3ed788f077f6f5a80e2ff1a3166a1b95c7a3e1c583c3f0c7b5",
+            "sha256": "423d123c2e5e3be3142f075c732938749885903c69da1d2417b2eea6e1721f15",
+            "job": {
+              "cost": 10,
+              "group": "LOO_BNBUSDT",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 948
+          },
+          {
+            "run_id": "43667af2f224761bcb5ba33ac9b6badf3f969c8c405b579c13a4934bd950017e",
+            "sha256": "09c894245170467f0f6773e1c42e19f5b02cf56d55be5ab4dce7e8d6c102fe64",
+            "job": {
+              "cost": 10,
+              "group": "LOO_BTCUSDT",
+              "lag": 0,
+              "symbols": [
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 952
+          },
+          {
+            "run_id": "464ac5358c0ffb60a199b7b71d02c9dca1f61491526a9e56a11c685e07e2ab0b",
+            "sha256": "d9c16fec174663f912b8c3730864f3c4360cf5bfc555fba51a4a8b250e9b39a6",
+            "job": {
+              "cost": 10,
+              "group": "LOO_LINKUSDT",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 946
+          },
+          {
+            "run_id": "555916d36e04fc445155555cff2cd0287dc4f4ad3657a944f12bf9f243d2cf96",
+            "sha256": "bdef18c050d24fecea3e5c73c9637415c2167e01a083c33c6f8b254881fffd35",
+            "job": {
+              "cost": 10,
+              "group": "LOO_SOLUSDT",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 952
+          },
+          {
+            "run_id": "61362c846f8462f6457f1bed7067ab25049b9ce37e25719f71a824286862fd4a",
+            "sha256": "e09ceecff9c4b69729668c5573d3554cf98b17f288ae5f9e08d7088522631b44",
+            "job": {
+              "cost": 10,
+              "group": "LOO_XRPUSDT",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 941
+          },
+          {
+            "run_id": "954ee000c7582c9d49773834861572a166732fdd9ae848454b48a7ac4ee8453c",
+            "sha256": "2f38cb3e679c2a36dee83509c4289266ca37372f1aaf92ab592e86da7ba71ccc",
+            "job": {
+              "cost": 10,
+              "group": "ALL",
+              "lag": 1,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1054,
+            "non_equal_weight_hmm_days": 946
+          },
+          {
+            "run_id": "9bcb445cc623129569a694de0fb6741075348dea07f820542b4739230f009966",
+            "sha256": "c9cff5c3d78d4d64b7342d2155a696a6a7d0c24d4f4305251b1798b730a080b6",
+            "job": {
+              "cost": 20,
+              "group": "ALL",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 948
+          },
+          {
+            "run_id": "cc183542839d890e5b8013e7218257c70177f7bae3579a8a719a0bb9644b6a16",
+            "sha256": "8650f900f674a38f2a1a3f353ad022d7d10fca825a78d6ba9728b61f26e2e2b9",
+            "job": {
+              "cost": 40,
+              "group": "ALL",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "ETHUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 948
+          },
+          {
+            "run_id": "cfa5b85b412fef02257b34ec886580e80e225ca7d4dfe789855ce1e394a6c0cb",
+            "sha256": "3a07b142cbd40ed2f009c69a7405b3f5145f71d2f2cc0b542a2ac8bfbc5d113e",
+            "job": {
+              "cost": 10,
+              "group": "LOO_ETHUSDT",
+              "lag": 0,
+              "symbols": [
+                "BTCUSDT",
+                "SOLUSDT",
+                "BNBUSDT",
+                "XRPUSDT",
+                "ADAUSDT",
+                "DOGEUSDT",
+                "LINKUSDT"
+              ]
+            },
+            "models": 41,
+            "ledger_rows_per_model": 1066,
+            "intervals_per_model": 1065,
+            "refits": 36,
+            "sampled_refits_reproduced": 3,
+            "posterior_days": 1055,
+            "non_equal_weight_hmm_days": 940
+          }
+        ],
+        "t30_independent_cagr": {
+          "0": 3.779195413203751,
+          "1": 3.750748099137491
+        },
+        "legacy_bootstrap_accounting_rows_per_contrast": 1066,
+        "legacy_bootstrap_contrasts": 45
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "code/run_v11.py",
+            "datasets/C8/perp",
+            "results/v010_long",
+            "--loo"
+          ],
+          "started_utc": "2026-12-11T17:58:27.766741+00:00",
+          "stdout": "logs/v010_resume.stdout",
+          "stderr": "logs/v010_resume.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:58:53.414572+00:00",
+          "receipt": "logs/v010_resume.command.json"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_replays.py"
+          ],
+          "started_utc": "2026-12-11T17:58:53.518192+00:00",
+          "stdout": "logs/independent_replays_final.stdout",
+          "stderr": "logs/independent_replays_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T18:00:02.319126+00:00",
+          "receipt": "logs/independent_replays_final.command.json"
+        }
+      ],
+      "checkpoint_provenance": {
+        "worker_receipt": {
+          "command": [
+            "python",
+            "tools/v010_parallel.py",
+            "compute",
+            "../.qfos_v014_work/v010_parallel",
+            "--workers",
+            "3"
+          ],
+          "started_utc": "2026-12-11T17:48:15.730756+00:00",
+          "stdout": "logs/v010_parallel.stdout",
+          "stderr": "logs/v010_parallel.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:58:01.555045+00:00",
+          "receipt": "logs/v010_parallel.command.json"
+        },
+        "merge_receipt": {
+          "command": [
+            "python",
+            "tools/v010_parallel.py",
+            "merge",
+            "C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\v010_parallel"
+          ],
+          "started_utc": "2026-12-11T17:58:06.565795+00:00",
+          "stdout": "logs/v010_merge.stdout",
+          "stderr": "logs/v010_merge.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:58:27.603583+00:00",
+          "receipt": "logs/v010_merge.command.json"
+        },
+        "direct_runner_first_segment": "logs/v010_fixed.command.json",
+        "merge": {
+          "status": "CHECKPOINTS_MERGED",
+          "authority": 0,
+          "existing_overlap": [
+            "2e6f50be70eb412ad989bb4ddbd767f669524a0bf2a344daeb29334890a0873e",
+            "954ee000c7582c9d49773834861572a166732fdd9ae848454b48a7ac4ee8453c",
+            "9bcb445cc623129569a694de0fb6741075348dea07f820542b4739230f009966",
+            "cc183542839d890e5b8013e7218257c70177f7bae3579a8a719a0bb9644b6a16"
+          ],
+          "added": [
+            "0817132bb57848708983c1d9a625713fa11c2d0ffa0db1a24df6b355ae20fd92",
+            "09d63e8b6327c3ac17ff15d56bb7f7c330b0df991ce68872104dcc709daec62c",
+            "3908e18ebe0c7a3ed788f077f6f5a80e2ff1a3166a1b95c7a3e1c583c3f0c7b5",
+            "43667af2f224761bcb5ba33ac9b6badf3f969c8c405b579c13a4934bd950017e",
+            "464ac5358c0ffb60a199b7b71d02c9dca1f61491526a9e56a11c685e07e2ab0b",
+            "555916d36e04fc445155555cff2cd0287dc4f4ad3657a944f12bf9f243d2cf96",
+            "61362c846f8462f6457f1bed7067ab25049b9ce37e25719f71a824286862fd4a",
+            "cfa5b85b412fef02257b34ec886580e80e225ca7d4dfe789855ce1e394a6c0cb"
+          ],
+          "available": 13
+        }
+      }
+    },
+    "p1_c7": {
+      "status": "PASS",
+      "evidence": {
+        "status": "PASS",
+        "cells": 260,
+        "interval_rows": 276900,
+        "days": 1065,
+        "max_errors": {
+          "price_pnl": 1.1368683772161603e-13,
+          "funding_pnl": 1.3322676295501878e-15,
+          "nav_accounting": 1.8189894035458565e-12,
+          "daily_return": 0.0,
+          "gross": 3.3306690738754696e-16,
+          "entry_fee": 7.105427357601002e-15,
+          "terminal_close_fee": 1.7763568394002505e-15,
+          "turnover": 0.0,
+          "terminal_nav_accounting": 8.003553375601768e-11,
+          "summary_cagr": 0.0,
+          "summary_vol": 0.0,
+          "summary_mdd": 0.0,
+          "summary_price": 0.0,
+          "summary_funding": 0.0,
+          "summary_fees": 0.0,
+          "summary_final": 0.0
+        },
+        "models": [
+          "AB_EW",
+          "ACTIVE_gross_base",
+          "ACTIVE_gross_test",
+          "ACTIVE_risk_base",
+          "ACTIVE_risk_test",
+          "ADDBN_gross_base",
+          "ADDBN_gross_test",
+          "ADDBN_risk_base",
+          "ADDBN_risk_test",
+          "ADD_BN",
+          "ADD_RESID",
+          "ADD_gross_base",
+          "ADD_gross_test",
+          "ADD_risk_base",
+          "ADD_risk_test",
+          "A_LSCVOL",
+          "BN_gross_base",
+          "BN_gross_test",
+          "BN_risk_base",
+          "BN_risk_test",
+          "C_STATIC",
+          "EQ1",
+          "EQ2",
+          "ERC_ACTIVE",
+          "ERC_CAP",
+          "ERC_RAW",
+          "ERC_SAFE",
+          "FAM_EW",
+          "F_FUND",
+          "F_REV",
+          "F_SHOCK",
+          "F_TREND",
+          "F_X",
+          "LSC",
+          "REPLACE_REV",
+          "REPLACE_gross_base",
+          "REPLACE_gross_test",
+          "REPLACE_risk_base",
+          "REPLACE_risk_test",
+          "RESID_BN",
+          "RESID_REV",
+          "REV",
+          "REV_BN",
+          "SAFE_gross_base",
+          "SAFE_gross_test",
+          "SAFE_risk_base",
+          "SAFE_risk_test",
+          "T30",
+          "TOP_gross_base",
+          "TOP_gross_test",
+          "TOP_risk_base",
+          "TOP_risk_test"
+        ],
+        "reference_primary_metrics": 102,
+        "reference_primary_max_errors": {
+          "cagr": 4.65877008082316e-08,
+          "vol": 4.763039118671486e-08,
+          "mdd": 4.157815514105323e-08,
+          "final": 3.42843122780323e-08,
+          "price": 4.9420918912801426e-08,
+          "funding": 4.7757374943557807e-08,
+          "fees": 4.960560318068019e-08
+        },
+        "reference_matched_point_estimates": 14,
+        "reference_matched_max_errors": {
+          "cagr_diff_pct_point": 4.834451061697109e-09,
+          "annual_mean_diff_pct_point": 4.244880846826504e-08
+        },
+        "bootstrap_scope": [
+          {
+            "label": "SAFE_risk",
+            "local_p_70_contrasts": 0.5754748417194269,
+            "remote_p_7_contrasts": 0.3152283,
+            "local_ci_70_contrasts": [
+              -0.27857435423389226,
+              1.1162691847094435
+            ],
+            "remote_ci_7_contrasts": [
+              -0.1961334,
+              1.0338283
+            ]
+          },
+          {
+            "label": "ACTIVE_risk",
+            "local_p_70_contrasts": 0.4111962679106964,
+            "remote_p_7_contrasts": 0.23158947,
+            "local_ci_70_contrasts": [
+              -0.25077178780685966,
+              1.31507336564458
+            ],
+            "remote_ci_7_contrasts": [
+              -0.1737468,
+              1.2380484
+            ]
+          },
+          {
+            "label": "ADD_risk",
+            "local_p_70_contrasts": 0.979673442185938,
+            "remote_p_7_contrasts": 0.73442186,
+            "local_ci_70_contrasts": [
+              -1.1375580577161273,
+              2.1565384349502223
+            ],
+            "remote_ci_7_contrasts": [
+              -0.9024751,
+              1.9214554
+            ]
+          },
+          {
+            "label": "ADDBN_risk",
+            "local_p_70_contrasts": 0.9976674441852715,
+            "remote_p_7_contrasts": 0.87404199,
+            "local_ci_70_contrasts": [
+              -1.5249658116392704,
+              2.3342306630424874
+            ],
+            "remote_ci_7_contrasts": [
+              -1.2404882,
+              2.0497531
+            ]
+          },
+          {
+            "label": "REPLACE_risk",
+            "local_p_70_contrasts": 0.9263578807064312,
+            "remote_p_7_contrasts": 0.6751083,
+            "local_ci_70_contrasts": [
+              -0.9965080698165629,
+              2.2652115849189465
+            ],
+            "remote_ci_7_contrasts": [
+              -0.7762626,
+              2.0449662
+            ]
+          },
+          {
+            "label": "TOP_risk",
+            "local_p_70_contrasts": 0.9996667777407531,
+            "remote_p_7_contrasts": 0.90203266,
+            "local_ci_70_contrasts": [
+              -4.603584510887854,
+              3.4936031780867434
+            ],
+            "remote_ci_7_contrasts": [
+              -4.1529438,
+              3.0429625
+            ]
+          },
+          {
+            "label": "BN_risk",
+            "local_p_70_contrasts": 1.0,
+            "remote_p_7_contrasts": 0.90203266,
+            "local_ci_70_contrasts": [
+              -7.340551722583318,
+              6.6624538646477385
+            ],
+            "remote_ci_7_contrasts": [
+              -6.1894011,
+              5.5113032
+            ]
+          }
+        ]
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "code/run_c7_v11.py",
+            "datasets/C8/perp",
+            "results/C7_full"
+          ],
+          "started_utc": "2026-12-11T17:44:05.559671+00:00",
+          "stdout": "logs/c7_final.stdout",
+          "stderr": "logs/c7_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:45:17.814960+00:00",
+          "receipt": "logs/c7_final.command.json"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_replays.py"
+          ],
+          "started_utc": "2026-12-11T17:58:53.518192+00:00",
+          "stdout": "logs/independent_replays_final.stdout",
+          "stderr": "logs/independent_replays_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T18:00:02.319126+00:00",
+          "receipt": "logs/independent_replays_final.command.json"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_governance.py"
+          ],
+          "started_utc": "2026-12-11T17:46:27.826442+00:00",
+          "stdout": "logs/governance_external.stdout",
+          "stderr": "logs/governance_external.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:46:38.273226+00:00",
+          "receipt": "logs/governance_external.command.json"
+        }
+      ]
+    },
+    "p1_c8": {
+      "status": "PASS",
+      "evidence": {
+        "status": "PASS",
+        "cells": 468,
+        "loao_cells": 416,
+        "interval_rows": 498420,
+        "reference_selected_cagr": 80,
+        "max_errors": {
+          "price_pnl": 1.1368683772161603e-13,
+          "funding_pnl": 1.3322676295501878e-15,
+          "nav_accounting": 1.8189894035458565e-12,
+          "daily_return": 0.0,
+          "gross": 3.3306690738754696e-16,
+          "entry_fee": 2.6645352591003757e-15,
+          "terminal_close_fee": 8.881784197001252e-16,
+          "turnover": 0.0,
+          "terminal_nav_accounting": 9.822542779147625e-11,
+          "summary_cagr": 0.0,
+          "summary_vol": 0.0,
+          "summary_mdd": 0.0,
+          "summary_price": 0.0,
+          "summary_funding": 0.0,
+          "summary_fees": 0.0,
+          "summary_final": 0.0,
+          "loao_cagr": 6.661338147750939e-14
+        },
+        "governance_candidates": 24,
+        "full_c7_daily_parity": true
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "code/run_v12.py",
+            "datasets/C8",
+            "results/C8_loao"
+          ],
+          "started_utc": "2026-12-11T17:44:05.605961+00:00",
+          "stdout": "logs/c8_final.stdout",
+          "stderr": "logs/c8_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:46:07.651093+00:00",
+          "receipt": "logs/c8_final.command.json"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_replays.py"
+          ],
+          "started_utc": "2026-12-11T17:58:53.518192+00:00",
+          "stdout": "logs/independent_replays_final.stdout",
+          "stderr": "logs/independent_replays_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T18:00:02.319126+00:00",
+          "receipt": "logs/independent_replays_final.command.json"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_governance.py"
+          ],
+          "started_utc": "2026-12-11T17:46:27.826442+00:00",
+          "stdout": "logs/governance_external.stdout",
+          "stderr": "logs/governance_external.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:46:38.273226+00:00",
+          "receipt": "logs/governance_external.command.json"
+        }
+      ]
+    },
+    "p1_c9": {
+      "status": "PASS",
+      "evidence": {
+        "status": "PASS",
+        "cells": 39,
+        "interval_rows": 41535,
+        "reference_summary_cells": 33,
+        "reference_numeric_comparisons": 330,
+        "reference_max_abs_error": 7.71171926317038e-09,
+        "remote_daily_ledger": "UNVERIFIED",
+        "conditional": [
+          {
+            "case": "10bp_lag0",
+            "conditional_cagr": 2.7534449390563376,
+            "net_cagr": 2.681477574268465,
+            "cagr_difference_pp": 0.07196736478787269,
+            "fee_difference": 2.3277747794658126
+          },
+          {
+            "case": "10bp_lag1",
+            "conditional_cagr": 2.531876327121396,
+            "net_cagr": 2.525110678987774,
+            "cagr_difference_pp": 0.006765648133622015,
+            "fee_difference": 2.052910434297246
+          },
+          {
+            "case": "40bp_lag0",
+            "conditional_cagr": 0.7499081059322066,
+            "net_cagr": 0.6975768239152025,
+            "cagr_difference_pp": 0.0523312820170041,
+            "fee_difference": 8.6326140469223
+          }
+        ],
+        "cases": [
+          "10bp_lag0",
+          "10bp_lag1",
+          "40bp_lag0"
+        ],
+        "moved_funding_boundary_events": 3016,
+        "max_errors": {
+          "price_pnl": 1.1368683772161603e-13,
+          "funding_pnl": 1.3322676295501878e-15,
+          "nav_accounting": 1.8189894035458565e-12,
+          "daily_return": 0.0,
+          "gross": 3.3306690738754696e-16,
+          "entry_fee": 5.329070518200751e-15,
+          "terminal_close_fee": 1.7763568394002505e-15,
+          "turnover": 1.6653345369377348e-16,
+          "terminal_nav_accounting": 6.366462912410498e-11,
+          "summary_cagr": 0.0,
+          "summary_vol": 0.0,
+          "summary_mdd": 0.0,
+          "summary_price": 0.0,
+          "summary_funding": 0.0,
+          "summary_fees": 0.0,
+          "summary_final": 0.0,
+          "segregated_sleeve_quantity": 2.7284841053187847e-12,
+          "segregated_virtual_gross": 1.6653345369377348e-16
+        },
+        "reference_tolerance": {
+          "relative": 2e-07,
+          "absolute": 1e-06
+        }
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "code/run_v13.py",
+            "datasets/C8",
+            "results/C9_local"
+          ],
+          "started_utc": "2026-12-11T17:44:05.541940+00:00",
+          "stdout": "logs/c9_final.stdout",
+          "stderr": "logs/c9_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:44:31.019919+00:00",
+          "receipt": "logs/c9_final.command.json"
+        },
+        {
+          "command": [
+            "python",
+            "code/verify_c9_v13.py",
+            "results/C9_local"
+          ],
+          "started_utc": "2026-12-11T17:45:41.102520+00:00",
+          "stdout": "logs/c9_parity_final.stdout",
+          "stderr": "logs/c9_parity_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:45:41.784038+00:00",
+          "receipt": "logs/c9_parity_final.command.json"
+        },
+        {
+          "command": [
+            "python",
+            "tools/audit_replays.py"
+          ],
+          "started_utc": "2026-12-11T17:58:53.518192+00:00",
+          "stdout": "logs/independent_replays_final.stdout",
+          "stderr": "logs/independent_replays_final.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T18:00:02.319126+00:00",
+          "receipt": "logs/independent_replays_final.command.json"
+        }
+      ]
+    },
+    "optional_external_spa": {
+      "status": "PASS",
+      "evidence": {
+        "observations": 1065,
+        "candidates": 24,
+        "arch_version": "9.0.0",
+        "seed": 12012026,
+        "block_days": 14,
+        "reps": 1500,
+        "method": "Negative net daily returns as losses, stationary bootstrap. Local SPA uses bootstrap SD and finite-sample plus-one p-values. arch defaults to non-nested long-run variance estimation, with its own draws, recentering and empirical p-values.",
+        "spa": [
+          {
+            "benchmark": "T30",
+            "python": {
+              "consistent": 0.2804796802131912,
+              "lower": 0.22185209860093272,
+              "upper": 0.2804796802131912
+            },
+            "arch": {
+              "lower": 0.26866666666666666,
+              "consistent": 0.332,
+              "upper": 0.332
+            },
+            "remote": {
+              "lower": 0.21052631578947367,
+              "consistent": 0.2564956695536309,
+              "upper": 0.2564956695536309
+            },
+            "python_arch_abs_deltas": {
+              "lower": 0.04681456806573395,
+              "consistent": 0.05152031978680882,
+              "upper": 0.05152031978680882
+            }
+          },
+          {
+            "benchmark": "FAM_EW",
+            "python": {
+              "consistent": 0.2005329780146569,
+              "lower": 0.16455696202531644,
+              "upper": 0.20652898067954698
+            },
+            "arch": {
+              "lower": 0.21,
+              "consistent": 0.2946666666666667,
+              "upper": 0.308
+            },
+            "remote": {
+              "lower": 0.17788141239173885,
+              "consistent": 0.21319120586275817,
+              "upper": 0.21918720852764823
+            },
+            "python_arch_abs_deltas": {
+              "lower": 0.04544303797468355,
+              "consistent": 0.0941336886520098,
+              "upper": 0.10147101932045302
+            }
+          }
+        ],
+        "dsr": {
+          "annual_sharpe": 1.4844330495320286,
+          "authority": 0,
+          "kurtosis": 14.389468310262751,
+          "scenarios": [
+            {
+              "assumed_trials": 24,
+              "dsr": 0.7900324521832697,
+              "threshold_annualized": 1.0304150884592556
+            },
+            {
+              "assumed_trials": 100,
+              "dsr": 0.6168604474076889,
+              "threshold_annualized": 1.3171061801988215
+            },
+            {
+              "assumed_trials": 684,
+              "dsr": 0.39308461954802026,
+              "threshold_annualized": 1.6371480269476688
+            }
+          ],
+          "skew": 1.241572300168842,
+          "status": "IID_APPROX_OBSERVED_FAMILY_DISPERSION_NOT_GLOBAL",
+          "winner": 3
+        },
+        "archived_dsr": [
+          {
+            "assumed_trials": 24,
+            "threshold": 1.030414563946116,
+            "value": 0.7900327841196835
+          },
+          {
+            "assumed_trials": 100,
+            "threshold": 1.3171072594049456,
+            "value": 0.6168596517201153
+          },
+          {
+            "assumed_trials": 684,
+            "threshold": 1.6371607343055183,
+            "value": 0.3930759982262566
+          }
+        ],
+        "pbo": [
+          {
+            "blocks": 8,
+            "splits": 70,
+            "pbo": 0.5857142857142857,
+            "archived_pbo": 0.5857142857142857
+          },
+          {
+            "blocks": 10,
+            "splits": 252,
+            "pbo": 0.5992063492063492,
+            "archived_pbo": 0.5992063492063492
+          },
+          {
+            "blocks": 12,
+            "splits": 924,
+            "pbo": 0.6699134199134199,
+            "archived_pbo": 0.6699134199134199
+          }
+        ],
+        "global_complete": false
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "tools/audit_governance.py"
+          ],
+          "started_utc": "2026-12-11T17:46:27.826442+00:00",
+          "stdout": "logs/governance_external.stdout",
+          "stderr": "logs/governance_external.stderr",
+          "exit_code": 0,
+          "ended_utc": "2026-12-11T17:46:38.273226+00:00",
+          "receipt": "logs/governance_external.command.json"
+        }
+      ]
+    },
+    "remote_c9_full_daily_parity": {
+      "status": "BLOCKED",
+      "evidence_level": "UNVERIFIED",
+      "reason": "The reference package supplies summaries without remote daily quantities."
+    },
+    "prospective_oos_and_pit_membership": {
+      "status": "BLOCKED",
+      "reason": "The runs use a fixed eight-asset historical panel."
+    }
+  },
+  "package_manifest": "PACKAGE_SHA256_v014.json"
+}

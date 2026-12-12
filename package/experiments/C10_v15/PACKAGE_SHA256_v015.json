@@ -1,0 +1,15 @@
+{
+  "C10_trial_registry.csv": "57ade6d365221cf2a173931b4ce45d1c5e6760efcb90aca2e5a38b24c899b9dd",
+  "README.md": "5e6daa5de73d1f4f5b72acf927077cc980ab5540449cffa9e153f78a01e410db",
+  "REPORT_KO.md": "fc2b65239cfd5365e6bd6c20f0951188e266dd9b3f9e4a661c869f4efc1d4e76",
+  "audit_receipt.json": "1194f78a99c634a7e7f6644f2366734f56f54a425122cd8a994a8f021f41ce97",
+  "audit_v14.py": "4348847c034b3377b95dfdc027a6a74860c2b25f899f8a6bbf5b2ed5a89fcd6b",
+  "c10_attribution.py": "7c55526069d79764ba93dc39b97d96928dc8da8761c39ac91c42b82083db1a7b",
+  "environment.json": "3dd9db7942918dcaa1d586638f1f5c85a9259766b6688af0e8de35478b25f7e4",
+  "results/attribution.csv": "948d4fa5e5f93ce489abfd616a9b2d58b9cbf130f1eacd87316c0b25c3bbb613",
+  "results/coalitions.csv": "3791d7ea2fdfe1bcc70e3de411eb097c253f68f31278c0c7e671ea187f4fe918",
+  "results/daily.json.gz": "684b8c6c6942170120e79cb8ebfc8d28222d4859d527354a3b4ecc853087ad64",
+  "results/receipt.json": "ed6c38ef603adc3af53f60759f8e515f72d87791deb80565b47f04088d52bca9",
+  "test_c10.py": "6ee3a02c179a60e46ecd701ca20fcf5d9fe9d7aefa8d3b3f78830c527ab7f56b",
+  "tests.log": "fcdae41d0cbaa1c4e88ca59fd4f8fe7ce5386d57583a6841bf26697d62951620"
+}

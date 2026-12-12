@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "tools/build_release.py",
+    "prepatch"
+  ],
+  "started_utc": "2026-12-11T17:48:59.305654+00:00",
+  "stdout": "logs/patch_scope.stdout",
+  "stderr": "logs/patch_scope.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:48:59.508279+00:00"
+}

@@ -1,0 +1,86 @@
+{
+  "authority": 0,
+  "status": "HISTORICAL_ATTRIBUTION_NOT_PROMOTED",
+  "dataset_id": "05ff57fa0df1b1114cbd7c9e5adaaac086432cac20d17984331c348815869509",
+  "cells": 480,
+  "intervals": 511200,
+  "contrasts": 75,
+  "parity": {
+    "FAM_EW/0bp_lag0": {
+      "target_max": 1.3877787807814457e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 1.8189894035458565e-12
+    },
+    "EQ1/0bp_lag0": {
+      "target_max": 1.1102230246251565e-16,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 7.275957614183426e-12
+    },
+    "EQ2/0bp_lag0": {
+      "target_max": 5.551115123125783e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 1.8189894035458565e-12
+    },
+    "FAM_EW/10bp_lag0": {
+      "target_max": 1.3877787807814457e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 1.8189894035458565e-12
+    },
+    "EQ1/10bp_lag0": {
+      "target_max": 1.1102230246251565e-16,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 1.8189894035458565e-12
+    },
+    "EQ2/10bp_lag0": {
+      "target_max": 5.551115123125783e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 5.4569682106375694e-12
+    },
+    "FAM_EW/20bp_lag0": {
+      "target_max": 1.3877787807814457e-17,
+      "return_max": 0.0,
+      "nav_max": 0.0
+    },
+    "EQ1/20bp_lag0": {
+      "target_max": 1.1102230246251565e-16,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 3.637978807091713e-12
+    },
+    "EQ2/20bp_lag0": {
+      "target_max": 5.551115123125783e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 3.637978807091713e-12
+    },
+    "FAM_EW/40bp_lag0": {
+      "target_max": 1.3877787807814457e-17,
+      "return_max": 0.0,
+      "nav_max": 0.0
+    },
+    "EQ1/40bp_lag0": {
+      "target_max": 1.1102230246251565e-16,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 5.4569682106375694e-12
+    },
+    "EQ2/40bp_lag0": {
+      "target_max": 5.551115123125783e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 3.637978807091713e-12
+    },
+    "FAM_EW/10bp_lag1": {
+      "target_max": 1.3877787807814457e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 1.8189894035458565e-12
+    },
+    "EQ1/10bp_lag1": {
+      "target_max": 1.1102230246251565e-16,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 5.4569682106375694e-12
+    },
+    "EQ2/10bp_lag1": {
+      "target_max": 5.551115123125783e-17,
+      "return_max": 2.220446049250313e-16,
+      "nav_max": 1.2732925824820995e-11
+    }
+  },
+  "source_code_sha256": "7c55526069d79764ba93dc39b97d96928dc8da8761c39ac91c42b82083db1a7b"
+}

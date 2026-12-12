@@ -1,0 +1,135 @@
+{
+  "release": "0.7",
+  "research_state": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+  "execution_authority": 0,
+  "legacy_registry_path": "legacy_v06",
+  "legacy_registry_unchanged": true,
+  "new_trials": 48,
+  "new_models": [
+    {
+      "id": "C3_CASH",
+      "model": "CASH",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "CONTROL",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_T30",
+      "model": "T30",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "CONTROL_LEGACY_VARIANT",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_LSC",
+      "model": "LSC",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "CONTROL_LEGACY_VARIANT",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_A_LSCVOL6",
+      "model": "A_LSCVOL6",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "PRIORITY_RESEARCH_CANDIDATE",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_B_EQTOP2_6",
+      "model": "B_EQTOP2_6",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "PRIORITY_RESEARCH_CANDIDATE",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_EQ6",
+      "model": "EQ6",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "CONTROL",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_CORE6",
+      "model": "CORE6",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "CONTROL",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_RV6",
+      "model": "RV6",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "EXPLORATORY",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_EV6",
+      "model": "EV6",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "EXPLORATORY",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_C_STATIC",
+      "model": "C_STATIC",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "STATIC_CONTROL",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_C_SHRINK",
+      "model": "C_SHRINK",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "ECONOMIC_FAIL_IN_C3",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    },
+    {
+      "id": "C3_C_GROSS_CONTROL",
+      "model": "C_GROSS_CONTROL",
+      "execution_state": "CONNECTOR_EXECUTED",
+      "economic_state": "EXPOSURE_CONTROL",
+      "evidence_state": "SUMMARY_TRANSCRIBED_NOT_INDEPENDENTLY_REPLAYED",
+      "deployment_state": "NOT_APPROVED",
+      "source": "../experiments/C3_48_cells.csv",
+      "spec": "../specs/C3_research_spec.json"
+    }
+  ],
+  "actual_full_raw_export": false,
+  "actual_full_ledger_export": false,
+  "independent_signal_parity": false,
+  "prospective": false,
+  "P7": "BLOCKED"
+}

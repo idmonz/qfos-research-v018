@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python",
+    "tools/diagnose_erc.py"
+  ],
+  "started_utc": "2026-12-11T17:41:17.500375+00:00",
+  "stdout": "logs/erc_failure_diagnostic.stdout",
+  "stderr": "logs/erc_failure_diagnostic.stderr",
+  "exit_code": 1,
+  "ended_utc": "2026-12-11T17:41:43.727814+00:00"
+}

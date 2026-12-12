@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python",
+    "tools/audit_governance.py"
+  ],
+  "started_utc": "2026-12-11T17:46:27.826442+00:00",
+  "stdout": "logs/governance_external.stdout",
+  "stderr": "logs/governance_external.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:46:38.273226+00:00"
+}

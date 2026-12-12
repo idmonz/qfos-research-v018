@@ -1,0 +1,11 @@
+{
+  "authority": 0,
+  "files": {
+    "source_registry.csv": "3ecc4bc67381b76fde42d15e018ad66f0ce2fcf288b706e0b47fa3df49deffa2",
+    "REPORT.md": "ccf9095a3d587213ff9606e9b59f0e9242e11ab184b73c623e7d81c2d4475fa4",
+    "feature_preflight.py": "59fc357263d59a0203b9aa3368291f9698b1b62ebe9ee13b5980a2df3521baa2",
+    "candidate_registry.csv": "eca9e8236ff4fa42a4466334a4d0f59b56cb0d6340093e173927c99be7dc1c13",
+    "lineage_audit.json": "34c7a9201f79fcea4faab27227f7ad5e7cd622af8cb6b1c4ecc260c5610c414c",
+    "feature_preflight_receipt.json": "cfc1c81302463fb81a81f4ff9601b982e99015378f130f58c150ca2ab68bee54"
+  }
+}

@@ -1,0 +1,16 @@
+--- a/code/economic_diagnostics.py
++++ b/code/economic_diagnostics.py
+@@ -12,8 +12,12 @@
+     f=lambda x:.5*x@A@x-b@np.log(x)
+     jac=lambda x:A@x-b/x
+     r=minimize(f,np.sqrt(b/np.diag(A)),jac=jac,bounds=[(1e-10,None)]*n,method='L-BFGS-B',options={'ftol':1e-15,'gtol':1e-10,'maxiter':10000})
++    # A line search can report abnormal termination at a valid ERC solution.
++    # Positive weights with the original risk-contribution residual certify the result.
++    if not np.isfinite(r.x).all() or np.any(r.x<=0):
++        raise ValueError('ERC convergence/RC failure')
+     w=r.x/r.x.sum();rc=w*(S@w)/(w@S@w)
+-    if not r.success or np.max(np.abs(rc-b))>1e-6:raise ValueError('ERC convergence/RC failure')
++    if not np.isfinite(rc).all() or np.max(np.abs(rc-b))>1e-6:raise ValueError('ERC convergence/RC failure')
+     return w,rc
+ 
+ def shrink_cov(x,lam=.5):

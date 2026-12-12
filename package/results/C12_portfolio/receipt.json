@@ -1,0 +1,16 @@
+{
+  "status": "ISOLATED_CONSUMED_HISTORY_DIAGNOSTIC_NOT_FORMAL_T1",
+  "authority": 0,
+  "dataset_id": "05ff57fa0df1b1114cbd7c9e5adaaac086432cac20d17984331c348815869509",
+  "design_sha256": "8f465b3fd1d4cd500aa955109cc26f3a858e33138e16e9741373eb3f785c928b",
+  "code_sha256": "45faf8617112fdb44eefa9bf73cff10fb658fdf996f206b2fc93fffb905418ac",
+  "cells": 350,
+  "intervals": 372750,
+  "contrasts": 195,
+  "significant_holm": 26,
+  "max_baseline_nav_error": 5.4569682106375694e-12,
+  "prefix_and_mutation_pass": 8,
+  "neutrality_and_caps_pass": 8,
+  "pit_verified": false,
+  "prospective_oos": false
+}

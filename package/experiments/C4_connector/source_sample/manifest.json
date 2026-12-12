@@ -1,0 +1,13 @@
+{
+  "source": "Binance connector structured response reserialized manually; not HTTP bytes",
+  "symbol": "BTCUSDT",
+  "startTime": 1795651200000,
+  "endTime": 1796083200000,
+  "limit": 100,
+  "calls": 2,
+  "projection_match": true,
+  "files": {
+    "BTCUSDT_funding_structured.json": "e191990a1f6ae8dca2981f494be87173e5fb31f48e77fddd0a077dae9c35a122",
+    "BTCUSDT_kline_structured.json": "cbe0a4310cf516597f3d4c9f2e0380e07653001e0d526e0e0a203be01d7e1406"
+  }
+}

@@ -1,0 +1,33 @@
+test_actual_fixture_audit (test_v08.Tests.test_actual_fixture_audit) ... /mnt/data/QFOS_Research_v0.9/tests/test_v08.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/mnt/data/QFOS_Research_v0.9/experiments/C4_connector/actual_sample_audit.json' mode='r' encoding='utf-8'>
+  a=json.load(open(ROOT/'experiments/C4_connector/actual_sample_audit.json'));self.assertEqual(a['rows'],10);self.assertLess(max(a['max_absolute_errors'].values()),1e-8)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_block (test_v08.Tests.test_block) ... ok
+test_boundary_funding (test_v08.Tests.test_boundary_funding) ... ok
+test_cond_calendar (test_v08.Tests.test_cond_calendar) ... ok
+test_cov_inactive (test_v08.Tests.test_cov_inactive) ... ok
+test_duplicate (test_v08.Tests.test_duplicate) ... ok
+test_erc_correlated (test_v08.Tests.test_erc_correlated) ... ok
+test_erc_diagonal (test_v08.Tests.test_erc_diagonal) ... ok
+test_erc_singular (test_v08.Tests.test_erc_singular) ... ok
+test_factor (test_v08.Tests.test_factor) ... ok
+test_future_signal (test_v08.Tests.test_future_signal) ... ok
+test_hmm_prefix (test_v08.Tests.test_hmm_prefix) ... ok
+test_missing_mark (test_v08.Tests.test_missing_mark) ... ok
+test_pit (test_v08.Tests.test_pit) ... ok
+test_pit_absent (test_v08.Tests.test_pit_absent) ... ok
+test_accounting (test_v09.C5.test_accounting) ... ok
+test_c4_preserved (test_v09.C5.test_c4_preserved) ... ok
+test_diagnostics (test_v09.C5.test_diagnostics) ... ok
+test_erc (test_v09.C5.test_erc) ... ok
+test_flow_validation (test_v09.C5.test_flow_validation) ... ok
+test_gross_match (test_v09.C5.test_gross_match) ... ok
+test_lag (test_v09.C5.test_lag) ... ok
+test_models (test_v09.C5.test_models) ... ok
+test_prefix_mutation (test_v09.C5.test_prefix_mutation) ... ok
+test_risk_match (test_v09.C5.test_risk_match) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 3.611s
+
+OK

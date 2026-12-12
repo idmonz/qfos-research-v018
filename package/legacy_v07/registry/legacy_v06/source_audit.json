@@ -1,0 +1,34 @@
+{
+  "reports": [
+    {
+      "name": "Alpha_Discovery_III",
+      "lines": 855,
+      "sha256": "2c282e51b2762cd6be73fe1fe187bd7f54b23082b4a797248522028dec70cdcc"
+    },
+    {
+      "name": "Alpha_Discovery_IV",
+      "lines": 459,
+      "sha256": "f5b2a3af73e25d3aabff368889cbdab785c0385802c5cf30ace9927e00da0971"
+    },
+    {
+      "name": "Independent_Alpha_II",
+      "lines": 709,
+      "sha256": "78641f6c5ff97de7e56a4b4935758bb232c644fd61ceae51970f882bea4f630f"
+    },
+    {
+      "name": "V05_Report",
+      "lines": 716,
+      "sha256": "fed9a72c8634eb50290ae0a5401591193aae052ddea19480e1080e3d0cf1aefb"
+    },
+    {
+      "name": "Conditional_Deep_Research",
+      "lines": 1012,
+      "sha256": "c2bc95c8ef3bd4c54f11d9ad627abeb6c5a445d9e26b65a256ada9a966a3548d"
+    }
+  ],
+  "original_zip_sha256": "4aba6b966dc99aef36f76ef92b6d12ab93ffada377b003e80544400367f4646a",
+  "zip_entries": 33,
+  "crc": null,
+  "legacy_manifest_entries": 32,
+  "legacy_hash_mismatches": []
+}

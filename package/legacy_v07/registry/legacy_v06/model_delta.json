@@ -1,0 +1,284 @@
+[
+  {
+    "id": "V06-C0-T",
+    "parent": "V05-T",
+    "family": "trend",
+    "definition": "30-day positive close return long/cash 1/N; daily weights",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-LSC",
+    "parent": "V05-LSC",
+    "family": "trend",
+    "definition": "30d +/-2% long/short/cash",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-LSC_VOL",
+    "parent": "V05-LSC_VOL",
+    "family": "trend/risk_overlay",
+    "definition": "LSC scaled min(2,0.4/annualized RV30), portfolio gross prefee cap 1",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-LSC_PERSIST",
+    "parent": "V05-LSC",
+    "family": "trend/eligibility",
+    "definition": "LSC times min(1,efficiency/.25); halve short when 7d rebound >8%",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-X",
+    "parent": "V05-X",
+    "family": "cross_sectional_momentum",
+    "definition": "weekly locked 14d rank top1 long bottom1 short; daily weights",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-FUND",
+    "parent": "V05-FUND",
+    "family": "funding_relative_value",
+    "definition": "weekly locked trailing7d funding lowest long highest short; daily weights",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-REV",
+    "parent": "V05-CAL_REV",
+    "family": "cross_sectional_reversal",
+    "definition": "weekly locked prior2d return loser long winner short; daily weights",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-SHOCK",
+    "parent": "V05-SHOCK_LONG",
+    "family": "event",
+    "definition": "negative shock <=-2 sigma and quote volume ratio >=1.5, daily",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-MR",
+    "parent": "V05-MR",
+    "family": "mean_reversion",
+    "definition": "20d z<=-2 entry, z>=0 or max5 days exit",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-BR",
+    "parent": "V05-BR_L",
+    "family": "breakout",
+    "definition": "20d high close breakout, 10d low exit",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-CORE",
+    "parent": "V05-CORE",
+    "family": "portfolio",
+    "definition": "50/50 T/X",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-EQ",
+    "parent": "V05-BROAD_STATIC",
+    "family": "portfolio",
+    "definition": "equal seven family budget; TREND=(T+LSC)/2",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-ERC",
+    "parent": "V05-BROAD_STATIC",
+    "family": "portfolio",
+    "definition": "shrunk covariance 120d, 60 min, vol floor .005, family cap .3",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-MARKET_GATE",
+    "parent": "V05-BROAD_REGIME",
+    "family": "portfolio",
+    "definition": "ERC times market-only ridge soft gate",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-ASSET_GATE",
+    "parent": "V05-BROAD_REGIME",
+    "family": "portfolio",
+    "definition": "ERC times market+asset ridge soft gate, pair joint",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-BLEND_GATE",
+    "parent": "V05-BROAD_REGIME",
+    "family": "portfolio",
+    "definition": "ERC times .5+.5 asset gate",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-EQ_RISK12",
+    "parent": "V05-BROAD_STATIC",
+    "family": "portfolio",
+    "definition": "EQ with 12% 60d forecast ceiling",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-ERC_RISK12",
+    "parent": "V05-BROAD_STATIC",
+    "family": "portfolio",
+    "definition": "ERC with 12% 60d forecast ceiling",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-BLEND_RISK12",
+    "parent": "V05-BROAD_REGIME",
+    "family": "portfolio",
+    "definition": "BLEND_GATE with 12% ceiling",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-CASH",
+    "parent": null,
+    "family": "benchmark",
+    "definition": "zero interest zero positions",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C0-FIRST_PERP_BH",
+    "parent": null,
+    "family": "benchmark",
+    "definition": "first symbol perpetual buy hold fixed quantity",
+    "status": "EXPLORATORY_EXECUTED_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c0_126_cells.csv",
+    "execution_authority": 0,
+    "notes": "weekly rank but daily weights; no actual full Python parity"
+  },
+  {
+    "id": "V06-C2-CORE",
+    "parent": "V06-C0-CORE",
+    "family": "portfolio",
+    "definition": "50/50 T/X; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  },
+  {
+    "id": "V06-C2-EQ",
+    "parent": "V06-C0-EQ",
+    "family": "portfolio",
+    "definition": "equal seven family budget; TREND=(T+LSC)/2; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  },
+  {
+    "id": "V06-C2-ERC",
+    "parent": "V06-C0-ERC",
+    "family": "portfolio",
+    "definition": "shrunk covariance 120d, 60 min, vol floor .005, family cap .3; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  },
+  {
+    "id": "V06-C2-CORE6",
+    "parent": "V06-C0-CORE",
+    "family": "portfolio",
+    "definition": "50/50 T/X; 6% forecast vol ceiling; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  },
+  {
+    "id": "V06-C2-EQ6",
+    "parent": "V06-C0-EQ",
+    "family": "portfolio",
+    "definition": "equal seven family budget; TREND=(T+LSC)/2; 6% forecast vol ceiling; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  },
+  {
+    "id": "V06-C2-ERC6",
+    "parent": "V06-C0-ERC",
+    "family": "portfolio",
+    "definition": "shrunk covariance 120d, 60 min, vol floor .005, family cap .3; 6% forecast vol ceiling; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  },
+  {
+    "id": "V06-C2-EQ_TOP2_6",
+    "parent": "V06-C0-EQ",
+    "family": "portfolio",
+    "definition": "equal seven family budget; TREND=(T+LSC)/2; 6% forecast vol ceiling; top2/bottom2 X/FUND/REV; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  },
+  {
+    "id": "V06-C2-LSCVOL6",
+    "parent": "V06-C0-LSC_VOL",
+    "family": "trend/risk_overlay",
+    "definition": "LSC scaled min(2,0.4/annualized RV30), portfolio gross prefee cap 1; 6% forecast vol ceiling; pooled 8 assets or LOAO",
+    "status": "EXPLORATORY_SHORT_SAMPLE_EVIDENCE_INCOMPLETE",
+    "source": "experiments/c2_88_cells.csv",
+    "execution_authority": 0
+  }
+]

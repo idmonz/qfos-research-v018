@@ -1,0 +1,38 @@
+id,type,title,url,research_use,verification_scope
+S01,paper,BIS Crypto carry,https://www.bis.org/publ/work1087.htm,캐리와 레버리지 수요·차익 제약; 무위험 근거 아님,public search result/abstract or README; no full code audit
+S02,paper,Common Risk Factors in Cryptocurrency,https://www.nber.org/papers/w25882,시장·규모·모멘텀; 현 유니버스 전이 검증 필요,public search result/abstract or README; no full code audit
+S03,paper,Risks and Returns of Cryptocurrency,https://www.nber.org/papers/w24877,TS momentum·attention; 표본 외 검증 필요,public search result/abstract or README; no full code audit
+S04,paper,Cryptocurrency futures basis,https://onlinelibrary.wiley.com/doi/10.1002/fut.22425,basis 횡단면 연구; 기존 FUND/BASIS와 대조,public search result/abstract or README; no full code audit
+S05,paper,Crypto momentum and reversal liquidity,https://ideas.repec.org/a/eee/finana/v78y2021ics1057521921002349.html,유동성별 모멘텀/반전 차이,public search result/abstract or README; no full code audit
+S06,paper,Trading and arbitrage in cryptocurrency markets,https://dspace.mit.edu/entities/publication/7f91bfb5-ba77-4d0e-9c79-ec75e104e6cc,시장 분절과 자본 이동 마찰,public search result/abstract or README; no full code audit
+S07,paper,Fragmentation price formation cross-impact,https://www.tandfonline.com/doi/full/10.1080/1350486X.2022.2080083,초단기 예측과 수수료·체결 제약,public search result/abstract or README; no full code audit
+S08,paper,Price impact of order book events,https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1712822,OFI 메커니즘; 주식 연구로 crypto 직접 입증 아님,public search result/abstract or README; no full code audit
+S09,paper,Options volatility predictors,https://www.sciencedirect.com/science/article/pii/S1544612326013814,IV 등 예측력 및 부가 변수 한계; 옵션 실현 PnL 별도,public search result/abstract or README; no full code audit
+S10,preprint,Dynamic grid trading,https://arxiv.org/abs/2506.11921,그리드 구조와 동적 조정 가설; 연구 조건 재검증,public search result/abstract or README; no full code audit
+S11,github,Hummingbot,https://github.com/hummingbot/hummingbot,market making·executor 설계 참고; 수익 증거 아님,public search result/abstract or README; no full code audit
+S12,github,hftbacktest,https://github.com/nkaz001/hftbacktest,tick replay·queue·latency,public search result/abstract or README; no full code audit
+S13,docs,GLFT market making and grid,https://hftbacktest.readthedocs.io/en/latest/tutorials/GLFT%20Market%20Making%20Model%20and%20Grid%20Trading.html,inventory skew·grid 체결 모형,public search result/abstract or README; no full code audit
+S14,github,Passivbot,https://github.com/enarjord/passivbot,inventory/DCA/grid 실행 패턴 참고; 전략 복제·승인 아님,public search result/abstract or README; no full code audit
+S15,github,Passivbot issues,https://github.com/enarjord/passivbot/issues,주문/체결 상태 불일치 사례 탐색,public search result/abstract or README; no full code audit
+S16,docs,Freqtrade lookahead analysis,https://www.freqtrade.io/en/latest/lookahead-analysis/,미래누수 검출 방식,public search result/abstract or README; no full code audit
+S17,github,Crypto pairs trading,https://github.com/aurelien-gentile/crypto-pairs-trading,funding 포함 pairs 구현 가설,public search result/abstract or README; no full code audit
+S18,github,Statistical arbitrage crypto,https://github.com/adnanegrb/statistical-arbitrage-crypto,공통 베타 및 성과 실패 사례 참고,public search result/abstract or README; no full code audit
+S19,github,Walk-forward statarb pairs,https://github.com/Bralatei/statarb-pairs,동적 페어 선정 검증 가설,public search result/abstract or README; no full code audit
+S20,github,Funding carry falsification,https://github.com/Mykola-Quant/funding-rate-carry-falsification,비용·basis 스트레스 반증 사례; 자체 주장,public search result/abstract or README; no full code audit
+S21,github,Crypto momentum reversal,https://github.com/Gautam-Kanna/crypto-momentum-reversal,재현 실험 가설; 독립 검증 필요,public search result/abstract or README; no full code audit
+S22,github,Crypto strategy backtest,https://github.com/pooriag/crypto-strategy-backtest,buy-and-hold 대조군의 중요성,public search result/abstract or README; no full code audit
+S23,github,Order flow imbalance,https://github.com/Rubin-S/order-flow-imbalance,사전등록 OFI 가설 참고,public search result/abstract or README; no full code audit
+S24,community,Robot Wealth strategy index,https://robotwealth.com/index-of-strategies/,cross-sectional carry 등 실무 분류,public search result/abstract or README; no full code audit
+S25,community,Hyperliquid carry looks trendy,https://edgealchemy.robotwealth.com/p/hyperliquid-carry-looks-trendy,carry/trend 경제적 중복 확인 동기,public search result/abstract or README; no full code audit
+S26,community,Quantpedia periodicity,https://vvv.quantpedia.com/periodicity-in-cryptocurrencies-recurrent-patterns-in-volatility-and-volume/,주기성은 방향 예측과 구분,public search result/abstract or README; no full code audit
+S27,industry,Tokenomist unlock research,https://insights.unlocks.app/what-the-market-does-around-a-token-unlock/,언락 전후 기대와 공지시점·유동성,public search result/abstract or README; no full code audit
+S28,official,Binance market data,https://developers.binance.info/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data,공식 데이터 스키마; historical coverage 별도,public search result/abstract or README; no full code audit
+S29,community,Reddit carry falsification,https://www.reddit.com/r/quantfinance/comments/1uopoau/preregistered_falsification_of_deltaneutral/,S20과 동일 연구 계열; 별도 독립 증거 아님,public search result/abstract or README; no full code audit
+S30,community,Reddit market-making postmortem,https://www.reddit.com/r/algotrading/comments/1xinz20/postmortem_my_tiny_marketmaking_bot_captured_1921/,spread 수익과 전체 재고손익 구분,public search result/abstract or README; no full code audit
+S31,community,Reddit detecting decointegration,https://www.reddit.com/r/algotrading/comments/1j5c6ko/detecting_decointegration/,공적분 붕괴·재추정 가설,public search result/abstract or README; no full code audit
+S32,community,Reddit grid backtest postmortem,https://www.reddit.com/r/quantfinance/comments/1unu4ib/research_note_2_the_grid_backtest_that_made_me/,grid 비용/체결 착시 검증 동기,public search result/abstract or README; no full code audit
+S33,community,Reddit cross-sectional momentum,https://www.reddit.com/r/algotradingcrypto/comments/1ug70gp/we_tested_crosssectional_momentum_on_20_crypto/,횡단면 noise·beta 위험 가설,public search result/abstract or README; no full code audit
+S34,community,Reddit Bybit grid validation,https://www.reddit.com/r/algotradingcrypto/comments/1s7jqmj/how_i_validated_my_bybit_grid_bot_before_going/,walk-forward grid 검증 가설; 자체보고,public search result/abstract or README; no full code audit
+S35,community,Reddit popular strategy backtests,https://www.reddit.com/r/algotradingcrypto/comments/1tt3od5/i_backtested_every_popular_crypto_strategy/,OOS 및 curve fitting 문제 제기,public search result/abstract or README; no full code audit
+S36,github,Binance public data,https://github.com/binance/binance-public-data,아카이브 checksum·시각 변경·revision,public search result/abstract or README; no full code audit
+S37,community,Independent crypto statarb study,https://bryanvine.github.io/alpha-research/paper3.html,음성 결과 비교; 연구자 주장,public search result/abstract or README; no full code audit

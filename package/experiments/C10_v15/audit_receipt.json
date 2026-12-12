@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "authority": 0,
+  "package_sha256": "03455623eff89b2b5ba2dfb75c6e1b378b6441c9772921e9c98482a858982071",
+  "files": 494,
+  "source_arrays": 20,
+  "source_rows": 44248,
+  "prior_manifest_files": 230,
+  "changed": [
+    "code/economic_diagnostics.py"
+  ],
+  "prior_zip_verified": true,
+  "c9_summary_comparisons": 330,
+  "c9_summary_max_abs_error": 7.71171926317038e-09,
+  "erc_tests_passed": 3,
+  "limitations": [
+    "No full independent rerun of v0.10/C8 in current session",
+    "Parquet and external SPA execution logs accepted, not reexecuted (pyarrow/duckdb/arch absent)",
+    "Original exchange HTTP bytes not supplied"
+  ]
+}

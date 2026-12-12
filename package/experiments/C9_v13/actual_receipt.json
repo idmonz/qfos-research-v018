@@ -1,0 +1,130 @@
+{
+  "status": "ACTUAL_VAULT_SUMMARY_TRANSCRIBED",
+  "authority": 0,
+  "source_dataset_id": "c6fb5223f732d579cc2eb17b49572a96176e3d5cd53196d42ad0f364cdb8942a",
+  "cells": 33,
+  "observations_processed": 35145,
+  "full_daily_ledgers_in_zip": false,
+  "local_actual_python": false,
+  "c7_cagr_parity": [
+    {
+      "model": "T30",
+      "case": "10bp_lag0",
+      "prior_rounded_cagr": 3.7507481,
+      "new_cagr": 3.7507480991374686,
+      "absolute_difference": 8.625313796528644e-10
+    },
+    {
+      "model": "EQ1",
+      "case": "10bp_lag0",
+      "prior_rounded_cagr": 9.1832838,
+      "new_cagr": 9.183283815438159,
+      "absolute_difference": 1.543815919546887e-08
+    },
+    {
+      "model": "EQ2",
+      "case": "10bp_lag0",
+      "prior_rounded_cagr": 8.3984039,
+      "new_cagr": 8.39840394589415,
+      "absolute_difference": 4.5894150701997205e-08
+    },
+    {
+      "model": "FAM_EW",
+      "case": "10bp_lag0",
+      "prior_rounded_cagr": 2.6814776,
+      "new_cagr": 2.681477574268465,
+      "absolute_difference": 2.5731535124862148e-08
+    },
+    {
+      "model": "T30",
+      "case": "40bp_lag0",
+      "prior_rounded_cagr": 2.0431953,
+      "new_cagr": 2.0431953152757254,
+      "absolute_difference": 1.5275725573360432e-08
+    },
+    {
+      "model": "EQ1",
+      "case": "40bp_lag0",
+      "prior_rounded_cagr": 4.9019958,
+      "new_cagr": 4.90199578022914,
+      "absolute_difference": 1.9770859616130565e-08
+    },
+    {
+      "model": "EQ2",
+      "case": "40bp_lag0",
+      "prior_rounded_cagr": 4.7057778,
+      "new_cagr": 4.705777753412299,
+      "absolute_difference": 4.65877008082316e-08
+    },
+    {
+      "model": "FAM_EW",
+      "case": "40bp_lag0",
+      "prior_rounded_cagr": 0.6975768,
+      "new_cagr": 0.6975768239152025,
+      "absolute_difference": 2.391520248501422e-08
+    },
+    {
+      "model": "T30",
+      "case": "10bp_lag1",
+      "prior_rounded_cagr": 4.0069572,
+      "new_cagr": 4.006957155148583,
+      "absolute_difference": 4.48514176909498e-08
+    },
+    {
+      "model": "EQ1",
+      "case": "10bp_lag1",
+      "prior_rounded_cagr": 8.2665163,
+      "new_cagr": 8.266516323570539,
+      "absolute_difference": 2.3570539298134463e-08
+    },
+    {
+      "model": "EQ2",
+      "case": "10bp_lag1",
+      "prior_rounded_cagr": 8.4864557,
+      "new_cagr": 8.486455655147873,
+      "absolute_difference": 4.485212734550714e-08
+    },
+    {
+      "model": "FAM_EW",
+      "case": "10bp_lag1",
+      "prior_rounded_cagr": 2.5251107,
+      "new_cagr": 2.525110678987774,
+      "absolute_difference": 2.1012225737138124e-08
+    }
+  ],
+  "max_cagr_error_vs_rounded_prior": 4.65877008082316e-08,
+  "max_nav_identity_error_from_summary": 6.446043698815629e-11,
+  "funding_boundary_events_moved": 3016,
+  "funding_boundary_count_scope": "including left boundary at evaluation start minus one interval",
+  "pca_dollar_neutral_max_error": 4.077684370717982e-15,
+  "pca_factor_neutral_max_error": 5.18621332944863e-17,
+  "pca_first_target": [
+    0.12429681982971759,
+    -0.07862375118368305,
+    0.020334403060532698,
+    -0.027827646046633885,
+    -0.011574980990242387,
+    0.017015988603934672,
+    0.009731875156157671,
+    -0.05335270842978348
+  ],
+  "pca_last_target": [
+    0.02069093253807204,
+    0.23619031428892162,
+    -0.09021858677199504,
+    -0.06308571731651817,
+    -0.03451670582581004,
+    0.13356513531861358,
+    -0.21822541286404962,
+    0.015600040632765816
+  ],
+  "limitations": [
+    "results transcribed from tool output",
+    "fixed ex post universe",
+    "all historical, not independent prospective",
+    "HAC intervals nominal and not family adjusted",
+    "PCA second execution re-read pages, not separate hash calculation",
+    "C7 funding snap sensitivity changes settlement attribution only",
+    "no exchange fills or historical margin"
+  ]
+}

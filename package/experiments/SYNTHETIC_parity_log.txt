@@ -1,0 +1,8 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "rows": 5232,
+  "scalar_comparisons": 334848,
+  "loo_runs": 8,
+  "loo_ledger_rows": 6104
+}
+max NAV 1.291482476517558e-10

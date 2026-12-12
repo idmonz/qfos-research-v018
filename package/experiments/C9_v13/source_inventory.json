@@ -1,0 +1,2913 @@
+{
+  "original_manifest_verified": 210,
+  "report_inventory": [
+    {
+      "file": "reports/00_REPORT_INDEX.md",
+      "sha256": "fa359dcd1cfb102b497cc7fa1f532ee17e15b6e948e649f4de8febad32318e31",
+      "lines": 54,
+      "characters": 6010,
+      "headings": [
+        "# QFOS 누적 연구 보고서 인덱스",
+        "## 읽기 순서"
+      ]
+    },
+    {
+      "file": "reports/01_Local_MultiAgent_Quant_Research_Architecture.txt",
+      "sha256": "81c5f0563249eec3d9b3d609e000b50febf2deb8b6d6da52a5bb31214b34b2bc",
+      "lines": 776,
+      "characters": 21874,
+      "headings": [
+        "## 1. 핵심 결론",
+        "## 2. 참고해야 할 논문·사례 축",
+        "### A. 멀티에이전트 금융 의사결정",
+        "### B. LLM 트레이딩 검증의 한계",
+        "### C. 알파 대량 생산과 낮은 상관",
+        "### D. 과최적화 방지",
+        "## 3. 로컬 환경 아키텍처",
+        "### 3.1 전체 구조",
+        "### 3.2 기술 스택",
+        "## 4. 에이전트 설계",
+        "### 4.1 PM Agent",
+        "### 4.2 Insight Agent",
+        "### 4.3 Research Agent",
+        "### 4.4 Backtest Agent",
+        "### 4.5 Validation Agent",
+        "### 4.6 Portfolio Agent",
+        "### 4.7 Risk Agent",
+        "### 4.8 Memory / HR Agent",
+        "## 5. 로컬 하드웨어 설계",
+        "### 최소 PoC",
+        "### 권장 연구용",
+        "### 확장형",
+        "## 6. 개발 단계",
+        "### Phase 0 — Codex-ready Repository 구축",
+        "### Phase 1 — Data Factory",
+        "### Phase 2 — Deterministic Alpha DSL",
+        "### Phase 3 — Backtest Lab",
+        "### Phase 4 — Multi-Agent Loop",
+        "### Phase 5 — Portfolio Construction",
+        "### Phase 6 — Paper Trading",
+        "### Phase 7 — Live Trading 제한 배포",
+        "## 7. 당신의 기존 TradingView/Pine 프로젝트와 연결하는 방법",
+        "## 8. Codex에게 시킬 최종 프롬프트",
+        "## 9. `AGENTS.md`에 반드시 넣을 규칙",
+        "# AGENTS.md",
+        "## Mission",
+        "## Hard Safety Rules",
+        "## Development Rules",
+        "## Quant Validation Rules",
+        "## Agent Rules",
+        "## 10. 알파 검증 게이트",
+        "### Gate 1 — No Leakage",
+        "### Gate 2 — Cost Realism",
+        "### Gate 3 — Robustness",
+        "### Gate 4 — Overfit Control",
+        "### Gate 5 — Portfolio Fit",
+        "### Gate 6 — Deployment Safety",
+        "## 11. 당신에게 가장 현실적인 진행 순서",
+        "## 12. 최종 판단"
+      ]
+    },
+    {
+      "file": "reports/02_Independent_Alpha_Research_II.txt",
+      "sha256": "78641f6c5ff97de7e56a4b4935758bb232c644fd61ceae51970f882bea4f630f",
+      "lines": 709,
+      "characters": 18722,
+      "headings": [
+        "# **QFOS Independent Alpha Research — 2차 실증 연구**",
+        "## **1. 첫 번째 실험 결과 — 긍정적인 변화가 발견되었다**",
+        "# **4,632개**",
+        "# **6종**",
+        "# **16 / 24**",
+        "# **0개**",
+        "### **2025년 실제 백테스트 결과**",
+        "### **2025년 기본 Z-score 평균회귀 vs Buy & Hold**",
+        "## **2. 저회전율 모멘텀과 평균회귀의 기간별 검증**",
+        "### **2.1. 현재 가장 흥미로운 후보: BTC 평균회귀**",
+        "### **2.2. 복잡한 필터가 반드시 좋은 것은 아니었다**",
+        "## **3. Q2 — 상대강도 및 잔차 모멘텀 직접 검증**",
+        "# **+26.39%**",
+        "# **+0.87%**",
+        "### **비용 스트레스 테스트**",
+        "## **+26.387%**",
+        "## **4. Q3 — 기존 펀딩 캐리를 더욱 발전시킨 결과**",
+        "### **2025년 실험 결과**",
+        "## **5. 추가 반증 — 상대강도 전략을 2024년으로 확장**",
+        "## **6. 2022년 약세장 추가 검증 — 평균회귀의 치명적 약점 발견**",
+        "### **커뮤니티 이론과의 교차검증**",
+        "## **7. 4개 자산 포트폴리오 실험**",
+        "### **7.1. 연도별 포트폴리오 수익률**",
+        "### **7.2. 4년간 누적 성과**",
+        "### **초기 가상자본 $10,000의 변화**",
+        "# **$44,871**",
+        "# **$21,950**",
+        "# **$20,208**",
+        "# **$6,561**",
+        "### **7.3. 거래비용을 크게 증가시킨 경우**",
+        "## **8. 이번 연구의 가장 중요한 발견 — 상대강도 Long/Short**",
+        "# **+164.89%**",
+        "# **27.57%**",
+        "# **4 / 4**",
+        "# **53회**",
+        "### **8.1. 거래비용 스트레스 테스트**",
+        "### **8.2. 과최적화 및 수익 집중도 검사**",
+        "# **9. 두 후보를 결합한 새로운 포트폴리오**",
+        "# **45.54%**",
+        "# **27.57%**",
+        "## **포트폴리오 자본배분 실험기**",
+        "# **$37,073**",
+        "# **38.76%**",
+        "# **10. 현재 QFOS 전략 연구 후보 원장**",
+        "# **11. 다음 개발 방향 — 사용자 Pine 인디케이터와의 결합**",
+        "### **QFOS Strategy Architecture — 연구 개선안**",
+        "# **12. 향후 집중할 연구**",
+        "## **13. 이번 연구의 한계와 최종 판정**",
+        "## **최종 결론**",
+        "# **2개**",
+        "# **1개**",
+        "# **0개**"
+      ]
+    },
+    {
+      "file": "reports/03_Alpha_Discovery_III_Long_Short_Cash.txt",
+      "sha256": "2c282e51b2762cd6be73fe1fe187bd7f54b23082b4a797248522028dec70cdcc",
+      "lines": 855,
+      "characters": 25632,
+      "headings": [
+        "# **QFOS Alpha Discovery III**",
+        "## **Long/Short/Cash × Dynamic Leverage × Alternative Risk Premia**",
+        "# **1. 외부 연구에서 발견한 중요한 사실**",
+        "# **2. 실전 연구자와 커뮤니티가 제시하는 새로운 방향**",
+        "### **Reddit 및 QuantConnect에서 확인한 실전 연구 기록**",
+        "# **3. 신규 알파 탐색 지도 — 18개 전략군**",
+        "# **4. 신규 전략 직접 백테스트**",
+        "# **80회**",
+        "# **8종**",
+        "# **102개**",
+        "# **2024–2025**",
+        "## **4.1. 펀딩·베이시스 횡단면 전략**",
+        "### **A01 — Funding Cross-Section**",
+        "### **A02 — Basis Cross-Section**",
+        "### **직접 실험 결과**",
+        "# **5. Long/Short/Cash 전략과 레버리지 직접 검증**",
+        "## **5.1. 실제 성과**",
+        "### **5.2. 레버리지 스트레스 실험**",
+        "### **Long/Short/Cash — 1x와 2x 비교**",
+        "# **+37.40%**",
+        "# **+50.13%**",
+        "# **-4.78%**",
+        "# **-26.76%**",
+        "### **최대 낙폭과 회복 필요 수익률**",
+        "# **35%**",
+        "# **6,500 USDT**",
+        "# **+53.8%**",
+        "# **6. 새로운 이벤트 기반 알파 — Volume Shock Reversal**",
+        "## **6.1. 전략 수식**",
+        "## **6.2. 첫 번째 자산 그룹에서의 결과**",
+        "## **6.3. 두 번째 자산 그룹에서의 교차검증**",
+        "# **7. 아직 직접 실험하지 않은 더욱 중요한 알파 후보**",
+        "## **7.1. A04 — Crowding & Positioning Alpha**",
+        "### **과도한 레버리지 집중을 거래하는 전략**",
+        "## **7.2. A05 — Volatility Risk Premium**",
+        "## **7.3. A06 — Token Unlock & Supply Shock Alpha**",
+        "## **7.4. A07 — Cross-Asset Information Spillover**",
+        "### **자산 간 정보전달 모델**",
+        "## **7.5. A10 — Statistical Arbitrage**",
+        "# **8. Long/Short/Cash를 위한 새로운 ML 전략**",
+        "## **QF-ML03 — Distributional Alpha**",
+        "### **거래 의사결정 실험기**",
+        "## **55%**",
+        "# **+0.325%**",
+        "# **45.7%**",
+        "# **9. 레버리지 연구의 발전 방향**",
+        "### **연구할 레버리지 실험 범위**",
+        "# **10. QFOS의 최종적인 전략풀 확장 구조**",
+        "## **QFOS Multi-Strategy Fund**",
+        "# **11. 다음 연구 우선순위**",
+        "### **QFOS 연구 자원 배분안**",
+        "## **12. 연구 판정 및 한계**",
+        "# **최종 연구 판단**"
+      ]
+    },
+    {
+      "file": "reports/04_Alpha_Discovery_IV_Regime_Ensemble.txt",
+      "sha256": "f5b2a3af73e25d3aabff368889cbdab785c0385802c5cf30ace9927e00da0971",
+      "lines": 459,
+      "characters": 16099,
+      "headings": [
+        "# QFOS Alpha Discovery IV — 시장 국면형 멀티전략 앙상블의 실현 가능한 수익·위험 연구",
+        "## 현재까지의 증거와 핵심 결론",
+        "## 문헌이 말하는 앙상블과 국면 전환의 실제 가치",
+        "## QFOS에 적합한 앙상블 구조",
+        "## 위험 전략을 사후선택 없이 사용하는 방법",
+        "## 실제로 “돈을 얼마나 벌 수 있나”",
+        "## 다음 직접 백테스트의 동결 명세",
+        "### 전략 원장",
+        "### 데이터 분할",
+        "### 핵심 benchmark",
+        "### 비용 및 스트레스",
+        "### 통계 검증",
+        "### falsification 조건",
+        "## 연구 우선순위와 현재 블로커"
+      ]
+    },
+    {
+      "file": "reports/05_Deep_Research_Research_Memory_and_Model_Lineage.md",
+      "sha256": "0f7f30937b10a96a54ee501de2a6f21da4daa354ffb58b6a89ddc8fa082997bf",
+      "lines": 96,
+      "characters": 11092,
+      "headings": [
+        "# QFOS Quant Alpha 심층 자료조사 및 영구 연구 자산화 보고서",
+        "## 연구 기록 감사와 영구 보존",
+        "## 모델 레지스트리 감사와 명세 수정",
+        "## 실험 원장 재구성과 현재 증거 수준",
+        "## 외부 GitHub·논문·실무 기록에서 얻은 신규 근거",
+        "## 직접 개발로 연결할 우선 연구",
+        "## 보존 산출물과 현재 판정"
+      ]
+    },
+    {
+      "file": "reports/06_v0.2_Independent_Research_and_Registry.txt",
+      "sha256": "457a880f23a1b2e35b4be97e2b2042f7c4f536ff2689dde733b35cbc0f095bd0",
+      "lines": 763,
+      "characters": 15793,
+      "headings": [
+        "# **QFOS Independent Research & Model Lineage v0.2**",
+        "## **1. 완성된 연구 산출물**",
+        "## **QFOS Research Package v0.2**",
+        "# **32회**",
+        "# **96개**",
+        "# **6,340개**",
+        "# **19,000개**",
+        "# **119개**",
+        "# **0개**",
+        "# **2. 이번 연구에서 새롭게 개발한 모델**",
+        "# **3. 신규 상대강도 및 앙상블 실험 결과**",
+        "## **3.1. 기본 실험 결과**",
+        "## **3.2. 베타 중립화가 실패한 이유**",
+        "# **+25.91%**",
+        "# **+10.09%**",
+        "## **3.3. 거래비용을 줄여도 수익이 감소할 수 있다**",
+        "### **순위 유지 필터의 효과**",
+        "# **36.81%**",
+        "# **-12.68%p**",
+        "# **4. 이번 연구에서 가장 중요한 신규 발견 — 충격 반전 전략**",
+        "## **4.1. 모델 정의**",
+        "## **4.2. 실제 비교 결과**",
+        "### **LONG 변형은 상당한 위험 감소 효과를 보였습니다.**",
+        "# **46.30%**",
+        "# **6.02%**",
+        "## **4.3. ALIGN 모델의 추가 검증**",
+        "# **5. 거래비용 및 신호 지연 스트레스**",
+        "## **5.1. 비용별 CAGR**",
+        "## **5.2. 전략별 시간 민감성**",
+        "### **신규 전략 성과 비교 실험기**",
+        "# **6. 지금까지 연구한 모든 모델의 계보**",
+        "## **6.1. 전략군별 기록**",
+        "# **7. 다음 발전 모델 — QFOS Hierarchical Mixture of Experts**",
+        "### **QFOS HMOE v0.2 설계**",
+        "## **7.1. 전략별 기대수익에 대한 수축 추정**",
+        "## **7.2. 전략군별 중복 위험 제어**",
+        "## **7.3. 향후 최적화 목적함수**",
+        "# **8. 모든 연구 자료의 영구 기록 구조**",
+        "## **기계 판독형 주요 자료**",
+        "## **재현 코드 검증 상태**",
+        "### **Python Replay Engine**",
+        "# **9. 현재 QFOS는 실제로 얼마나 벌 수 있는가?**",
+        "### **QFOS 자본 규모별 수익 시나리오**",
+        "## **+40%**",
+        "# **+3,760**",
+        "# **+313**",
+        "# **10. 이번 연구의 한계 및 최종 판정**",
+        "# **11. 최종 연구 방향**"
+      ]
+    },
+    {
+      "file": "reports/07_v0.2_Package_Report.md",
+      "sha256": "e4c1808c5856c660076c1428ffb492ea7a7a97d12d04f9123654f59bc8cfbdc9",
+      "lines": 226,
+      "characters": 15747,
+      "headings": [
+        "# QFOS Independent Research & Model Lineage v0.2",
+        "## 1. Executive summary",
+        "## 2. 원문·모델 계보 및 증거 감사",
+        "### 기존 성과를 해석할 때 주의할 점",
+        "## 3. v0.2 사양 (신규 실험)",
+        "### 3.1 데이터 및 시간 계약",
+        "### 3.2 회계 및 포지션",
+        "### 3.3 모델 및 계보",
+        "## 4. 신규 결과 A (2025–2026.11, Group A)",
+        "### 4.1 상대강도 개선 실패",
+        "### 4.2 충격 전략",
+        "### 4.3 비용 및 지연 민감도",
+        "### 4.4 10bp/lag0 PnL 귀속 (초기 10,000 USDT)",
+        "## 5. Group B 2024–2025 반증",
+        "## 6. 개선 연구: HMOE-Lite v0.2 명세 (제안, 미실행)",
+        "### 6.1 3단계 상태",
+        "### 6.2 다음 실험을 위한 고정 비교 계약",
+        "## 7. Pine 및 외부 연구 적용",
+        "## 8. 재현, 증거 수준, 운영 인계",
+        "## 9. 명시적 연구 한계 및 의사결정",
+        "## 10. 최종 판정"
+      ]
+    },
+    {
+      "file": "reports/08_Deep_Research_v0.3_Independent_Alpha_and_HMOE.md",
+      "sha256": "6207b405743f48808d4e6682835fc1fd971d6f430451a7b6890c4f2b80b284d8",
+      "lines": 493,
+      "characters": 29896,
+      "headings": [
+        "# QFOS v0.3 후속 심층 리서치 — 독립 수익원 발굴, 실패 진단, HMOE 재설계 및 재현 가능한 실험 명세",
+        "## 연구 자료 감사와 v0.2에서 바로 수정해야 할 점",
+        "## 외부 증거 매트릭스와 이번에 새로 얻은 결론",
+        "## 기존 실패를 v0.3의 식별 실험으로 바꾸는 방법",
+        "## v0.3 신규 모델 후보와 모델 계보",
+        "## HMOE를 더 복잡하게 만들기 전에 거쳐야 할 비교 계층",
+        "## 데이터·검증·Research Memory를 v0.3에서 고정할 명세",
+        "## 다음 직접 실행 순서와 Codex 일괄 구현 명세"
+      ]
+    },
+    {
+      "file": "reports/09_v0.3_Alpha_Discovery_Reform.txt",
+      "sha256": "3c0f59f88a615822549f06e74597775881fa6d4fcdc3a2e21a6e7b0565f60df5",
+      "lines": 653,
+      "characters": 16313,
+      "headings": [
+        "# **QFOS v0.3 — 알파 탐색 방식의 개혁 및 신규 실증 연구**",
+        "## **1. 우리가 이번에 찾아낸 돌파구의 본질**",
+        "# **2. 기존 QFOS가 성과를 내지 못한 원인**",
+        "## **2.1. 확인된 객관적 증거**",
+        "## **2.2. 근본원인 분류**",
+        "## **2.3. 저와 Codex의 접근 방식에도 문제가 있었다**",
+        "# **3. 기존 연구와 이번 연구의 차이에서 얻은 핵심 교훈**",
+        "# **4. 이번에 직접 수행한 신규 연구 — v0.3**",
+        "# **32회**",
+        "# **48개**",
+        "# **3,168개**",
+        "# **9,496개**",
+        "## **4.1. 다섯 가지 전략군을 사용하는 앙상블**",
+        "## **4.2. 새롭게 구현한 자본배분 알고리즘**",
+        "### **Risk Parity**",
+        "### **ABSTAIN — 거래 기회가 부족하면 현금으로 대기**",
+        "# **5. 신규 앙상블 실험 결과**",
+        "## **5.1. 비용 차감 순수익률**",
+        "### **CORE와 RPAR 비교**",
+        "# **13.74%**",
+        "# **21.43%**",
+        "# **7.01%**",
+        "# **9.51%**",
+        "## **5.2. 왜 ABSTAIN이 실패했는가?**",
+        "# **6. 또 다른 발견 — 펀딩 전략의 국면별 성과 변화**",
+        "## **6.1. FUND의 수익은 어디에서 나왔는가?**",
+        "### **FUND 손익 귀속**",
+        "# **+19.79%**",
+        "# **7. X01 상대강도 모델의 근본적인 개선 실험**",
+        "## **실현 BTC 베타 비교**",
+        "# **8. 현재 확보한 수익성의 현실적인 수준**",
+        "### **QFOS v0.3 비용 민감도 비교**",
+        "# **9. QFOS 연구 시스템의 근본적인 개혁안**",
+        "## **QFOS Research Director**",
+        "## **9.1. 연구 자원 배분 개혁**",
+        "## **9.2. 앞으로의 핵심 KPI**",
+        "## **9.3. 연구 에이전트의 의무 규칙**",
+        "### **QFOS 연구 재발 방지 계약**",
+        "# **10. 영구 연구 기록 및 신규 패키지**",
+        "## **QFOS Research Package v0.3**",
+        "## **작업 검증 및 남아 있는 한계**",
+        "# **11. 다음 연구에서 집중할 분야**",
+        "# **12. 최종 결론**"
+      ]
+    },
+    {
+      "file": "reports/10_v0.3_Package_Report.md",
+      "sha256": "2c78b3790ef73188455f8870c5f3b3101113111d65c2ba7c010577c2bc288158",
+      "lines": 49,
+      "characters": 5149,
+      "headings": [
+        "# QFOS v0.3 — Evidence-first 실증 연구 및 연구 병목 사후감사",
+        "## 범위",
+        "## 실험 설계",
+        "## 결과 1 — 앙상블 난이도 사다리",
+        "## 결과 2 — X01 별도 BTC 헤지 식별 실험",
+        "## 다음 실험의 결정",
+        "## 연구 한계"
+      ]
+    },
+    {
+      "file": "reports/11_Deep_Research_v0.4_Low_Correlation_Alpha.md",
+      "sha256": "c16e3e3875e95e06012603ac255925f32c3f593223b9b77db9cbb777803945bb",
+      "lines": 316,
+      "characters": 16953,
+      "headings": [
+        "# QFOS v0.4 심층 연구 — 저상관 독립 수익원 발굴과 기존 알파의 재설계",
+        "## 현재 연구 상태와 v0.3 감사",
+        "## 저상관 신규 알파 후보의 우선순위",
+        "## 기존 전략의 개선 방향",
+        "### X01 — 상대강도는 “수익률”보다 위험 분해부터",
+        "### SHOCK — 일봉 반전에서 event-time classification으로",
+        "### FUND — 펀딩 전략이 아니라 basis–funding relative value family로 재분류",
+        "### T30 / CORE — 압축 돌파는 mutation이 아니라 독립 대조군으로",
+        "### HMOE — Hard Gate를 버리고 confidence-weighted sizing으로",
+        "## “낮은 상관관계”를 검증하는 계약",
+        "## v0.4 실행 실험군",
+        "## 최종 v0.4 연구 판정"
+      ]
+    },
+    {
+      "file": "reports/12_v0.4_PreLive_Empirical_Development.txt",
+      "sha256": "c2b414d43891f9dbecc2c18b3a977d4c517acdf455baf2a15768218d6a96b26e",
+      "lines": 525,
+      "characters": 14402,
+      "headings": [
+        "# **QFOS v0.4 — 실거래 준비를 위한 실증 개발**",
+        "## **1. 첫 번째 신규 실험 — 실제 저상관 전략 탐색**",
+        "# **6,336개**",
+        "# **9,496개**",
+        "# **25종**",
+        "# **75개**",
+        "### **1.1. 독립 전략 성과**",
+        "### **1.2. CORE와의 실제 손익 상관관계**",
+        "### **1.3. 신규 앙상블 결과**",
+        "## **2. 다른 자산군에서 교차검증 — 중요한 반증 결과**",
+        "### **FUND 비용 스트레스**",
+        "### **X01의 집중 위험**",
+        "## **3. 동일 위험 목표에서 앙상블 비교**",
+        "## **4. SHOCK Event-Time — 5분봉 실증 연구**",
+        "### **거래당 평균 순손익 — 10bp 비용**",
+        "# **5. 가장 중요한 시스템 개선 — P0 재현성 문제의 부분 해결**",
+        "### **실제 시장 데이터 독립 회계 검증**",
+        "## **10,007.625855383061**",
+        "## **10,007.625855383060**",
+        "# **2 × 10⁻¹² USDT**",
+        "## **5.1. 새로 개발한 연구 엔진**",
+        "# **6. 기존 QFOS 시스템과의 통합**",
+        "## **6.1. 목표 시스템 아키텍처**",
+        "# **7. 현재 실거래 준비 상태**",
+        "## **QFOS Pre-Live Readiness**",
+        "# **8. 전체 연구 패키지 v0.4 완성**",
+        "## **QFOS Research v0.4**",
+        "## **주요 실험 결과 파일**",
+        "# **9. 지금까지의 연구를 통해 형성된 알파풀**",
+        "# **10. 실거래 직전까지 남은 개발 순서**",
+        "## **남은 한계와 이번에 선택한 연구 조건**",
+        "# **11. 최종 결론**"
+      ]
+    },
+    {
+      "file": "reports/13_v0.4_Package_Report.md",
+      "sha256": "91953c11ffcf4fa6eefe4d00ad81ee9486447ac8d61abe960fda954dff831131",
+      "lines": 85,
+      "characters": 13156,
+      "headings": [
+        "# QFOS v0.4 — 저상관 수익원 검증과 실거래 준비 감사",
+        "## 1. 목적과 결론",
+        "## 2. 실험과 데이터 계약",
+        "## 3. 모델 명세와 계보",
+        "## 4. 결과",
+        "### 4.1 Group A (왕복 10bp)",
+        "### 4.2 Low dependence vs economic merit",
+        "### 4.3 X01 source of P&L and cross-universe failure",
+        "### 4.4 Risk target and Soft Gate",
+        "### 4.5 Mark stress",
+        "### 4.6 Intraday SHOCK",
+        "## 5. P0 evidence breakthrough and local implementation",
+        "## 6. Evidence-first root cause and lessons",
+        "## 7. Pre-live acceptance / integration",
+        "## 8. Remaining alpha families",
+        "## 9. Final disposition"
+      ]
+    },
+    {
+      "file": "reports/14_v0.4_PreLive_Handoff.md",
+      "sha256": "d80b5b78d0587b9c94ba1ef263b172ed4aa474b60e134b4c1dabe147a4a7e4d5",
+      "lines": 37,
+      "characters": 5905,
+      "headings": [
+        "# Codex 통합 작업명세 — QFOS v0.4 연구를 Shadow 직전 검증으로 연결",
+        "## 0. 첫 번째 작업: 실제 raw/ledger 재현",
+        "## 1. 기존 repository 적용",
+        "## 2. 승격 gate (연구용 제안, 사용자 승인 전 확정 아님)",
+        "## 3. Research order after P0"
+      ]
+    },
+    {
+      "file": "reports/15_Deep_Research_P0_P7_Cumulative_Alpha_PreLive.md",
+      "sha256": "0f8f489bdbc30bc06fdf20a806324588e41ee9d4fae5c444126be5949c42621a",
+      "lines": 299,
+      "characters": 16272,
+      "headings": [
+        "# QFOS P0–P7 딥리서치 — 누적 알파 보존, 데이터 인프라 감사, Pre-Live 완성 로드맵",
+        "## 누적 전략을 다시 보면, 수익 난 방향성 후보는 분명 여러 개였다",
+        "## 데이터 인프라 감사 — AWS·R2는 “있다”와 “여기서 읽었다”를 분리해야 한다",
+        "## P0–P2 — 경제성 검증을 다시 설계한다",
+        "## P3–P5 — 포트폴리오와 Shadow를 연구 코드와 분리한다",
+        "## P6–P7 — 진짜 OOS는 이제부터 시작된다",
+        "## Codex용 dependency DAG와 재현 계약",
+        "## 최종 연구 판단"
+      ]
+    },
+    {
+      "file": "reports/16_Archived_P0_P7_Research_Original.txt",
+      "sha256": "da365c3eba6759b773942657f9a5b1bbcfb26ebafd14e9051ee1370f88b8521d",
+      "lines": 299,
+      "characters": 16272,
+      "headings": [
+        "# QFOS P0–P7 딥리서치 — 누적 알파 보존, 데이터 인프라 감사, Pre-Live 완성 로드맵",
+        "## 누적 전략을 다시 보면, 수익 난 방향성 후보는 분명 여러 개였다",
+        "## 데이터 인프라 감사 — AWS·R2는 “있다”와 “여기서 읽었다”를 분리해야 한다",
+        "## P0–P2 — 경제성 검증을 다시 설계한다",
+        "## P3–P5 — 포트폴리오와 Shadow를 연구 코드와 분리한다",
+        "## P6–P7 — 진짜 OOS는 이제부터 시작된다",
+        "## Codex용 dependency DAG와 재현 계약",
+        "## 최종 연구 판단"
+      ]
+    },
+    {
+      "file": "reports/17_v0.5_Cumulative_Alpha_and_PreLive.txt",
+      "sha256": "fed9a72c8634eb50290ae0a5401591193aae052ddea19480e1080e3d0cf1aefb",
+      "lines": 716,
+      "characters": 15411,
+      "headings": [
+        "# **QFOS v0.5 — 누적 알파 복원과 실거래 준비 개발**",
+        "## **1. 중요한 발견: 기존 데이터 인프라가 실제로 존재한다**",
+        "# **67,474,961**",
+        "# **81일**",
+        "# **1,880건 통과**",
+        "# **7,048개**",
+        "## **2. 과거에 수익성이 있었던 전략을 복원하여 재실험**",
+        "# **32회**",
+        "# **6,336개**",
+        "# **18,992개**",
+        "# **176개**",
+        "### **2.1. 방향성 전략에서 다시 발견한 수익성**",
+        "### **2.2. 비용 스트레스 — 방향성 Long/Short/Cash**",
+        "## **3. 새로운 저상관 알파 후보 발굴**",
+        "### **3.1. 신규 모델 — 2-Day Cross-Sectional Reversal**",
+        "# **+30.42%**",
+        "## **14.88%**",
+        "# **+65.94%**",
+        "## **30.27%**",
+        "### **3.2. 이번 실험에서 가장 강건했던 후보 — SHOCK-LONG**",
+        "# **4. 누적 전략을 활용한 새로운 앙상블 개발**",
+        "## **4.1. BROAD-STATIC**",
+        "## **4.2. BROAD-REGIME**",
+        "### **시장 국면별 전략 활성화**",
+        "## **4.3. 실제 앙상블 성과**",
+        "# **5. 현재까지의 누적 알파풀 재구성**",
+        "## **QFOS 누적 모델 레지스트리**",
+        "# **194개**",
+        "# **6. P0 개발 — 실제 데이터 독립 재현**",
+        "# **186개**",
+        "# **248행**",
+        "# **5.46 × 10⁻¹² USDT**",
+        "## **6.1. AWS 및 R2 검증 코드 제작**",
+        "# **7. P3\\~P5 개발 — 다자산 포트폴리오 및 Shadow 기반 구현**",
+        "## **7.1. 포트폴리오 순주문 계산**",
+        "### **동일 선물계약 포지션 상계 실험기**",
+        "# **+0.30 BTC**",
+        "# **+0.20 BTC**",
+        "## **7.2. 장애 방지 기능**",
+        "## **7.3. 자동 테스트 결과**",
+        "# **8. 현재 Pre-Live 개발 상태**",
+        "# **9. 신규 연구·개발 패키지 v0.5**",
+        "## **QFOS Research v0.5**",
+        "### **실행 코드 및 검증 증거**",
+        "# **10. 앞으로의 핵심 연구 방향**",
+        "## **이번 작업의 미해결 사항**",
+        "# **11. 최종 판단**"
+      ]
+    },
+    {
+      "file": "reports/18_v0.5_Package_Report.md",
+      "sha256": "8828780da65a110a22500b35d23b4cd72649feaa9e0de898ecc7ab9133262b84",
+      "lines": 33,
+      "characters": 4187,
+      "headings": [
+        "# QFOS v0.5 — 누적 알파 재평가 및 Pre-Live 개발 기록",
+        "## 이번에 실제 완료한 작업",
+        "## 실제 결과 핵심 (CAGR %, 10bp)",
+        "## Next acceptance"
+      ]
+    },
+    {
+      "file": "reports/19_v0.5_PreLive_Handoff.md",
+      "sha256": "843d49c31f585c60627be3fb75efd48b3a1d038bc9d343426510871c67697473",
+      "lines": 21,
+      "characters": 2794,
+      "headings": [
+        "# 기존 QFOS에 통합할 최소 작업 명세",
+        "## P0 — 저장소 재활용",
+        "## P1/P2 — 경제성",
+        "## P3–P5 — 실제 통합",
+        "## P6–P7"
+      ]
+    },
+    {
+      "file": "reports/20_Deep_Research_Conditional_MultiStrategy.md",
+      "sha256": "de8f0e19865c1380c43c201799760e1edaffa035d84e3a67d6ae848078147fef",
+      "lines": 1012,
+      "characters": 33405,
+      "headings": [
+        "# QFOS 조건부 멀티전략 포트폴리오 딥리서치",
+        "## 현재 증거가 말하는 핵심 방향",
+        "## 조사된 외부 증거와 코드 생태계",
+        "## 조건부 멀티전략 포트폴리오 설계",
+        "### 시장 상태와 자산 상태를 분리하는 최소 feature set",
+        "### 전략별 조건부 순기대수익",
+        "### family 중복과 residual alpha",
+        "### 기본 allocator",
+        "### optimizer 대안",
+        "## 핵심 전략별 다음 실증 연구",
+        "### 방향성 계열",
+        "### X01과 상대강도",
+        "### SHOCK-LONG",
+        "### FUND",
+        "### 단기 횡단면 반전",
+        "### T01 원형",
+        "## M3·F2 미시구조 연구와 실행 현실성",
+        "## 재현·과최적화·전향 검증 프로토콜",
+        "### 먼저 해결해야 할 코드 감사 항목",
+        "### 데이터 식별 계약",
+        "### 시계열 검증",
+        "### 반드시 존재해야 하는 negative controls",
+        "### prospective freeze",
+        "## 직접 구현할 최소 연구 배치와 Codex 인수 명세",
+        "### Baseline matrix",
+        "### 승격 기준",
+        "### Codex one-shot 작업 계약",
+        "## 최종 연구 판단"
+      ]
+    },
+    {
+      "file": "reports/21_Archived_Conditional_Research_Original.txt",
+      "sha256": "c2bc95c8ef3bd4c54f11d9ad627abeb6c5a445d9e26b65a256ada9a966a3548d",
+      "lines": 1012,
+      "characters": 33405,
+      "headings": [
+        "# QFOS 조건부 멀티전략 포트폴리오 딥리서치",
+        "## 현재 증거가 말하는 핵심 방향",
+        "## 조사된 외부 증거와 코드 생태계",
+        "## 조건부 멀티전략 포트폴리오 설계",
+        "### 시장 상태와 자산 상태를 분리하는 최소 feature set",
+        "### 전략별 조건부 순기대수익",
+        "### family 중복과 residual alpha",
+        "### 기본 allocator",
+        "### optimizer 대안",
+        "## 핵심 전략별 다음 실증 연구",
+        "### 방향성 계열",
+        "### X01과 상대강도",
+        "### SHOCK-LONG",
+        "### FUND",
+        "### 단기 횡단면 반전",
+        "### T01 원형",
+        "## M3·F2 미시구조 연구와 실행 현실성",
+        "## 재현·과최적화·전향 검증 프로토콜",
+        "### 먼저 해결해야 할 코드 감사 항목",
+        "### 데이터 식별 계약",
+        "### 시계열 검증",
+        "### 반드시 존재해야 하는 negative controls",
+        "### prospective freeze",
+        "## 직접 구현할 최소 연구 배치와 Codex 인수 명세",
+        "### Baseline matrix",
+        "### 승격 기준",
+        "### Codex one-shot 작업 계약",
+        "## 최종 연구 판단"
+      ]
+    },
+    {
+      "file": "reports/22_v0.6_Conditional_Portfolio_Empirical_Development.txt",
+      "sha256": "c68e92f8de1fb9796e94b584b5c82b01fad2c1d963aefe41e93909e107df552d",
+      "lines": 765,
+      "characters": 16648,
+      "headings": [
+        "# **QFOS v0.6 — 조건부 멀티전략 포트폴리오 실증 개발**",
+        "## **1. 이번 연구에서 발견한 핵심 결과**",
+        "# **6,336개**",
+        "# **18,992개**",
+        "# **126개**",
+        "# **7종**",
+        "## **2. 기존 알파의 발전 및 재평가**",
+        "### **2.1. 방향성 전략 — LSC와 LSC-VOL**",
+        "### **2.2. LSC-PERSIST — 신규 추세 지속성 모델**",
+        "# **3. FUND·REV2·SHOCK 알파의 경제적 실체 검증**",
+        "## **3.1. FUND와 REV2**",
+        "### **FUND 수익 기여도**",
+        "# **+37.92%**",
+        "# **+8.34%**",
+        "## **3.2. SHOCK-LONG의 중요한 약점 발견**",
+        "# **4. 조건부 멀티전략 엔진 개발**",
+        "## **4.1. QFOS Conditional Portfolio Engine**",
+        "#### **7개 Economic Strategy Family**",
+        "## **4.2. 전략군 단위의 관리**",
+        "## **4.3. 조건부 기대수익 추정**",
+        "### **조건부 Soft Gate 실험기**",
+        "## **48.8%**",
+        "## **74.4%**",
+        "## **4.4. 기존 포트폴리오와 조건부 ML 비교**",
+        "### **왜 ML 모델의 성과가 좋지 않았는가?**",
+        "# **5. 추가 개발 — 8개 자산 통합 포트폴리오**",
+        "## **5.1. EQ-TOP2-6 — 신규 포트폴리오 후보**",
+        "## **5.2. 실제 통합 포트폴리오 결과**",
+        "# **+6.28%**",
+        "# **1.29%**",
+        "# **3.13**",
+        "# **8 / 8**",
+        "### **전체 모델 비교**",
+        "## **5.3. 비용 스트레스**",
+        "## **5.4. 특정 자산 의존성 검증 — LOAO**",
+        "### **EQ-TOP2-6 자산 제외 민감도**",
+        "# **6. 전체 원자료 확보 및 독립 회계 검증 개발**",
+        "## **6.1. 실제 데이터 독립 재현**",
+        "# **18개**",
+        "# **50개**",
+        "# **36개 수치**",
+        "# **3.64 × 10⁻¹²**",
+        "## **6.2. 펀딩 경계 문제 직접 검사**",
+        "# **7. 현재 개발된 코드 및 테스트**",
+        "# **20/20 PASS**",
+        "# **8. QFOS 누적 전략 포트폴리오 및 모델 계보**",
+        "# **223개**",
+        "# **29개**",
+        "# **9. 신규 연구·개발 패키지**",
+        "## **QFOS Research v0.6**",
+        "### **개별 개발 코드**",
+        "# **10. 앞으로 발전시킬 포트폴리오 구조**",
+        "## **10.1. 현재 Pre-Live 준비 상태**",
+        "## **10.2. 이번 작업의 한계**",
+        "# **11. 최종 연구 판단**"
+      ]
+    },
+    {
+      "file": "reports/23_v0.6_Package_Report.md",
+      "sha256": "d39fc647b1c7ef934c545109957d805ddea14adcc40b8143f42a8833a4681ad0",
+      "lines": 80,
+      "characters": 9772,
+      "headings": [
+        "# QFOS v0.6 — 조건부 멀티전략 실증 개발",
+        "## 결론",
+        "## 1. 보고서별 계승",
+        "## 2. C0 설계와 실행",
+        "### C0 주요 결과 (CAGR%, MDD%)",
+        "## 3. C2 통합 유니버스",
+        "## 4. P0 proof and code",
+        "## 5. Decision and next research"
+      ]
+    },
+    {
+      "file": "reports/24_v0.6_Research_Handoff.md",
+      "sha256": "d082d4231b753fa258e2cc2e7b0f45e36e0f16f315788ca53b022a4bc64f311e",
+      "lines": 24,
+      "characters": 3010,
+      "headings": [
+        "# QFOS v0.6 다음 실행 계약 (기존 runner/Codex 통합용)",
+        "# 20,40bp도 동일. actual ledger와 보존 CSV 대조; 결과 불일치하면 원인 기록."
+      ]
+    },
+    {
+      "file": "reports/25_Deep_Research_v0.7_EQTOP2_LSCVOL_Regime_Allocation.md",
+      "sha256": "be1c98c28d244a10f74603664f2992dd9b800e677b79c922569faf956c9b01d0",
+      "lines": 39,
+      "characters": 5683,
+      "headings": [
+        "# 파일·보고서 보존 및 무결성",
+        "# 전략·시장 환경 문헌 고찰",
+        "## 암호화폐 다변화 효과와 모멘텀",
+        "## 리스크 기반·헤지 전략 비교",
+        "## 레짐 식별 및 ML 기반 배분",
+        "## 실행환경·위험 요소",
+        "## 통계적 검증과 리스크 관리",
+        "# Ridge Gate 실패 분석 및 향후 계획",
+        "# 결론 및 권고사항"
+      ]
+    },
+    {
+      "file": "reports/26_v0.7_Empirical_Research_and_Portfolio_Development.md",
+      "sha256": "c75484c6c20b9b8887aa5f8288bf2656e79d35d8fff1250c378d54a4b6be3d63",
+      "lines": 92,
+      "characters": 10393,
+      "headings": [
+        "# QFOS Research v0.7 — 독립 전략 경제성 검증과 조건부 포트폴리오 개발",
+        "## 1. 연구 결과 요약",
+        "## 2. 딥리서치에서 실제로 구현한 항목",
+        "## 3. 설계 명세",
+        "### A와 B",
+        "### C: 조건부 sleeve 배분",
+        "## 4. 실제 경제성 결과(C3)",
+        "### A — direction remains research priority, not approval",
+        "### B — dispersion benefits more convincing than model complexity in this sample",
+        "### C — failure retained; no overfitting rescue",
+        "## 5. P0–P7 state and promotion gates",
+        "## 6. Decision and next research direction"
+      ]
+    },
+    {
+      "file": "reports/27_v0.7_Source_Critical_Audit_and_Research_Corrections.md",
+      "sha256": "e207f9ae8bdd175e243fd2b1a99f9a916c05d642b139f12272e46208c0378379",
+      "lines": 27,
+      "characters": 3598,
+      "headings": [
+        "# v0.7 딥리서치 출처·방법론 교정 및 검증 근거",
+        "## 이번에 직접 확인한 외부 출처 (2026-12-11)"
+      ]
+    },
+    {
+      "file": "reports/28_v0.7_Execution_Handoff_and_Acceptance_Gates.md",
+      "sha256": "8c3bb2a2c015a1a3efc88a9e1d839e35eb31165bf3e2fbc0b013bc7118167d23",
+      "lines": 39,
+      "characters": 5432,
+      "headings": [
+        "# v0.7 실행 인계 및 다음 단계 검수 계약",
+        "## 로컬 실행",
+        "# Linux/macOS synthetic fixture generation, or set QFOS_TEST_FIXTURE in Windows",
+        "# C3 exact date/config; independent local source capture",
+        "# longer common sample, not prospective",
+        "## Acceptance order",
+        "## Blockers and non-completion"
+      ]
+    },
+    {
+      "file": "reports/29_QFOS_v0.8-v0.10_Full_Evidence_Economic_Families_and_PreLive_Deep_Research.md",
+      "sha256": "41aed579f8645f155848898acddcbd3471fccfd81c9bb50605f7c2c3dfed882b",
+      "lines": 150,
+      "characters": 12715,
+      "headings": [
+        "# v0.8: Full Evidence Reconstruction (재현성 확보)",
+        "## 주요 문헌 참고",
+        "# v0.9: Economic Family Portfolio (경제계군별 포트폴리오)",
+        "## 참고 문헌",
+        "# v0.10: Conditional Hierarchical Allocation (조건부 계층적 배분)",
+        "## 참고 문헌",
+        "# Pre-Live Acceptance (운영 전 검증 및 승인)",
+        "## 참고 자료"
+      ]
+    },
+    {
+      "file": "reports/30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md",
+      "sha256": "92cff6a690aef0754f92ba420aeefecae53eb26852cdde6377ec8c2777fa2503",
+      "lines": 71,
+      "characters": 7342,
+      "headings": [
+        "# QFOS v0.8 — 장기 실증 재구축 및 독립 신호·회계 재생",
+        "## 1. 개발 범위와 증거",
+        "## 2. 핵심 발견 — 지급가격 결측의 분리",
+        "## 3. C4 비교 계약",
+        "## 4. 장기 실험 결과",
+        "### A — LSC-VOL 위험 조절 자체가 새로운 알파가 아니다",
+        "### B — Top2 분산 가설의 범위 제한",
+        "### C — 정적 3 sleeve와 adaptive 구분",
+        "## 5. 독립 구현과 검증",
+        "## 6. 남은 증거와 결정",
+        "## 7. 추가 8자산 공통 구간 실제 재검증 및 LOO"
+      ]
+    },
+    {
+      "file": "reports/31_v0.8_Research_Method_Corrections_and_Economic_Family_Prototypes.md",
+      "sha256": "2427c69d9e20e1687e83beabc485b3778f604e67d5bb6e587f7c560035328873",
+      "lines": 31,
+      "characters": 3623,
+      "headings": [
+        "# v0.8 — 딥리서치 교정 및 v0.9/v0.10 검증용 구성요소",
+        "## v0.9 구성요소",
+        "## v0.10 구성요소",
+        "## Pre-Live"
+      ]
+    },
+    {
+      "file": "reports/32_v0.8_Reproduction_Handoff_and_Acceptance_Contract.md",
+      "sha256": "d1f6473b4e82cff73cf6b916602437b6153dd957065f84cebd97b0fe51794441",
+      "lines": 44,
+      "characters": 3248,
+      "headings": [
+        "# v0.8 실행 인계 및 수용 계약",
+        "## 로컬 재현 순서",
+        "# 네트워크 가능한 환경에서만: 2024~2026 장기 데이터",
+        "# exact C3 비교 window (데이터가 수정되었는지 fingerprint 비교)",
+        "## 수용 게이트",
+        "### 추가 실제 단기 LOO 및 local actual parity runner"
+      ]
+    },
+    {
+      "file": "reports/33_Deep_Research_v0.9_Economic_Family_and_Incremental_Alpha_Original.md",
+      "sha256": "0f1d5eb36750de267408b461ed91b9fb43e85b40aa2e7e078566fd1c7d403415",
+      "lines": 96,
+      "characters": 13920,
+      "headings": [
+        "# **QFOS v0.9–v0.10: 독립 알파 검증 및 경제가중 포트폴리오 심층 연구**",
+        "## 1. 기존 전략 목록·중복성·보존 정책",
+        "## 2. 전체 원자료 보존 및 재구축 방안",
+        "## 3. 동일 위험 비교(동일 총위험·동일 레버리지)",
+        "## 4. 경제적 요인 분해 (Factor Attribution)",
+        "## 5. 기존 전략 튜닝 및 확장",
+        "## 6. 포트폴리오 A/B/C 구조 및 검증 설계",
+        "## 7. 백테스트 검증 강화",
+        "## 8. v0.9 실행 사양 제안",
+        "## **참고 자료 (출처 예시)**"
+      ]
+    },
+    {
+      "file": "reports/34_v0.9_Economic_Family_Empirical_Development.md",
+      "sha256": "c8d76b057dae3c9adf969f75afaa543faf72657ab3413792fd514dbade21785f",
+      "lines": 44,
+      "characters": 6798,
+      "headings": [
+        "# 34 — v0.9 경제적 전략군 및 동일위험 실증 개발",
+        "## 1. 원래 계획 및 원문 교정",
+        "## 2. 데이터와 실행 범위",
+        "## 3. 기존 전략 유지 및 위험 비교",
+        "## 4. 경제적 가족의 결합",
+        "## 5. 경제적 요인과 한계 기여",
+        "## 6. 신규 신호 실제 실험",
+        "## 7. Carry track (C5-CARRY)",
+        "## 8. Evidence accounting"
+      ]
+    },
+    {
+      "file": "reports/35_v0.9_Expanded_Strategy_Discovery_and_Community_Evidence.md",
+      "sha256": "ecba98e8397c0ad8f5a970feb6a2cf32faa0d5fb88bb3c82dc0779b22ded6c6e",
+      "lines": 28,
+      "characters": 5727,
+      "headings": [
+        "# 35 — 신규 전략 심층 탐색 및 경제적 수익원 확장",
+        "## 조사 원칙",
+        "## 우선순위 1 — 기존 자산 데이터로 증분 경제성 검증",
+        "## 우선순위 2 — 가격 방향과 다른 수익원",
+        "## 우선순위 3 — 파생 및 미시구조 신규 데이터",
+        "## 포트폴리오 구조 및 승급"
+      ]
+    },
+    {
+      "file": "reports/36_v0.9_Execution_Handoff_and_Acceptance_Gates.md",
+      "sha256": "d00392a9b4135c9abcf3f733de0c3ecd827a241008bf28ab0bf892d9b765336b",
+      "lines": 24,
+      "characters": 3437,
+      "headings": [
+        "# 36 — v0.9 실행 인계 및 원래 계획 복귀",
+        "## P0. 먼저 원자료 복원",
+        "## P1. 기존 v0.8 actual parity, C5 실제 full replay",
+        "## P2. 동일 위험 및 요인분해 보완",
+        "## P3. 후보 우선 실험 순서",
+        "## P4. 조건부 배분과 최종 승인",
+        "## 파일 및 증거 상태"
+      ]
+    },
+    {
+      "file": "reports/37_Deep_Research_v0.10_Roadmap_Original.md",
+      "sha256": "105c7c869c7121f0c713dfcc13dad3541d43d6bb6b3fe275bba0580c4c251497",
+      "lines": 88,
+      "characters": 10278,
+      "headings": [
+        "## 1. A — 방향성 전략 (Directional)",
+        "## 2. B — 경제적 전략군 (Economic Families)",
+        "## 3. D — 캐리 및 상대가치 전략 (Carry & RV)",
+        "## 4. E — 실행 알파 (Execution Alpha)",
+        "## 5. F — 대체 리스크프리미엄 (Alternative Risk Premia)",
+        "## 6. C — 계층적 조건부 배분 (Conditional Hierarchical Allocation)",
+        "## 7. 기술 구현 및 검증 계획",
+        "## 8. 선행 연구 및 커뮤니티 참고",
+        "## 9. 거버넌스와 한계"
+      ]
+    },
+    {
+      "file": "reports/38_v0.10_Activity_Aware_Allocation_and_Two_Window_Empirical_Development.md",
+      "sha256": "683eb7dcd9f8ab5bd02c1692b89f8ec525f7986c42d6048c9f74adfa01a7a84d",
+      "lines": 58,
+      "characters": 6484,
+      "headings": [
+        "# 38 — v0.10 Activity-aware allocation and two-window empirical development",
+        "## 1. Contract and data",
+        "## 2. A/B preserved and expanded",
+        "## 3. Sparse sleeve risk allocation",
+        "## 4. Hierarchy",
+        "## 5. Evidence boundaries"
+      ]
+    },
+    {
+      "file": "reports/39_v0.10_Capital_Aware_Carry_Execution_and_Source_Corrections.md",
+      "sha256": "f2008991c781aad55f8709b5a50b2d945619c19d54826f003efad380ae5e8aad",
+      "lines": 39,
+      "characters": 7129,
+      "headings": [
+        "# 39 — v0.10 capital-aware carry, execution primitives and source corrections",
+        "## D: actual market carry stress",
+        "## E: execution / grid / market making",
+        "## F: alternative risk",
+        "## Unified gate",
+        "## Source correction ledger (report 37 retained verbatim)"
+      ]
+    },
+    {
+      "file": "reports/40_v0.10_Reproducible_Research_Handoff_and_Acceptance.md",
+      "sha256": "ac63727822190bed941c593311c4cd057ed4cedc2617f268c70615dd0344213e",
+      "lines": 29,
+      "characters": 5914,
+      "headings": [
+        "# 40 — v0.10 reproducible research handoff and acceptance",
+        "## Status against original plan (not replacement of official P0–P7)",
+        "## Local reproducibility",
+        "## Tests and evidence inventory",
+        "## Required acceptance sequence"
+      ]
+    },
+    {
+      "file": "reports/41_v0.11_R1_Full_Evidence_and_Independent_Validation.md",
+      "sha256": "b2a83ef556a3ae6b28d75c5f5a3f74820c2c91524415041a7f822430a608bd0f",
+      "lines": 54,
+      "characters": 6442,
+      "headings": [
+        "# QFOS v0.11-R1 — Full Evidence & Independent Validation",
+        "## 1. 범위 및 감사 결과",
+        "## 2. P0 원자료 복원",
+        "## 3. 실제 독립 재생과 수치 규약",
+        "## 4. P1/P3/P5: 동일 위험 및 활동량 배분",
+        "## 5. 다중검정",
+        "## 6. P2 경제적 요인분해",
+        "## 7. P6 캐리, P7 HMM, P8 Pre-Live",
+        "## 8. 신규 개발과 검증",
+        "## 9. 다음 게이트 (미완료를 숨기지 않음)"
+      ]
+    },
+    {
+      "file": "reports/42_v0.12_R1_Evidence_Governance_and_Robustness.md",
+      "sha256": "632df08c93a60997690b7976993aa3c5143e503b37dfcf584513f7e69a4052ed",
+      "lines": 77,
+      "characters": 11821,
+      "headings": [
+        "# QFOS v0.12-R1 — Evidence Governance & Robustness Research",
+        "## 1. Executive assessment",
+        "## 2. P0 — source integrity and lake",
+        "## 3. P1 — C7 LOAO",
+        "## 4. P2 — multiple testing and trial governance",
+        "## 5. P3 — Carry & Relative Value",
+        "## 6. P4 — Conditional allocation",
+        "## 7. P5 — Actual snapshot and microstructure gates",
+        "## 8. P6 — Options, VRP, events",
+        "## 9. Primary reference selection",
+        "## 10. Evidence and next release gates"
+      ]
+    }
+  ],
+  "python_model_module_inventory": [
+    {
+      "file": "code/alternative_v10.py",
+      "sha256": "787bd0c04d08732099b83518e7f6b15a321a95f863dc4accef6cfa775ead96ef",
+      "lines": 19,
+      "definitions": [
+        "put_spread_terminal",
+        "event_asof"
+      ],
+      "docstring": "F-track payoff and PIT guard; no historical option profitability claim."
+    },
+    {
+      "file": "code/alternative_v12.py",
+      "sha256": "eba4978e84ce14a89c53b5454e1840051fa7db7d76db0671c0ad45376bedabfa",
+      "lines": 18,
+      "definitions": [
+        "matched_vrp",
+        "executable_straddle"
+      ],
+      "docstring": "PIT option/VRP and event diagnostics. Quote validation is not option backtest."
+    },
+    {
+      "file": "code/archive_v10.py",
+      "sha256": "0701d3073baa32238262fafee197c43e702d7c5d839ebd2f5473202ec5d2403f",
+      "lines": 80,
+      "definitions": [
+        "archive_url",
+        "verify_zip",
+        "fetch",
+        "mirror",
+        "normalized_timestamp",
+        "read_klines",
+        "periods",
+        "main"
+      ],
+      "docstring": "Public Binance archive mirror. Immutable checksum-verified bytes, no auth.\nMonthly files for closed months; daily files for partial month. No synthetic funding marks.\nCollector does not assume archive fundingRate contains settlement mark: REST remains needed."
+    },
+    {
+      "file": "code/audit_actual_sample.py",
+      "sha256": "ad33bdceb60add8191d144cede6fd5cd85db0791b1123cc52720e986f62a3c52",
+      "lines": 21,
+      "definitions": [
+        "read"
+      ],
+      "docstring": "Independent Decimal audit of transcribed C4 connector actual sample, not signal replay."
+    },
+    {
+      "file": "code/audit_carry_sample.py",
+      "sha256": "bdcabd04bc7d8404408c6d61b8fb61fdca1d6f49f53465bffcfb3dd449e71ed4",
+      "lines": 18,
+      "definitions": [
+        "audit"
+      ],
+      "docstring": "Actual connector structured sample (reserialized, NOT REST wire bytes). Compare JS full-history prefix.\nTerminal sample day has independent flatten and is not compared to nonterminal JS row."
+    },
+    {
+      "file": "code/c7_replay_v11.py",
+      "sha256": "b4bf0a14189336a5781de10a257b6832a39d2afe6cb68e2534533dd75e3004b3",
+      "lines": 89,
+      "definitions": [
+        "signals",
+        "run_case",
+        "metrics",
+        "vol",
+        "cap",
+        "rank",
+        "reg",
+        "neutral",
+        "add"
+      ],
+      "docstring": "Frozen C7 reconstruction, independent NumPy port of documented C7 research rules.\nSeparate from v0.10 engine; not a claim of equivalence to v0.10. Research only."
+    },
+    {
+      "file": "code/carry_margin_v10.py",
+      "sha256": "ac3d64d98d82060da3ff4ff79df882483826f03585cf3226e0ac9a57389d1db8",
+      "lines": 48,
+      "definitions": [
+        "replay_margin",
+        "calc"
+      ],
+      "docstring": "C6 segregated-collateral stress replay. Research only, no authenticated APIs.\nLinear USD-M contracts; mark-to-market accounting, no portfolio-margin offsets.\nDaily OHLC extreme envelope is conservative, not historical liquidation proof.\nMaintenance/initial margin assumptions are hypothetical, not historical exchange tiers."
+    },
+    {
+      "file": "code/carry_replay.py",
+      "sha256": "96b32b223fcf1761d467315078673af83a23b332cac4960ae7cd471b6a4749fc",
+      "lines": 55,
+      "definitions": [
+        "replay"
+      ],
+      "docstring": "Research-only delta-matched spot/perp diagnostic; not a margin simulator.\nInput JSON: {symbol:{spot:[[open_ms,open,...]],perp:[[open_ms,open,high,...]],f:[[event_ms,rate,mark]]}}.\nRequires full event marks, aligned UTC days; explicit terminal flatten. Gross breach is a blocker."
+    },
+    {
+      "file": "code/carry_transfer_v11.py",
+      "sha256": "32f534a7f5d475e63c2cc539bd92bea2e2e0e5f529b5f2bf4271e25283cf7223",
+      "lines": 25,
+      "definitions": [
+        "Collateral",
+        "equity",
+        "advance",
+        "submit",
+        "margin_check",
+        "mark"
+      ],
+      "docstring": "Explicit delayed collateral transfer ledger primitive. No exchange or liquidation claim."
+    },
+    {
+      "file": "code/collect.py",
+      "sha256": "fa61c02bdcc0ee7a73498791da409607b9bd0aaa9c141e4f12488008256a9411",
+      "lines": 79,
+      "definitions": [
+        "sha",
+        "canon",
+        "put",
+        "load",
+        "collect",
+        "project",
+        "save",
+        "fetch"
+      ],
+      "docstring": "Read-only Binance public REST acquisition; resumable raw-byte evidence. No credentials.\nRun: python code/collect.py OUTPUT --start 2023-07-01 --end 2026-12-01"
+    },
+    {
+      "file": "code/conditional_primitives.py",
+      "sha256": "7a0569b5de72835a223a6fedc7d64ff9a3fb8d254022aca8777817cf518d4b43",
+      "lines": 23,
+      "definitions": [
+        "forward_filter",
+        "conditional_mean_calendar"
+      ],
+      "docstring": "v0.10 gated prototypes: forward filter, calendar-indexed conditional mean.\nNo HMM fit or economic evidence, never use full-sample smoothed labels as trade features."
+    },
+    {
+      "file": "code/conditional_v10.py",
+      "sha256": "191383a7ec88ff20b64d398fde266e7818dcb8eee6b4746fcccd0468ad8d33ed",
+      "lines": 92,
+      "definitions": [
+        "beta_project",
+        "rank_buffer",
+        "budgets",
+        "market_budget",
+        "fit_hmm",
+        "hmm_predict",
+        "soft_state_budget",
+        "solve",
+        "emit"
+      ],
+      "docstring": "C6 causal research allocation and signal primitives; no orders.\nWeights clipped after ERC are NOT equal-risk contributions. Unallocated budgets stay cash."
+    },
+    {
+      "file": "code/conditional_v12.py",
+      "sha256": "81d138e90b8e6d16b965b6f724fe1a520dd2b5dff3f5a47610673882ef6c4350",
+      "lines": 22,
+      "definitions": [
+        "sleeve_allocation",
+        "simple_probability"
+      ],
+      "docstring": "Historical sleeve diagnostics. Not instrument netting, no trade authority."
+    },
+    {
+      "file": "code/dataset_v10.py",
+      "sha256": "b9b54248b3ee8211af5e0962d4bbf219134f66c019a1fc8448beb3320fc48e90",
+      "lines": 107,
+      "definitions": [
+        "request",
+        "get_page",
+        "normalize",
+        "collect_v10",
+        "verify_dataset",
+        "perp_input",
+        "add"
+      ],
+      "docstring": "Resumable immutable REST/ZIP raw collector with reproducible canonical projection.\nNo credentials. Historical funding marks obtained from settlement REST only.\nUse --market carry for spot, perp, mark, funding; --market perp for 8-asset data."
+    },
+    {
+      "file": "code/dataset_v11.py",
+      "sha256": "acf5d50fa7f255280726020f16092b096615ed04efc9a6bd09a679f8bd541821",
+      "lines": 102,
+      "definitions": [
+        "compact",
+        "fnv",
+        "parse",
+        "project",
+        "import_exports",
+        "verify"
+      ],
+      "docstring": "Offline page-export importer: verify exact connector arrays, preserve export bytes.\nNo network, credentials or live authority. An export is not original HTTP wire bytes."
+    },
+    {
+      "file": "code/economic_diagnostics.py",
+      "sha256": "9cef7d98d9fe720d46fba38d0b9d96d87e3d26a1ee28049677de2e80a653af10",
+      "lines": 52,
+      "definitions": [
+        "erc",
+        "shrink_cov",
+        "hac_factor",
+        "paired_block_ci",
+        "pit_eligible"
+      ],
+      "docstring": "v0.9 research primitives; no evidence of actual alpha until raw full replay."
+    },
+    {
+      "file": "code/economic_replay.py",
+      "sha256": "4bfef256903ef974d0bdb4c7b4560d675608239241f47435c8a6e3bde4e145ec",
+      "lines": 75,
+      "definitions": [
+        "target_panel",
+        "replay_economic",
+        "rank",
+        "risk",
+        "match",
+        "residual"
+      ],
+      "docstring": "C5 historical research: independent NumPy signals/portfolio replay. No order interface.\nPreserve C4 definitions. Quote taker buy volume required (not inferred from OHLC)."
+    },
+    {
+      "file": "code/evidence_v10.py",
+      "sha256": "b9f65b3c3f0b166efc7c38969e46dcdd79a9b6f190c44e13357b8c11af104089",
+      "lines": 17,
+      "definitions": [
+        "simultaneous_ci",
+        "global_gate"
+      ],
+      "docstring": "Multiple comparison diagnostics for synchronized local return panels.\nGlobal DSR/PBO/SPA fail closed without a complete experiment lineage and common observations.\nThis max-t simultaneous CI is not Hansen SPA and must not be labeled SPA."
+    },
+    {
+      "file": "code/evidence_v11.py",
+      "sha256": "0331d08641dbb17fc3ae987d721a26b3694c9601d2cfeee806d15917a5fbf1bb",
+      "lines": 33,
+      "definitions": [
+        "stepdown",
+        "factor_diagnostic",
+        "state_factor"
+      ],
+      "docstring": "Fixed-family, synchronized block max-t / stepdown diagnostics; research only."
+    },
+    {
+      "file": "code/execution_v10.py",
+      "sha256": "3e736de80e80b2f395a5ab31d926dfec8ce5860dd91cd17e4010d8a68048b9f5",
+      "lines": 81,
+      "definitions": [
+        "Order",
+        "Replay",
+        "inventory_quote",
+        "__init__",
+        "submit",
+        "cancel",
+        "_arrivals",
+        "event",
+        "nav",
+        "markouts"
+      ],
+      "docstring": "E-track conservative event replay primitives, synthetic fixtures only.\nNo exchange access, no bar-crossing fills, no inferred queue cancellations.\nMarket-by-price queue is a model, not actual order priority. A data gap blocks replay."
+    },
+    {
+      "file": "code/governance_v12.py",
+      "sha256": "a23dd698d6b49172391f4e2ee245666b9dc89e78598e5614e6855b493e2153e4",
+      "lines": 49,
+      "definitions": [
+        "panel",
+        "sharpe",
+        "dsr",
+        "cscv",
+        "spa",
+        "arch_reference"
+      ],
+      "docstring": "Limited-family governance; explicit trial-count assumptions; no live authority.\nCSCV contiguous partitions, aligned performance, stationary-bootstrap SPA-style test.\nUse arch.bootstrap.SPA as independent reference when installed."
+    },
+    {
+      "file": "code/independent_v11.py",
+      "sha256": "a51d8891b44a9552f6178cdbe55e8dbadb6c7c5f8fe4d384271e8d03005bbfd4",
+      "lines": 36,
+      "definitions": [
+        "interval_replay",
+        "t30",
+        "c"
+      ],
+      "docstring": "Independent interval-accounting audit. No imports from v0.10 replay implementation."
+    },
+    {
+      "file": "code/lake_v12.py",
+      "sha256": "946ae1e19a97b01ac7837be760b2d23e2e3d23c6fdefdfa88e6bcc2397743158",
+      "lines": 117,
+      "definitions": [
+        "expected",
+        "inspect_export",
+        "check_array",
+        "import_lake",
+        "verify_lake",
+        "parquet_view"
+      ],
+      "docstring": "C8 full vault importer. Raw bytes are connector exports, not HTTP wire bytes.\nImmutable content-addressed objects, exact prior array digest checks, atomic manifest.\nParquet is a reproducible derived view, never the source of truth.\nSingle writer: use a separate output directory for concurrent processes."
+    },
+    {
+      "file": "code/microstructure_v12.py",
+      "sha256": "63c5b8334a08788ce845d6c7fbd0980634858c55e4d0425632f68ca5ff7c5183",
+      "lines": 54,
+      "definitions": [
+        "dec",
+        "levels",
+        "Depth",
+        "check_order",
+        "__init__",
+        "validate",
+        "apply",
+        "replay_book"
+      ],
+      "docstring": "Binance USD-M depth snapshot + diff adapter. No synthetic continuity.\nUse recorded receive sequence/time; don't use trade IDs as depth sequence numbers.\nNo exchange credentials, no live execution. Decimal prices/size avoid float tick errors."
+    },
+    {
+      "file": "code/registry_v11.py",
+      "sha256": "5517e95d4f6cb17967ca11eb5a8d467286ff9df09bd84f713653ca0fd5e8ee44",
+      "lines": 20,
+      "definitions": [
+        "build"
+      ],
+      "docstring": "Append-only source-lineage inventory; counts records, not independent trials."
+    },
+    {
+      "file": "code/registry_v12.py",
+      "sha256": "f43a8f41daec5aa869ae2045a0a791075c6d67dc8040fb8da99a5170db804235",
+      "lines": 24,
+      "definitions": [
+        "build",
+        "append"
+      ],
+      "docstring": "Append provenance records, not an estimate of independent trials."
+    },
+    {
+      "file": "code/relative_v12.py",
+      "sha256": "cb2730870f0f44625f795cdcc9c8f69a81cd2c9bd10de5317063547ed100cd29",
+      "lines": 74,
+      "definitions": [
+        "maintenance_margin",
+        "policy_asof",
+        "pair_replay",
+        "pca_residual_target",
+        "calendar_basis"
+      ],
+      "docstring": "Relative value research: explicit dated policy and causal residual signals.\nLinear USD-M single-position margin approximation only; not exchange liquidation engine."
+    },
+    {
+      "file": "code/replay.py",
+      "sha256": "3ff7190404dea7a10f8d738d51135493a34e0f955ed865d16584320e5cd44fda",
+      "lines": 110,
+      "definitions": [
+        "ms",
+        "require",
+        "arrays",
+        "signals",
+        "account_step",
+        "hac",
+        "replay",
+        "static_replay",
+        "cap",
+        "rank",
+        "equation"
+      ],
+      "docstring": "Independent NumPy implementation of frozen C3 research semantics. No order API.\nC3 legacy funding-gap heuristic is not proof of historical schedule completeness."
+    },
+    {
+      "file": "code/replay_v10.py",
+      "sha256": "fbbab2daeb01de0e67d74922e61f876e93a30e8f9fce66468fe5d04a02d90e8b",
+      "lines": 82,
+      "definitions": [
+        "json_ready",
+        "replay_v10",
+        "pair",
+        "feature"
+      ],
+      "docstring": "C6 daily research engine, immutable C5 baselines, new beta and hierarchical controls.\nFull decision clock lag; shadow labels attached to the decision that incurred entry fee."
+    },
+    {
+      "file": "code/risk_gate_v10.py",
+      "sha256": "27e50855d1059d6be9fedec65f5bda810be5f7c98795deb78a2d44212fac1c78",
+      "lines": 26,
+      "definitions": [
+        "research_gate"
+      ],
+      "docstring": "Research-only exact account/venue/contract netting and reserve checks.\nAll notionals in common quote currency; no live permission or portfolio-margin offsets."
+    },
+    {
+      "file": "code/run_c7_v11.py",
+      "sha256": "4d7300af981569577a72cf542c71f559474615745fc8fd4aed6e4c4a853ec387",
+      "lines": 32,
+      "definitions": [
+        "run"
+      ],
+      "docstring": "Run the separately frozen C7 definition. Save complete ledger for every cell."
+    },
+    {
+      "file": "code/run_v08.py",
+      "sha256": "50367e0ecf55d3f8ea7269f5f4ca4a70444b4ad0b6191ede8faf53cc183bcd13",
+      "lines": 27,
+      "definitions": [
+        "main"
+      ],
+      "docstring": "Research runs, raw-derived dataset verification and full compressed ledgers."
+    },
+    {
+      "file": "code/run_v09.py",
+      "sha256": "66a920b28b96cccf6cc1f4d569a69b5d50fa0e6b0ddd55404fdcf7b80aefa92f",
+      "lines": 34,
+      "definitions": [
+        "verified_dataset",
+        "main"
+      ],
+      "docstring": "Read verified v0.8 REST dataset, derive actual taker-buy quote from raw kline field 10.\nFull gzip ledgers, factors, allocations, paired diagnostics. Research only."
+    },
+    {
+      "file": "code/run_v10.py",
+      "sha256": "fb661f7b8d02eb95bc13ebaf93d60561e2c6e725f16bb37c5ef0e3e93ca46e38",
+      "lines": 43,
+      "definitions": [
+        "main"
+      ],
+      "docstring": "Verified raw C6 runner. Resumable per-cell batches; durable full ledgers and diagnostics.\nRun only offline; no trading interfaces."
+    },
+    {
+      "file": "code/run_v11.py",
+      "sha256": "3608e4cdb81564254a629e298460162bab66bec486c059d0ba0a682f113d4383",
+      "lines": 38,
+      "definitions": [
+        "run"
+      ],
+      "docstring": "Durable offline R1 runner: v10 exact source replay plus separate T30 convention audit."
+    },
+    {
+      "file": "code/run_v12.py",
+      "sha256": "293e90800a59237890beae6e0f2b216f2e82c511a4af651af6de926bf7df5dbb",
+      "lines": 27,
+      "definitions": [
+        "run"
+      ],
+      "docstring": "Local C7 LOAO and limited governance runner. Separate from exact v10 source runner."
+    },
+    {
+      "file": "code/verify_dataset_parity.py",
+      "sha256": "ebf78f308e3efce3a93a56b7cbd472567e043930d7de84c26046668193abf46d",
+      "lines": 35,
+      "definitions": [
+        "main"
+      ],
+      "docstring": "Actual C3 full raw-derived JS/Python comparison, for an accessible local dataset.\nNot executed on full actual data in this release. Only C3 short complete-marks window."
+    },
+    {
+      "file": "code/verify_parity.py",
+      "sha256": "459dcaeaaa72a12d81821bf795d10b10f1e8311ad508d811e45230d2f4e14771",
+      "lines": 22,
+      "definitions": [],
+      "docstring": "Full synthetic row-wise parity against archived C3 JS, plus synthetic LOO plumbing.\nNo actual historical market claims."
+    }
+  ],
+  "nested_archive_inventory": [
+    {
+      "file": "archive/QFOS_Research_v0.7_original.zip",
+      "crc_pass": true,
+      "members": [
+        {
+          "path": "QFOS_Research_v0.7/PACKAGE_SHA256.json",
+          "bytes": 6294,
+          "crc32": "3d47ec6d"
+        },
+        {
+          "path": "QFOS_Research_v0.7/README.md",
+          "bytes": 1421,
+          "crc32": "75a2c738"
+        },
+        {
+          "path": "QFOS_Research_v0.7/archive/QFOS_Research_v0.6_original.zip",
+          "bytes": 1185743,
+          "crc32": "50992b85"
+        },
+        {
+          "path": "QFOS_Research_v0.7/code/audit_ledger.py",
+          "bytes": 3634,
+          "crc32": "fed21a6e"
+        },
+        {
+          "path": "QFOS_Research_v0.7/code/research_core.mjs",
+          "bytes": 7604,
+          "crc32": "8e52f09a"
+        },
+        {
+          "path": "QFOS_Research_v0.7/code/run_research.mjs",
+          "bytes": 4567,
+          "crc32": "27ca50a4"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/C3_48_cells.csv",
+          "bytes": 5352,
+          "crc32": "476f5f52"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/C3_connector_receipt.json",
+          "bytes": 19487,
+          "crc32": "8476752f"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/C3_transcription_checks.json",
+          "bytes": 179,
+          "crc32": "141eadff"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/SYNTHETIC_test_fixture.json.gz",
+          "bytes": 801579,
+          "crc32": "0bd2f08e"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/collection_blockers.json",
+          "bytes": 777,
+          "crc32": "943fa735"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/independent_actual_legacy_pilot_audit.json",
+          "bytes": 1791,
+          "crc32": "a3789dcc"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/independent_synthetic_ledger_audit.json",
+          "bytes": 439,
+          "crc32": "5be33353"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/legacy_v06_actual_pilot/actual_projection.json",
+          "bytes": 4483,
+          "crc32": "80bcf4bb"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/legacy_v06_actual_pilot/exact_timestamp_ledger.csv",
+          "bytes": 1999,
+          "crc32": "56520e21"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/legacy_v06_actual_pilot/legacy60_ledger.csv",
+          "bytes": 1999,
+          "crc32": "c837a8b3"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/legacy_v06_actual_pilot/manifest.json",
+          "bytes": 581,
+          "crc32": "8560e1f3"
+        },
+        {
+          "path": "QFOS_Research_v0.7/experiments/node_test_log.txt",
+          "bytes": 1699,
+          "crc32": "7f373df1"
+        },
+        {
+          "path": "QFOS_Research_v0.7/registry/C3_model_delta.json",
+          "bytes": 4793,
+          "crc32": "512eeaf8"
+        },
+        {
+          "path": "QFOS_Research_v0.7/registry/legacy_v06/cumulative_registry_v06.json",
+          "bytes": 193917,
+          "crc32": "d3355c51"
+        },
+        {
+          "path": "QFOS_Research_v0.7/registry/legacy_v06/model_delta.json",
+          "bytes": 10447,
+          "crc32": "d00809d2"
+        },
+        {
+          "path": "QFOS_Research_v0.7/registry/legacy_v06/run_manifest.json",
+          "bytes": 1498,
+          "crc32": "9e9ef0cd"
+        },
+        {
+          "path": "QFOS_Research_v0.7/registry/legacy_v06/source_audit.json",
+          "bytes": 978,
+          "crc32": "4c2add5d"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/00_REPORT_INDEX.md",
+          "bytes": 5450,
+          "crc32": "7937b350"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/01_Local_MultiAgent_Quant_Research_Architecture.txt",
+          "bytes": 28480,
+          "crc32": "a14a08a1"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/02_Independent_Alpha_Research_II.txt",
+          "bytes": 31710,
+          "crc32": "4acc29ee"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/03_Alpha_Discovery_III_Long_Short_Cash.txt",
+          "bytes": 41384,
+          "crc32": "5d360f0b"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/04_Alpha_Discovery_IV_Regime_Ensemble.txt",
+          "bytes": 26470,
+          "crc32": "dc581205"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/05_Deep_Research_Research_Memory_and_Model_Lineage.md",
+          "bytes": 17041,
+          "crc32": "53452b6d"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/06_v0.2_Independent_Research_and_Registry.txt",
+          "bytes": 26658,
+          "crc32": "ab34a1f9"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/07_v0.2_Package_Report.md",
+          "bytes": 24620,
+          "crc32": "ef6caf61"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/08_Deep_Research_v0.3_Independent_Alpha_and_HMOE.md",
+          "bytes": 40771,
+          "crc32": "468c0121"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/09_v0.3_Alpha_Discovery_Reform.txt",
+          "bytes": 29409,
+          "crc32": "63860dc9"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/10_v0.3_Package_Report.md",
+          "bytes": 8117,
+          "crc32": "67ad34bc"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/11_Deep_Research_v0.4_Low_Correlation_Alpha.md",
+          "bytes": 26761,
+          "crc32": "69b5ae67"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/12_v0.4_PreLive_Empirical_Development.txt",
+          "bytes": 24241,
+          "crc32": "552ec942"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/13_v0.4_Package_Report.md",
+          "bytes": 14859,
+          "crc32": "5ad5547c"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/14_v0.4_PreLive_Handoff.md",
+          "bytes": 6983,
+          "crc32": "8a09d1ca"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/15_Deep_Research_P0_P7_Cumulative_Alpha_PreLive.md",
+          "bytes": 24433,
+          "crc32": "c67ec445"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/16_Archived_P0_P7_Research_Original.txt",
+          "bytes": 24731,
+          "crc32": "90240534"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/17_v0.5_Cumulative_Alpha_and_PreLive.txt",
+          "bytes": 26278,
+          "crc32": "5e0ef64c"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/18_v0.5_Package_Report.md",
+          "bytes": 4895,
+          "crc32": "4da5f10d"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/19_v0.5_PreLive_Handoff.md",
+          "bytes": 4336,
+          "crc32": "d86f1761"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/20_Deep_Research_Conditional_MultiStrategy.md",
+          "bytes": 46533,
+          "crc32": "569aba61"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/21_Archived_Conditional_Research_Original.txt",
+          "bytes": 47544,
+          "crc32": "344a1070"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/22_v0.6_Conditional_Portfolio_Empirical_Development.txt",
+          "bytes": 28962,
+          "crc32": "7eba83ef"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/23_v0.6_Package_Report.md",
+          "bytes": 12187,
+          "crc32": "ee388e3c"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/24_v0.6_Research_Handoff.md",
+          "bytes": 3550,
+          "crc32": "d876ca7f"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/25_Deep_Research_v0.7_EQTOP2_LSCVOL_Regime_Allocation.md",
+          "bytes": 11991,
+          "crc32": "3221d3e3"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/26_v0.7_Empirical_Research_and_Portfolio_Development.md",
+          "bytes": 12958,
+          "crc32": "f5769459"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/27_v0.7_Source_Critical_Audit_and_Research_Corrections.md",
+          "bytes": 5060,
+          "crc32": "dbf98ccf"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/28_v0.7_Execution_Handoff_and_Acceptance_Gates.md",
+          "bytes": 5630,
+          "crc32": "b34a333e"
+        },
+        {
+          "path": "QFOS_Research_v0.7/reports/SOURCE_MANIFEST.json",
+          "bytes": 11551,
+          "crc32": "a449af00"
+        },
+        {
+          "path": "QFOS_Research_v0.7/specs/C3_research_spec.json",
+          "bytes": 2668,
+          "crc32": "81e29962"
+        },
+        {
+          "path": "QFOS_Research_v0.7/tests/test_core.mjs",
+          "bytes": 3674,
+          "crc32": "10c60b84"
+        }
+      ]
+    },
+    {
+      "file": "archive/QFOS_Research_v0.8_original.zip",
+      "crc_pass": true,
+      "members": [
+        {
+          "path": "QFOS_Research_v0.8/PACKAGE_SHA256.json",
+          "bytes": 11589,
+          "crc32": "df95c635"
+        },
+        {
+          "path": "QFOS_Research_v0.8/README.md",
+          "bytes": 1488,
+          "crc32": "bc0ea4a2"
+        },
+        {
+          "path": "QFOS_Research_v0.8/archive/QFOS_Research_v0.7_original.zip",
+          "bytes": 2297368,
+          "crc32": "c861813c"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/audit_actual_sample.py",
+          "bytes": 2119,
+          "crc32": "b413b701"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/collect.py",
+          "bytes": 5175,
+          "crc32": "6146a951"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/conditional_primitives.py",
+          "bytes": 1561,
+          "crc32": "ee1a7b14"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/economic_diagnostics.py",
+          "bytes": 3724,
+          "crc32": "2d2947f4"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/replay.py",
+          "bytes": 9921,
+          "crc32": "36dd0b64"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/run_v08.py",
+          "bytes": 2966,
+          "crc32": "ede274bc"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/verify_dataset_parity.py",
+          "bytes": 3697,
+          "crc32": "c63465b7"
+        },
+        {
+          "path": "QFOS_Research_v0.8/code/verify_parity.py",
+          "bytes": 2668,
+          "crc32": "edea9002"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/C4_70_cells.csv",
+          "bytes": 9437,
+          "crc32": "d21c8c29"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/actual_group_A_ledger_sample.json",
+          "bytes": 3844,
+          "crc32": "42e19d78"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/actual_group_A_projection.json",
+          "bytes": 3856,
+          "crc32": "9e765154"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/actual_sample_audit.json",
+          "bytes": 503,
+          "crc32": "91e5fa0b"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/group_A.csv",
+          "bytes": 4661,
+          "crc32": "23f47de6"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/group_B.csv",
+          "bytes": 4691,
+          "crc32": "d01d6490"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/receipt_fingerprints.csv",
+          "bytes": 445,
+          "crc32": "f667ab58"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/run_manifest.json",
+          "bytes": 1352,
+          "crc32": "c8fd702f"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/source_sample/BTCUSDT_funding_structured.json",
+          "bytes": 2018,
+          "crc32": "bf8efd2f"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/source_sample/BTCUSDT_kline_structured.json",
+          "bytes": 902,
+          "crc32": "e7a90b3a"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/source_sample/manifest.json",
+          "bytes": 461,
+          "crc32": "ef40f587"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_connector/summary_check.json",
+          "bytes": 213,
+          "crc32": "ff5f3c77"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_short_actual/LOO_pivot.csv",
+          "bytes": 620,
+          "crc32": "13d87933"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_short_actual/manifest.json",
+          "bytes": 1183,
+          "crc32": "f8b5f223"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_short_actual/receipt.csv",
+          "bytes": 389,
+          "crc32": "25387bc6"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/C4_short_actual/short_84_cells.csv",
+          "bytes": 8475,
+          "crc32": "7cec32d5"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/REST_probe/manifest.json",
+          "bytes": 291,
+          "crc32": "3a4ec1ff"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/REST_probe_log.txt",
+          "bytes": 3929,
+          "crc32": "f79c47b1"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/SYNTHETIC_parity/loo_SYNTHETIC.json",
+          "bytes": 26661,
+          "crc32": "d606490c"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/SYNTHETIC_parity/parity_summary.json",
+          "bytes": 3557,
+          "crc32": "618c47ae"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/SYNTHETIC_parity/py_10_0.json.gz",
+          "bytes": 566627,
+          "crc32": "8cf42cad"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/SYNTHETIC_parity/py_10_1.json.gz",
+          "bytes": 551361,
+          "crc32": "de53fb59"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/SYNTHETIC_parity/py_20_0.json.gz",
+          "bytes": 556264,
+          "crc32": "80503a61"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/SYNTHETIC_parity/py_40_0.json.gz",
+          "bytes": 536892,
+          "crc32": "eeb8c5b3"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/SYNTHETIC_parity_log.txt",
+          "bytes": 160,
+          "crc32": "6525f279"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/runtime.json",
+          "bytes": 130,
+          "crc32": "51047a4e"
+        },
+        {
+          "path": "QFOS_Research_v0.8/experiments/v08_test_log.txt",
+          "bytes": 1432,
+          "crc32": "be27ef7e"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/code/audit_ledger.py",
+          "bytes": 3634,
+          "crc32": "fed21a6e"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/code/research_core.mjs",
+          "bytes": 7604,
+          "crc32": "8e52f09a"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/code/run_research.mjs",
+          "bytes": 4567,
+          "crc32": "27ca50a4"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/C3_48_cells.csv",
+          "bytes": 5352,
+          "crc32": "476f5f52"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/C3_connector_receipt.json",
+          "bytes": 19487,
+          "crc32": "8476752f"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/C3_transcription_checks.json",
+          "bytes": 179,
+          "crc32": "141eadff"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz",
+          "bytes": 801579,
+          "crc32": "0bd2f08e"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/collection_blockers.json",
+          "bytes": 777,
+          "crc32": "943fa735"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/independent_actual_legacy_pilot_audit.json",
+          "bytes": 1791,
+          "crc32": "a3789dcc"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/independent_synthetic_ledger_audit.json",
+          "bytes": 439,
+          "crc32": "5be33353"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/legacy_v06_actual_pilot/actual_projection.json",
+          "bytes": 4483,
+          "crc32": "80bcf4bb"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/legacy_v06_actual_pilot/exact_timestamp_ledger.csv",
+          "bytes": 1999,
+          "crc32": "56520e21"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/legacy_v06_actual_pilot/legacy60_ledger.csv",
+          "bytes": 1999,
+          "crc32": "c837a8b3"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/legacy_v06_actual_pilot/manifest.json",
+          "bytes": 581,
+          "crc32": "8560e1f3"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/experiments/node_test_log.txt",
+          "bytes": 1699,
+          "crc32": "7f373df1"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/registry/C3_model_delta.json",
+          "bytes": 4793,
+          "crc32": "512eeaf8"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/registry/legacy_v06/cumulative_registry_v06.json",
+          "bytes": 193917,
+          "crc32": "d3355c51"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/registry/legacy_v06/model_delta.json",
+          "bytes": 10447,
+          "crc32": "d00809d2"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/registry/legacy_v06/run_manifest.json",
+          "bytes": 1498,
+          "crc32": "9e9ef0cd"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/registry/legacy_v06/source_audit.json",
+          "bytes": 978,
+          "crc32": "4c2add5d"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/specs/C3_research_spec.json",
+          "bytes": 2668,
+          "crc32": "81e29962"
+        },
+        {
+          "path": "QFOS_Research_v0.8/legacy_v07/tests/test_core.mjs",
+          "bytes": 3674,
+          "crc32": "10c60b84"
+        },
+        {
+          "path": "QFOS_Research_v0.8/registry/C4_model_delta.json",
+          "bytes": 1262,
+          "crc32": "8c667cc8"
+        },
+        {
+          "path": "QFOS_Research_v0.8/registry/C4_trial_cells.json",
+          "bytes": 56625,
+          "crc32": "1efac9e9"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/00_REPORT_INDEX.md",
+          "bytes": 6480,
+          "crc32": "34e0b6da"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/01_Local_MultiAgent_Quant_Research_Architecture.txt",
+          "bytes": 28480,
+          "crc32": "a14a08a1"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/02_Independent_Alpha_Research_II.txt",
+          "bytes": 31710,
+          "crc32": "4acc29ee"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/03_Alpha_Discovery_III_Long_Short_Cash.txt",
+          "bytes": 41384,
+          "crc32": "5d360f0b"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/04_Alpha_Discovery_IV_Regime_Ensemble.txt",
+          "bytes": 26470,
+          "crc32": "dc581205"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/05_Deep_Research_Research_Memory_and_Model_Lineage.md",
+          "bytes": 17041,
+          "crc32": "53452b6d"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/06_v0.2_Independent_Research_and_Registry.txt",
+          "bytes": 26658,
+          "crc32": "ab34a1f9"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/07_v0.2_Package_Report.md",
+          "bytes": 24620,
+          "crc32": "ef6caf61"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/08_Deep_Research_v0.3_Independent_Alpha_and_HMOE.md",
+          "bytes": 40771,
+          "crc32": "468c0121"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/09_v0.3_Alpha_Discovery_Reform.txt",
+          "bytes": 29409,
+          "crc32": "63860dc9"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/10_v0.3_Package_Report.md",
+          "bytes": 8117,
+          "crc32": "67ad34bc"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/11_Deep_Research_v0.4_Low_Correlation_Alpha.md",
+          "bytes": 26761,
+          "crc32": "69b5ae67"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/12_v0.4_PreLive_Empirical_Development.txt",
+          "bytes": 24241,
+          "crc32": "552ec942"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/13_v0.4_Package_Report.md",
+          "bytes": 14859,
+          "crc32": "5ad5547c"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/14_v0.4_PreLive_Handoff.md",
+          "bytes": 6983,
+          "crc32": "8a09d1ca"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/15_Deep_Research_P0_P7_Cumulative_Alpha_PreLive.md",
+          "bytes": 24433,
+          "crc32": "c67ec445"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/16_Archived_P0_P7_Research_Original.txt",
+          "bytes": 24731,
+          "crc32": "90240534"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/17_v0.5_Cumulative_Alpha_and_PreLive.txt",
+          "bytes": 26278,
+          "crc32": "5e0ef64c"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/18_v0.5_Package_Report.md",
+          "bytes": 4895,
+          "crc32": "4da5f10d"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/19_v0.5_PreLive_Handoff.md",
+          "bytes": 4336,
+          "crc32": "d86f1761"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/20_Deep_Research_Conditional_MultiStrategy.md",
+          "bytes": 46533,
+          "crc32": "569aba61"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/21_Archived_Conditional_Research_Original.txt",
+          "bytes": 47544,
+          "crc32": "344a1070"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/22_v0.6_Conditional_Portfolio_Empirical_Development.txt",
+          "bytes": 28962,
+          "crc32": "7eba83ef"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/23_v0.6_Package_Report.md",
+          "bytes": 12187,
+          "crc32": "ee388e3c"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/24_v0.6_Research_Handoff.md",
+          "bytes": 3550,
+          "crc32": "d876ca7f"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/25_Deep_Research_v0.7_EQTOP2_LSCVOL_Regime_Allocation.md",
+          "bytes": 11991,
+          "crc32": "3221d3e3"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/26_v0.7_Empirical_Research_and_Portfolio_Development.md",
+          "bytes": 12958,
+          "crc32": "f5769459"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/27_v0.7_Source_Critical_Audit_and_Research_Corrections.md",
+          "bytes": 5060,
+          "crc32": "dbf98ccf"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/28_v0.7_Execution_Handoff_and_Acceptance_Gates.md",
+          "bytes": 5630,
+          "crc32": "b34a333e"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/29_QFOS_v0.8-v0.10_Full_Evidence_Economic_Families_and_PreLive_Deep_Research.md",
+          "bytes": 25763,
+          "crc32": "45e925ec"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md",
+          "bytes": 10742,
+          "crc32": "950f3d8d"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/31_v0.8_Research_Method_Corrections_and_Economic_Family_Prototypes.md",
+          "bytes": 4824,
+          "crc32": "0946a8c8"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/32_v0.8_Reproduction_Handoff_and_Acceptance_Contract.md",
+          "bytes": 4161,
+          "crc32": "edab0e5e"
+        },
+        {
+          "path": "QFOS_Research_v0.8/reports/SOURCE_MANIFEST.json",
+          "bytes": 12848,
+          "crc32": "b9acb10f"
+        },
+        {
+          "path": "QFOS_Research_v0.8/requirements.txt",
+          "bytes": 29,
+          "crc32": "9562f3ab"
+        },
+        {
+          "path": "QFOS_Research_v0.8/specs/C4_reconstruction_spec.json",
+          "bytes": 1402,
+          "crc32": "2889c8b7"
+        },
+        {
+          "path": "QFOS_Research_v0.8/tests/test_v08.py",
+          "bytes": 3305,
+          "crc32": "7b893f8e"
+        }
+      ]
+    },
+    {
+      "file": "archive/QFOS_Research_v0.9_original.zip",
+      "crc_pass": true,
+      "members": [
+        {
+          "path": "QFOS_Research_v0.9/PACKAGE_SHA256.json",
+          "bytes": 14396,
+          "crc32": "30daa2ac"
+        },
+        {
+          "path": "QFOS_Research_v0.9/README.md",
+          "bytes": 833,
+          "crc32": "8eefe9b5"
+        },
+        {
+          "path": "QFOS_Research_v0.9/archive/QFOS_Research_v0.7_original.zip",
+          "bytes": 2297368,
+          "crc32": "c861813c"
+        },
+        {
+          "path": "QFOS_Research_v0.9/archive/QFOS_Research_v0.8_original.zip",
+          "bytes": 5712187,
+          "crc32": "939beb2c"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/audit_actual_sample.py",
+          "bytes": 2119,
+          "crc32": "b413b701"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/carry_replay.py",
+          "bytes": 4181,
+          "crc32": "cbc085a9"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/collect.py",
+          "bytes": 5175,
+          "crc32": "6146a951"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/conditional_primitives.py",
+          "bytes": 1561,
+          "crc32": "ee1a7b14"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/economic_diagnostics.py",
+          "bytes": 3724,
+          "crc32": "2d2947f4"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/economic_replay.py",
+          "bytes": 7470,
+          "crc32": "85c42fd4"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/replay.py",
+          "bytes": 9921,
+          "crc32": "36dd0b64"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/run_v08.py",
+          "bytes": 2966,
+          "crc32": "ede274bc"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/run_v09.py",
+          "bytes": 3065,
+          "crc32": "10734d92"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/verify_dataset_parity.py",
+          "bytes": 3697,
+          "crc32": "c63465b7"
+        },
+        {
+          "path": "QFOS_Research_v0.9/code/verify_parity.py",
+          "bytes": 2668,
+          "crc32": "edea9002"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/C4_70_cells.csv",
+          "bytes": 9437,
+          "crc32": "d21c8c29"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/actual_group_A_ledger_sample.json",
+          "bytes": 3844,
+          "crc32": "42e19d78"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/actual_group_A_projection.json",
+          "bytes": 3856,
+          "crc32": "9e765154"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/actual_sample_audit.json",
+          "bytes": 503,
+          "crc32": "91e5fa0b"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/group_A.csv",
+          "bytes": 4661,
+          "crc32": "23f47de6"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/group_B.csv",
+          "bytes": 4691,
+          "crc32": "d01d6490"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/receipt_fingerprints.csv",
+          "bytes": 445,
+          "crc32": "f667ab58"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/run_manifest.json",
+          "bytes": 1352,
+          "crc32": "c8fd702f"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/source_sample/BTCUSDT_funding_structured.json",
+          "bytes": 2018,
+          "crc32": "bf8efd2f"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/source_sample/BTCUSDT_kline_structured.json",
+          "bytes": 902,
+          "crc32": "e7a90b3a"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/source_sample/manifest.json",
+          "bytes": 461,
+          "crc32": "ef40f587"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_connector/summary_check.json",
+          "bytes": 213,
+          "crc32": "ff5f3c77"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_short_actual/LOO_pivot.csv",
+          "bytes": 620,
+          "crc32": "13d87933"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_short_actual/manifest.json",
+          "bytes": 1183,
+          "crc32": "f8b5f223"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_short_actual/receipt.csv",
+          "bytes": 389,
+          "crc32": "25387bc6"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C4_short_actual/short_84_cells.csv",
+          "bytes": 8475,
+          "crc32": "7cec32d5"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_carry/carry_36_cells.csv",
+          "bytes": 6311,
+          "crc32": "d709cc1b"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_carry/manifest.json",
+          "bytes": 402,
+          "crc32": "019bf052"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_carry/receipt.csv",
+          "bytes": 804,
+          "crc32": "5708f7c9"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_connector/factor_14.csv",
+          "bytes": 1214,
+          "crc32": "4c503ba2"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_connector/loo_96_cells.csv",
+          "bytes": 3947,
+          "crc32": "a06c2d77"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_connector/main_42_cells.csv",
+          "bytes": 5037,
+          "crc32": "3a53b7c7"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_connector/manifest.json",
+          "bytes": 1093,
+          "crc32": "58381ce8"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_connector/paired_bootstrap_11.csv",
+          "bytes": 686,
+          "crc32": "3f68f7a6"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_connector/receipt.csv",
+          "bytes": 331,
+          "crc32": "c13575c8"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_connector/stress_60_cells.csv",
+          "bytes": 7014,
+          "crc32": "6e0b22ce"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_synthetic/all_test_log.txt",
+          "bytes": 1954,
+          "crc32": "25d42f81"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/C5_synthetic/test_log.txt",
+          "bytes": 621,
+          "crc32": "cc1e14c1"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/REST_probe/manifest.json",
+          "bytes": 291,
+          "crc32": "3a4ec1ff"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/REST_probe_log.txt",
+          "bytes": 3929,
+          "crc32": "f79c47b1"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/SYNTHETIC_parity/loo_SYNTHETIC.json",
+          "bytes": 26661,
+          "crc32": "d606490c"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/SYNTHETIC_parity/parity_summary.json",
+          "bytes": 3557,
+          "crc32": "618c47ae"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/SYNTHETIC_parity/py_10_0.json.gz",
+          "bytes": 566627,
+          "crc32": "8cf42cad"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/SYNTHETIC_parity/py_10_1.json.gz",
+          "bytes": 551361,
+          "crc32": "de53fb59"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/SYNTHETIC_parity/py_20_0.json.gz",
+          "bytes": 556264,
+          "crc32": "80503a61"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/SYNTHETIC_parity/py_40_0.json.gz",
+          "bytes": 536892,
+          "crc32": "eeb8c5b3"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/SYNTHETIC_parity_log.txt",
+          "bytes": 160,
+          "crc32": "6525f279"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/runtime.json",
+          "bytes": 130,
+          "crc32": "51047a4e"
+        },
+        {
+          "path": "QFOS_Research_v0.9/experiments/v08_test_log.txt",
+          "bytes": 1432,
+          "crc32": "be27ef7e"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/code/audit_ledger.py",
+          "bytes": 3634,
+          "crc32": "fed21a6e"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/code/research_core.mjs",
+          "bytes": 7604,
+          "crc32": "8e52f09a"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/code/run_research.mjs",
+          "bytes": 4567,
+          "crc32": "27ca50a4"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/C3_48_cells.csv",
+          "bytes": 5352,
+          "crc32": "476f5f52"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/C3_connector_receipt.json",
+          "bytes": 19487,
+          "crc32": "8476752f"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/C3_transcription_checks.json",
+          "bytes": 179,
+          "crc32": "141eadff"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz",
+          "bytes": 801579,
+          "crc32": "0bd2f08e"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/collection_blockers.json",
+          "bytes": 777,
+          "crc32": "943fa735"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/independent_actual_legacy_pilot_audit.json",
+          "bytes": 1791,
+          "crc32": "a3789dcc"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/independent_synthetic_ledger_audit.json",
+          "bytes": 439,
+          "crc32": "5be33353"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/legacy_v06_actual_pilot/actual_projection.json",
+          "bytes": 4483,
+          "crc32": "80bcf4bb"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/legacy_v06_actual_pilot/exact_timestamp_ledger.csv",
+          "bytes": 1999,
+          "crc32": "56520e21"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/legacy_v06_actual_pilot/legacy60_ledger.csv",
+          "bytes": 1999,
+          "crc32": "c837a8b3"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/legacy_v06_actual_pilot/manifest.json",
+          "bytes": 581,
+          "crc32": "8560e1f3"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/experiments/node_test_log.txt",
+          "bytes": 1699,
+          "crc32": "7f373df1"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/registry/C3_model_delta.json",
+          "bytes": 4793,
+          "crc32": "512eeaf8"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/registry/legacy_v06/cumulative_registry_v06.json",
+          "bytes": 193917,
+          "crc32": "d3355c51"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/registry/legacy_v06/model_delta.json",
+          "bytes": 10447,
+          "crc32": "d00809d2"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/registry/legacy_v06/run_manifest.json",
+          "bytes": 1498,
+          "crc32": "9e9ef0cd"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/registry/legacy_v06/source_audit.json",
+          "bytes": 978,
+          "crc32": "4c2add5d"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/specs/C3_research_spec.json",
+          "bytes": 2668,
+          "crc32": "81e29962"
+        },
+        {
+          "path": "QFOS_Research_v0.9/legacy_v07/tests/test_core.mjs",
+          "bytes": 3674,
+          "crc32": "10c60b84"
+        },
+        {
+          "path": "QFOS_Research_v0.9/registry/C4_model_delta.json",
+          "bytes": 1262,
+          "crc32": "8c667cc8"
+        },
+        {
+          "path": "QFOS_Research_v0.9/registry/C4_trial_cells.json",
+          "bytes": 56625,
+          "crc32": "1efac9e9"
+        },
+        {
+          "path": "QFOS_Research_v0.9/registry/C5_candidate_catalog.csv",
+          "bytes": 7602,
+          "crc32": "7fefeab2"
+        },
+        {
+          "path": "QFOS_Research_v0.9/registry/C5_lineage_index.csv",
+          "bytes": 17797,
+          "crc32": "e7651a3d"
+        },
+        {
+          "path": "QFOS_Research_v0.9/registry/C5_sources.csv",
+          "bytes": 7939,
+          "crc32": "da42f9d0"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/00_REPORT_INDEX.md",
+          "bytes": 6878,
+          "crc32": "473e7c89"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/01_Local_MultiAgent_Quant_Research_Architecture.txt",
+          "bytes": 28480,
+          "crc32": "a14a08a1"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/02_Independent_Alpha_Research_II.txt",
+          "bytes": 31710,
+          "crc32": "4acc29ee"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/03_Alpha_Discovery_III_Long_Short_Cash.txt",
+          "bytes": 41384,
+          "crc32": "5d360f0b"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/04_Alpha_Discovery_IV_Regime_Ensemble.txt",
+          "bytes": 26470,
+          "crc32": "dc581205"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/05_Deep_Research_Research_Memory_and_Model_Lineage.md",
+          "bytes": 17041,
+          "crc32": "53452b6d"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/06_v0.2_Independent_Research_and_Registry.txt",
+          "bytes": 26658,
+          "crc32": "ab34a1f9"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/07_v0.2_Package_Report.md",
+          "bytes": 24620,
+          "crc32": "ef6caf61"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/08_Deep_Research_v0.3_Independent_Alpha_and_HMOE.md",
+          "bytes": 40771,
+          "crc32": "468c0121"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/09_v0.3_Alpha_Discovery_Reform.txt",
+          "bytes": 29409,
+          "crc32": "63860dc9"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/10_v0.3_Package_Report.md",
+          "bytes": 8117,
+          "crc32": "67ad34bc"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/11_Deep_Research_v0.4_Low_Correlation_Alpha.md",
+          "bytes": 26761,
+          "crc32": "69b5ae67"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/12_v0.4_PreLive_Empirical_Development.txt",
+          "bytes": 24241,
+          "crc32": "552ec942"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/13_v0.4_Package_Report.md",
+          "bytes": 14859,
+          "crc32": "5ad5547c"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/14_v0.4_PreLive_Handoff.md",
+          "bytes": 6983,
+          "crc32": "8a09d1ca"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/15_Deep_Research_P0_P7_Cumulative_Alpha_PreLive.md",
+          "bytes": 24433,
+          "crc32": "c67ec445"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/16_Archived_P0_P7_Research_Original.txt",
+          "bytes": 24731,
+          "crc32": "90240534"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/17_v0.5_Cumulative_Alpha_and_PreLive.txt",
+          "bytes": 26278,
+          "crc32": "5e0ef64c"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/18_v0.5_Package_Report.md",
+          "bytes": 4895,
+          "crc32": "4da5f10d"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/19_v0.5_PreLive_Handoff.md",
+          "bytes": 4336,
+          "crc32": "d86f1761"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/20_Deep_Research_Conditional_MultiStrategy.md",
+          "bytes": 46533,
+          "crc32": "569aba61"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/21_Archived_Conditional_Research_Original.txt",
+          "bytes": 47544,
+          "crc32": "344a1070"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/22_v0.6_Conditional_Portfolio_Empirical_Development.txt",
+          "bytes": 28962,
+          "crc32": "7eba83ef"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/23_v0.6_Package_Report.md",
+          "bytes": 12187,
+          "crc32": "ee388e3c"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/24_v0.6_Research_Handoff.md",
+          "bytes": 3550,
+          "crc32": "d876ca7f"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/25_Deep_Research_v0.7_EQTOP2_LSCVOL_Regime_Allocation.md",
+          "bytes": 11991,
+          "crc32": "3221d3e3"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/26_v0.7_Empirical_Research_and_Portfolio_Development.md",
+          "bytes": 12958,
+          "crc32": "f5769459"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/27_v0.7_Source_Critical_Audit_and_Research_Corrections.md",
+          "bytes": 5060,
+          "crc32": "dbf98ccf"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/28_v0.7_Execution_Handoff_and_Acceptance_Gates.md",
+          "bytes": 5630,
+          "crc32": "b34a333e"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/29_QFOS_v0.8-v0.10_Full_Evidence_Economic_Families_and_PreLive_Deep_Research.md",
+          "bytes": 25763,
+          "crc32": "45e925ec"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md",
+          "bytes": 10742,
+          "crc32": "950f3d8d"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/31_v0.8_Research_Method_Corrections_and_Economic_Family_Prototypes.md",
+          "bytes": 4824,
+          "crc32": "0946a8c8"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/32_v0.8_Reproduction_Handoff_and_Acceptance_Contract.md",
+          "bytes": 4161,
+          "crc32": "edab0e5e"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/33_Deep_Research_v0.9_Economic_Family_and_Incremental_Alpha_Original.md",
+          "bytes": 28317,
+          "crc32": "6b2867ca"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/34_v0.9_Economic_Family_Empirical_Development.md",
+          "bytes": 8488,
+          "crc32": "5f5c55ca"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/35_v0.9_Expanded_Strategy_Discovery_and_Community_Evidence.md",
+          "bytes": 8855,
+          "crc32": "20df05ef"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/36_v0.9_Execution_Handoff_and_Acceptance_Gates.md",
+          "bytes": 4596,
+          "crc32": "c24128e3"
+        },
+        {
+          "path": "QFOS_Research_v0.9/reports/SOURCE_MANIFEST.json",
+          "bytes": 14213,
+          "crc32": "bdb23617"
+        },
+        {
+          "path": "QFOS_Research_v0.9/requirements.txt",
+          "bytes": 29,
+          "crc32": "9562f3ab"
+        },
+        {
+          "path": "QFOS_Research_v0.9/specs/C4_reconstruction_spec.json",
+          "bytes": 1402,
+          "crc32": "2889c8b7"
+        },
+        {
+          "path": "QFOS_Research_v0.9/specs/C5_economic_spec.json",
+          "bytes": 2264,
+          "crc32": "9cadc49c"
+        },
+        {
+          "path": "QFOS_Research_v0.9/tests/test_v08.py",
+          "bytes": 3305,
+          "crc32": "7b893f8e"
+        },
+        {
+          "path": "QFOS_Research_v0.9/tests/test_v09.py",
+          "bytes": 3011,
+          "crc32": "a275ed6d"
+        }
+      ]
+    }
+  ],
+  "scope": "full top-level report text read by program, heading/definition inventory; selected substantive reports and core modules semantically reviewed, not a line-by-line audit of every historical archive member",
+  "authority": 0
+}

@@ -1,0 +1,37 @@
+{
+  "status": "ISOLATED_P3B_EXECUTION_POLICY_DIAGNOSTIC",
+  "authority": 0,
+  "parent_dataset_id": "05ff57fa0df1b1114cbd7c9e5adaaac086432cac20d17984331c348815869509",
+  "source": "https://robotwealth.com/reduce-trading-costs-and-boost-profits-with-the-no-trade-region-strategy/",
+  "threshold_nav_weight": 0.005,
+  "policy": "Same-sign nonzero target and current weight, abs(target-current)<=0.005: retain exact old coin quantity; target zero or sign flip or outside band: trade to target. Use open for execution sizing only; no forward prices. If realized post-fee holdings exceed decision-time 6% forecast vol or gross 1, scale proposed holdings down using C7 cap and solve fee fixed point again. Terminal liquidation mandatory. No threshold search. No risk-matched claim; compare risk, exposure, costs and tracking deviation.",
+  "cases": [
+    [
+      0,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      40,
+      0
+    ],
+    [
+      10,
+      1
+    ]
+  ],
+  "models": [
+    "EQ1",
+    "EQ2",
+    "FAM_EW"
+  ],
+  "inference": "HAC14 two-sided and Holm 15 comparisons separately labeled execution policy family; no global multiplicity claim; no promotion",
+  "evaluation": "2024-01-01 UTC open to 2026-12-01 UTC terminal open; 1065 intervals; consumed history"
+}

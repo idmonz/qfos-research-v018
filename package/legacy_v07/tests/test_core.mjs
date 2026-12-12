@@ -1,0 +1,18 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {replay} from '../code/research_core.mjs';import {writeFileSync} from 'node:fs';
+const D=86400000,S=Date.parse('2026-02-22'),N=283,start='2026-08-15',end='2026-12-01';let state=42;function u(){state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296}
+const sy=['BTCUSDT','ETHUSDT','SOLUSDT','BNBUSDT','XRPUSDT','ADAUSDT','DOGEUSDT','LINKUSDT'],data={};
+for(let j=0;j<sy.length;j++){let c=50+20*j,k=[],f=[];for(let t=0;t<N;t++){const o=c;c=o*Math.exp((u()-.48)*.09);k.push([S+t*D,o,Math.max(o,c)*1.01,Math.min(o,c)*.99,c,1e8*(.5+u())]);for(let h=0;h<3;h++)if(t<N-1||h===0)f.push([S+t*D+h*D/3+(h===0&&t%2?1:0),(u()-.45)*.0005,o])}data[sy[j]]={k,f}}
+// Terminal at exact open; remove event after terminal boundary.
+for(const d of Object.values(data))d.f=d.f.filter(r=>r[0]<=Date.parse(end));
+const a=replay(data,10,0,start,end,true),b=replay(data,40,0,start,end,true),lag=replay(data,10,1,start,end,true);
+test('12 models, 109 rows each, terminal flat',()=>{assert.equal(Object.keys(a.ledger).length,12);for(const v of Object.values(a.ledger)){assert.equal(v.length,109);assert(v.at(-1).q.every(x=>x===0))}});
+test('post-fee gross cap and positive nav',()=>{for(const r of [a,b,lag])for(const v of Object.values(r.ledger))for(const row of v){assert(row.gross<=1+1e-9);assert(row.nav>0);assert(row.fee>=0)}});
+test('per-symbol accounting and cumulative identity',()=>{for(const v of Object.values(a.ledger)){let nav=10000;for(const r of v){assert(Math.abs(r.nav-nav-r.price-r.fund+r.fee)<1e-7);assert(Math.abs(r.price-r.priceByAsset.reduce((a,b)=>a+b,0))<1e-8);assert(Math.abs(r.fund-r.fundByAsset.reduce((a,b)=>a+b,0))<1e-8);assert(Math.abs(r.fee-r.feeByAsset.reduce((a,b)=>a+b,0))<1e-8);nav=r.nav}}});
+test('cash baseline exactly zero',()=>{assert(a.ledger.CASH.every(r=>r.nav===10000&&r.gross===0))});
+test('future mutation does not alter prefix',()=>{const x=structuredClone(data);for(const v of Object.values(x)){for(let i=240;i<N;i++)for(let j=1;j<5;j++)v.k[i][j]*=1.2;for(const f of v.f)if(f[0]>=S+240*D)f[1]*=3}const r=replay(x,10,0,start,end,true);for(const m in a.ledger)assert.deepEqual(a.ledger[m].filter(x=>x.t<S+240*D),r.ledger[m].filter(x=>x.t<S+240*D))});
+test('truncated true prefix excluding forced liquidation row',()=>{const x=structuredClone(data),last=S+240*D;for(const v of Object.values(x)){v.k=v.k.slice(0,241);v.f=v.f.filter(r=>r[0]<=last)}const r=replay(x,10,0,start,new Date(last).toISOString().slice(0,10),true);for(const m in a.ledger)assert.deepEqual(a.ledger[m].filter(x=>x.t<last),r.ledger[m].slice(0,-1))});
+test('invalid missing bar or funding gap fails closed',()=>{let x=structuredClone(data);x.BTCUSDT.k.splice(100,1);assert.throws(()=>replay(x,10,0,start,end));x=structuredClone(data);x.ETHUSDT.f.splice(200,3);assert.throws(()=>replay(x,10,0,start,end),/fund grid/)});
+test('gross control and conditional budget bounds',()=>{for(const d of a.diag){assert(d.b.every(x=>x>=0&&x<=1/3));if(d.staticGross>0){const row=a.ledger.C_GROSS_CONTROL.find(r=>r.t===d.t),c=a.ledger.C_SHRINK.find(r=>r.t===d.t);assert(Math.abs(row.gross-c.gross)<1e-9)}}});
+test('shadow labels include fee ownership and exclude terminal fees from prior holding label',()=>{for(const h of Object.values(a.shadow_labels)){assert(h.length>100);for(const x of h)assert(Math.abs(x.ret-(x.holding_price_pnl+x.holding_funding_pnl-x.prior_fee)/x.prior_pretrade_nav)<1e-12)}});
+test('replay deterministic',()=>{assert.deepEqual(a,replay(data,10,0,start,end,true))});
+if(process.env.QFOS_TEST_FIXTURE){writeFileSync(process.env.QFOS_TEST_FIXTURE,JSON.stringify({data,result:a,cost:10}));}

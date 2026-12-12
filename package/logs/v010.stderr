@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\code\run_v11.py", line 38, in <module>
+    p=argparse.ArgumentParser();p.add_argument('dataset');p.add_argument('output');p.add_argument('--loo',action='store_true');p.add_argument('--no-hmm',action='store_true');a=p.parse_args();run(a.dataset,a.output,a.loo,not a.no_hmm)
+                                                                                                                                                                                               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\code\run_v11.py", line 26, in run
+    x,buy=perp_input({s:d[s] for s in sy});r=replay_v10(x,buy,start,end,c,l,hmm);r['dynamic_attribution']={}
+                                             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\code\replay_v10.py", line 40, in replay_v10
+    last_bud=budgets(H,A);last_ref=u
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\code\conditional_v10.py", line 46, in budgets
+    raw=solve(base);active=solve(base&(cnt>=min_active));safe=solve(base&(cnt>=min_active),True)
+                           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\code\conditional_v10.py", line 45, in solve
+    out[idx]=1 if len(idx)==1 else erc(C)[0];return out
+                                   ~~~^^^
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\QFOS_Research_v0.14_P0P1\code\economic_diagnostics.py", line 16, in erc
+    if not r.success or np.max(np.abs(rc-b))>1e-6:raise ValueError('ERC convergence/RC failure')
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ERC convergence/RC failure

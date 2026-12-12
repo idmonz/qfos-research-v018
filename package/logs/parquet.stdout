@@ -1,0 +1,87 @@
+{
+  "lake_id": "d91b37338ad80765e6021dd950f53f41efbbb829e11d2e8b6cfa747677fe5be9",
+  "files": {
+    "kind=klines\\symbol=BTCUSDT\\part-000.parquet": {
+      "sha256": "40ff061e486d37a092b5556e752e605c04a9aae0e34b5742dea1ab12d0050445",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=BTCUSDT\\part-000.parquet": {
+      "sha256": "35a21d3fe09808c025c04e799ed454fe9f928c5e440f21fa59f76ac27ddfe4fd",
+      "rows": 3748
+    },
+    "kind=klines\\symbol=ETHUSDT\\part-000.parquet": {
+      "sha256": "d265a63fa2972405d7a7732c13b34be282d1dfd934fcb4c05dd57f43267d7e99",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=ETHUSDT\\part-000.parquet": {
+      "sha256": "10c0721b0229cd08d7d0ec4c9c9934895eef0432bc2f7ebfb1769f0cbac05877",
+      "rows": 3748
+    },
+    "kind=klines\\symbol=SOLUSDT\\part-000.parquet": {
+      "sha256": "1dc71fceba982d4e46e675e1db030037c3dee1b7ca97038677cca854efebd458",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=SOLUSDT\\part-000.parquet": {
+      "sha256": "da1124be1c5d35dc5fc719d82a0933407564c7afe0dd03bbfaee635de92121b4",
+      "rows": 3748
+    },
+    "kind=klines\\symbol=BNBUSDT\\part-000.parquet": {
+      "sha256": "079f6a919dff6b8608eccd466302ee69364e0052b5a9d106e9ce8a0bd4ff5933",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=BNBUSDT\\part-000.parquet": {
+      "sha256": "dcfa658d86dca05468049eb417465e34c628d0960ddfeb01884ff35963b3a5f8",
+      "rows": 3748
+    },
+    "kind=klines\\symbol=XRPUSDT\\part-000.parquet": {
+      "sha256": "908e97ad909221981fec96f1ef3f7bc52f3a3361cbd1ce59b92b43f4eeb6b15b",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=XRPUSDT\\part-000.parquet": {
+      "sha256": "5b72d42452b4eb12a7466b736ded87bd1add1c666c4e7559b887df91f7537d7a",
+      "rows": 3748
+    },
+    "kind=klines\\symbol=ADAUSDT\\part-000.parquet": {
+      "sha256": "3c2f0668158832a9e48d03122f66439f688a7585c8516cd175b25b9ba6cab9fb",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=ADAUSDT\\part-000.parquet": {
+      "sha256": "dbe13a239a712ed18d7876a0b0eb9e84fc2f8acd0d7c22069be17b9e4a5e74db",
+      "rows": 3748
+    },
+    "kind=klines\\symbol=DOGEUSDT\\part-000.parquet": {
+      "sha256": "75209b2dcd9053106fc0ca2fe7616fb6a6e1132d893b69d6b23f76252e57ae26",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=DOGEUSDT\\part-000.parquet": {
+      "sha256": "8d16632d29ff541d80a8ed19039876e531b69dafed9990b8b9c34e5138d07d75",
+      "rows": 3748
+    },
+    "kind=klines\\symbol=LINKUSDT\\part-000.parquet": {
+      "sha256": "0e50ec575a8c30a4095069ca96956b7137cc2695d377c824528d2a136ec73a1b",
+      "rows": 1250
+    },
+    "kind=funding\\symbol=LINKUSDT\\part-000.parquet": {
+      "sha256": "4da0d496bf86a38955a5eb218adf9233b859d5899176e1cdee34366a24131bb6",
+      "rows": 3748
+    },
+    "kind=spot\\symbol=BTCUSDT\\part-000.parquet": {
+      "sha256": "3a1b23ea71bc65254e1383015ba2903e6c8f450db001770aa7eed05e778bcbac",
+      "rows": 1066
+    },
+    "kind=mark\\symbol=BTCUSDT\\part-000.parquet": {
+      "sha256": "1806ee28ade85b4a77d1f040a08f124982a0eed48633344011928adc83165b34",
+      "rows": 1066
+    },
+    "kind=spot\\symbol=ETHUSDT\\part-000.parquet": {
+      "sha256": "ff309a7df81e10cd948c77282d2e02d10deca513148adfac047b4ce1c275d248",
+      "rows": 1066
+    },
+    "kind=mark\\symbol=ETHUSDT\\part-000.parquet": {
+      "sha256": "4d97eb1086a14397dccd28f24f6587cc67c1f35124257df77c23678bf5d9743c",
+      "rows": 1066
+    }
+  },
+  "authority": 0,
+  "format": "Parquet-derived-not-source"
+}

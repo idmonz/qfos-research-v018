@@ -1,0 +1,1423 @@
+[
+  {
+    "file": "reports/00_REPORT_INDEX.md",
+    "sha256": "fa359dcd1cfb102b497cc7fa1f532ee17e15b6e948e649f4de8febad32318e31",
+    "lines": 54,
+    "headings": [
+      "# QFOS 누적 연구 보고서 인덱스",
+      "## 읽기 순서"
+    ]
+  },
+  {
+    "file": "reports/05_Deep_Research_Research_Memory_and_Model_Lineage.md",
+    "sha256": "0f7f30937b10a96a54ee501de2a6f21da4daa354ffb58b6a89ddc8fa082997bf",
+    "lines": 96,
+    "headings": [
+      "# QFOS Quant Alpha 심층 자료조사 및 영구 연구 자산화 보고서",
+      "## 연구 기록 감사와 영구 보존",
+      "## 모델 레지스트리 감사와 명세 수정",
+      "## 실험 원장 재구성과 현재 증거 수준",
+      "## 외부 GitHub·논문·실무 기록에서 얻은 신규 근거",
+      "## 직접 개발로 연결할 우선 연구",
+      "## 보존 산출물과 현재 판정"
+    ]
+  },
+  {
+    "file": "reports/07_v0.2_Package_Report.md",
+    "sha256": "e4c1808c5856c660076c1428ffb492ea7a7a97d12d04f9123654f59bc8cfbdc9",
+    "lines": 226,
+    "headings": [
+      "# QFOS Independent Research & Model Lineage v0.2",
+      "## 1. Executive summary",
+      "## 2. 원문·모델 계보 및 증거 감사",
+      "### 기존 성과를 해석할 때 주의할 점",
+      "## 3. v0.2 사양 (신규 실험)",
+      "### 3.1 데이터 및 시간 계약",
+      "### 3.2 회계 및 포지션",
+      "### 3.3 모델 및 계보",
+      "## 4. 신규 결과 A (2025–2026.11, Group A)",
+      "### 4.1 상대강도 개선 실패",
+      "### 4.2 충격 전략",
+      "### 4.3 비용 및 지연 민감도",
+      "### 4.4 10bp/lag0 PnL 귀속 (초기 10,000 USDT)",
+      "## 5. Group B 2024–2025 반증",
+      "## 6. 개선 연구: HMOE-Lite v0.2 명세 (제안, 미실행)",
+      "### 6.1 3단계 상태",
+      "### 6.2 다음 실험을 위한 고정 비교 계약",
+      "## 7. Pine 및 외부 연구 적용",
+      "## 8. 재현, 증거 수준, 운영 인계",
+      "## 9. 명시적 연구 한계 및 의사결정",
+      "## 10. 최종 판정"
+    ]
+  },
+  {
+    "file": "reports/08_Deep_Research_v0.3_Independent_Alpha_and_HMOE.md",
+    "sha256": "6207b405743f48808d4e6682835fc1fd971d6f430451a7b6890c4f2b80b284d8",
+    "lines": 493,
+    "headings": [
+      "# QFOS v0.3 후속 심층 리서치 — 독립 수익원 발굴, 실패 진단, HMOE 재설계 및 재현 가능한 실험 명세",
+      "## 연구 자료 감사와 v0.2에서 바로 수정해야 할 점",
+      "## 외부 증거 매트릭스와 이번에 새로 얻은 결론",
+      "## 기존 실패를 v0.3의 식별 실험으로 바꾸는 방법",
+      "## v0.3 신규 모델 후보와 모델 계보",
+      "## HMOE를 더 복잡하게 만들기 전에 거쳐야 할 비교 계층",
+      "## 데이터·검증·Research Memory를 v0.3에서 고정할 명세",
+      "## 다음 직접 실행 순서와 Codex 일괄 구현 명세"
+    ]
+  },
+  {
+    "file": "reports/10_v0.3_Package_Report.md",
+    "sha256": "2c78b3790ef73188455f8870c5f3b3101113111d65c2ba7c010577c2bc288158",
+    "lines": 49,
+    "headings": [
+      "# QFOS v0.3 — Evidence-first 실증 연구 및 연구 병목 사후감사",
+      "## 범위",
+      "## 실험 설계",
+      "## 결과 1 — 앙상블 난이도 사다리",
+      "## 결과 2 — X01 별도 BTC 헤지 식별 실험",
+      "## 다음 실험의 결정",
+      "## 연구 한계"
+    ]
+  },
+  {
+    "file": "reports/11_Deep_Research_v0.4_Low_Correlation_Alpha.md",
+    "sha256": "c16e3e3875e95e06012603ac255925f32c3f593223b9b77db9cbb777803945bb",
+    "lines": 316,
+    "headings": [
+      "# QFOS v0.4 심층 연구 — 저상관 독립 수익원 발굴과 기존 알파의 재설계",
+      "## 현재 연구 상태와 v0.3 감사",
+      "## 저상관 신규 알파 후보의 우선순위",
+      "## 기존 전략의 개선 방향",
+      "### X01 — 상대강도는 “수익률”보다 위험 분해부터",
+      "### SHOCK — 일봉 반전에서 event-time classification으로",
+      "### FUND — 펀딩 전략이 아니라 basis–funding relative value family로 재분류",
+      "### T30 / CORE — 압축 돌파는 mutation이 아니라 독립 대조군으로",
+      "### HMOE — Hard Gate를 버리고 confidence-weighted sizing으로",
+      "## “낮은 상관관계”를 검증하는 계약",
+      "## v0.4 실행 실험군",
+      "## 최종 v0.4 연구 판정"
+    ]
+  },
+  {
+    "file": "reports/13_v0.4_Package_Report.md",
+    "sha256": "91953c11ffcf4fa6eefe4d00ad81ee9486447ac8d61abe960fda954dff831131",
+    "lines": 85,
+    "headings": [
+      "# QFOS v0.4 — 저상관 수익원 검증과 실거래 준비 감사",
+      "## 1. 목적과 결론",
+      "## 2. 실험과 데이터 계약",
+      "## 3. 모델 명세와 계보",
+      "## 4. 결과",
+      "### 4.1 Group A (왕복 10bp)",
+      "### 4.2 Low dependence vs economic merit",
+      "### 4.3 X01 source of P&L and cross-universe failure",
+      "### 4.4 Risk target and Soft Gate",
+      "### 4.5 Mark stress",
+      "### 4.6 Intraday SHOCK",
+      "## 5. P0 evidence breakthrough and local implementation",
+      "## 6. Evidence-first root cause and lessons",
+      "## 7. Pre-live acceptance / integration",
+      "## 8. Remaining alpha families",
+      "## 9. Final disposition"
+    ]
+  },
+  {
+    "file": "reports/14_v0.4_PreLive_Handoff.md",
+    "sha256": "d80b5b78d0587b9c94ba1ef263b172ed4aa474b60e134b4c1dabe147a4a7e4d5",
+    "lines": 37,
+    "headings": [
+      "# Codex 통합 작업명세 — QFOS v0.4 연구를 Shadow 직전 검증으로 연결",
+      "## 0. 첫 번째 작업: 실제 raw/ledger 재현",
+      "## 1. 기존 repository 적용",
+      "## 2. 승격 gate (연구용 제안, 사용자 승인 전 확정 아님)",
+      "## 3. Research order after P0"
+    ]
+  },
+  {
+    "file": "reports/15_Deep_Research_P0_P7_Cumulative_Alpha_PreLive.md",
+    "sha256": "0f8f489bdbc30bc06fdf20a806324588e41ee9d4fae5c444126be5949c42621a",
+    "lines": 299,
+    "headings": [
+      "# QFOS P0–P7 딥리서치 — 누적 알파 보존, 데이터 인프라 감사, Pre-Live 완성 로드맵",
+      "## 누적 전략을 다시 보면, 수익 난 방향성 후보는 분명 여러 개였다",
+      "## 데이터 인프라 감사 — AWS·R2는 “있다”와 “여기서 읽었다”를 분리해야 한다",
+      "## P0–P2 — 경제성 검증을 다시 설계한다",
+      "## P3–P5 — 포트폴리오와 Shadow를 연구 코드와 분리한다",
+      "## P6–P7 — 진짜 OOS는 이제부터 시작된다",
+      "## Codex용 dependency DAG와 재현 계약",
+      "## 최종 연구 판단"
+    ]
+  },
+  {
+    "file": "reports/18_v0.5_Package_Report.md",
+    "sha256": "8828780da65a110a22500b35d23b4cd72649feaa9e0de898ecc7ab9133262b84",
+    "lines": 33,
+    "headings": [
+      "# QFOS v0.5 — 누적 알파 재평가 및 Pre-Live 개발 기록",
+      "## 이번에 실제 완료한 작업",
+      "## 실제 결과 핵심 (CAGR %, 10bp)",
+      "## Next acceptance"
+    ]
+  },
+  {
+    "file": "reports/19_v0.5_PreLive_Handoff.md",
+    "sha256": "843d49c31f585c60627be3fb75efd48b3a1d038bc9d343426510871c67697473",
+    "lines": 21,
+    "headings": [
+      "# 기존 QFOS에 통합할 최소 작업 명세",
+      "## P0 — 저장소 재활용",
+      "## P1/P2 — 경제성",
+      "## P3–P5 — 실제 통합",
+      "## P6–P7"
+    ]
+  },
+  {
+    "file": "reports/20_Deep_Research_Conditional_MultiStrategy.md",
+    "sha256": "de8f0e19865c1380c43c201799760e1edaffa035d84e3a67d6ae848078147fef",
+    "lines": 1012,
+    "headings": [
+      "# QFOS 조건부 멀티전략 포트폴리오 딥리서치",
+      "## 현재 증거가 말하는 핵심 방향",
+      "## 조사된 외부 증거와 코드 생태계",
+      "## 조건부 멀티전략 포트폴리오 설계",
+      "### 시장 상태와 자산 상태를 분리하는 최소 feature set",
+      "### 전략별 조건부 순기대수익",
+      "### family 중복과 residual alpha",
+      "### 기본 allocator",
+      "### optimizer 대안",
+      "## 핵심 전략별 다음 실증 연구",
+      "### 방향성 계열",
+      "### X01과 상대강도",
+      "### SHOCK-LONG",
+      "### FUND",
+      "### 단기 횡단면 반전",
+      "### T01 원형",
+      "## M3·F2 미시구조 연구와 실행 현실성",
+      "## 재현·과최적화·전향 검증 프로토콜",
+      "### 먼저 해결해야 할 코드 감사 항목",
+      "### 데이터 식별 계약",
+      "### 시계열 검증",
+      "### 반드시 존재해야 하는 negative controls",
+      "### prospective freeze",
+      "## 직접 구현할 최소 연구 배치와 Codex 인수 명세",
+      "### Baseline matrix",
+      "### 승격 기준",
+      "### Codex one-shot 작업 계약",
+      "## 최종 연구 판단"
+    ]
+  },
+  {
+    "file": "reports/23_v0.6_Package_Report.md",
+    "sha256": "d39fc647b1c7ef934c545109957d805ddea14adcc40b8143f42a8833a4681ad0",
+    "lines": 80,
+    "headings": [
+      "# QFOS v0.6 — 조건부 멀티전략 실증 개발",
+      "## 결론",
+      "## 1. 보고서별 계승",
+      "## 2. C0 설계와 실행",
+      "### C0 주요 결과 (CAGR%, MDD%)",
+      "## 3. C2 통합 유니버스",
+      "## 4. P0 proof and code",
+      "## 5. Decision and next research"
+    ]
+  },
+  {
+    "file": "reports/24_v0.6_Research_Handoff.md",
+    "sha256": "d082d4231b753fa258e2cc2e7b0f45e36e0f16f315788ca53b022a4bc64f311e",
+    "lines": 24,
+    "headings": [
+      "# QFOS v0.6 다음 실행 계약 (기존 runner/Codex 통합용)",
+      "# 20,40bp도 동일. actual ledger와 보존 CSV 대조; 결과 불일치하면 원인 기록."
+    ]
+  },
+  {
+    "file": "reports/25_Deep_Research_v0.7_EQTOP2_LSCVOL_Regime_Allocation.md",
+    "sha256": "be1c98c28d244a10f74603664f2992dd9b800e677b79c922569faf956c9b01d0",
+    "lines": 39,
+    "headings": [
+      "# 파일·보고서 보존 및 무결성",
+      "# 전략·시장 환경 문헌 고찰",
+      "## 암호화폐 다변화 효과와 모멘텀",
+      "## 리스크 기반·헤지 전략 비교",
+      "## 레짐 식별 및 ML 기반 배분",
+      "## 실행환경·위험 요소",
+      "## 통계적 검증과 리스크 관리",
+      "# Ridge Gate 실패 분석 및 향후 계획",
+      "# 결론 및 권고사항"
+    ]
+  },
+  {
+    "file": "reports/26_v0.7_Empirical_Research_and_Portfolio_Development.md",
+    "sha256": "c75484c6c20b9b8887aa5f8288bf2656e79d35d8fff1250c378d54a4b6be3d63",
+    "lines": 92,
+    "headings": [
+      "# QFOS Research v0.7 — 독립 전략 경제성 검증과 조건부 포트폴리오 개발",
+      "## 1. 연구 결과 요약",
+      "## 2. 딥리서치에서 실제로 구현한 항목",
+      "## 3. 설계 명세",
+      "### A와 B",
+      "### C: 조건부 sleeve 배분",
+      "## 4. 실제 경제성 결과(C3)",
+      "### A — direction remains research priority, not approval",
+      "### B — dispersion benefits more convincing than model complexity in this sample",
+      "### C — failure retained; no overfitting rescue",
+      "## 5. P0–P7 state and promotion gates",
+      "## 6. Decision and next research direction"
+    ]
+  },
+  {
+    "file": "reports/27_v0.7_Source_Critical_Audit_and_Research_Corrections.md",
+    "sha256": "e207f9ae8bdd175e243fd2b1a99f9a916c05d642b139f12272e46208c0378379",
+    "lines": 27,
+    "headings": [
+      "# v0.7 딥리서치 출처·방법론 교정 및 검증 근거",
+      "## 이번에 직접 확인한 외부 출처 (2026-12-11)"
+    ]
+  },
+  {
+    "file": "reports/28_v0.7_Execution_Handoff_and_Acceptance_Gates.md",
+    "sha256": "8c3bb2a2c015a1a3efc88a9e1d839e35eb31165bf3e2fbc0b013bc7118167d23",
+    "lines": 39,
+    "headings": [
+      "# v0.7 실행 인계 및 다음 단계 검수 계약",
+      "## 로컬 실행",
+      "# Linux/macOS synthetic fixture generation, or set QFOS_TEST_FIXTURE in Windows",
+      "# C3 exact date/config; independent local source capture",
+      "# longer common sample, not prospective",
+      "## Acceptance order",
+      "## Blockers and non-completion"
+    ]
+  },
+  {
+    "file": "reports/29_QFOS_v0.8-v0.10_Full_Evidence_Economic_Families_and_PreLive_Deep_Research.md",
+    "sha256": "41aed579f8645f155848898acddcbd3471fccfd81c9bb50605f7c2c3dfed882b",
+    "lines": 150,
+    "headings": [
+      "# v0.8: Full Evidence Reconstruction (재현성 확보)",
+      "## 주요 문헌 참고",
+      "# v0.9: Economic Family Portfolio (경제계군별 포트폴리오)",
+      "## 참고 문헌",
+      "# v0.10: Conditional Hierarchical Allocation (조건부 계층적 배분)",
+      "## 참고 문헌",
+      "# Pre-Live Acceptance (운영 전 검증 및 승인)",
+      "## 참고 자료"
+    ]
+  },
+  {
+    "file": "reports/30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md",
+    "sha256": "92cff6a690aef0754f92ba420aeefecae53eb26852cdde6377ec8c2777fa2503",
+    "lines": 71,
+    "headings": [
+      "# QFOS v0.8 — 장기 실증 재구축 및 독립 신호·회계 재생",
+      "## 1. 개발 범위와 증거",
+      "## 2. 핵심 발견 — 지급가격 결측의 분리",
+      "## 3. C4 비교 계약",
+      "## 4. 장기 실험 결과",
+      "### A — LSC-VOL 위험 조절 자체가 새로운 알파가 아니다",
+      "### B — Top2 분산 가설의 범위 제한",
+      "### C — 정적 3 sleeve와 adaptive 구분",
+      "## 5. 독립 구현과 검증",
+      "## 6. 남은 증거와 결정",
+      "## 7. 추가 8자산 공통 구간 실제 재검증 및 LOO"
+    ]
+  },
+  {
+    "file": "reports/31_v0.8_Research_Method_Corrections_and_Economic_Family_Prototypes.md",
+    "sha256": "2427c69d9e20e1687e83beabc485b3778f604e67d5bb6e587f7c560035328873",
+    "lines": 31,
+    "headings": [
+      "# v0.8 — 딥리서치 교정 및 v0.9/v0.10 검증용 구성요소",
+      "## v0.9 구성요소",
+      "## v0.10 구성요소",
+      "## Pre-Live"
+    ]
+  },
+  {
+    "file": "reports/32_v0.8_Reproduction_Handoff_and_Acceptance_Contract.md",
+    "sha256": "d1f6473b4e82cff73cf6b916602437b6153dd957065f84cebd97b0fe51794441",
+    "lines": 44,
+    "headings": [
+      "# v0.8 실행 인계 및 수용 계약",
+      "## 로컬 재현 순서",
+      "# 네트워크 가능한 환경에서만: 2024~2026 장기 데이터",
+      "# exact C3 비교 window (데이터가 수정되었는지 fingerprint 비교)",
+      "## 수용 게이트",
+      "### 추가 실제 단기 LOO 및 local actual parity runner"
+    ]
+  },
+  {
+    "file": "reports/33_Deep_Research_v0.9_Economic_Family_and_Incremental_Alpha_Original.md",
+    "sha256": "0f1d5eb36750de267408b461ed91b9fb43e85b40aa2e7e078566fd1c7d403415",
+    "lines": 96,
+    "headings": [
+      "# **QFOS v0.9–v0.10: 독립 알파 검증 및 경제가중 포트폴리오 심층 연구**",
+      "## 1. 기존 전략 목록·중복성·보존 정책",
+      "## 2. 전체 원자료 보존 및 재구축 방안",
+      "## 3. 동일 위험 비교(동일 총위험·동일 레버리지)",
+      "## 4. 경제적 요인 분해 (Factor Attribution)",
+      "## 5. 기존 전략 튜닝 및 확장",
+      "## 6. 포트폴리오 A/B/C 구조 및 검증 설계",
+      "## 7. 백테스트 검증 강화",
+      "## 8. v0.9 실행 사양 제안",
+      "## **참고 자료 (출처 예시)**"
+    ]
+  },
+  {
+    "file": "reports/34_v0.9_Economic_Family_Empirical_Development.md",
+    "sha256": "c8d76b057dae3c9adf969f75afaa543faf72657ab3413792fd514dbade21785f",
+    "lines": 44,
+    "headings": [
+      "# 34 — v0.9 경제적 전략군 및 동일위험 실증 개발",
+      "## 1. 원래 계획 및 원문 교정",
+      "## 2. 데이터와 실행 범위",
+      "## 3. 기존 전략 유지 및 위험 비교",
+      "## 4. 경제적 가족의 결합",
+      "## 5. 경제적 요인과 한계 기여",
+      "## 6. 신규 신호 실제 실험",
+      "## 7. Carry track (C5-CARRY)",
+      "## 8. Evidence accounting"
+    ]
+  },
+  {
+    "file": "reports/35_v0.9_Expanded_Strategy_Discovery_and_Community_Evidence.md",
+    "sha256": "ecba98e8397c0ad8f5a970feb6a2cf32faa0d5fb88bb3c82dc0779b22ded6c6e",
+    "lines": 28,
+    "headings": [
+      "# 35 — 신규 전략 심층 탐색 및 경제적 수익원 확장",
+      "## 조사 원칙",
+      "## 우선순위 1 — 기존 자산 데이터로 증분 경제성 검증",
+      "## 우선순위 2 — 가격 방향과 다른 수익원",
+      "## 우선순위 3 — 파생 및 미시구조 신규 데이터",
+      "## 포트폴리오 구조 및 승급"
+    ]
+  },
+  {
+    "file": "reports/36_v0.9_Execution_Handoff_and_Acceptance_Gates.md",
+    "sha256": "d00392a9b4135c9abcf3f733de0c3ecd827a241008bf28ab0bf892d9b765336b",
+    "lines": 24,
+    "headings": [
+      "# 36 — v0.9 실행 인계 및 원래 계획 복귀",
+      "## P0. 먼저 원자료 복원",
+      "## P1. 기존 v0.8 actual parity, C5 실제 full replay",
+      "## P2. 동일 위험 및 요인분해 보완",
+      "## P3. 후보 우선 실험 순서",
+      "## P4. 조건부 배분과 최종 승인",
+      "## 파일 및 증거 상태"
+    ]
+  },
+  {
+    "file": "reports/37_Deep_Research_v0.10_Roadmap_Original.md",
+    "sha256": "105c7c869c7121f0c713dfcc13dad3541d43d6bb6b3fe275bba0580c4c251497",
+    "lines": 88,
+    "headings": [
+      "## 1. A — 방향성 전략 (Directional)",
+      "## 2. B — 경제적 전략군 (Economic Families)",
+      "## 3. D — 캐리 및 상대가치 전략 (Carry & RV)",
+      "## 4. E — 실행 알파 (Execution Alpha)",
+      "## 5. F — 대체 리스크프리미엄 (Alternative Risk Premia)",
+      "## 6. C — 계층적 조건부 배분 (Conditional Hierarchical Allocation)",
+      "## 7. 기술 구현 및 검증 계획",
+      "## 8. 선행 연구 및 커뮤니티 참고",
+      "## 9. 거버넌스와 한계"
+    ]
+  },
+  {
+    "file": "reports/38_v0.10_Activity_Aware_Allocation_and_Two_Window_Empirical_Development.md",
+    "sha256": "683eb7dcd9f8ab5bd02c1692b89f8ec525f7986c42d6048c9f74adfa01a7a84d",
+    "lines": 58,
+    "headings": [
+      "# 38 — v0.10 Activity-aware allocation and two-window empirical development",
+      "## 1. Contract and data",
+      "## 2. A/B preserved and expanded",
+      "## 3. Sparse sleeve risk allocation",
+      "## 4. Hierarchy",
+      "## 5. Evidence boundaries"
+    ]
+  },
+  {
+    "file": "reports/39_v0.10_Capital_Aware_Carry_Execution_and_Source_Corrections.md",
+    "sha256": "f2008991c781aad55f8709b5a50b2d945619c19d54826f003efad380ae5e8aad",
+    "lines": 39,
+    "headings": [
+      "# 39 — v0.10 capital-aware carry, execution primitives and source corrections",
+      "## D: actual market carry stress",
+      "## E: execution / grid / market making",
+      "## F: alternative risk",
+      "## Unified gate",
+      "## Source correction ledger (report 37 retained verbatim)"
+    ]
+  },
+  {
+    "file": "reports/40_v0.10_Reproducible_Research_Handoff_and_Acceptance.md",
+    "sha256": "ac63727822190bed941c593311c4cd057ed4cedc2617f268c70615dd0344213e",
+    "lines": 29,
+    "headings": [
+      "# 40 — v0.10 reproducible research handoff and acceptance",
+      "## Status against original plan (not replacement of official P0–P7)",
+      "## Local reproducibility",
+      "## Tests and evidence inventory",
+      "## Required acceptance sequence"
+    ]
+  },
+  {
+    "file": "code/alternative_v10.py",
+    "sha256": "787bd0c04d08732099b83518e7f6b15a321a95f863dc4accef6cfa775ead96ef",
+    "lines": 19,
+    "definitions": [
+      "put_spread_terminal",
+      "event_asof"
+    ]
+  },
+  {
+    "file": "code/archive_v10.py",
+    "sha256": "0701d3073baa32238262fafee197c43e702d7c5d839ebd2f5473202ec5d2403f",
+    "lines": 80,
+    "definitions": [
+      "archive_url",
+      "verify_zip",
+      "fetch",
+      "mirror",
+      "normalized_timestamp",
+      "read_klines",
+      "periods",
+      "main"
+    ]
+  },
+  {
+    "file": "code/audit_actual_sample.py",
+    "sha256": "ad33bdceb60add8191d144cede6fd5cd85db0791b1123cc52720e986f62a3c52",
+    "lines": 21,
+    "definitions": [
+      "read"
+    ]
+  },
+  {
+    "file": "code/audit_carry_sample.py",
+    "sha256": "bdcabd04bc7d8404408c6d61b8fb61fdca1d6f49f53465bffcfb3dd449e71ed4",
+    "lines": 18,
+    "definitions": [
+      "audit"
+    ]
+  },
+  {
+    "file": "code/carry_margin_v10.py",
+    "sha256": "ac3d64d98d82060da3ff4ff79df882483826f03585cf3226e0ac9a57389d1db8",
+    "lines": 48,
+    "definitions": [
+      "replay_margin"
+    ]
+  },
+  {
+    "file": "code/carry_replay.py",
+    "sha256": "96b32b223fcf1761d467315078673af83a23b332cac4960ae7cd471b6a4749fc",
+    "lines": 55,
+    "definitions": [
+      "replay"
+    ]
+  },
+  {
+    "file": "code/collect.py",
+    "sha256": "fa61c02bdcc0ee7a73498791da409607b9bd0aaa9c141e4f12488008256a9411",
+    "lines": 79,
+    "definitions": [
+      "sha",
+      "canon",
+      "put",
+      "load",
+      "collect",
+      "project"
+    ]
+  },
+  {
+    "file": "code/conditional_primitives.py",
+    "sha256": "7a0569b5de72835a223a6fedc7d64ff9a3fb8d254022aca8777817cf518d4b43",
+    "lines": 23,
+    "definitions": [
+      "forward_filter",
+      "conditional_mean_calendar"
+    ]
+  },
+  {
+    "file": "code/conditional_v10.py",
+    "sha256": "191383a7ec88ff20b64d398fde266e7818dcb8eee6b4746fcccd0468ad8d33ed",
+    "lines": 92,
+    "definitions": [
+      "beta_project",
+      "rank_buffer",
+      "budgets",
+      "market_budget",
+      "fit_hmm",
+      "hmm_predict",
+      "soft_state_budget"
+    ]
+  },
+  {
+    "file": "code/dataset_v10.py",
+    "sha256": "b9b54248b3ee8211af5e0962d4bbf219134f66c019a1fc8448beb3320fc48e90",
+    "lines": 107,
+    "definitions": [
+      "request",
+      "get_page",
+      "normalize",
+      "collect_v10",
+      "verify_dataset",
+      "perp_input"
+    ]
+  },
+  {
+    "file": "code/economic_diagnostics.py",
+    "sha256": "9cef7d98d9fe720d46fba38d0b9d96d87e3d26a1ee28049677de2e80a653af10",
+    "lines": 52,
+    "definitions": [
+      "erc",
+      "shrink_cov",
+      "hac_factor",
+      "paired_block_ci",
+      "pit_eligible"
+    ]
+  },
+  {
+    "file": "code/economic_replay.py",
+    "sha256": "4bfef256903ef974d0bdb4c7b4560d675608239241f47435c8a6e3bde4e145ec",
+    "lines": 75,
+    "definitions": [
+      "target_panel",
+      "replay_economic"
+    ]
+  },
+  {
+    "file": "code/evidence_v10.py",
+    "sha256": "b9f65b3c3f0b166efc7c38969e46dcdd79a9b6f190c44e13357b8c11af104089",
+    "lines": 17,
+    "definitions": [
+      "simultaneous_ci",
+      "global_gate"
+    ]
+  },
+  {
+    "file": "code/execution_v10.py",
+    "sha256": "3e736de80e80b2f395a5ab31d926dfec8ce5860dd91cd17e4010d8a68048b9f5",
+    "lines": 81,
+    "definitions": [
+      "Order",
+      "Replay",
+      "inventory_quote"
+    ]
+  },
+  {
+    "file": "code/replay.py",
+    "sha256": "3ff7190404dea7a10f8d738d51135493a34e0f955ed865d16584320e5cd44fda",
+    "lines": 110,
+    "definitions": [
+      "ms",
+      "require",
+      "arrays",
+      "signals",
+      "account_step",
+      "hac",
+      "replay",
+      "static_replay"
+    ]
+  },
+  {
+    "file": "code/replay_v10.py",
+    "sha256": "fbbab2daeb01de0e67d74922e61f876e93a30e8f9fce66468fe5d04a02d90e8b",
+    "lines": 82,
+    "definitions": [
+      "json_ready",
+      "replay_v10"
+    ]
+  },
+  {
+    "file": "code/risk_gate_v10.py",
+    "sha256": "27e50855d1059d6be9fedec65f5bda810be5f7c98795deb78a2d44212fac1c78",
+    "lines": 26,
+    "definitions": [
+      "research_gate"
+    ]
+  },
+  {
+    "file": "code/run_v08.py",
+    "sha256": "50367e0ecf55d3f8ea7269f5f4ca4a70444b4ad0b6191ede8faf53cc183bcd13",
+    "lines": 27,
+    "definitions": [
+      "main"
+    ]
+  },
+  {
+    "file": "code/run_v09.py",
+    "sha256": "66a920b28b96cccf6cc1f4d569a69b5d50fa0e6b0ddd55404fdcf7b80aefa92f",
+    "lines": 34,
+    "definitions": [
+      "verified_dataset",
+      "main"
+    ]
+  },
+  {
+    "file": "code/run_v10.py",
+    "sha256": "fb661f7b8d02eb95bc13ebaf93d60561e2c6e725f16bb37c5ef0e3e93ca46e38",
+    "lines": 43,
+    "definitions": [
+      "main"
+    ]
+  },
+  {
+    "file": "code/verify_dataset_parity.py",
+    "sha256": "ebf78f308e3efce3a93a56b7cbd472567e043930d7de84c26046668193abf46d",
+    "lines": 35,
+    "definitions": [
+      "main"
+    ]
+  },
+  {
+    "file": "code/verify_parity.py",
+    "sha256": "459dcaeaaa72a12d81821bf795d10b10f1e8311ad508d811e45230d2f4e14771",
+    "lines": 22,
+    "definitions": []
+  },
+  {
+    "file": "project supplied/AI Predictive Flow.ps",
+    "sha256": "c23e57f805ffb732151f5238477689ae688dd4a981a3498368ac6ac869734106",
+    "lines": 270,
+    "declarations": [
+      "indicator(\"AI Predictive Flow \", overlay = false)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Acceleration Shifts.ps",
+    "sha256": "279ceb770a9f29a5ad2e44ef17063d4717d0c5969113ed7199c2246bb481cc35",
+    "lines": 188,
+    "declarations": [
+      "indicator(\" Acceleration Shifts\", overlay=true)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/CVD Profiles .ps",
+    "sha256": "e1cad21d932448a59e72759b33186b19410fc96d760301624e48c98b8e1f7b21",
+    "lines": 643,
+    "declarations": [
+      "indicator(\"CVD Profiles \", calc_bars_count = 10000, overlay = false, max_lines_count = 500, max_boxes_count = 500, max_labels_count = 500, max_bars_back = 1500)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Dynamic Z-Score Deviation.ps",
+    "sha256": "d3e31d9ceed46bff3cfd7513534e1a6b7b65b0a197690d488bf906f7a14a1062",
+    "lines": 211,
+    "declarations": [
+      "indicator(\" Dynamic Z-Score Deviation\", overlay=true)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Dynamic Z-Score Divergence.ps",
+    "sha256": "1f30cecf40fcb8558eab7b862d8353fe73f4135e5b16bb23d9eb3ea44c9edd04",
+    "lines": 510,
+    "declarations": [
+      "indicator(\"Dynamic Z-Score Divergence\", \"DZD\", overlay = false)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Fusion Trend Reversion System.ps",
+    "sha256": "22f8479c43902c0a21420fe19eec6944540f447f2b43b62e1c5f88456fc75675",
+    "lines": 137,
+    "declarations": [
+      "indicator(\" Fusion Trend Reversion System\", overlay=true)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Liquidity Structure & Order Flow_LIQ_RC2.ps",
+    "sha256": "683b7cffa33c24b1fee425461a8d55a45d0d1f7bde0897007fb09bc7eecc6a2f",
+    "lines": 1198,
+    "declarations": [
+      "indicator(\"Liquidity Structure & Order Flow LIQ RC2\", \"Liquidity Structure & Order Flow LIQ RC2\", overlay = true, max_bars_back = MAX_SUPPORTED_LOOKBACK, max_labels_count = MAX_LABELS_COUNT_LIMIT, max_boxes_count = 500, max_lines_count = MAX_LINES_COUNT_LIMIT)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/ML Kernel Regression.ps",
+    "sha256": "4743325066ef989bf7d511ca9caca21ae39c09bf42b5af06d6871341812ad1d9",
+    "lines": 499,
+    "declarations": [
+      "indicator(\" ML Kernel Regression\", overlay = true, max_bars_back = 500)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Open Interest Footprint.ps",
+    "sha256": "844e76c40926559285bd309b2552f786527e0055847382be3ba255260bab3ff3",
+    "lines": 544,
+    "declarations": [
+      "indicator(\"Open Interest Footprint \", overlay = true, max_boxes_count = 500,  max_lines_count = 500, max_labels_count = 500, max_polylines_count = 100)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Price Memory Trend.ps",
+    "sha256": "7cd0c1c5e9044ebada7195cf93fe387891c2daabd068475c812fe09ab5dd90ef",
+    "lines": 383,
+    "declarations": [
+      "indicator(\"Price Memory Trend\", overlay=true, max_labels_count=500)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Quantum Divergence Oscillator.ps",
+    "sha256": "e47fe69ce5bb3416da9a7dc5fd3a6ca0d1b40d5f395c8a053747123e5ad73b4d",
+    "lines": 763,
+    "declarations": [
+      "indicator(\" Quantum Divergence Oscillator\", shorttitle = \"QDO\","
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/SuperTrend Cluster .ps",
+    "sha256": "6a0a2b911008033df9c4bce0b568b732947219778a2123a0f0a1bc0afc1d5c45",
+    "lines": 294,
+    "declarations": [
+      "indicator('SuperTrend Cluster ', max_labels_count = 200, overlay = true, max_bars_back = 2000, behind_chart = false)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Supply & Demand Cumulative Volume Delta Flow.ps",
+    "sha256": "bd4c2a8de6de0690fecb854203e719337548e9ef06232bee2044f5c65162ec86",
+    "lines": 278,
+    "declarations": [
+      "indicator(\"Supply & Demand: Cumulative Volume Delta Flow\", \"Supply & Demand: CVD Flow \", overlay = true, max_boxes_count = 5000, max_polylines_count = 100, calc_bars_count = 3000)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Time Based Reversion.ps",
+    "sha256": "44129950ac801be19c95fa4b284e9ad272df5322074399ee17085658d2ef578d",
+    "lines": 300,
+    "declarations": [
+      "indicator(' Time Based Reversion', overlay = true, shorttitle = '𝑻𝑩𝑹')"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Universal Z-Score Valuation.ps",
+    "sha256": "f74cdfddd6b6413dc348034072109c5db7a44bdbae67a32a30076a9176cc0810",
+    "lines": 286,
+    "declarations": [
+      "indicator(\" Universal Z-Score Valuation\", overlay=false)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Volatility Adjusted Trail.ps",
+    "sha256": "98f9b13e3bb35a48dbed74e7f7a081bcf450bf7724aa050dc03c16e0e396c9e8",
+    "lines": 154,
+    "declarations": [
+      "indicator(\"Volatility Adjusted Trail\", overlay=true)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Volatility Aggregation Model.ps",
+    "sha256": "ddf5a5dd3056c4d3453d31b734fc962ff403e9332d312726825de0cc5fed85cc",
+    "lines": 216,
+    "declarations": [
+      "indicator(\"Volatility Aggregation Model\", \"VAM\", overlay=true, max_bars_back=5000, max_labels_count=500)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Volatility Weighted Cloud.ps",
+    "sha256": "57c81aa4a6b2c7dcc2227041c1e20388611a434e980996e2977bc889d00aea54",
+    "lines": 129,
+    "declarations": [
+      "indicator(\"Volatility Weighted Cloud\","
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Volume Weighted Bands.ps",
+    "sha256": "862dad514099a43a34b3677961abb6d53b15794d93992711d3f39ea3bef4bda8",
+    "lines": 257,
+    "declarations": [
+      "indicator(\"Volume Weighted Bands\", overlay = true)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Z-Score Flow.ps",
+    "sha256": "bab764495d0d887cb79dae1fa11cbf512627f5a49a3836393ad9d7219658edae",
+    "lines": 185,
+    "declarations": [
+      "indicator(\" Z-Score Flow\", overlay=true)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "project supplied/Z-Trend Bands.ps",
+    "sha256": "5b35d31354dff5201d0b0f15ec3f71f7f83cd5dbee86db085386dabe4b6e0854",
+    "lines": 240,
+    "declarations": [
+      "indicator(\" Z-Trend Bands\", overlay=true)"
+    ],
+    "status": "source inventoried, not ported or compiled in R1"
+  },
+  {
+    "file": "reports/01_Local_MultiAgent_Quant_Research_Architecture.txt",
+    "sha256": "81c5f0563249eec3d9b3d609e000b50febf2deb8b6d6da52a5bb31214b34b2bc",
+    "lines": 776,
+    "headings": [
+      "## 1. 핵심 결론",
+      "1. **Data Factory**",
+      "2. **Alpha Research Factory**",
+      "3. **Backtest & Validation Lab**",
+      "4. **Multi-Agent Orchestrator**",
+      "5. **Memory / Experiment Registry**",
+      "6. **Deployment Bridge**",
+      "## 2. 참고해야 할 논문·사례 축",
+      "### A. 멀티에이전트 금융 의사결정",
+      "### B. LLM 트레이딩 검증의 한계",
+      "### C. 알파 대량 생산과 낮은 상관",
+      "### D. 과최적화 방지",
+      "## 3. 로컬 환경 아키텍처",
+      "### 3.1 전체 구조",
+      "### 3.2 기술 스택",
+      "## 4. 에이전트 설계",
+      "### 4.1 PM Agent",
+      "### 4.2 Insight Agent",
+      "### 4.3 Research Agent",
+      "### 4.4 Backtest Agent",
+      "### 4.5 Validation Agent",
+      "### 4.6 Portfolio Agent",
+      "### 4.7 Risk Agent",
+      "### 4.8 Memory / HR Agent",
+      "## 5. 로컬 하드웨어 설계",
+      "### 최소 PoC",
+      "### 권장 연구용",
+      "### 확장형",
+      "## 6. 개발 단계",
+      "### Phase 0 — Codex-ready Repository 구축",
+      "### Phase 1 — Data Factory",
+      "### Phase 2 — Deterministic Alpha DSL",
+      "### Phase 3 — Backtest Lab",
+      "### Phase 4 — Multi-Agent Loop",
+      "### Phase 5 — Portfolio Construction",
+      "### Phase 6 — Paper Trading",
+      "### Phase 7 — Live Trading 제한 배포",
+      "## 7. 당신의 기존 TradingView/Pine 프로젝트와 연결하는 방법",
+      "## 8. Codex에게 시킬 최종 프롬프트",
+      "1. No live trading by default.",
+      "2. No real API key stored in the repository.",
+      "3. All execution modules must default to dry_run=true.",
+      "4. Every generated alpha must be deterministic, reproducible, and stored in an alpha registry.",
+      "5. LLM output must never be accepted directly as a trade signal without validation.",
+      "6. Backtest reports must include fee/slippage/funding assumptions.",
+      "7. Validation must record failed experiments as well as successful experiments.",
+      "8. Any candidate alpha must be rejected if it lacks economic rationale, has unstable subperiod performance, excessive turnover, or high correlation to existing alpha pool.",
+      "9. Preserve clear separation between research, backtest, portfolio, and execution code.",
+      "10. Add tests for all core modules.",
+      "1. Write AGENTS.md with strict project rules for Codex:",
+      "2. Write README.md explaining:",
+      "3. Create pyproject.toml with dependencies:",
+      "4. Add .env.example with placeholders only.",
+      "1. Implement src/data/binance_ingest.py:",
+      "2. Implement src/data/normalize.py:",
+      "3. Implement src/data/feature_store.py:",
+      "4. Implement scripts/run_data_sync.py:",
+      "5. Implement tests for:",
+      "1. System architecture.",
+      "2. Agent roles.",
+      "3. Research cycle.",
+      "4. Validation gates.",
+      "5. Future Pine export plan.",
+      "6. Paper trading plan.",
+      "7. Live trading restrictions.",
+      "## 9. `AGENTS.md`에 반드시 넣을 규칙",
+      "# AGENTS.md",
+      "## Mission",
+      "## Hard Safety Rules",
+      "## Development Rules",
+      "## Quant Validation Rules",
+      "## Agent Rules",
+      "## 10. 알파 검증 게이트",
+      "### Gate 1 — No Leakage",
+      "### Gate 2 — Cost Realism",
+      "### Gate 3 — Robustness",
+      "### Gate 4 — Overfit Control",
+      "### Gate 5 — Portfolio Fit",
+      "### Gate 6 — Deployment Safety",
+      "## 11. 당신에게 가장 현실적인 진행 순서",
+      "1. **1주차:** 로컬 repo + data factory + Binance 15m/1h 데이터 수집",
+      "2. **2주차:** alpha DSL + 10개 baseline alpha 구현",
+      "3. **3주차:** vectorbt 백테스트 + validation matrix",
+      "4. **4주차:** PM/Research/Backtest/Validation Agent의 1-cycle 자동화",
+      "5. **5~6주차:** 실패 메모리 + 중복 가설 방지 + correlation clustering",
+      "6. **7~8주차:** 50~100개 후보 자동 생성, 상위 5~10개 paper trading",
+      "7. **이후:** 검증된 알파만 Pine export 또는 Python paper/live bridge로 이동",
+      "## 12. 최종 판단"
+    ]
+  },
+  {
+    "file": "reports/02_Independent_Alpha_Research_II.txt",
+    "sha256": "78641f6c5ff97de7e56a4b4935758bb232c644fd61ceae51970f882bea4f630f",
+    "lines": 709,
+    "headings": [
+      "# **QFOS Independent Alpha Research — 2차 실증 연구**",
+      "## **1. 첫 번째 실험 결과 — 긍정적인 변화가 발견되었다**",
+      "# **4,632개**",
+      "# **6종**",
+      "# **16 / 24**",
+      "# **0개**",
+      "### **2025년 실제 백테스트 결과**",
+      "### **2025년 기본 Z-score 평균회귀 vs Buy & Hold**",
+      "## **2. 저회전율 모멘텀과 평균회귀의 기간별 검증**",
+      "### **2.1. 현재 가장 흥미로운 후보: BTC 평균회귀**",
+      "### **2.2. 복잡한 필터가 반드시 좋은 것은 아니었다**",
+      "## **3. Q2 — 상대강도 및 잔차 모멘텀 직접 검증**",
+      "# **+26.39%**",
+      "# **+0.87%**",
+      "### **비용 스트레스 테스트**",
+      "## **+26.387%**",
+      "## **4. Q3 — 기존 펀딩 캐리를 더욱 발전시킨 결과**",
+      "### **2025년 실험 결과**",
+      "## **5. 추가 반증 — 상대강도 전략을 2024년으로 확장**",
+      "## **6. 2022년 약세장 추가 검증 — 평균회귀의 치명적 약점 발견**",
+      "### **커뮤니티 이론과의 교차검증**",
+      "## **7. 4개 자산 포트폴리오 실험**",
+      "### **7.1. 연도별 포트폴리오 수익률**",
+      "### **7.2. 4년간 누적 성과**",
+      "### **초기 가상자본 $10,000의 변화**",
+      "# **$44,871**",
+      "# **$21,950**",
+      "# **$20,208**",
+      "# **$6,561**",
+      "### **7.3. 거래비용을 크게 증가시킨 경우**",
+      "## **8. 이번 연구의 가장 중요한 발견 — 상대강도 Long/Short**",
+      "# **+164.89%**",
+      "# **27.57%**",
+      "# **4 / 4**",
+      "# **53회**",
+      "### **8.1. 거래비용 스트레스 테스트**",
+      "### **8.2. 과최적화 및 수익 집중도 검사**",
+      "# **9. 두 후보를 결합한 새로운 포트폴리오**",
+      "# **45.54%**",
+      "# **27.57%**",
+      "## **포트폴리오 자본배분 실험기**",
+      "# **$37,073**",
+      "# **38.76%**",
+      "# **10. 현재 QFOS 전략 연구 후보 원장**",
+      "# **11. 다음 개발 방향 — 사용자 Pine 인디케이터와의 결합**",
+      "### **QFOS Strategy Architecture — 연구 개선안**",
+      "# **12. 향후 집중할 연구**",
+      "## **13. 이번 연구의 한계와 최종 판정**",
+      "## **최종 결론**",
+      "# **2개**",
+      "# **1개**",
+      "# **0개**"
+    ]
+  },
+  {
+    "file": "reports/03_Alpha_Discovery_III_Long_Short_Cash.txt",
+    "sha256": "2c282e51b2762cd6be73fe1fe187bd7f54b23082b4a797248522028dec70cdcc",
+    "lines": 855,
+    "headings": [
+      "# **QFOS Alpha Discovery III**",
+      "## **Long/Short/Cash × Dynamic Leverage × Alternative Risk Premia**",
+      "# **1. 외부 연구에서 발견한 중요한 사실**",
+      "# **2. 실전 연구자와 커뮤니티가 제시하는 새로운 방향**",
+      "### **Reddit 및 QuantConnect에서 확인한 실전 연구 기록**",
+      "# **3. 신규 알파 탐색 지도 — 18개 전략군**",
+      "# **4. 신규 전략 직접 백테스트**",
+      "# **80회**",
+      "# **8종**",
+      "# **102개**",
+      "# **2024–2025**",
+      "## **4.1. 펀딩·베이시스 횡단면 전략**",
+      "### **A01 — Funding Cross-Section**",
+      "### **A02 — Basis Cross-Section**",
+      "### **직접 실험 결과**",
+      "# **5. Long/Short/Cash 전략과 레버리지 직접 검증**",
+      "## **5.1. 실제 성과**",
+      "### **5.2. 레버리지 스트레스 실험**",
+      "### **Long/Short/Cash — 1x와 2x 비교**",
+      "# **+37.40%**",
+      "# **+50.13%**",
+      "# **-4.78%**",
+      "# **-26.76%**",
+      "### **최대 낙폭과 회복 필요 수익률**",
+      "# **35%**",
+      "# **6,500 USDT**",
+      "# **+53.8%**",
+      "# **6. 새로운 이벤트 기반 알파 — Volume Shock Reversal**",
+      "## **6.1. 전략 수식**",
+      "## **6.2. 첫 번째 자산 그룹에서의 결과**",
+      "## **6.3. 두 번째 자산 그룹에서의 교차검증**",
+      "# **7. 아직 직접 실험하지 않은 더욱 중요한 알파 후보**",
+      "## **7.1. A04 — Crowding & Positioning Alpha**",
+      "### **과도한 레버리지 집중을 거래하는 전략**",
+      "## **7.2. A05 — Volatility Risk Premium**",
+      "## **7.3. A06 — Token Unlock & Supply Shock Alpha**",
+      "## **7.4. A07 — Cross-Asset Information Spillover**",
+      "### **자산 간 정보전달 모델**",
+      "## **7.5. A10 — Statistical Arbitrage**",
+      "# **8. Long/Short/Cash를 위한 새로운 ML 전략**",
+      "## **QF-ML03 — Distributional Alpha**",
+      "### **거래 의사결정 실험기**",
+      "## **55%**",
+      "# **+0.325%**",
+      "# **45.7%**",
+      "# **9. 레버리지 연구의 발전 방향**",
+      "### **연구할 레버리지 실험 범위**",
+      "# **10. QFOS의 최종적인 전략풀 확장 구조**",
+      "## **QFOS Multi-Strategy Fund**",
+      "# **11. 다음 연구 우선순위**",
+      "### **QFOS 연구 자원 배분안**",
+      "## **12. 연구 판정 및 한계**",
+      "# **최종 연구 판단**"
+    ]
+  },
+  {
+    "file": "reports/04_Alpha_Discovery_IV_Regime_Ensemble.txt",
+    "sha256": "f5b2a3af73e25d3aabff368889cbdab785c0385802c5cf30ace9927e00da0971",
+    "lines": 459,
+    "headings": [
+      "# QFOS Alpha Discovery IV — 시장 국면형 멀티전략 앙상블의 실현 가능한 수익·위험 연구",
+      "## 현재까지의 증거와 핵심 결론",
+      "## 문헌이 말하는 앙상블과 국면 전환의 실제 가치",
+      "## QFOS에 적합한 앙상블 구조",
+      "## 위험 전략을 사후선택 없이 사용하는 방법",
+      "## 실제로 “돈을 얼마나 벌 수 있나”",
+      "## 다음 직접 백테스트의 동결 명세",
+      "### 전략 원장",
+      "### 데이터 분할",
+      "### 핵심 benchmark",
+      "### 비용 및 스트레스",
+      "### 통계 검증",
+      "### falsification 조건",
+      "## 연구 우선순위와 현재 블로커",
+      "1. **QF‑T01 + QF‑X01 + Cash 정적 공통 일별 백테스트**",
+      "2. **Carry를 포함한 equal-risk portfolio**",
+      "3. **MVE‑2 단순 3-state regime**",
+      "4. **위험 satellite 5% 제한 추가**",
+      "5. **Online expert aggregation**",
+      "6. **Filtered HMM**",
+      "7. **OI·Funding·Liquidity를 이용한 richer regime**",
+      "8. **옵션 VRP·Token Unlock 등 별도 독립 알파**"
+    ]
+  },
+  {
+    "file": "reports/06_v0.2_Independent_Research_and_Registry.txt",
+    "sha256": "457a880f23a1b2e35b4be97e2b2042f7c4f536ff2689dde733b35cbc0f095bd0",
+    "lines": 763,
+    "headings": [
+      "# **QFOS Independent Research & Model Lineage v0.2**",
+      "## **1. 완성된 연구 산출물**",
+      "## **QFOS Research Package v0.2**",
+      "# **32회**",
+      "# **96개**",
+      "# **6,340개**",
+      "# **19,000개**",
+      "# **119개**",
+      "# **0개**",
+      "# **2. 이번 연구에서 새롭게 개발한 모델**",
+      "# **3. 신규 상대강도 및 앙상블 실험 결과**",
+      "## **3.1. 기본 실험 결과**",
+      "## **3.2. 베타 중립화가 실패한 이유**",
+      "# **+25.91%**",
+      "# **+10.09%**",
+      "## **3.3. 거래비용을 줄여도 수익이 감소할 수 있다**",
+      "### **순위 유지 필터의 효과**",
+      "# **36.81%**",
+      "# **-12.68%p**",
+      "# **4. 이번 연구에서 가장 중요한 신규 발견 — 충격 반전 전략**",
+      "## **4.1. 모델 정의**",
+      "## **4.2. 실제 비교 결과**",
+      "### **LONG 변형은 상당한 위험 감소 효과를 보였습니다.**",
+      "# **46.30%**",
+      "# **6.02%**",
+      "## **4.3. ALIGN 모델의 추가 검증**",
+      "# **5. 거래비용 및 신호 지연 스트레스**",
+      "## **5.1. 비용별 CAGR**",
+      "## **5.2. 전략별 시간 민감성**",
+      "### **신규 전략 성과 비교 실험기**",
+      "# **6. 지금까지 연구한 모든 모델의 계보**",
+      "## **6.1. 전략군별 기록**",
+      "# **7. 다음 발전 모델 — QFOS Hierarchical Mixture of Experts**",
+      "### **QFOS HMOE v0.2 설계**",
+      "## **7.1. 전략별 기대수익에 대한 수축 추정**",
+      "## **7.2. 전략군별 중복 위험 제어**",
+      "## **7.3. 향후 최적화 목적함수**",
+      "# **8. 모든 연구 자료의 영구 기록 구조**",
+      "## **기계 판독형 주요 자료**",
+      "## **재현 코드 검증 상태**",
+      "### **Python Replay Engine**",
+      "# **9. 현재 QFOS는 실제로 얼마나 벌 수 있는가?**",
+      "### **QFOS 자본 규모별 수익 시나리오**",
+      "## **+40%**",
+      "# **+3,760**",
+      "# **+313**",
+      "# **10. 이번 연구의 한계 및 최종 판정**",
+      "# **11. 최종 연구 방향**"
+    ]
+  },
+  {
+    "file": "reports/09_v0.3_Alpha_Discovery_Reform.txt",
+    "sha256": "3c0f59f88a615822549f06e74597775881fa6d4fcdc3a2e21a6e7b0565f60df5",
+    "lines": 653,
+    "headings": [
+      "# **QFOS v0.3 — 알파 탐색 방식의 개혁 및 신규 실증 연구**",
+      "## **1. 우리가 이번에 찾아낸 돌파구의 본질**",
+      "# **2. 기존 QFOS가 성과를 내지 못한 원인**",
+      "## **2.1. 확인된 객관적 증거**",
+      "## **2.2. 근본원인 분류**",
+      "## **2.3. 저와 Codex의 접근 방식에도 문제가 있었다**",
+      "# **3. 기존 연구와 이번 연구의 차이에서 얻은 핵심 교훈**",
+      "# **4. 이번에 직접 수행한 신규 연구 — v0.3**",
+      "# **32회**",
+      "# **48개**",
+      "# **3,168개**",
+      "# **9,496개**",
+      "## **4.1. 다섯 가지 전략군을 사용하는 앙상블**",
+      "## **4.2. 새롭게 구현한 자본배분 알고리즘**",
+      "### **Risk Parity**",
+      "### **ABSTAIN — 거래 기회가 부족하면 현금으로 대기**",
+      "# **5. 신규 앙상블 실험 결과**",
+      "## **5.1. 비용 차감 순수익률**",
+      "### **CORE와 RPAR 비교**",
+      "# **13.74%**",
+      "# **21.43%**",
+      "# **7.01%**",
+      "# **9.51%**",
+      "## **5.2. 왜 ABSTAIN이 실패했는가?**",
+      "# **6. 또 다른 발견 — 펀딩 전략의 국면별 성과 변화**",
+      "## **6.1. FUND의 수익은 어디에서 나왔는가?**",
+      "### **FUND 손익 귀속**",
+      "# **+19.79%**",
+      "# **7. X01 상대강도 모델의 근본적인 개선 실험**",
+      "## **실현 BTC 베타 비교**",
+      "# **8. 현재 확보한 수익성의 현실적인 수준**",
+      "### **QFOS v0.3 비용 민감도 비교**",
+      "# **9. QFOS 연구 시스템의 근본적인 개혁안**",
+      "## **QFOS Research Director**",
+      "## **9.1. 연구 자원 배분 개혁**",
+      "## **9.2. 앞으로의 핵심 KPI**",
+      "## **9.3. 연구 에이전트의 의무 규칙**",
+      "### **QFOS 연구 재발 방지 계약**",
+      "# **10. 영구 연구 기록 및 신규 패키지**",
+      "## **QFOS Research Package v0.3**",
+      "## **작업 검증 및 남아 있는 한계**",
+      "# **11. 다음 연구에서 집중할 분야**",
+      "# **12. 최종 결론**"
+    ]
+  },
+  {
+    "file": "reports/12_v0.4_PreLive_Empirical_Development.txt",
+    "sha256": "c2b414d43891f9dbecc2c18b3a977d4c517acdf455baf2a15768218d6a96b26e",
+    "lines": 525,
+    "headings": [
+      "# **QFOS v0.4 — 실거래 준비를 위한 실증 개발**",
+      "1. **경제적 우위:** 기존 알파를 개선하고 실제로 분산 효과가 있는 수익원을 찾는다.",
+      "2. **재현 가능성:** 동일 데이터와 코드로 연구 결과를 다시 계산할 수 있도록 한다.",
+      "3. **운용 가능성:** 비용, 증거금, 체결, 장애 대응, Shadow 운용까지 검증한다.",
+      "## **1. 첫 번째 신규 실험 — 실제 저상관 전략 탐색**",
+      "# **6,336개**",
+      "# **9,496개**",
+      "# **25종**",
+      "# **75개**",
+      "### **1.1. 독립 전략 성과**",
+      "### **1.2. CORE와의 실제 손익 상관관계**",
+      "### **1.3. 신규 앙상블 결과**",
+      "## **2. 다른 자산군에서 교차검증 — 중요한 반증 결과**",
+      "### **FUND 비용 스트레스**",
+      "### **X01의 집중 위험**",
+      "## **3. 동일 위험 목표에서 앙상블 비교**",
+      "## **4. SHOCK Event-Time — 5분봉 실증 연구**",
+      "### **거래당 평균 순손익 — 10bp 비용**",
+      "# **5. 가장 중요한 시스템 개선 — P0 재현성 문제의 부분 해결**",
+      "### **실제 시장 데이터 독립 회계 검증**",
+      "## **10,007.625855383061**",
+      "## **10,007.625855383060**",
+      "# **2 × 10⁻¹² USDT**",
+      "## **5.1. 새로 개발한 연구 엔진**",
+      "# **6. 기존 QFOS 시스템과의 통합**",
+      "## **6.1. 목표 시스템 아키텍처**",
+      "# **7. 현재 실거래 준비 상태**",
+      "## **QFOS Pre-Live Readiness**",
+      "# **8. 전체 연구 패키지 v0.4 완성**",
+      "## **QFOS Research v0.4**",
+      "## **주요 실험 결과 파일**",
+      "# **9. 지금까지의 연구를 통해 형성된 알파풀**",
+      "# **10. 실거래 직전까지 남은 개발 순서**",
+      "## **남은 한계와 이번에 선택한 연구 조건**",
+      "# **11. 최종 결론**"
+    ]
+  },
+  {
+    "file": "reports/16_Archived_P0_P7_Research_Original.txt",
+    "sha256": "da365c3eba6759b773942657f9a5b1bbcfb26ebafd14e9051ee1370f88b8521d",
+    "lines": 299,
+    "headings": [
+      "# QFOS P0–P7 딥리서치 — 누적 알파 보존, 데이터 인프라 감사, Pre-Live 완성 로드맵",
+      "## 누적 전략을 다시 보면, 수익 난 방향성 후보는 분명 여러 개였다",
+      "## 데이터 인프라 감사 — AWS·R2는 “있다”와 “여기서 읽었다”를 분리해야 한다",
+      "## P0–P2 — 경제성 검증을 다시 설계한다",
+      "## P3–P5 — 포트폴리오와 Shadow를 연구 코드와 분리한다",
+      "## P6–P7 — 진짜 OOS는 이제부터 시작된다",
+      "## Codex용 dependency DAG와 재현 계약",
+      "## 최종 연구 판단"
+    ]
+  },
+  {
+    "file": "reports/17_v0.5_Cumulative_Alpha_and_PreLive.txt",
+    "sha256": "fed9a72c8634eb50290ae0a5401591193aae052ddea19480e1080e3d0cf1aefb",
+    "lines": 716,
+    "headings": [
+      "# **QFOS v0.5 — 누적 알파 복원과 실거래 준비 개발**",
+      "## **1. 중요한 발견: 기존 데이터 인프라가 실제로 존재한다**",
+      "# **67,474,961**",
+      "# **81일**",
+      "# **1,880건 통과**",
+      "# **7,048개**",
+      "## **2. 과거에 수익성이 있었던 전략을 복원하여 재실험**",
+      "# **32회**",
+      "# **6,336개**",
+      "# **18,992개**",
+      "# **176개**",
+      "### **2.1. 방향성 전략에서 다시 발견한 수익성**",
+      "### **2.2. 비용 스트레스 — 방향성 Long/Short/Cash**",
+      "## **3. 새로운 저상관 알파 후보 발굴**",
+      "### **3.1. 신규 모델 — 2-Day Cross-Sectional Reversal**",
+      "# **+30.42%**",
+      "## **14.88%**",
+      "# **+65.94%**",
+      "## **30.27%**",
+      "### **3.2. 이번 실험에서 가장 강건했던 후보 — SHOCK-LONG**",
+      "# **4. 누적 전략을 활용한 새로운 앙상블 개발**",
+      "## **4.1. BROAD-STATIC**",
+      "## **4.2. BROAD-REGIME**",
+      "### **시장 국면별 전략 활성화**",
+      "## **4.3. 실제 앙상블 성과**",
+      "# **5. 현재까지의 누적 알파풀 재구성**",
+      "## **QFOS 누적 모델 레지스트리**",
+      "# **194개**",
+      "# **6. P0 개발 — 실제 데이터 독립 재현**",
+      "# **186개**",
+      "# **248행**",
+      "# **5.46 × 10⁻¹² USDT**",
+      "## **6.1. AWS 및 R2 검증 코드 제작**",
+      "# **7. P3\\~P5 개발 — 다자산 포트폴리오 및 Shadow 기반 구현**",
+      "## **7.1. 포트폴리오 순주문 계산**",
+      "### **동일 선물계약 포지션 상계 실험기**",
+      "# **+0.30 BTC**",
+      "# **+0.20 BTC**",
+      "## **7.2. 장애 방지 기능**",
+      "## **7.3. 자동 테스트 결과**",
+      "# **8. 현재 Pre-Live 개발 상태**",
+      "# **9. 신규 연구·개발 패키지 v0.5**",
+      "## **QFOS Research v0.5**",
+      "### **실행 코드 및 검증 증거**",
+      "# **10. 앞으로의 핵심 연구 방향**",
+      "## **이번 작업의 미해결 사항**",
+      "# **11. 최종 판단**"
+    ]
+  },
+  {
+    "file": "reports/21_Archived_Conditional_Research_Original.txt",
+    "sha256": "c2bc95c8ef3bd4c54f11d9ad627abeb6c5a445d9e26b65a256ada9a966a3548d",
+    "lines": 1012,
+    "headings": [
+      "# QFOS 조건부 멀티전략 포트폴리오 딥리서치",
+      "## 현재 증거가 말하는 핵심 방향",
+      "## 조사된 외부 증거와 코드 생태계",
+      "## 조건부 멀티전략 포트폴리오 설계",
+      "### 시장 상태와 자산 상태를 분리하는 최소 feature set",
+      "### 전략별 조건부 순기대수익",
+      "### family 중복과 residual alpha",
+      "### 기본 allocator",
+      "### optimizer 대안",
+      "## 핵심 전략별 다음 실증 연구",
+      "### 방향성 계열",
+      "### X01과 상대강도",
+      "### SHOCK-LONG",
+      "### FUND",
+      "### 단기 횡단면 반전",
+      "### T01 원형",
+      "## M3·F2 미시구조 연구와 실행 현실성",
+      "## 재현·과최적화·전향 검증 프로토콜",
+      "### 먼저 해결해야 할 코드 감사 항목",
+      "### 데이터 식별 계약",
+      "### 시계열 검증",
+      "### 반드시 존재해야 하는 negative controls",
+      "### prospective freeze",
+      "## 직접 구현할 최소 연구 배치와 Codex 인수 명세",
+      "### Baseline matrix",
+      "### 승격 기준",
+      "### Codex one-shot 작업 계약",
+      "## 최종 연구 판단"
+    ]
+  },
+  {
+    "file": "reports/22_v0.6_Conditional_Portfolio_Empirical_Development.txt",
+    "sha256": "c68e92f8de1fb9796e94b584b5c82b01fad2c1d963aefe41e93909e107df552d",
+    "lines": 765,
+    "headings": [
+      "# **QFOS v0.6 — 조건부 멀티전략 포트폴리오 실증 개발**",
+      "## **1. 이번 연구에서 발견한 핵심 결과**",
+      "# **6,336개**",
+      "# **18,992개**",
+      "# **126개**",
+      "# **7종**",
+      "## **2. 기존 알파의 발전 및 재평가**",
+      "### **2.1. 방향성 전략 — LSC와 LSC-VOL**",
+      "### **2.2. LSC-PERSIST — 신규 추세 지속성 모델**",
+      "# **3. FUND·REV2·SHOCK 알파의 경제적 실체 검증**",
+      "## **3.1. FUND와 REV2**",
+      "### **FUND 수익 기여도**",
+      "# **+37.92%**",
+      "# **+8.34%**",
+      "## **3.2. SHOCK-LONG의 중요한 약점 발견**",
+      "# **4. 조건부 멀티전략 엔진 개발**",
+      "## **4.1. QFOS Conditional Portfolio Engine**",
+      "#### **7개 Economic Strategy Family**",
+      "## **4.2. 전략군 단위의 관리**",
+      "## **4.3. 조건부 기대수익 추정**",
+      "### **조건부 Soft Gate 실험기**",
+      "## **48.8%**",
+      "## **74.4%**",
+      "## **4.4. 기존 포트폴리오와 조건부 ML 비교**",
+      "### **왜 ML 모델의 성과가 좋지 않았는가?**",
+      "# **5. 추가 개발 — 8개 자산 통합 포트폴리오**",
+      "## **5.1. EQ-TOP2-6 — 신규 포트폴리오 후보**",
+      "## **5.2. 실제 통합 포트폴리오 결과**",
+      "# **+6.28%**",
+      "# **1.29%**",
+      "# **3.13**",
+      "# **8 / 8**",
+      "### **전체 모델 비교**",
+      "## **5.3. 비용 스트레스**",
+      "## **5.4. 특정 자산 의존성 검증 — LOAO**",
+      "### **EQ-TOP2-6 자산 제외 민감도**",
+      "# **6. 전체 원자료 확보 및 독립 회계 검증 개발**",
+      "## **6.1. 실제 데이터 독립 재현**",
+      "# **18개**",
+      "# **50개**",
+      "# **36개 수치**",
+      "# **3.64 × 10⁻¹²**",
+      "## **6.2. 펀딩 경계 문제 직접 검사**",
+      "# **7. 현재 개발된 코드 및 테스트**",
+      "# **20/20 PASS**",
+      "# **8. QFOS 누적 전략 포트폴리오 및 모델 계보**",
+      "# **223개**",
+      "# **29개**",
+      "# **9. 신규 연구·개발 패키지**",
+      "## **QFOS Research v0.6**",
+      "### **개별 개발 코드**",
+      "# **10. 앞으로 발전시킬 포트폴리오 구조**",
+      "## **10.1. 현재 Pre-Live 준비 상태**",
+      "## **10.2. 이번 작업의 한계**",
+      "# **11. 최종 연구 판단**"
+    ]
+  }
+]

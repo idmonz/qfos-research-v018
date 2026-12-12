@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "code/run_v12.py",
+    "datasets/C8",
+    "results/C8_loao"
+  ],
+  "started_utc": "2026-12-11T17:44:05.605961+00:00",
+  "stdout": "logs/c8_final.stdout",
+  "stderr": "logs/c8_final.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:46:07.651093+00:00"
+}

@@ -1,0 +1,248 @@
+[
+  {
+    "version": 15,
+    "source": "C10_trial_registry.csv",
+    "destination": "registry/C10_trial_registry.csv",
+    "sha256": "57ade6d365221cf2a173931b4ce45d1c5e6760efcb90aca2e5a38b24c899b9dd"
+  },
+  {
+    "version": 15,
+    "source": "PACKAGE_SHA256_v015.json",
+    "destination": "experiments/C10_v15/PACKAGE_SHA256_v015.json",
+    "sha256": "5e515eed8e8caf97bea2fdaf343fd69c320267a4edec0593404c619fb0c3f965"
+  },
+  {
+    "version": 15,
+    "source": "README.md",
+    "destination": "experiments/C10_v15/README.md",
+    "sha256": "5e6daa5de73d1f4f5b72acf927077cc980ab5540449cffa9e153f78a01e410db"
+  },
+  {
+    "version": 15,
+    "source": "REPORT_KO.md",
+    "destination": "reports/45_v0.15_C10_Attribution_KO.md",
+    "sha256": "fc2b65239cfd5365e6bd6c20f0951188e266dd9b3f9e4a661c869f4efc1d4e76"
+  },
+  {
+    "version": 15,
+    "source": "audit_receipt.json",
+    "destination": "experiments/C10_v15/audit_receipt.json",
+    "sha256": "1194f78a99c634a7e7f6644f2366734f56f54a425122cd8a994a8f021f41ce97"
+  },
+  {
+    "version": 15,
+    "source": "audit_v14.py",
+    "destination": "code/audit_v14.py",
+    "sha256": "4348847c034b3377b95dfdc027a6a74860c2b25f899f8a6bbf5b2ed5a89fcd6b"
+  },
+  {
+    "version": 15,
+    "source": "c10_attribution.py",
+    "destination": "code/c10_attribution.py",
+    "sha256": "7c55526069d79764ba93dc39b97d96928dc8da8761c39ac91c42b82083db1a7b"
+  },
+  {
+    "version": 15,
+    "source": "environment.json",
+    "destination": "experiments/C10_v15/environment.json",
+    "sha256": "3dd9db7942918dcaa1d586638f1f5c85a9259766b6688af0e8de35478b25f7e4"
+  },
+  {
+    "version": 15,
+    "source": "results/attribution.csv",
+    "destination": "results/C10_attribution/attribution.csv",
+    "sha256": "948d4fa5e5f93ce489abfd616a9b2d58b9cbf130f1eacd87316c0b25c3bbb613"
+  },
+  {
+    "version": 15,
+    "source": "results/coalitions.csv",
+    "destination": "results/C10_attribution/coalitions.csv",
+    "sha256": "3791d7ea2fdfe1bcc70e3de411eb097c253f68f31278c0c7e671ea187f4fe918"
+  },
+  {
+    "version": 15,
+    "source": "results/daily.json.gz",
+    "destination": "results/C10_attribution/daily.json.gz",
+    "sha256": "684b8c6c6942170120e79cb8ebfc8d28222d4859d527354a3b4ecc853087ad64"
+  },
+  {
+    "version": 15,
+    "source": "results/receipt.json",
+    "destination": "results/C10_attribution/receipt.json",
+    "sha256": "ed6c38ef603adc3af53f60759f8e515f72d87791deb80565b47f04088d52bca9"
+  },
+  {
+    "version": 15,
+    "source": "test_c10.py",
+    "destination": "tests/test_c10.py",
+    "sha256": "6ee3a02c179a60e46ecd701ca20fcf5d9fe9d7aefa8d3b3f78830c527ab7f56b"
+  },
+  {
+    "version": 15,
+    "source": "tests.log",
+    "destination": "experiments/C10_v15/tests.log",
+    "sha256": "fcdae41d0cbaa1c4e88ca59fd4f8fe7ce5386d57583a6841bf26697d62951620"
+  },
+  {
+    "version": 16,
+    "source": "source_registry.csv",
+    "destination": "registry/C11_sources.csv",
+    "sha256": "3ecc4bc67381b76fde42d15e018ad66f0ce2fcf288b706e0b47fa3df49deffa2"
+  },
+  {
+    "version": 16,
+    "source": "REPORT.md",
+    "destination": "reports/46_v0.16_C11_External_Discovery.md",
+    "sha256": "ccf9095a3d587213ff9606e9b59f0e9242e11ab184b73c623e7d81c2d4475fa4"
+  },
+  {
+    "version": 16,
+    "source": "MANIFEST.json",
+    "destination": "experiments/C11_v16/MANIFEST.json",
+    "sha256": "21909fc05d97026a7a4a134c7d4010b7e29e0d8ebdcd8976735a52785b2f0d9f"
+  },
+  {
+    "version": 16,
+    "source": "feature_preflight.py",
+    "destination": "code/feature_preflight.py",
+    "sha256": "59fc357263d59a0203b9aa3368291f9698b1b62ebe9ee13b5980a2df3521baa2"
+  },
+  {
+    "version": 16,
+    "source": "candidate_registry.csv",
+    "destination": "registry/C11_candidate_registry.csv",
+    "sha256": "eca9e8236ff4fa42a4466334a4d0f59b56cb0d6340093e173927c99be7dc1c13"
+  },
+  {
+    "version": 16,
+    "source": "lineage_audit.json",
+    "destination": "experiments/C11_v16/lineage_audit.json",
+    "sha256": "34c7a9201f79fcea4faab27227f7ad5e7cd622af8cb6b1c4ecc260c5610c414c"
+  },
+  {
+    "version": 16,
+    "source": "feature_preflight_receipt.json",
+    "destination": "experiments/C11_v16/feature_preflight_receipt.json",
+    "sha256": "cfc1c81302463fb81a81f4ff9601b982e99015378f130f58c150ca2ab68bee54"
+  },
+  {
+    "version": 17,
+    "source": "C12B_design.json",
+    "destination": "specs/C12B_design.json",
+    "sha256": "efebdab126c522df85057c5cf99d22049d29c68d4762b9074488e58ce1f6cb6c"
+  },
+  {
+    "version": 17,
+    "source": "C12_design.json",
+    "destination": "specs/C12_design.json",
+    "sha256": "8f465b3fd1d4cd500aa955109cc26f3a858e33138e16e9741373eb3f785c928b"
+  },
+  {
+    "version": 17,
+    "source": "MANIFEST.json",
+    "destination": "experiments/C12_v17/MANIFEST.json",
+    "sha256": "ee948ab33b62ca79dd525357b6c4d830b12c2583ffc0d6b3342ec934fc9b906e"
+  },
+  {
+    "version": 17,
+    "source": "REPORT_KO.md",
+    "destination": "reports/47_v0.17_C12_C12B_Portfolio_Integration_KO.md",
+    "sha256": "fb2d6e76fca3112e6d81369d98af7f0dae7d96e09bb9a82cc5e8a51f2ac4c450"
+  },
+  {
+    "version": 17,
+    "source": "annual.csv",
+    "destination": "results/C12_portfolio/annual.csv",
+    "sha256": "f7b61a029b094a6fa82a8f5f29ac6bb26d1d5ff5b760d76e11fc303125698144"
+  },
+  {
+    "version": 17,
+    "source": "c12_portfolio.py",
+    "destination": "code/c12_portfolio.py",
+    "sha256": "45faf8617112fdb44eefa9bf73cff10fb658fdf996f206b2fc93fffb905418ac"
+  },
+  {
+    "version": 17,
+    "source": "c12b_execution.py",
+    "destination": "code/c12b_execution.py",
+    "sha256": "1274af8be18066f9ccc73c96066c0729439d14e7b876a6f5e6ebbc5cd8305000"
+  },
+  {
+    "version": 17,
+    "source": "comparisons.csv",
+    "destination": "results/C12_portfolio/comparisons.csv",
+    "sha256": "ae482175bc53aadb61c2ba3cf649b0d9411b7bd25183196755b1e846e0d25138"
+  },
+  {
+    "version": 17,
+    "source": "correlations.csv",
+    "destination": "results/C12_portfolio/correlations.csv",
+    "sha256": "2476a3f973a64f575236d59ce4bc14d1b4f35ba8e7cf9311ea3589bded748ebc"
+  },
+  {
+    "version": 17,
+    "source": "daily.json.gz",
+    "destination": "results/C12_portfolio/daily.json.gz",
+    "sha256": "e12cf01b020af189c8895eee816b7427c2c1253505798ee226c96640d7a7a5b4"
+  },
+  {
+    "version": 17,
+    "source": "environment.json",
+    "destination": "experiments/C12_v17/environment.json",
+    "sha256": "6895dc3efa0f91e3957fab8aaea66237403fa7d5416fe7c5b0f3302eee78a6e1"
+  },
+  {
+    "version": 17,
+    "source": "execution_band.csv",
+    "destination": "results/C12B_execution/execution_band.csv",
+    "sha256": "dda3cb9eeb97717e03d141f7f640af96d6ba3537c548b3ee4f5077503e8e8b31"
+  },
+  {
+    "version": 17,
+    "source": "execution_daily.json.gz",
+    "destination": "results/C12B_execution/execution_daily.json.gz",
+    "sha256": "40d6e900a76ffb62f9d0fbd39810ac002e8c24065e716955bde2e39cdc134ef2"
+  },
+  {
+    "version": 17,
+    "source": "execution_receipt.json",
+    "destination": "results/C12B_execution/execution_receipt.json",
+    "sha256": "8ca7d97db72e8b86b4a1dbd312ddac2080fa2b1408b8810f983e30ef0aba0432"
+  },
+  {
+    "version": 17,
+    "source": "metrics.csv",
+    "destination": "results/C12_portfolio/metrics.csv",
+    "sha256": "dda25bc448f037dc523ac4ecaa2accf93ff902ca2a99303e15dc2258d3442860"
+  },
+  {
+    "version": 17,
+    "source": "parity.csv",
+    "destination": "results/C12_portfolio/parity.csv",
+    "sha256": "ae9b1e37fe72bc25dd92ea037ac4978da32d3c5b051ce40cd9a41b54a27807c8"
+  },
+  {
+    "version": 17,
+    "source": "receipt.json",
+    "destination": "results/C12_portfolio/receipt.json",
+    "sha256": "8f5b0d54ce429c058aef28a19b5bb579173b4abfd6cea8dfb614b1e11730608a"
+  },
+  {
+    "version": 17,
+    "source": "test_c12.py",
+    "destination": "tests/test_c12.py",
+    "sha256": "d8204dba434f3c86a9378e92d0d48f5969382a13c10d65360d7865bfe9870b46"
+  },
+  {
+    "version": 17,
+    "source": "tests.log",
+    "destination": "experiments/C12_v17/tests.log",
+    "sha256": "b4cc3295319f53bc42ce39db7e6145e3555660958bfba9e5d55e56c8c3c46dcc"
+  },
+  {
+    "version": 17,
+    "source": "trial_delta.csv",
+    "destination": "registry/C12_trial_delta.csv",
+    "sha256": "257b2da68933699c6796e4344e6a067dd1b86e4f3241e9f6508de5b69e3a93b5"
+  }
+]

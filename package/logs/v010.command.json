@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python",
+    "code/run_v11.py",
+    "datasets/C8/perp",
+    "results/v010_long",
+    "--loo"
+  ],
+  "started_utc": "2026-12-11T17:38:40.642120+00:00",
+  "stdout": "logs/v010.stdout",
+  "stderr": "logs/v010.stderr",
+  "exit_code": 1,
+  "ended_utc": "2026-12-11T17:39:17.077062+00:00"
+}

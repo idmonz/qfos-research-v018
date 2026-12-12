@@ -1,0 +1,855 @@
+Role: 퀀트 헤지펀드 전략 연구 책임자 · 파생상품 및 시장미시구조 연구원
+
+# **QFOS Alpha Discovery III**
+
+## **Long/Short/Cash × Dynamic Leverage × Alternative Risk Premia**
+
+이번 연구에서는 기존에 발굴한 두 후보를 넘어 **서로 다른 수익 발생 원리를 가진 전략군 자체를 확장**하겠습니다. 단순히 모멘텀의 기간을 변경하거나 지표 조합을 늘리는 방향은 지양합니다.
+
+기존 보고서에서는 QF-T01과 QF-X01이 각각 연복리 45.54%, 27.57%의 과거 백테스트 성과를 기록했지만, 아직 독립 검증이 완료된 알파는 없습니다. 또한 두 전략의 통합 일별 위험, 생존자 편향, 증거금 및 실제 청산 위험이 해결되지 않았습니다.&#x20;
+
+붙여넣은 텍스트(1)(20261210-171101).txt
+
+붙여넣은 텍스트(1)(20261210-171101).txt
+
+
+
+이번에는 다음과 같은 제약을 연구 단계에서 제거합니다.
+
+- 상승장에서만 수익을 추구하는 Long/Cash 중심 구조
+- BTC 가격 방향만 예측해야 한다는 제약
+- 모든 시장 상황에서 동일한 포지션 규모를 사용하는 구조
+- 반드시 매매해야 한다는 가정
+- 기술적 인디케이터만으로 알파를 발굴하는 방식
+- 단일 거래소·단일 자산·단일 전략에 대한 의존
+
+레버리지도 연구 대상에 적극 포함하되, 레버리지로 확대된 수익을 새로운 알파라고 판단하지는 않겠습니다. 저는 금융투자 자문사가 아니며, 본 연구의 레버리지와 포지션 설정은 실거래 권고가 아닌 검증용 가설입니다.
+
+# **1. 외부 연구에서 발견한 중요한 사실**
+
+이번 문헌 및 커뮤니티 탐색에서는 기존 QFOS의 방향을 바꿀 만한 자료들이 확인되었습니다.
+
+| 연구                                                                         | 주요 발견                                         | QFOS에 주는 의미           |
+| -------------------------------------------------------------------------- | --------------------------------------------- | --------------------- |
+| Anatomy of Cryptocurrency Perpetual Futures Returns, 2024                  | 134개 예측변수 연구에서 basis와 price-volume 요인의 중요성 확인 | 가격 외 파생상품 구조 연구 강화    |
+| An Empirical Investigation on Risk Factors in Cryptocurrency Futures, 2023 | Basis의 횡단면 예측력이 모멘텀보다 강함                      | 새로운 Long/Short 팩터 후보  |
+| Cryptocurrency Market Risk-Managed Momentum Strategies, 2025               | 위험관리 모멘텀이 기존 모멘텀보다 높은 Sharpe 기록               | 동적 포지션 규모 연구          |
+| Crypto Factor Zoo (.Zip), 2026                                             | 유동성 관련 요인이 중요하며 적은 수의 팩터로 압축 가능               | 알파풀의 무분별한 확장 방지       |
+| Probability-Based Portfolio in Crypto-Perpetual Futures Market, 2026       | 상승·하락 꼬리확률을 별도로 추정하는 포트폴리오 구성                 | ML 분류 및 Cash 판단 개선    |
+| What Funding Does to Crypto Factor Returns, 2026                           | 현물에서 발견한 팩터가 선물 펀딩과 청산을 적용하면 약화될 수 있음         | Short 전략의 회계·위험 모델 강화 |
+
+[image](https://www.google.com/s2/favicons?domain=https://www.research.ed.ac.uk\&sz=32)
+
+research.ed.ac.uk+5
+
+마지막 연구는 최근 공개된 사전논문이므로 확정적인 학계 합의로 받아들여서는 안 됩니다. 하지만 모두 종합하면 가격 변화만 예측하는 시스템보다 **가격·수급·파생상품 포지셔닝·변동성·유동성 사이의 관계를 거래하는 시스템**을 연구할 근거가 충분합니다.
+
+# **2. 실전 연구자와 커뮤니티가 제시하는 새로운 방향**
+
+논문만으로는 실제 거래 환경에서 발생하는 비용과 운영 문제를 충분히 이해하기 어렵습니다. 이번에는 커뮤니티, 공개 연구 저장소, 독립 퀀트 연구자의 에세이도 별도로 확인했습니다.
+
+[image](https://www.google.com/s2/favicons?domain=https://robotwealth.com\&sz=32)
+
+**Robot Wealth — 독립 시스템 트레이딩 연구**
+
+[Quantifying and Combining Crypto Alphas](https://robotwealth.com/quantifying-and-combining-crypto-alphas/?utm_source=chatgpt.com) · [Navigating Tradeoffs with Convex Optimisation](https://robotwealth.com/navigating-tradeoffs-with-convex-optimisation/?utm_source=chatgpt.com) · [9 Crypto Strategies 연구 회고](https://robotwealth.com/a-case-study-in-finding-edge/?utm_source=chatgpt.com)
+
+공개 자료에는 Binance perpetual 일봉, 거래량, taker volume, 펀딩을 활용한 팩터 평가와 결합 방법이 포함되어 있습니다. 특히 알파의 예측력과 시간에 따른 소멸 속도를 먼저 측정한 후 거래비용을 포함하는 포트폴리오 최적화가 중요합니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://robotwealth.com\&sz=32)
+
+Robot Wealth+2
+
+
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+**Crypto Quant Research — 실패 기록 중심 공개 연구**
+
+[mykola-zadir/crypto-quant-research](https://github.com/mykola-zadir/crypto-quant-research?utm_source=chatgpt.com)
+
+변동성 예측, VPIN, 변동성 프리미엄, 펀딩 캐리, 압축 돌파 및 모멘텀을 연구한 저장소입니다. 저자 결과에서 방향성 전략 다수가 실패한 반면 변동성 관련 후보는 일부 가능성을 보였습니다. 다만 전체 인증 기준을 통과한 전략은 없다고 명시합니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[image](https://www.google.com/s2/favicons?domain=https://yangxiaoshawn.github.io\&sz=32)
+
+**Open Quant & Econ — Crypto Funding & Positioning Factors**
+
+[연구 기록과 수정 이력](https://yangxiaoshawn.github.io/projects/crypto-factors/?utm_source=chatgpt.com)
+
+펀딩, 개인투자자 Long/Short 비율, 가격 범위 팩터의 결합을 연구합니다. 특히 중요한 점은 저자가 기존 거래비용 과소계산과 신호 완성 시점 체결 문제를 공개적으로 수정했다는 것입니다. 기존의 높은 Sharpe는 그대로 채택할 수 없지만, 연구 아이디어와 오류 수정 기록은 유용합니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://yangxiaoshawn.github.io\&sz=32)
+
+Open Quant & Econ
+
+
+
+[image](https://www.google.com/s2/favicons?domain=https://bryanvine.github.io\&sz=32)
+
+**Alpha Research — Carry 및 Statistical Arbitrage**
+
+[Crypto Carry](https://bryanvine.github.io/alpha-research/paper2.html?utm_source=chatgpt.com) · [Statistical Arbitrage](https://bryanvine.github.io/alpha-research/paper3.html?utm_source=chatgpt.com)
+
+저자의 자체 연구에서는 횡단면 펀딩 캐리가 제한적으로 살아남았지만, 일봉 PCA 잔차 평균회귀와 공적분 페어 전략은 비용 및 OOS 검증에서 실패했습니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://bryanvine.github.io\&sz=32)
+
+Alpha Research+1
+
+
+
+[image](https://www.google.com/s2/favicons?domain=https://kquant.app\&sz=32)
+
+**KQuant — 대규모 기술적 지표 검증**
+
+[Technical Indicators on Crypto Futures](https://kquant.app/en/research/indicator-study/?utm_source=chatgpt.com)
+
+공개 연구에서 수백 개의 횡단면 설정을 검증했으며, 대부분의 효과는 약하거나 특정 자산군에 의존했습니다. 특히 신규 상장 종목의 포함 여부가 상대강도 성과를 크게 바꿀 수 있다는 결과는 기존 QF-X01에 대한 중요한 반증 자료입니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://kquant.app\&sz=32)
+
+kquant Research
+
+
+
+### **Reddit 및 QuantConnect에서 확인한 실전 연구 기록**
+
+| 커뮤니티 자료                                                                                                                                                                    | 연구에 활용할 부분        |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| [Crypto Long/Short 봇 및 공개 Paper 기록](https://www.reddit.com/r/algotradingcrypto/comments/1ww0bxg/my_crypto_ls_bot_backtested_monthly_results_since/?utm_source=chatgpt.com) | 다중 코인 롱·숏 운용 기록   |
+| [Crypto Futures 추세 추종 연구](https://www.reddit.com/r/algotrading/comments/1vbbolu/would_you_give_this_a_paper_run_trend_following/?utm_source=chatgpt.com)                   | 추세 전략의 승률과 펀딩 비용  |
+| [Crypto Cointegration 실패 경험](https://www.reddit.com/r/algotradingcrypto/comments/1x50tfu/i_thought_cointegration_would_be_easy_in_crypto_i/?utm_source=chatgpt.com)        | 페어 관계의 불안정성       |
+| [Funding Carry 사전등록 반증 연구](https://www.reddit.com/r/algotradingcrypto/comments/1uo3u1f/deltaneutral_funding_rate_carry_on_btcethsol/?utm_source=chatgpt.com)               | Basis 위험의 중요성     |
+| [QuantConnect Strategy 179](https://www.quantconnect.com/forum/discussion/20072?utm_source=chatgpt.com)                                                                    | 가격 밴드 평균회귀와 ML 결합 |
+| [QuantConnect Strategy 384](https://www.quantconnect.com/forum/discussion/20404/strategy-discussion-384/?utm_source=chatgpt.com)                                           | 하락압력 소진 이후 반전     |
+
+이 자료들은 실제로 조사할 전략과 실패 사례를 제공하지만, 익명 게시글의 수익률이나 Paper Trading 기록은 독립 감사된 실거래 성과가 아닙니다.
+
+특히 약 2,089만 개의 설정을 탐색하고도 소매 거래비용에서 검증 기준을 통과하지 못했다고 보고한 2026년 사전논문도 확인했습니다. QFOS가 AI를 활용하더라도 탐색량 자체가 수익의 근거가 되지는 않습니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://papers.ssrn.com\&sz=32)
+
+papers.ssrn.com
+
+
+
+# **3. 신규 알파 탐색 지도 — 18개 전략군**
+
+기존 추세 추종과 상대강도 이외에도 다음과 같은 수익 메커니즘을 연구 대상으로 선정했습니다.
+
+| ID  | 전략군                           | 수익 발생 가설           | 연구 우선순위 |
+| --- | ----------------------------- | ------------------ | ------- |
+| A01 | Funding Cross-Section         | 레버리지 수요와 펀딩 차이     | A       |
+| A02 | Basis Risk Premium            | 선물·현물 가격 불균형       | A       |
+| A03 | Volume Shock Reversal         | 일시적인 과잉 매수·매도      | A       |
+| A04 | Positioning Crowding          | 과도한 롱·숏 포지션 집중     | A       |
+| A05 | Volatility Risk Premium       | 옵션의 위험보험 프리미엄      | A       |
+| A06 | Token Unlock & Supply Shock   | 예정된 유통량 증가         | A       |
+| A07 | Cross-Asset Spillover         | 자산 간 정보 전달 지연      | A−      |
+| A08 | Liquidity Risk Premium        | 유동성 위험 부담에 대한 보상   | A−      |
+| A09 | Conditional Short Trend       | 지속적인 하락 추세         | A−      |
+| A10 | Statistical Arbitrage         | 상대가격의 일시적인 괴리      | B+      |
+| A11 | Volatility Breakout           | 변동성 국면 전환          | B+      |
+| A12 | Options Skew                  | 옵션시장 수급 불균형        | B+      |
+| A13 | On-chain Flow                 | 거래소 유입·유출 및 자금 이동  | B+      |
+| A14 | Dated Futures Carry           | 만기 수렴 및 선물 곡선      | B       |
+| A15 | Session & Calendar Effects    | 반복되는 시간대별 수급       | B       |
+| A16 | Inventory-Aware Market Making | 유동성 공급 및 스프레드 수취   | B       |
+| A17 | Regime-Adaptive Grid          | 제한된 가격 범위에서의 반복 거래 | B       |
+| A18 | Cross-Market Arbitrage        | 시장 간 가격 및 계약 구조 차이 | B       |
+
+우선순위는 예상 수익률 순위가 아니라 외부 연구 근거, 경제적 메커니즘, QFOS의 현재 데이터 및 구현 환경을 고려한 연구 가치입니다.
+
+# **4. 신규 전략 직접 백테스트**
+
+문헌 조사에만 머무르지 않고 일부 전략은 이번 응답에서 직접 구현하여 Binance 시장 데이터로 검증했습니다.
+
+실제 시장 데이터 API 호출
+
+# **80회**
+
+검증 자산
+
+# **8종**
+
+전략·비용·기간별 실험 조합
+
+# **102개**
+
+검증 기간
+
+# **2024–2025**
+
+공통적으로 Binance USDT-M Perpetual, 실제 역사적 펀딩, 직전 확정 데이터 기반 신호, 다음 일봉 시가 체결 근사를 적용했습니다. 비용은 왕복 10·20·40bp로 설정하고, 연도마다 초기 자본을 초기화했습니다.
+
+## **4.1. 펀딩·베이시스 횡단면 전략**
+
+### **A01 — Funding Cross-Section**
+
+과거 7일간 실제 지급된 펀딩을 합산합니다.
+
+\\[ F\_{i,t}=\sum\_{k\in[t-7d,t)}f\_{i,k} \\]
+
+펀딩이 가장 낮은 자산을 매수하고 가장 높은 자산을 매도합니다. 매주 리밸런싱하며 초기 총 명목 노출은 자본 대비 100%입니다.
+
+이는 동일 자산의 현물·선물 가격을 헤지하는 기존 캐리 전략과 다릅니다. 서로 다른 자산 사이의 펀딩 차이와 가격 움직임을 함께 거래합니다.
+
+### **A02 — Basis Cross-Section**
+
+\\[ B\_{i,t}= \ln\left(\frac{P\_{i,t}^{perp}}{P\_{i,t}^{spot}}\right) \\]
+
+Perpetual의 현물 대비 프리미엄이 가장 낮은 자산을 매수하고 가장 높은 자산을 매도합니다.
+
+### **직접 실험 결과**
+
+| 전략                        | 2024년   | 2025년   |
+| ------------------------- | ------- | ------- |
+| Funding Cross-Section, 1x | +19.55% | -4.38%  |
+| Funding Cross-Section, 2x | +24.97% | -14.77% |
+| Basis Cross-Section, 1x   | +5.12%  | -40.19% |
+| Basis Cross-Section, 2x   | -0.66%  | -68.39% |
+
+2024
+
+2025
+
+-90%-60%-30%0%30%Funding 1xFunding 2xBasis 1xBasis 2x
+
+펀딩 횡단면 전략의 손익을 분해하면 문제가 명확해집니다.
+
+| 손익 구성   | 2024년   | 2025년  |
+| ------- | ------- | ------ |
+| 가격변동 손익 | +12.66% | -5.94% |
+| 펀딩 손익   | +9.17%  | +3.78% |
+| 거래비용    | -2.28%  | -2.21% |
+| 순수익률    | +19.55% | -4.38% |
+
+**펀딩 수취 메커니즘은 작동했지만 가격 위험이 이를 압도했습니다.**
+
+따라서 단순 펀딩 순위보다 다음과 같은 구조가 연구 가치가 있습니다.
+
+\\[ \text{Score}\_i = \widehat{\mu}\_{price,i} -\widehat{F}\_i -\lambda\widehat{\sigma}\_i -C_i \\]
+
+즉 가격 방향, 예상 펀딩, 위험, 거래비용을 통합하는 것입니다.
+
+이번 결과만으로 모든 Basis 전략이 실패했다고 판단할 수는 없습니다. 만기 선물의 수렴을 활용하는 Dated Futures Carry와 동일 자산의 순간적인 가격 괴리 거래는 별도의 가설입니다.
+
+# **5. Long/Short/Cash 전략과 레버리지 직접 검증**
+
+사용자가 요청한 세 가지 포지션 상태를 실제 모델에 반영했습니다.
+
+30일 수익률이 +2%를 초과하면 Long, -2% 미만이면 Short, 그 사이에서는 Cash를 선택합니다.
+
+\\[ s\_{i,t}= \begin{cases} +1 & R\_{30,t}>0.02\\\ 0 & |R\_{30,t}|\leq0.02\\\ -1 & R\_{30,t}<-0.02 \end{cases} \\]
+
+이 신호에 대해 Long/Cash, Short/Cash, Long/Short/Cash, 레버리지 확대, 변동성 기반 포지션 규모 조절을 비교했습니다.
+
+## **5.1. 실제 성과**
+
+| 모델                 | 2024 수익률 | 2025 수익률 | 2024 MDD | 2025 MDD |
+| ------------------ | -------- | -------- | -------- | -------- |
+| Long/Cash          | +29.77%  | +29.94%  | 33.35%   | 13.84%   |
+| Short/Cash         | -27.69%  | +4.04%   | 32.08%   | 34.35%   |
+| Long/Short/Cash 1x | -4.78%   | +37.40%  | 47.46%   | 16.42%   |
+| Long/Short/Cash 2x | -26.76%  | +50.13%  | 75.61%   | 31.33%   |
+| 동적 변동성 Sizing      | +11.08%  | +24.20%  | 34.52%   | 14.39%   |
+
+2024
+
+2025
+
+-30%0%30%60%L/CS/CL/S/C 1xL/S/C 2xVol Scaling
+
+숏을 활용하는 것이 무조건 나쁜 것은 아닙니다. 다만 롱 전략의 신호를 단순 반전하여 숏을 만드는 방식에는 문제가 있습니다.
+
+2024년에는 숏 전략이 큰 손실을 기록했습니다. 하락 추세로 판단하여 매도한 이후 강한 반등이 발생하면 숏 포지션의 손실이 누적되기 때문입니다.
+
+### **5.2. 레버리지 스트레스 실험**
+
+### **Long/Short/Cash — 1x와 2x 비교**
+
+2025년 · 1x
+
+# **+37.40%**
+
+MDD 16.42%
+
+2025년 · 2x
+
+# **+50.13%**
+
+MDD 31.33%
+
+2024년 · 1x
+
+# **-4.78%**
+
+MDD 47.46%
+
+2024년 · 2x
+
+# **-26.76%**
+
+MDD 75.61%
+
+두 연도를 연속 복리로 계산하면 1x 전략은 약 +30.84%, 2x 전략은 약 +9.96%입니다.
+
+레버리지를 높였는데도 장기 누적수익률은 오히려 낮아졌습니다.
+
+이는 변동성 손실(Volatility Drag), 손실 이후 회복에 필요한 수익률 증가, 펀딩 및 거래비용이 함께 작용하기 때문입니다.
+
+### **최대 낙폭과 회복 필요 수익률**
+
+자본 손실률
+
+# **35%**
+
+0%
+
+25%
+
+50%
+
+75%
+
+95%
+
+초기 10,000 USDT의 잔여 자본
+
+# **6,500 USDT**
+
+원금 회복에 필요한 수익률
+
+# **+53.8%**
+
+실제 청산을 고려하지 않은 단순 손익 계산
+
+따라서 QFOS에서 레버리지는 고정 배수가 아니라 기대수익, 변동성, 포트폴리오 상관관계 및 증거금에 따라 결정되는 동적 변수로 연구해야 합니다.
+
+# **6. 새로운 이벤트 기반 알파 — Volume Shock Reversal**
+
+이번에 추가로 실험한 전략 중 가장 흥미로운 신규 가설입니다.
+
+가격이 크게 움직였다는 이유만으로 반대 방향에 진입하는 것이 아니라, 비정상적인 거래활동이 함께 발생했는지를 확인합니다.
+
+기존의 Z-score 평균회귀는 가격 수준과 이동평균의 괴리를 사용했습니다. 이번 전략은 **가격 변화율의 충격과 거래량 충격을 동시에 사용**한다는 점에서 다릅니다.
+
+## **6.1. 전략 수식**
+
+\\[ z\_{r,t}=\frac{\ln(C_t/C\_{t-1})} {\sigma(r\_{t-30:t-1})} \\]
+
+\\[ V\_{\text{ratio},t} =\frac{V_t}{\operatorname{Mean}(V\_{t-30:t-1})} \\]
+
+가격 변화율이 평소 변동성의 2배 이상이고, 거래대금이 직전 30일 평균의 1.5배 이상일 때만 거래 대상으로 선정합니다.
+
+**비정상적인 가격 충격 감지**
+
+\\(|z_r|\geq2\\)
+
+**비정상적인 거래대금 확인**
+
+\\(V\_{ratio}\geq1.5\\)
+
+LONG
+
+하락 충격\\(z_r\leq-2\\)
+
+CASH
+
+조건 미충족\\(w=0\\)
+
+SHORT
+
+상승 충격\\(z_r\geq2\\)
+
+**다음 일봉 시가 체결 근사**
+
+1일 보유 · 이후 신호 재평가
+
+이론적으로는 정보와 무관한 강제적인 거래가 일시적인 가격 괴리를 유발하며, 유동성이 정상화될 때 일부 가격이 회복된다는 가설입니다.
+
+실제 암호화폐 연구에서도 이전 수익률과 거래량의 상호작용에 예측 정보가 존재하며, 유동성 공급에 대한 보상이 시장 활동 수준에 따라 달라진다고 보고합니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+sciencedirect.com
+
+
+
+## **6.2. 첫 번째 자산 그룹에서의 결과**
+
+Group A: BTC, ETH, SOL, BNB
+
+| 전략                       | 2024년      | 2025년       |
+| ------------------------ | ---------- | ----------- |
+| Funding Extreme Reversal | -9.82%     | -6.88%      |
+| Price Shock Reversal     | -2.23%     | +2.94%      |
+| Volume Shock Reversal    | **+4.32%** | **+11.92%** |
+| Low Range Long/Short     | +5.43%     | -18.57%     |
+
+Volume Shock 전략은 기본 가격 충격 반전 전략보다 개선되었습니다.
+
+| 지표           | 2024년  | 2025년   |
+| ------------ | ------ | ------- |
+| 수익률          | +4.32% | +11.92% |
+| Sharpe       | 0.40   | 0.86    |
+| MDD          | 6.87%  | 9.84%   |
+| 시장 참여일       | 47일    | 42일     |
+| 자산별 신호 발생 건수 | 72건    | 71건     |
+| 평균 총 명목 노출   | 4.9%   | 4.9%    |
+
+매우 흥미로운 점은 평균 총 노출이 자본의 4.9%에 불과했다는 점입니다.
+
+다만 이것이 레버리지를 높이면 쉽게 큰 수익을 얻을 수 있다는 의미는 아닙니다. 거래가 집중된 날에는 여러 자산의 위험이 동시에 발생할 수 있습니다.
+
+## **6.3. 두 번째 자산 그룹에서의 교차검증**
+
+첫 번째 그룹에서 양수가 나왔으므로 동일한 규칙을 다른 자산 그룹에도 적용했습니다.
+
+Group B: XRP, ADA, DOGE, LINK
+
+| 전략                       | 2024년       | 2025년       |
+| ------------------------ | ----------- | ----------- |
+| Funding Extreme Reversal | -26.77%     | +21.60%     |
+| Price Shock Reversal     | -42.02%     | +20.81%     |
+| Volume Shock Reversal    | **-38.96%** | **+20.87%** |
+| Low Range Long/Short     | -61.77%     | +34.53%     |
+
+Group A
+
+Group B
+
+-40%-20%0%20%40%20242025
+
+Volume Shock Reversal의 기간·자산 그룹별 결과
+
+이 실험에서 핵심적인 약점이 확인되었습니다.
+
+2024년 11월 Group B의 Volume Shock Reversal은 한 달 동안 -36.46%를 기록했습니다. 강력한 상승 움직임에 반복적으로 숏 포지션을 취하는 구조가 위험한 결과를 만들었습니다.
+
+따라서 이 전략을 그대로 채택하는 것은 적절하지 않습니다.
+
+**그러나 중요한 연구 방향은 발견했습니다.**
+
+가격 충격은 두 종류로 구분해야 합니다.
+
+| 충격 유형             | 대응 가설  |
+| ----------------- | ------ |
+| 일시적인 유동성 부족       | 반전     |
+| 강제 청산 이후 안정화      | 조건부 반전 |
+| 새로운 정보에 의한 가격 재평가 | 추세 지속  |
+| 신규 자금의 지속적인 유입    | 추세 지속  |
+| 수급 방향이 불명확한 충격    | Cash   |
+
+현재 Volume Shock 전략은 이 사건들을 모두 같은 종류로 취급합니다.
+
+사용자의 Open Interest Footprint, CVD Profiles, Liquidity Structure, Acceleration Shifts를 활용할 이유가 바로 여기에 있습니다. 단순히 반전 신호를 강화하는 것이 아니라 **가격 충격의 유형을 분류하는 역할**입니다.
+
+# **7. 아직 직접 실험하지 않은 더욱 중요한 알파 후보**
+
+이번에 조사한 전략 중 일부는 단순 OHLCV만으로 올바르게 검증할 수 없습니다. 아래 후보들은 기존 QFOS와 다른 데이터를 사용하고 서로 다른 수익원에 접근할 수 있다는 점에서 특히 중요합니다.
+
+## **7.1. A04 — Crowding & Positioning Alpha**
+
+### **과도한 레버리지 집중을 거래하는 전략**
+
+단순히 펀딩이 양수인지 음수인지만 판단하지 않고 다음 상태를 결합합니다.
+
+- 가격 변화
+- Open Interest 변화
+- 펀딩 변화
+- Taker Buy/Sell Imbalance
+- Perpetual Basis
+- 실제 청산 발생 여부
+
+| Price | OI | 가능한 시장 상태       | 연구할 대응          |
+| ----- | -- | --------------- | --------------- |
+| 상승    | 증가 | 신규 레버리지 진입      | 추세 지속 또는 혼잡도 경계 |
+| 상승    | 감소 | 숏 청산·포지션 감소 가능성 | 상승 지속 여부 재평가    |
+| 하락    | 증가 | 신규 숏 진입 가능성     | 하락 지속 또는 숏 혼잡   |
+| 하락    | 감소 | 롱 청산·포지션 감소 가능성 | 반전 가능성 평가       |
+
+가격과 OI만으로 실제 롱·숏 신규 진입을 확정할 수는 없습니다. 모든 선물 계약에는 롱과 숏이 동시에 존재하기 때문입니다. 위 표는 가능한 시장 상태에 대한 가설입니다.
+
+이 접근은 기존 BTC Deterministic Trader의 시장 참여 경로 분석과 사용자 Pine 연구를 연결하기에 적합합니다.
+
+또한 Binance의 공개 데이터 저장소에는 OI 누락과 2026년 6월 25일 전후 metrics 타임스탬프 표기 변경에 관한 문제 보고가 있습니다. 따라서 데이터를 단순 결합하기 전에 시간 정렬 및 누락 검증이 필요합니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+1
+
+
+
+**연구 가치: 매우 높음. 경제성은 아직 미검증.**
+
+## **7.2. A05 — Volatility Risk Premium**
+
+가격의 상승과 하락을 예측하지 않고 변동성 자체를 거래하는 전략입니다.
+
+암호화폐 옵션의 내재변동성(Implied Volatility)과 실제 미래 실현변동성(Realized Volatility)의 차이를 이용합니다.
+
+\\[ VRP_t=IV_t^2-E_t[RV\_{t:t+H}^2] \\]
+
+내재변동성
+
+실현변동성 추정
+
+개념도. 실제 시장 데이터가 아님.
+
+비트코인 옵션시장에서 변동성 프리미엄과 델타 헤지 전략을 연구한 논문들이 존재합니다. Deribit과 Amberdata의 실무 연구에서도 내재변동성과 실현변동성 사이의 차이를 중요한 거래 연구 대상으로 다룹니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+doi.org+3
+
+
+
+연구할 세부 전략은 다음과 같습니다.
+
+| 전략                            | 수익 가설              | 핵심 위험        |
+| ----------------------------- | ------------------ | ------------ |
+| Delta-Hedged Long Volatility  | 실제 변동성이 옵션가격보다 큼   | 프리미엄 및 헤지 비용 |
+| Defined-Risk Short Volatility | 옵션 보험료가 실제 위험보다 높음 | 급격한 변동성 확대   |
+| Calendar Spread               | 만기별 변동성 가격 불균형     | 기간구조 변화      |
+| Skew Relative Value           | 상승·하락 옵션의 상대가격 불균형 | 급격한 방향성 변화   |
+| Weekend Volatility            | 시간대별 변동성 수요 차이     | 주말 급변 사건     |
+
+Deribit Insights에는 실제 주말 변동성 매도 백테스트 기록도 존재합니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://insights.deribit.com\&sz=32)
+
+Deribit Insights
+
+
+
+다만 높은 승률을 보이는 옵션 매도 전략도 단 한 번의 극단적 사건으로 장기간의 수익을 상실할 수 있습니다. 초기 연구는 손실 한정형 구조와 실제 옵션 호가를 우선해야 합니다.
+
+**연구 가치: 매우 높음. QFOS의 새로운 독립 연구 분야로 선정할 가치가 있음.**
+
+## **7.3. A06 — Token Unlock & Supply Shock Alpha**
+
+이 전략은 기술적 분석으로는 발견하기 어려운 공급구조 기반 알파입니다.
+
+VC, 초기 투자자, 프로젝트 팀의 락업이 해제되면 유통 가능한 토큰의 수가 증가합니다. 하지만 락업 해제와 실제 매도는 같은 사건이 아니므로, 해제 규모와 수령자 특성, 유동성을 함께 분석해야 합니다.
+
+\\[ U_t= \frac{\text{Unlock Tokens}\_t} {\text{Circulating Supply}\_{t^-}} \\]
+
+\\[ P_t= \frac{\text{Unlock USD Value}\_t} {\text{Average Daily Trading Volume}\_t} \\]
+
+6th Man Ventures는 5,000건 규모의 토큰 언락을 연구했고, Grayscale 역시 공급 증가 사건을 분석했습니다. Tokenomist의 후속 연구는 실제 언락일과 일반 거래일을 비교하여 사건의 영향을 분석하고 있습니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://6thman.ventures\&sz=32)
+
+6th Man Ventures+2
+
+
+
+QFOS에서는 다음과 같은 이벤트 연구가 가능합니다.
+
+이벤트 연구 구간. 실제 매매 시점이나 예상 방향을 의미하지 않음.
+
+BTC나 시장 공통 베타를 헤지한 뒤 토큰 고유의 비정상수익률을 측정하면 시장 전체 하락과 언락 자체의 영향을 분리할 수 있습니다.
+
+**연구 가치: 매우 높음.** 특히 새로운 숏 알파 탐색이라는 점에서 기존 QFOS와 구별됩니다.
+
+## **7.4. A07 — Cross-Asset Information Spillover**
+
+이전 연구에서는 현재 강한 자산을 사고 약한 자산을 파는 상대강도 전략을 개발했습니다.
+
+이번 후보는 자산 간 순위를 거래하는 것보다 한 단계 다릅니다.
+
+> 특정 자산의 움직임이 다른 자산의 미래 움직임을 예측할 수 있는가?
+
+2024년 *Cross-Cryptocurrency Return Predictability* 연구는 Binance 데이터를 이용해 자산 간 지연 수익률에 예측력이 존재하며, LASSO 및 PCA 기반 접근으로도 그 관계가 관찰된다고 보고합니다.
+
+반대로 2023년의 Seesaw Effect 연구에서는 일반적인 양의 선행·후행이 아니라 음의 선행·후행 효과를 확인했습니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+sciencedirect.com+1
+
+
+
+이는 단순히 BTC가 상승하면 알트코인도 상승한다는 접근보다 훨씬 정교한 모델이 필요하다는 뜻입니다.
+
+### **자산 간 정보전달 모델**
+
+연구할 자산 네트워크의 개념도. 연결은 실제 추정된 인과관계를 의미하지 않음.
+
+예측 모델은 다음과 같이 구성할 수 있습니다.
+
+\\[ \hat r\_{i,t+1} =\alpha_i+ \sum\_{j=1}^{N}\sum\_{k=1}^{K} \beta\_{ij,k}r\_{j,t-k+1} \\]
+
+처음부터 Transformer나 복잡한 GNN을 적용하기보다 Ridge, LASSO, Elastic Net, PCA부터 연구하는 것이 타당합니다.
+
+**연구 가치: 높음.** 사용자의 ML 연구 자원을 활용하기에 좋은 방향입니다.
+
+## **7.5. A10 — Statistical Arbitrage**
+
+상관관계가 높은 자산 쌍을 단순히 선택하는 것보다 경제적으로 연결된 자산 간 가격 관계를 연구해야 합니다.
+
+대표적인 연구 후보는 다음과 같습니다.
+
+| 유형             | 연구 대상                 |
+| -------------- | --------------------- |
+| Cointegration  | 장기적인 가격 균형 관계         |
+| PCA Residual   | 시장 공통 요인 제거 후 가격 괴리   |
+| Sector-Neutral | 동일 섹터 안에서 상대적 고평가·저평가 |
+| Kalman Spread  | 시간에 따라 변하는 헤지 비율      |
+| Copula         | 비선형적인 상대가격 의존관계       |
+
+최근 공적분 및 Copula 연구에서 긍정적인 결과도 보고되지만, 5분 데이터에서는 높은 거래비용 때문에 순수익이 크게 악화된 사례도 있습니다. 별도의 독립 연구에서는 유동성이 낮은 종목에서 관찰된 잔차 평균회귀가 실제 비용을 반영하면 사라졌습니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://onlinelibrary.wiley.com\&sz=32)
+
+onlinelibrary.wiley.com+3
+
+
+
+참고할 공개 구현은 [crypto-pairs-trading](https://github.com/aurelien-gentile/crypto-pairs-trading?utm_source=chatgpt.com)입니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+공적분 검정의 통과 여부만으로 매매하면 안 되며 관계의 지속성, 구조적 붕괴, 펀딩, 거래비용까지 함께 검증해야 합니다.
+
+# **8. Long/Short/Cash를 위한 새로운 ML 전략**
+
+사용자의 기존 연구는 대체로 특정 신호의 강도를 계산한 후 롱 또는 숏 방향을 결정하는 형태였습니다.
+
+이를 다음과 같이 발전시킬 수 있습니다.
+
+## **QF-ML03 — Distributional Alpha**
+
+미래 수익률의 단일 예측값을 계산하는 대신 수익률 분포를 추정합니다.
+
+미래 수익률 분포와 거래비용 문턱을 이용한 개념도
+
+\\[ p_L=P(r\_{t+H}>C_L\mid X_t) \\]
+
+\\[ p_S=P(r\_{t+H}<-C_S\mid X_t) \\]
+
+롱과 숏의 확률뿐만 아니라 기대 이익과 기대 손실의 크기를 함께 추정해야 합니다.
+
+2026년 발표된 Probability-Based Portfolio 연구에서도 상위·하위 꼬리확률을 별도로 추정하여 롱·숏 포트폴리오를 구축하는 접근이 연구되었습니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+sciencedirect.com
+
+
+
+### **거래 의사결정 실험기**
+
+다음은 실제 예측 모델이 아니라 확률·손익·비용이 거래 판단에 어떻게 작용하는지 보여주는 연구용 계산기입니다.
+
+예측 승률
+
+## **55%**
+
+평균 이익 (%)
+
+평균 손실 (%)
+
+왕복 거래비용
+
+10bp
+
+거래당 기대수익률
+
+# **+0.325%**
+
+손익분기 승률
+
+# **45.7%**
+
+모델상 양의 기대값 — 추가 검증 대상
+
+입력한 확률과 손익이 정확하다고 가정한 단순 모델. 꼬리위험, 예측오차, 청산은 미반영.
+
+이러한 구조에서는 롱 확률과 숏 확률이 모두 낮거나 예상 수익이 거래비용보다 낮다면 자연스럽게 Cash가 선택됩니다.
+
+즉 AI가 매일 방향을 반드시 판단해야 하는 구조를 제거할 수 있습니다.
+
+# **9. 레버리지 연구의 발전 방향**
+
+레버리지를 연구에서 제외할 필요는 없습니다. 다만 거래소에서 설정하는 증거금 레버리지와 포트폴리오 전체의 실제 레버리지를 구분해야 합니다.
+
+\\[ L\_{\text{gross}}=\frac{\sum_i|N_i|}{E} \\]
+
+\\[ L\_{\text{net}}=\frac{\sum_i N_i}{E} \\]
+
+예를 들어 롱·숏 총 노출이 각각 자본의 100%이면 Gross Leverage는 2x지만 Net Leverage는 0x입니다. 그렇다고 가격 위험이나 청산 위험이 없는 것은 아닙니다.
+
+QFOS의 포지션 Sizing을 다음 구조로 연구할 수 있습니다.
+
+\\[ L_t= \min \left( L\_{\alpha}, L\_{\sigma}, L\_{\text{CVaR}}, L\_{\text{margin}}, L\_{\text{liquidity}} \right) \\]
+
+| 제한 변수                       | 의미                     |
+| --------------------------- | ---------------------- |
+| \\(L\_{\alpha}\\)           | 추정 기대수익이 정당화하는 노출      |
+| \\(L\_{\sigma}\\)           | 목표 변동성이 허용하는 노출        |
+| \\(L\_{\text{CVaR}}\\)      | 극단적 손실 허용 범위           |
+| \\(L\_{\text{margin}}\\)    | 증거금과 청산 위험에 따른 한도      |
+| \\(L\_{\text{liquidity}}\\) | 실제 시장에서 진입·청산할 수 있는 규모 |
+
+### **연구할 레버리지 실험 범위**
+
+| 실험 | 연구 설정                |
+| -- | -------------------- |
+| L0 | Cash                 |
+| L1 | 0.5x Gross           |
+| L2 | 1x Gross             |
+| L3 | 1.5x Gross           |
+| L4 | 2x Gross             |
+| L5 | 3x Gross             |
+| L6 | 동적 Volatility Target |
+| L7 | Fractional Kelly     |
+| L8 | CVaR 기반 최적화          |
+
+위 범위는 향후 연구 설정으로, 이번에 3x나 Kelly 방식까지 백테스트한 것은 아닙니다.
+
+특히 2025년 10월 급락 사례를 분석한 사전논문은 선물·현물·Mark Price의 괴리와 유동성 악화가 청산 과정에서 중요한 역할을 했다고 보고합니다.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://papers.ssrn.com\&sz=32)
+
+papers.ssrn.com
+
+&#x20;일봉 종가만 이용하는 레버리지 연구로는 이런 위험을 포착하기 어렵습니다.
+
+
+
+# **10. QFOS의 최종적인 전략풀 확장 구조**
+
+## **QFOS Multi-Strategy Fund**
+
+Long · Short · Cash · Dynamic Leverage
+
+**Directional**
+
+추세 · 변동성 돌파
+
+**Relative Value**
+
+상대강도 · Stat-Arb
+
+**Derivatives**
+
+Funding · Basis · Options
+
+**Event-Driven**
+
+Unlock · Shock · 청산
+
+**Microstructure**
+
+OFI · Grid · Market Making
+
+**Alternative Data**
+
+On-chain · Positioning · ML
+
+**Conditional Expected Return Engine**
+
+예상수익 · 펀딩 · 변동성 · 비용 · 신호 신뢰도
+
+**Portfolio & Capital Allocator**
+
+전략별 위험 예산 · Long/Short/Cash · 동적 레버리지
+
+**Execution & Risk Engine**
+
+주문 · 슬리피지 · 증거금 · 청산 방지 · Kill Switch
+
+**Independent Performance Evaluator**
+
+순수익 · 위험조정 성과 · 알파 감쇠 · 전략 중단
+
+이 구조에서 중요한 것은 개별 전략이 모든 시장 상황에서 수익을 내야 한다는 강박에서 벗어나는 것입니다.
+
+예를 들어 추세 추종이 어려운 시장이라면 현금 비중을 확대하거나 독립적으로 검증된 상대가치 전략을 활용하고, 변동성 가격에 불균형이 있을 때는 옵션 전략을 연구하는 식입니다.
+
+단, 전략 간 전환 규칙도 별도의 전략이므로 과최적화와 비용 검증을 받아야 합니다.
+
+# **11. 다음 연구 우선순위**
+
+이번 조사 및 실험을 반영한 연구 자원 배분입니다. 투자 자본 배분이 아닙니다.
+
+### **QFOS 연구 자원 배분안**
+
+Crowding · OI · Funding
+
+20%
+
+기존 상대강도 및 Cross-Asset ML
+
+20%
+
+옵션 및 Volatility Premium
+
+15%
+
+Token Unlock · 이벤트
+
+15%
+
+Shock 분류 및 반전·지속
+
+10%
+
+동적 추세·레버리지
+
+10%
+
+Stat-Arb · MM · Grid
+
+10%
+
+특히 신규 연구 자원의 상당 부분을 옵션, 이벤트, 포지셔닝처럼 기존 가격 데이터 외의 정보에 배정하는 이유는 기존 알파와 다른 수익원을 확보하기 위해서입니다.
+
+## **12. 연구 판정 및 한계**
+
+이번 연구에서 확보한 것은 다음과 같습니다.
+
+| 항목                       | 판정                     |
+| ------------------------ | ---------------------- |
+| QF-X01 기존 상대강도           | 우선 검증 후보 유지            |
+| QF-T01 기존 저회전율 추세        | 우선 검증 후보 유지            |
+| 신규 펀딩 횡단면                | 펀딩 수취 효과 확인, 가격 위험 미해결 |
+| 신규 Basis 횡단면             | 이번 설정 실패               |
+| Funding Extreme Reversal | 자산 및 시장 국면 의존          |
+| Volume Shock Reversal    | 일부 양수, 교차검증 실패         |
+| Low Range Factor         | 자산 및 시장 국면 의존          |
+| 동적 변동성 Sizing            | 추가 검증 후보               |
+| 고정 2x 레버리지               | 장기 성과 악화 확인            |
+| 옵션·공급 충격·포지셔닝            | 신규 연구 후보               |
+
+이번 응답에서 별도의 비동기 딥리서치 실행 기능을 사용할 수 없어 직접 웹 문헌 조사와 Binance 데이터 실험을 수행했습니다. 모든 인터넷 자료를 전수 조사한 것은 아니며, 일부 외부 연구는 초록 및 공개 연구 기록 수준에서 확인했습니다.
+
+또한 8개 자산 선정, 7일·30일 관측 기간, 2σ 가격 충격, 1.5배 거래대금 조건, 레버리지 배수는 제가 설정한 연구용 기준입니다. 기존 2024\~2025년은 이미 연구에 노출된 데이터이므로 완전한 미관측 검증 구간이 아닙니다.
+
+실제 일중 Mark Price 청산 엔진, 유지증거금 구간, 주문장 체결, 운영비, 전체 시행 횟수 보정, 독립 재현은 아직 완료되지 않았습니다. 원자료와 거래 원장도 영구 저장하지 않았습니다. GitHub 저장소 및 실거래 시스템에는 변경을 가하지 않았습니다.
+
+# **최종 연구 판단**
+
+이번에는 기존 두 후보보다 우수하다고 확정할 수 있는 새로운 전략을 발굴하지는 못했습니다. 그러나 더욱 넓은 연구 방향을 확보했고, 실제로 펀딩·거래량·숏 전략의 경제적 작동 조건과 실패 원인을 확인했습니다.
+
+제가 특히 집중할 가치가 높다고 판단하는 신규 분야는 다음 세 가지입니다.
+
+**첫 번째는 Funding × OI × Price × Volume을 이용한 포지션 혼잡도 및 가격 충격 분류입니다.** 기존 Pine 인디케이터와 BTC Deterministic Trader의 시장구조 연구를 활용할 수 있습니다.
+
+**두 번째는 Volatility Risk Premium과 옵션시장 연구입니다.** 가격 방향의 예측이 아니라 위험보험 프리미엄과 변동성 가격의 불균형을 활용한다는 점에서 기존 알파와 구별됩니다.
+
+**세 번째는 Token Unlock, 공급 충격, 상장 및 구조적 이벤트 기반 Long/Short 연구입니다.** 가격 자체에서만 새로운 정보를 추출하려는 기존 접근에서 벗어날 수 있습니다.
+
+기존 QFOS의 연구 대상이 지나치게 가격 예측에 집중되어 있었다면, 앞으로는 **가격 방향성, 상대가치, 변동성, 유동성, 파생상품 위험 프리미엄, 구조적 수급**을 모두 수익원으로 탐색하는 것이 더 나은 발전 방향입니다.

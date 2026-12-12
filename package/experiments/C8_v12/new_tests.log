@@ -1,0 +1,17 @@
+test_conditional (test_v12.V12.test_conditional) ... ok
+test_depth_gap (test_v12.V12.test_depth_gap) ... ok
+test_digest (test_v12.V12.test_digest) ... ok
+test_governance (test_v12.V12.test_governance) ... ok
+test_governance_fail (test_v12.V12.test_governance_fail) ... ok
+test_lake_actual_short (test_v12.V12.test_lake_actual_short) ... ok
+test_margin (test_v12.V12.test_margin) ... ok
+test_order_filter (test_v12.V12.test_order_filter) ... ok
+test_pair (test_v12.V12.test_pair) ... ok
+test_pca (test_v12.V12.test_pca) ... ok
+test_straddle (test_v12.V12.test_straddle) ... ok
+test_vrp (test_v12.V12.test_vrp) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.071s
+
+OK

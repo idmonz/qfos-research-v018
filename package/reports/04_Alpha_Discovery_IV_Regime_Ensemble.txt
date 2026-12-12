@@ -1,0 +1,459 @@
+# QFOS Alpha Discovery IV — 시장 국면형 멀티전략 앙상블의 실현 가능한 수익·위험 연구
+
+Role: 퀀트 멀티전략 포트폴리오 연구 책임자 · 크립토 파생상품 리스크 엔지니어
+
+## 현재까지의 증거와 핵심 결론
+
+현재 QFOS에서 가장 가치 있는 후보는 **저회전율 추세 QF‑T01**, **횡단면 상대강도 Long/Short QF‑X01**, 그리고 수익률은 낮지만 방향성과 다른 경제 메커니즘을 가진 **동일자산 Spot/Perp Carry**입니다. 기존 연구 기록상 QF‑T01은 2022~2025 백테스트에서 연복리 45.54%, QF‑X01은 27.57%를 기록했고, QF‑X01은 2022~2025 네 연도 모두 비용 차감 후 양수였습니다. 그러나 이 수치는 공통 일별 포트폴리오 원장에서 다시 계산된 앙상블 성과가 아니며 독립 검증된 알파도 아닙니다. fileciteturn0file0
+
+QF‑T01의 기존 규칙은 BTC·ETH·SOL·BNB에 대해 **30일 누적 수익률이 양수이면 Long, 아니면 Cash**인 저회전율 추세 계열이고, QF‑X01은 같은 네 자산의 **14일 상대강도 순위에서 주 1회 상위 1개 Long·하위 1개 Short**를 잡는 구조로 기록되어 있습니다. 후자는 달러 중립에 가깝지만 베타 중립은 아니며, 펀딩과 거래비용을 별도로 반영한 연구였습니다. fileciteturn0file0
+
+같은 연구 묶음에서 Spot/Perp Carry는 2025년 BTC 약 +2.09%, ETH 약 +2.31%의 가정상 순수익을 기록했지만, 담보 여유를 보수적으로 늘리면 자본효율이 낮아지고 ETH 급등 국면에서는 선물 숏 담보가 매우 취약해질 수 있음이 확인됐습니다. 따라서 Carry는 “고수익 알파”보다는 다른 전략이 쉬는 구간에서 자본을 일부 활용할 수 있는 **저수익 yield sleeve**로 보는 편이 타당합니다. fileciteturn0file1
+
+반대로 30일 ±2% Long/Short/Cash, Funding Cross‑Section, Basis Cross‑Section, Volume‑Shock Reversal은 시장 국면에 따라 성과가 크게 뒤집혔습니다. 예컨대 Long/Short/Cash 1x는 2024년 -4.78%, 2025년 +37.40%, 2x는 각각 -26.76%, +50.13%였고, Volume‑Shock Reversal은 BTC/ETH/SOL/BNB 그룹에서는 2024·2025 모두 양수였지만 XRP/ADA/DOGE/LINK 그룹에서는 2024년 -38.96%였습니다. 이들은 “버릴 전략”이라기보다 **독립 sleeve로 쓰기 위험하지만, 특정 국면에서만 작게 활성화할 후보**입니다. fileciteturn0file1
+
+문헌도 “좋은 전략 몇 개를 고정 비율로 섞으면 자동으로 좋아진다”는 결론보다는 **전략의 상관관계, 거래비용, 국면별 tail risk를 통제하는 것이 중요하다**는 쪽에 가깝습니다. 장기 문헌에서 time-series momentum은 여러 자산에 존재하는 현상으로 보고되지만, momentum은 급락 이후 고변동성 반등 국면에서 큰 crash가 발생할 수 있습니다. citeturn445269search0turn445269search1 최근 암호화폐 연구에서도 대형 코인 momentum이 심각한 crash를 겪을 수 있고 volatility management가 이를 완화할 수 있다고 보고했습니다. citeturn393484search12
+
+따라서 **지금 “앙상블이면 연 몇 % 번다”라고 답하는 것은 정직하지 않습니다.** 기존 전략 성과는 서로 다른 원장, 비용, 노출, 리밸런싱 방식에서 계산됐고, 전략들이 동시에 같은 담보를 사용했을 때의 일별 PnL·순노출·총노출·증거금·비용을 아직 한 원장에서 합산하지 않았습니다. 연도별 CAGR을 단순 평균하거나 MDD를 조합해 수익률을 만드는 것은 잘못된 계산입니다.
+
+현재 단계에서 가장 현실적인 가설은 다음입니다.
+
+> **정적 또는 단순한 regime-aware allocation으로 QF‑T01과 QF‑X01을 핵심으로 유지하고, Carry를 완충 sleeve로 두며, 위험 전략은 명확한 point-in-time 조건에서만 제한적으로 활성화한다. Cash는 실패 상태가 아니라 하나의 전략 상태로 취급한다.**
+
+이 방향은 2025년 발표된 survivorship-bias-free crypto trend 연구가 여러 Donchian 추세 신호를 ensemble하고 volatility-based sizing을 결합해 top‑20 유동성 코인 포트폴리오에서 비용 차감 Sharpe 1.5 이상을 보고한 결과와도 방향이 맞습니다. 다만 이는 독립 논문의 결과이지 QFOS에서 재현된 수치가 아닙니다. citeturn393484search0
+
+## 문헌이 말하는 앙상블과 국면 전환의 실제 가치
+
+전통 금융의 volatility management 연구는 변동성이 높을 때 위험을 줄이는 방식이 여러 factor에서 Sharpe를 개선할 수 있다고 보고합니다. Moreira와 Muir는 factor volatility가 높을 때 기대수익이 비례해 증가하지 않는다는 점을 근거로 inverse-volatility exposure 조절의 효용을 보고했습니다. citeturn393484search8 그러나 후속 연구는 일부 volatility-targeting 성과가 trend exposure와 상당히 겹칠 수 있고, asset class에 따라 메커니즘이 다르다고 지적합니다. citeturn393484search9
+
+암호화폐에서는 이 점이 더 중요합니다. 최근 BTC 연구 하나는 고변동성 상태에서도 trend-following 성과가 반드시 악화되지 않으며, 기계적으로 volatility가 상승할 때 무조건 de-lever하는 방식이 BTC에 적합하지 않을 수 있다고 주장합니다. 이는 독립 저자의 2026 SSRN 연구이며 표본과 모델 의존성이 크므로 결론을 일반화하면 안 됩니다. citeturn393484search2turn393484search5 반대로 2026년의 risk-managed crypto TSMOM 연구는 30일 Long/Cash에 시장 drawdown이 15%를 넘으면 전체 노출을 절반으로 줄이는 단순 규칙으로 OOS drawdown을 크게 줄였다고 보고했습니다. citeturn393484search4
+
+따라서 QFOS에서는 “high vol → 항상 cash” 같은 단일 법칙보다 **trend, volatility, dispersion, correlation을 함께 보는 단순 제어층**이 더 합리적입니다. 실제로 2026년의 한 crypto regime 연구는 short/long realized volatility와 normalized momentum만으로 Expansion·Neutral·Contraction 상태를 분류하고, 이를 downstream risk-control layer로 사용하는 접근을 제안했습니다. citeturn393484search3turn393484search6
+
+HMM도 후보이지만 구현 방식이 중요합니다. 2026년 공개된 look-ahead-free regime allocation 연구는 HMM을 expanding window로 재추정하고, 과거와 현재 정보만 사용하는 **forward filtering**으로 상태를 계산했습니다. 사후 전체 데이터를 이용해 과거 상태를 다시 매끄럽게 만드는 smoothing을 사용하면 실시간 재현이 불가능합니다. 이 연구의 결론도 regime model의 주된 가치는 Sharpe 증가보다 tail-risk와 drawdown control에 있었습니다. citeturn393484search10
+
+온라인 expert aggregation도 이론적으로 QFOS와 잘 맞습니다. 여러 전문가의 예측을 시간에 따라 가중하는 BOA 계열이 long/short 금융 전략에 적용된 연구가 있고, transaction cost를 고려한 portfolio ensemble 방법도 제안되어 있습니다. citeturn628734academia42turn628734academia43 그러나 이 방식 역시 과거 30일 성과가 좋았던 전략을 뒤늦게 따라가면 turnover와 whipsaw를 만들 수 있으므로 **weight inertia와 no-trade band**가 반드시 필요합니다.
+
+가장 중요한 교훈은 “regime classifier가 맞으면 돈을 번다”가 아닙니다. **regime classifier도 하나의 전략이며 trial ledger에 포함돼야 합니다.** 상태 수, feature, lookback, threshold를 여러 개 뒤져서 사후 최적 조합을 고르면 oracle과 사실상 다르지 않습니다. DSR은 많은 후보를 시도해 최고 Sharpe가 부풀려지는 문제를 보정하도록 설계됐고, CSCV/PBO는 IS에서 고른 최적 후보가 OOS에서 열화될 확률을 측정하도록 제안됐습니다. citeturn445269search2turn445269search4
+
+## QFOS에 적합한 앙상블 구조
+
+이번 연구에서 권하는 구조는 복잡한 RL부터 시작하지 않습니다. 학술·산업 자료 모두 복잡한 regime model이 항상 단순 baseline보다 우월한 것은 아니며, transaction cost와 추정오차가 크면 단순 allocation이 오히려 낫다는 결과가 존재합니다. citeturn628734search21turn628734search4
+
+먼저 아래 **다섯 개 ensemble**만 고정해서 서로 비교하는 것이 좋습니다.
+
+| ID | 앙상블 | 핵심 목적 | 과최적화 위험 |
+|---|---|---|---|
+| MVE‑0 | Equal Capital | 가장 단순한 benchmark | 매우 낮음 |
+| MVE‑1 | Equal Risk / Vol Target | 전략 volatility 차이 보정 | 낮음 |
+| MVE‑2 | 3-State Rule Gate | Bull/Bear/Stress에 따라 노출 조절 | 중간 |
+| MVE‑3 | Constrained Online Experts | 최근 성과로 천천히 가중치 조절 | 중간~높음 |
+| MVE‑4 | Filtered HMM | 구조적 regime 확률로 가중 | 높음 |
+
+MVE‑0은 **QF‑T01 40%, QF‑X01 40%, Carry 20%**를 연구 baseline으로 둡니다. 이 비율은 수익 최적값이 아니라 세 메커니즘에 자본을 분산한 임의의 사전등록 baseline입니다. 위험한 sleeve들은 포함하지 않습니다.
+
+MVE‑1은 전략별 60일 realized volatility의 역수를 사용해 risk budget을 맞추되, 각 sleeve의 자본 가중치에는 15~50% cap을 둡니다. 전체 gross portfolio volatility target은 연구 비교용으로 10%, 20%, 30% 세 수준만 테스트하고, 30%는 스트레스 연구이지 권장 레버리지가 아닙니다. Moreira-Muir 계열의 volatility management는 전통 자산에서 유용성을 보고했지만, crypto-specific 결과는 혼재하므로 세 target 모두를 같은 trial family의 sensitivity로 봐야 합니다. citeturn393484search8turn393484search5
+
+MVE‑2가 가장 중요한 **실전 최소형 regime ensemble**입니다. 상태는 세 개뿐입니다.
+
+```text
+TREND:
+abs(30d equal-weight crypto return) >= 7%
+AND RV10 / RV60 < 1.6
+
+CHOP:
+abs(30d return) < 7%
+AND RV10 / RV60 < 1.6
+
+STRESS:
+RV10 / RV60 >= 1.6
+OR median 30d pairwise correlation >= 0.75
+```
+
+이 값들은 경제성 증거에서 추정한 최적값이 아니라 **향후 테스트를 위한 고정 연구 가정**입니다. 한 번 정하면 validation에서 바꾸지 않습니다.
+
+TREND 상태에서는 QF‑T01 45%, QF‑X01 35%, Carry 10%, Cash 10%를 사용합니다. CHOP에서는 QF‑T01 20%, QF‑X01 35%, Carry 20%, Cash 20%, 위험 sleeve 5%를 허용합니다. STRESS에서는 QF‑T01 15%, QF‑X01 25%, Carry 10%, Cash 50%로 gross exposure를 크게 낮춥니다.
+
+여기서 QF‑X01은 bear에서도 유지 가능한 유일한 핵심 sleeve 후보입니다. 기존 QF‑X01은 약세였던 2022년에도 양수였던 탐색적 결과가 있기 때문입니다. 하지만 이는 네 자산에 제한된 과거 결과이므로 새로운 universe에서 반드시 재검증해야 합니다. fileciteturn0file0
+
+Short/Cash, Funding Cross‑Section, Volume Shock는 **core allocation이 아니라 satellite expert**로 둡니다. 각 satellite는 최대 portfolio gross의 5~10%를 넘지 못하게 합니다. 위험 전략이 최근에 좋았다는 이유로 core가 되면 안 됩니다.
+
+MVE‑3는 각 expert의 최근 90일 **lagged net PnL**을 기반으로 exponential weight를 업데이트합니다.
+
+\[
+\tilde w_{i,t}
+=
+w_{i,t-1}
+\exp
+\left(
+\eta\,
+\frac{R^{net}_{i,t-1}}{\hat\sigma_{i,t-1}}
+\right)
+\]
+
+그 뒤 다음 제약을 둡니다.
+
+\[
+0.10 \le w_i \le 0.45
+\]
+
+\[
+\sum_i |w_{i,t}-w_{i,t-1}| < 0.20
+\]
+
+즉 한 번에 portfolio weight 20% 이상을 바꾸지 못하게 합니다. 온라인 portfolio selection 연구는 거래비용·시장충격을 포함하면 raw online optimizer 결과가 크게 달라질 수 있음을 지적합니다. citeturn628734search30turn628734academia42
+
+MVE‑4 HMM은 **최후에만** 실행합니다. feature는 다섯 개로 고정합니다.
+
+\[
+X_t =
+[
+R_{30},
+RV_{10}/RV_{60},
+Dispersion_{20},
+MedianCorr_{30},
+FundingZ_7
+]
+\]
+
+HMM은 3-state, expanding window, 최소 365일 warm-up, 월 1회만 재적합, filtered probability만 사용합니다. 상태가 하루 바뀌었다고 즉시 전략을 교체하지 않고 posterior probability가 0.65 이상인 상태가 2일 연속 유지될 때만 변경하는 hysteresis를 둡니다. look-ahead-free HMM 연구들도 real-time filtering과 buffer/hysteresis를 중요하게 다룹니다. citeturn393484search7turn393484search10
+
+## 위험 전략을 사후선택 없이 사용하는 방법
+
+가장 위험한 오류는 다음과 같습니다.
+
+```text
+2024에서 Volume Shock 손실
+2025에서 Volume Shock 이익
+→ 2025와 비슷한 국면이면 Volume Shock 활성화
+```
+
+이것은 실제로는 **2025 결과를 보고 나서 정의한 oracle**일 수 있습니다.
+
+따라서 전략을 활성화할 때는 전략의 과거 PnL 자체보다 **전략이 수익을 내야 할 경제적 상태를 사전 정의**해야 합니다.
+
+Volume‑Shock Reversal의 경우 활성 조건은 “최근 성과가 좋다”가 아니라 다음처럼 둡니다.
+
+```text
+eligible =
+price shock >= 2σ
+AND quote-volume ratio >= 1.5
+AND 7d OI growth < +1σ
+AND market 30d trend abs < 7%
+AND cross-sectional correlation < 0.75
+```
+
+OI가 강하게 증가하는 상승 충격에서는 새로운 레버리지 추세 형성 가능성이 있으므로 contrarian short를 금지합니다. 이는 아직 검증되지 않은 경제적 가설입니다.
+
+Short/Cash는 더 엄격하게 제한합니다. momentum crash 문헌은 강한 하락 후 고변동성 반등에서 loser short가 큰 손실을 낼 수 있음을 보여줍니다. citeturn445269search1turn445269search8 따라서 short sleeve는 다음 조건 모두를 만족할 때만 eligibility를 갖도록 테스트할 가치가 있습니다.
+
+```text
+market 30d return < 0
+market price < 100d MA
+RV10/RV60 < 1.5
+7d rebound from local low < 8%
+funding not strongly negative
+```
+
+즉 panic rebound 상태에서는 숏을 꺼버립니다.
+
+Funding Cross‑Section 역시 “funding이 높으니 short”가 아니라 **가격 trend와 함께** 봐야 합니다. 기존 자체 실험에서도 2024년에는 펀딩 수취가 양수였지만 2025년에는 가격 손익이 funding 수익을 압도해 전체 전략이 음수가 됐습니다. fileciteturn0file1 따라서 satellite score는 다음처럼 preregister할 수 있습니다.
+
+\[
+S_i=
+-\mathrm{FundingRank}_i
++\lambda_1\mathrm{MomentumRank}_i
+-\lambda_2\mathrm{VolatilityRank}_i
+\]
+
+단, \(\lambda_1,\lambda_2\)는 train에서 한 번 고정하고 validation 이후 재조정하지 않습니다.
+
+Carry는 반대로 regime switch를 과도하게 하지 않는 편이 낫습니다. 기존 연구에서 adaptive cost-floor carry가 static carry보다 오히려 낮은 성과를 보였기 때문입니다. fileciteturn0file0 따라서 Carry sleeve는 **조건부 진입보다 collateral reserve와 funding inversion kill 조건을 우선** 연구하는 것이 적절합니다.
+
+## 실제로 “돈을 얼마나 벌 수 있나”
+
+현재 데이터로 **실현 가능한 ensemble 연수익률을 추정할 수 없습니다.** 이유는 간단합니다.
+
+QF‑T01과 QF‑X01의 2022~2025 결과는 연간 총수익만 있고, 이번 앙상블에 필요한 것은 동일 timestamp에서의 **일별 전략 수익률·포지션·funding·fee·gross exposure·margin**입니다. 기존 Carry는 2025년 위주이고, Volume Shock·Funding Cross‑Section·Long/Short/Cash는 2024~2025만 있습니다. 서로 겹치는 기간과 회계가 다르므로 이 수치들을 평균해 ensemble CAGR을 만들면 의미가 없습니다. fileciteturn0file0 fileciteturn0file1
+
+과거 연간 수치만 이용해 “QF‑T01 45.54%와 QF‑X01 27.57%니까 앙상블은 35%쯤”이라고 말하는 것은 **허용할 수 없는 계산**입니다. 상관관계, 복리경로, 손실 동시성, gross exposure, margin netting을 무시하기 때문입니다.
+
+다만 실제 백테스트가 끝난 뒤 자본 규모별 결과를 해석할 기준은 미리 고정할 수 있습니다. 아래는 **예측이 아니라 조건부 산술 시나리오**입니다.
+
+| 검증된 연간 순수익률이 만약 | 10,000 USDT | 50,000 USDT | 100,000 USDT |
+|---|---:|---:|---:|
+| -15% | 8,500 | 42,500 | 85,000 |
+| +8% | 10,800 | 54,000 | 108,000 |
+| +15% | 11,500 | 57,500 | 115,000 |
+| +25% | 12,500 | 62,500 | 125,000 |
+
+이 표는 고정 월수입을 의미하지 않습니다. 실제 systematic return은 월별로 매우 불균등할 수 있고, 기존 QF‑X01에서도 상위 5개월을 제외하면 누적성과가 거의 사라지는 수익 집중이 관찰됐습니다. fileciteturn0file0
+
+따라서 “월 얼마 번다”보다 다음 질문에 답해야 합니다.
+
+\[
+\text{Expected Net CAGR}
+\]
+
+\[
+\text{95\% CI of CAGR}
+\]
+
+\[
+\text{Expected MDD}
+\]
+
+\[
+\text{95\% Tail Drawdown}
+\]
+
+\[
+\text{Probability}(R_{12m}<0)
+\]
+
+\[
+\text{PnL concentration}
+\]
+
+특히 leverage를 붙일 때는 단순히 수익을 배수로 곱하면 안 됩니다. 기존 Long/Short/Cash 실험에서는 1x의 2024~2025 연속복리보다 2x가 오히려 악화됐고 MDD는 크게 증가했습니다. fileciteturn0file1
+
+그래서 leverage 연구는 0.5x, 1.0x, 1.5x, 2.0x, 3.0x gross cap을 **별도의 위험 시나리오**로 보고 다음 식으로 제한해야 합니다.
+
+\[
+L_t=
+\min
+(
+L_{\alpha},
+L_{\sigma},
+L_{\mathrm{CVaR}},
+L_{\mathrm{margin}},
+L_{\mathrm{liquidity}}
+)
+\]
+
+3x는 “목표”가 아니라 파산·청산 위험을 측정하는 stress case입니다.
+
+## 다음 직접 백테스트의 동결 명세
+
+다음 단계에서는 제가 직접 계산할 수 있도록 **공통 일별 원장을 처음부터 다시 생성**해야 합니다.
+
+### 전략 원장
+
+매 전략은 다음 스키마를 동일하게 출력해야 합니다.
+
+```text
+timestamp_utc
+strategy_id
+symbol
+position_qty
+notional_usd
+gross_exposure
+net_exposure
+entry_fill
+mark_price
+price_pnl
+funding_pnl
+fee_cost
+slippage_cost
+borrow_cost
+capital_cost
+net_pnl
+margin_used
+cash_balance
+strategy_equity
+```
+
+포트폴리오 레벨에서는 다음 순서로 합산합니다.
+
+\[
+PnL^{portfolio}_t
+=
+\sum_i PnL^{strategy,i}_t
+-
+C^{shared}_t
+\]
+
+같은 거래가 두 전략의 신호에서 동시에 발생하면 fee를 두 번 부과하는 것이 아니라 **최종 net order에 한 번만** 부과합니다.
+
+예:
+
+```text
+Trend wants +0.4 BTC
+Cross-sectional wants -0.2 BTC
+
+actual net target = +0.2 BTC
+```
+
+이때 실제 turnover는 0.2 BTC 기준으로 계산해야 합니다.
+
+### 데이터 분할
+
+```text
+Research/train:
+2023-01-01 ~ 2024-12-31
+
+Exploratory validation:
+2025-01-01 ~ 2025-12-31
+
+Historical audit:
+2026-01-01 ~ 2026-06-30
+```
+
+2024·2025는 이미 반복 연구에 노출됐고, 2026 H1도 이전 QFOS 연구에서 관측된 정황이 있으므로 pristine holdout으로 취급하지 않습니다. 진정한 OOS 증거는 이후 prospective paper period에서 만들어야 합니다.
+
+### 핵심 benchmark
+
+반드시 다음 여섯 개를 동시에 비교합니다.
+
+```text
+B0: Cash
+B1: BTC Buy & Hold
+B2: QF-T01 standalone
+B3: QF-X01 standalone
+B4: Static equal-capital ensemble
+B5: Static equal-risk ensemble
+B6: MVE-2 simple regime ensemble
+B7: MVE-3 online expert ensemble
+B8: MVE-4 HMM ensemble
+```
+
+Oracle도 계산할 수는 있지만 **참고용 상한선**으로만 둡니다.
+
+```text
+ORACLE_t =
+that day's ex-post best strategy
+```
+
+Oracle 수익률은 어떤 실현 가능 성과 추정에도 사용하지 않습니다.
+
+### 비용 및 스트레스
+
+기본 거래비용 stress는 기존 연구와 연결해서 10bp, 20bp, 40bp round trip을 사용합니다.
+
+추가 스트레스는 다음입니다.
+
+```text
++1 bar signal delay
++1 day rebalance delay
+funding x 1.5 adverse
+slippage x 2
+missing-data day forced cash
+20% spot/perp basis shock
+10/20/30% single-day price shock
+pair delisting
+exchange data outage
+correlation → 0.9 shock
+```
+
+QF‑X01, short sleeve, Carry에는 실제 historical funding timestamp와 rate를 적용합니다.
+
+Binance 공식 public-data 저장소는 spot과 USD‑M futures의 일·월별 kline·aggTrades 데이터를 제공하며 각 파일에 checksum이 있으므로 deterministic research source로 적합합니다. 2025년 이후 Spot public archive timestamp가 microseconds로 변경됐다는 점도 schema에서 명시적으로 처리해야 합니다. citeturn676128search2turn676128search3
+
+공식 접근 경로는 다음을 사용할 수 있습니다.
+
+```text
+https://data.binance.vision/
+
+https://github.com/binance/binance-public-data
+
+https://fapi.binance.com/fapi/v1/klines
+https://fapi.binance.com/fapi/v1/fundingRate
+https://fapi.binance.com/fapi/v1/markPriceKlines
+https://fapi.binance.com/futures/data/openInterestHist
+```
+
+USD‑M kline endpoint와 public archive의 provenance는 Binance 공식 문서와 저장소에서 확인됩니다. citeturn676128search0turn676128search2
+
+Binance public-data 저장소에는 Futures mark-price, index-price, premium-price klines를 내려받는 공식 Python helper도 있으며 checksum 검증 옵션을 제공합니다. citeturn676128search4
+
+### 통계 검증
+
+일별 ensemble PnL이 완성된 뒤에만 다음을 계산합니다.
+
+```text
+CAGR
+annualized vol
+Sharpe
+Sortino
+Calmar
+MDD
+CVaR 95/99
+monthly return distribution
+rolling 90d/180d Sharpe
+gross/net leverage
+turnover
+funding attribution
+fee attribution
+largest 5 days/months contribution
+strategy contribution
+asset contribution
+```
+
+Block bootstrap은 최소 주간 혹은 월간 dependence를 보존하는 block으로 시행하고, return confidence interval을 제공합니다.
+
+DSR은 모든 regime rule과 weight rule을 포함한 **전체 trial count**를 사용합니다. 전략 세 개만 보고 계산하면 selection bias를 과소평가하게 됩니다. citeturn445269search2
+
+PBO/CSCV는 충분한 candidate matrix가 있을 때만 사용합니다. 후보 수가 지나치게 적거나 highly correlated한 경우 숫자를 억지로 만들지 않고 `N/A`로 남기는 편이 정직합니다. citeturn445269search4
+
+### falsification 조건
+
+MVE‑2 regime ensemble은 다음 중 하나라도 발생하면 기각합니다.
+
+```text
+Net CAGR <= static equal-risk ensemble
+AND
+MDD improvement < 20%
+
+OR
+
+10bp → 20bp cost stress에서
+CAGR 감소가 50% 이상
+
+OR
+
+top 5 months가 전체 profit의 80% 이상
+
+OR
+
+leave-one-asset-out 중 2개 이상에서 net negative
+
+OR
+
+regime switching turnover가 static 대비 2배 이상
+
+OR
+
+prospective period에서 net negative after costs
+```
+
+MVE‑3 online expert는 다음을 추가로 만족해야 합니다.
+
+```text
+dynamic weight benefit >
+extra turnover cost + estimation uncertainty
+```
+
+MVE‑4 HMM은 static MVE‑2를 **명확히** 이겨야만 유지합니다. Sharpe 0.05 증가처럼 작은 차이는 복잡성을 정당화하지 못합니다.
+
+## 연구 우선순위와 현재 블로커
+
+현재 우선순위는 다음 순서가 가장 타당합니다.
+
+1. **QF‑T01 + QF‑X01 + Cash 정적 공통 일별 백테스트**
+2. **Carry를 포함한 equal-risk portfolio**
+3. **MVE‑2 단순 3-state regime**
+4. **위험 satellite 5% 제한 추가**
+5. **Online expert aggregation**
+6. **Filtered HMM**
+7. **OI·Funding·Liquidity를 이용한 richer regime**
+8. **옵션 VRP·Token Unlock 등 별도 독립 알파**
+
+이 순서는 “더 복잡한 모델이 더 높은 수익을 낼 것”이라는 가정이 아니라 **단순 benchmark가 강한지 먼저 확인하고 복잡성의 증분가치를 측정하기 위한 순서**입니다. regime-switching 연구에서도 거래비용과 추정오차가 존재하면 단순 모델이 더 적합할 수 있다는 결과가 존재합니다. citeturn628734search21
+
+현재 가장 큰 블로커는 세 가지입니다. 첫째, QF‑T01과 QF‑X01의 완전한 **동일 형식 daily position/PnL ledger**가 아직 없습니다. 둘째, 모든 전략의 동시 포지션을 shared collateral과 net order 기준으로 재평가한 기록이 없습니다. 셋째, 2024~2026 데이터는 이미 많은 탐색에 노출돼 있어 앞으로 나오는 좋은 결과도 순수 OOS로 볼 수 없습니다.
+
+또 하나 중요한 결정은 **Cash를 항상 허용한다는 것**입니다. 금융 시스템이 매일 무조건 포지션을 잡아야 한다는 이유는 없습니다. Regime model의 가장 중요한 출력이 “QF‑T01이냐 QF‑X01이냐”가 아니라 **현재 기대 edge가 비용과 tail risk를 충분히 넘지 못하므로 exposure를 줄인다**일 수 있습니다.
+
+이 세션에서는 사용자가 지정한 Deep Research 앱 커넥터를 직접 호출할 수 있는 도구가 제공되지 않아 해당 앱 자체를 실행하지는 못했습니다. 대신 첨부된 기존 QFOS 연구 기록과 최신 논문·SSRN·AQR·GitHub·Binance 공식 자료를 직접 검색해 동일 목적의 자료조사를 수행했습니다. 실제 새 시장 데이터 백테스트는 이 보고서에서 실행하지 않았으므로 새로운 수익 수치를 만들지 않았습니다.
+
+현재 증거로 내릴 수 있는 가장 강한 결론은 **“regime ensemble이 기존 두 우수 후보보다 더 많이 벌 것”이 아니라, QF‑T01·QF‑X01처럼 서로 다른 수익원에 Cash와 Carry를 결합하고 위험 전략을 작은 satellite로 제한하면 단일 전략보다 tail-risk를 낮출 가능성이 충분히 있으며, 그 개선이 실제 수익까지 이어지는지는 공통 일별 원장으로 직접 검증해야 한다**는 것입니다. 이는 전략 개발이 아니라 다음 실증 실험의 명확한 가설입니다.

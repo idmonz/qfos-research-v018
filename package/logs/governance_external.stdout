@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "authority": 0,
+  "c7_primary_family": {
+    "n": 1065,
+    "comparisons": [
+      {
+        "comparison": "SAFE",
+        "local_stepdown_p": 0.3102299233588804,
+        "archived_stepdown_p": 0.3152283,
+        "local_ci95": [
+          -0.20015759830951518,
+          1.0378524287850663
+        ],
+        "archived_ci95": [
+          -0.1961334,
+          1.0338283
+        ],
+        "abs_p_difference": 0.004998376641119628
+      },
+      {
+        "comparison": "ACTIVE",
+        "local_stepdown_p": 0.2092635788070643,
+        "archived_stepdown_p": 0.23158947,
+        "local_ci95": [
+          -0.16274148635341565,
+          1.2270430641911358
+        ],
+        "archived_ci95": [
+          -0.1737468,
+          1.2380484
+        ],
+        "abs_p_difference": 0.022325891192935682
+      },
+      {
+        "comparison": "ADD",
+        "local_stepdown_p": 0.7404198600466512,
+        "archived_stepdown_p": 0.73442186,
+        "local_ci95": [
+          -0.9523671359784472,
+          1.9713475132125422
+        ],
+        "archived_ci95": [
+          -0.9024751,
+          1.9214554
+        ],
+        "abs_p_difference": 0.005998000046651186
+      },
+      {
+        "comparison": "ADDBN",
+        "local_stepdown_p": 0.8930356547817394,
+        "archived_stepdown_p": 0.87404199,
+        "local_ci95": [
+          -1.3080055149678673,
+          2.117270366371084
+        ],
+        "archived_ci95": [
+          -1.2404882,
+          2.0497531
+        ],
+        "abs_p_difference": 0.01899366478173936
+      },
+      {
+        "comparison": "REPLACE",
+        "local_stepdown_p": 0.6661112962345884,
+        "archived_stepdown_p": 0.6751083,
+        "local_ci95": [
+          -0.8131373426216694,
+          2.081840857724053
+        ],
+        "archived_ci95": [
+          -0.7762626,
+          2.0449662
+        ],
+        "abs_p_difference": 0.008997003765411571
+      },
+      {
+        "comparison": "TOP",
+        "local_stepdown_p": 0.9046984338553815,
+        "archived_stepdown_p": 0.90203266,
+        "local_ci95": [
+          -4.1483684433128465,
+          3.038387110511736
+        ],
+        "archived_ci95": [
+          -4.1529438,
+          3.0429625
+        ],
+        "abs_p_difference": 0.0026657738553814703
+      },
+      {
+        "comparison": "BN",
+        "local_stepdown_p": 0.9046984338553815,
+        "archived_stepdown_p": 0.90203266,
+        "local_ci95": [
+          -6.553316279550452,
+          5.875218421614872
+        ],
+        "archived_ci95": [
+          -6.1894011,
+          5.5113032
+        ],
+        "abs_p_difference": 0.0026657738553814703
+      }
+    ],
+    "block_days": 14,
+    "reps": 3000,
+    "python_seed": 1101,
+    "note": "Same seven contrasts, Python RNG and bootstrap draws differ."
+  },
+  "c8": {
+    "observations": 1065,
+    "candidates": 24,
+    "arch_version": "9.0.0",
+    "seed": 12012026,
+    "block_days": 14,
+    "reps": 1500,
+    "method": "Negative net daily returns as losses, stationary bootstrap. Local SPA uses bootstrap SD and finite-sample plus-one p-values. arch defaults to non-nested long-run variance estimation, with its own draws, recentering and empirical p-values.",
+    "spa": [
+      {
+        "benchmark": "T30",
+        "python": {
+          "consistent": 0.2804796802131912,
+          "lower": 0.22185209860093272,
+          "upper": 0.2804796802131912
+        },
+        "arch": {
+          "lower": 0.26866666666666666,
+          "consistent": 0.332,
+          "upper": 0.332
+        },
+        "remote": {
+          "lower": 0.21052631578947367,
+          "consistent": 0.2564956695536309,
+          "upper": 0.2564956695536309
+        },
+        "python_arch_abs_deltas": {
+          "lower": 0.04681456806573395,
+          "consistent": 0.05152031978680882,
+          "upper": 0.05152031978680882
+        }
+      },
+      {
+        "benchmark": "FAM_EW",
+        "python": {
+          "consistent": 0.2005329780146569,
+          "lower": 0.16455696202531644,
+          "upper": 0.20652898067954698
+        },
+        "arch": {
+          "lower": 0.21,
+          "consistent": 0.2946666666666667,
+          "upper": 0.308
+        },
+        "remote": {
+          "lower": 0.17788141239173885,
+          "consistent": 0.21319120586275817,
+          "upper": 0.21918720852764823
+        },
+        "python_arch_abs_deltas": {
+          "lower": 0.04544303797468355,
+          "consistent": 0.0941336886520098,
+          "upper": 0.10147101932045302
+        }
+      }
+    ],
+    "dsr": {
+      "annual_sharpe": 1.4844330495320286,
+      "authority": 0,
+      "kurtosis": 14.389468310262751,
+      "scenarios": [
+        {
+          "assumed_trials": 24,
+          "dsr": 0.7900324521832697,
+          "threshold_annualized": 1.0304150884592556
+        },
+        {
+          "assumed_trials": 100,
+          "dsr": 0.6168604474076889,
+          "threshold_annualized": 1.3171061801988215
+        },
+        {
+          "assumed_trials": 684,
+          "dsr": 0.39308461954802026,
+          "threshold_annualized": 1.6371480269476688
+        }
+      ],
+      "skew": 1.241572300168842,
+      "status": "IID_APPROX_OBSERVED_FAMILY_DISPERSION_NOT_GLOBAL",
+      "winner": 3
+    },
+    "archived_dsr": [
+      {
+        "assumed_trials": 24,
+        "threshold": 1.030414563946116,
+        "value": 0.7900327841196835
+      },
+      {
+        "assumed_trials": 100,
+        "threshold": 1.3171072594049456,
+        "value": 0.6168596517201153
+      },
+      {
+        "assumed_trials": 684,
+        "threshold": 1.6371607343055183,
+        "value": 0.3930759982262566
+      }
+    ],
+    "pbo": [
+      {
+        "blocks": 8,
+        "splits": 70,
+        "pbo": 0.5857142857142857,
+        "archived_pbo": 0.5857142857142857
+      },
+      {
+        "blocks": 10,
+        "splits": 252,
+        "pbo": 0.5992063492063492,
+        "archived_pbo": 0.5992063492063492
+      },
+      {
+        "blocks": 12,
+        "splits": 924,
+        "pbo": 0.6699134199134199,
+        "archived_pbo": 0.6699134199134199
+      }
+    ],
+    "global_complete": false
+  }
+}

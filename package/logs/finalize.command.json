@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python",
+    "code/stage_v13.py",
+    "finalize",
+    "datasets/C9_stage",
+    "--lake",
+    "datasets/C8"
+  ],
+  "exit_code": 0
+}

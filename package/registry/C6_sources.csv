@@ -1,0 +1,11 @@
+id,type,title,url,use,scope
+C6S01,official,Binance public data,https://github.com/binance/binance-public-data,monthly daily ZIP and checksum; raw archive design,public documentation search
+C6S02,official,Binance funding history,https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Get-Funding-Rate-History,settlement marks and pagination,public documentation search
+C6S03,paper,Crypto carry,https://www.bis.org/publ/work1087.htm,carry has capital constraints and risks,abstract search
+C6S04,paper,Common Risk Factors in Cryptocurrency,https://www.nber.org/papers/w25882,market size momentum factors,abstract search
+C6S05,official,TradingView strategies,https://www.tradingview.com/pine-script-docs/concepts/strategies/,broker emulator not actual L2 execution,documentation search
+C6S06,official,TradingView repainting,https://www.tradingview.com/pine-script-docs/concepts/repainting/,confirmed signals and leakage,documentation search
+C6S07,implementation,Hummingbot strategy V2,https://hummingbot.org/strategies/v2-strategies/,execution architecture reference,documentation search not full audit
+C6S08,implementation,hftbacktest,https://github.com/nkaz001/hftbacktest,queue and latency inspiration,inherited C5 reference not full audit
+C6S09,implementation,arch multiple comparisons,https://arch.readthedocs.io/en/latest/multiple-comparison/multiple-comparison.html,SPA distinction from max-t,documentation search
+C6S10,issue tracker,Binance public data issues,https://github.com/binance/binance-public-data/issues,ticker and archive quality reports,unverified issue reports not facts

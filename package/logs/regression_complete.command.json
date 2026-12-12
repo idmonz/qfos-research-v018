@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "tools/run_regression.py",
+    "C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool \u00d7 Quant Alpha Local Bootstrap \u00d7 BTC Deterministic Trader\\.qfos_v014_work\\regression_complete"
+  ],
+  "started_utc": "2026-12-11T17:46:29.088532+00:00",
+  "stdout": "logs/regression_complete.stdout",
+  "stderr": "logs/regression_complete.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:47:11.144608+00:00"
+}

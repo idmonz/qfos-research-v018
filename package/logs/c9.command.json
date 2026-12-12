@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "code/run_v13.py",
+    "datasets/C8",
+    "results/C9_local"
+  ],
+  "started_utc": "2026-12-11T17:38:40.531217+00:00",
+  "stdout": "logs/c9.stdout",
+  "stderr": "logs/c9.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:39:02.832580+00:00"
+}

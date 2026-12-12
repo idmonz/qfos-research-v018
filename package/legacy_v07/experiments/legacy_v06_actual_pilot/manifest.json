@@ -1,0 +1,14 @@
+{
+  "status": "ROW_LEVEL_NUMERIC_PARITY_PASS",
+  "input_sha256": "d6ba300e01cb2552d6a0c57343bda3d6063d58f5f60a02df0dc5b694f583d77c",
+  "scope": "actual projected bars and funding; fixed synthetic positions; not strategy or exchange ownership proof",
+  "bars": 18,
+  "funding_events": 50,
+  "rows": 9,
+  "numeric_cells": 36,
+  "max_abs_error": 3.637978807091713e-12,
+  "strict_final": "9896.515589969961303710",
+  "legacy60_final": "9896.512380289701303710",
+  "difference": "0.003209680260000000",
+  "source": "Binance connector, four read-only calls, manual projection transfer"
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "independent accounting using supplied projection, not independent signal parity",
+  "rows": 1308,
+  "max_absolute_error": {
+    "price": 1.3436181326959e-13,
+    "fund": 1.518723977491e-16,
+    "fee": 1.83803935892e-16,
+    "nav": 1.562100664882e-11,
+    "gross": 4.786817609689e-16,
+    "order": 2e-15,
+    "quantity_chain": 0.0,
+    "return": 3.40534061214e-16,
+    "turnover": 5.356493220269e-16
+  },
+  "status": "PASS"
+}

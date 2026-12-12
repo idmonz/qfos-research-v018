@@ -1,0 +1,11 @@
+{
+  "checked": 230,
+  "unchanged": 229,
+  "patched_parent_files": [
+    {
+      "path": "code/economic_diagnostics.py",
+      "original": "9cef7d98d9fe720d46fba38d0b9d96d87e3d26a1ee28049677de2e80a653af10",
+      "release": "c29f3bc7c3e26c38cf62c496392863be83f8f4f9d32d8bbda39177d276ef8485"
+    }
+  ]
+}

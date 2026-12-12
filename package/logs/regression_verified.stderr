@@ -1,0 +1,139 @@
+test_abnormal_line_search_with_certified_risk_contributions (test_v014_erc.ErcSolverTermination.test_abnormal_line_search_with_certified_risk_contributions) ... ok
+test_actual_covariance (test_v014_erc.ErcSolverTermination.test_actual_covariance) ... ok
+test_unverified_candidate_still_fails_closed (test_v014_erc.ErcSolverTermination.test_unverified_candidate_still_fails_closed) ... ok
+setUpClass (test_v08.Tests) ... ERROR
+setUpClass (test_v09.C5) ... ERROR
+setUpClass (test_v10.C6) ... ERROR
+test_actual_sample_import_and_tamper (test_v11.R1.test_actual_sample_import_and_tamper) ... ok
+test_bad_hash (test_v11.R1.test_bad_hash) ... ok
+test_c7_full_panel (test_v11.R1.test_c7_full_panel) ... ERROR
+test_html_markdown (test_v11.R1.test_html_markdown) ... ok
+test_interval (test_v11.R1.test_interval) ... ok
+test_inventory (test_v11.R1.test_inventory) ... ok
+test_missing_mark (test_v11.R1.test_missing_mark) ... ok
+test_prefix (test_v11.R1.test_prefix) ... ok
+test_stepdown (test_v11.R1.test_stepdown) ... ok
+test_t30_ddof (test_v11.R1.test_t30_ddof) ... ok
+test_transfer_pending (test_v11.R1.test_transfer_pending) ... ok
+test_conditional (test_v12.V12.test_conditional) ... ok
+test_depth_gap (test_v12.V12.test_depth_gap) ... ok
+test_digest (test_v12.V12.test_digest) ... ok
+test_governance (test_v12.V12.test_governance) ... ok
+test_governance_fail (test_v12.V12.test_governance_fail) ... ok
+test_lake_actual_short (test_v12.V12.test_lake_actual_short) ... ok
+test_margin (test_v12.V12.test_margin) ... ok
+test_order_filter (test_v12.V12.test_order_filter) ... ok
+test_pair (test_v12.V12.test_pair) ... ok
+test_pca (test_v12.V12.test_pca) ... ok
+test_straddle (test_v12.V12.test_straddle) ... ok
+test_vrp (test_v12.V12.test_vrp) ... ok
+test_boundary (test_v13.C9.test_boundary) ... ok
+test_c7_fam_parity (test_v13.C9.test_c7_fam_parity) ... ERROR
+test_causal_budget_prefix (test_v13.C9.test_causal_budget_prefix) ... ERROR
+test_equal_opposite (test_v13.C9.test_equal_opposite) ... ok
+test_forward_seal (test_v13.C9.test_forward_seal) ... ok
+test_match (test_v13.C9.test_match) ... ok
+test_pit_fail_closed (test_v13.C9.test_pit_fail_closed) ... ok
+test_prefix_pca (test_v13.C9.test_prefix_pca) ... ok
+test_replay_bad_inputs (test_v13.C9.test_replay_bad_inputs) ... ok
+test_same_direction_no_saving (test_v13.C9.test_same_direction_no_saving) ... ok
+test_stage_resume (test_v13.C9.test_stage_resume) ... ok
+test_zero_cost_same_nav (test_v13.C9.test_zero_cost_same_nav) ... ok
+
+======================================================================
+ERROR: setUpClass (test_v08.Tests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v08.py", line 8, in setUpClass
+    def setUpClass(cls):cls.x=json.load(gzip.open(ROOT/'legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz'));cls.d=cls.x['data']
+                                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\gzip.py", line 66, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\gzip.py", line 208, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\regression_final\\legacy_v07\\experiments\\SYNTHETIC_test_fixture.json.gz'
+
+======================================================================
+ERROR: setUpClass (test_v09.C5)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v09.py", line 9, in setUpClass
+    d=json.loads(gzip.decompress((P/'legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz').read_bytes()))['data'];cls.d=d;cls.start='2026-08-15';cls.end='2026-12-01';cls.buy=np.array([[r[5]*(.5+.15*np.sin(i*.19+j*.7)) for j,(s,r) in enumerate([(s,d[s]['k'][i]) for s in d])] for i in range(len(next(iter(d.values()))['k']))]);cls.r=replay_economic(d,cls.buy,cls.start,cls.end)
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\regression_final\\legacy_v07\\experiments\\SYNTHETIC_test_fixture.json.gz'
+
+======================================================================
+ERROR: setUpClass (test_v10.C6)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v10.py", line 18, in setUpClass
+    cls.d=json.loads(gzip.decompress((P/'legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz').read_bytes()))['data'];d=cls.d
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\regression_final\\legacy_v07\\experiments\\SYNTHETIC_test_fixture.json.gz'
+
+======================================================================
+ERROR: test_c7_full_panel (test_v11.R1.test_c7_full_panel)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v11.py", line 47, in test_c7_full_panel
+    d=json.loads(gzip.decompress((P/'legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz').read_bytes()))['data'];d={s:dict(perp=[r+[r[5]*.5] for r in x['k']],f=x['f']) for s,x in d.items()};r,f,b=run_case(signals(d,'2026-08-15'),10,0);self.assertEqual(len(r),52);self.assertEqual(f.shape,(108,5))
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\regression_final\\legacy_v07\\experiments\\SYNTHETIC_test_fixture.json.gz'
+
+======================================================================
+ERROR: test_c7_fam_parity (test_v13.C9.test_c7_fam_parity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v13.py", line 18, in test_c7_fam_parity
+    d=self.fixture();ctx=signals(d,'2026-08-15');W,O,f,c,st,*_=ctx;s=family_sleeves(ctx);np.testing.assert_allclose(s.sum(1),W['FAM_EW'],atol=1e-13)
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v13.py", line 23, in fixture
+    d=json.loads(gzip.decompress((P/'legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz').read_bytes()))['data'];return {s:dict(perp=[r+[r[5]*.5] for r in x['k']],f=x['f']) for s,x in d.items()}
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\regression_final\\legacy_v07\\experiments\\SYNTHETIC_test_fixture.json.gz'
+
+======================================================================
+ERROR: test_causal_budget_prefix (test_v13.C9.test_causal_budget_prefix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v13.py", line 31, in test_causal_budget_prefix
+    d=self.fixture();ctx=signals(d,'2026-08-15');W,O,f,c,st,*_=ctx;a=causal_budgets(ctx,window=30,min_mass=2);O2=O.copy();cut=len(O)-3;O2[cut:]*=1.1;b=causal_budgets((W,O2,f,c,*ctx[4:]),window=30,min_mass=2);np.testing.assert_allclose(a[:cut],b[:cut]);np.testing.assert_allclose(a.sum(1),1)
+  File "C:\Users\chansoo\Desktop\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\.qfos_v014_work\regression_final\tests\test_v13.py", line 23, in fixture
+    d=json.loads(gzip.decompress((P/'legacy_v07/experiments/SYNTHETIC_test_fixture.json.gz').read_bytes()))['data'];return {s:dict(perp=[r+[r[5]*.5] for r in x['k']],f=x['f']) for s,x in d.items()}
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\chansoo\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool × Quant Alpha Local Bootstrap × BTC Deterministic Trader\\.qfos_v014_work\\regression_final\\legacy_v07\\experiments\\SYNTHETIC_test_fixture.json.gz'
+
+----------------------------------------------------------------------
+Ran 38 tests in 1.680s
+
+FAILED (errors=6)

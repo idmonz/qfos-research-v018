@@ -1,0 +1,18 @@
+{
+  "status": "ACTUAL_MARK_ENVELOPE_SUMMARY_ONLY",
+  "authority": 0,
+  "cells": 48,
+  "complete": 48,
+  "days": 1065,
+  "accounting_rows": 51168,
+  "calls": 16,
+  "price_rows": 6762,
+  "funding_rows": 6758,
+  "full_raw": false,
+  "full_ledger": false,
+  "combined_pnl_error_pp": 1.0000000077656224e-07,
+  "combined_cagr_error_pp": 4.440785961179472e-08,
+  "retained": "16 combined full metrics; 32 single CAGR and 10bp exposure diagnostics; other returned metrics not transcribed",
+  "historical_tiers": false,
+  "instant_open_transfers_assumption": true
+}

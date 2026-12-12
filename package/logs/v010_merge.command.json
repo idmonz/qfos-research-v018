@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "tools/v010_parallel.py",
+    "merge",
+    "C:\\Users\\chansoo\\Desktop\\Pine Alpha Pool \u00d7 Quant Alpha Local Bootstrap \u00d7 BTC Deterministic Trader\\.qfos_v014_work\\v010_parallel"
+  ],
+  "started_utc": "2026-12-11T17:58:06.565795+00:00",
+  "stdout": "logs/v010_merge.stdout",
+  "stderr": "logs/v010_merge.stderr",
+  "exit_code": 0,
+  "ended_utc": "2026-12-11T17:58:27.603583+00:00"
+}

@@ -1,0 +1,652 @@
+{
+  "status": "PASS",
+  "authority": 0,
+  "C7": {
+    "status": "PASS",
+    "cells": 260,
+    "interval_rows": 276900,
+    "days": 1065,
+    "max_errors": {
+      "price_pnl": 1.1368683772161603e-13,
+      "funding_pnl": 1.3322676295501878e-15,
+      "nav_accounting": 1.8189894035458565e-12,
+      "daily_return": 0.0,
+      "gross": 3.3306690738754696e-16,
+      "entry_fee": 7.105427357601002e-15,
+      "terminal_close_fee": 1.7763568394002505e-15,
+      "turnover": 0.0,
+      "terminal_nav_accounting": 8.003553375601768e-11,
+      "summary_cagr": 0.0,
+      "summary_vol": 0.0,
+      "summary_mdd": 0.0,
+      "summary_price": 0.0,
+      "summary_funding": 0.0,
+      "summary_fees": 0.0,
+      "summary_final": 0.0
+    },
+    "models": [
+      "AB_EW",
+      "ACTIVE_gross_base",
+      "ACTIVE_gross_test",
+      "ACTIVE_risk_base",
+      "ACTIVE_risk_test",
+      "ADDBN_gross_base",
+      "ADDBN_gross_test",
+      "ADDBN_risk_base",
+      "ADDBN_risk_test",
+      "ADD_BN",
+      "ADD_RESID",
+      "ADD_gross_base",
+      "ADD_gross_test",
+      "ADD_risk_base",
+      "ADD_risk_test",
+      "A_LSCVOL",
+      "BN_gross_base",
+      "BN_gross_test",
+      "BN_risk_base",
+      "BN_risk_test",
+      "C_STATIC",
+      "EQ1",
+      "EQ2",
+      "ERC_ACTIVE",
+      "ERC_CAP",
+      "ERC_RAW",
+      "ERC_SAFE",
+      "FAM_EW",
+      "F_FUND",
+      "F_REV",
+      "F_SHOCK",
+      "F_TREND",
+      "F_X",
+      "LSC",
+      "REPLACE_REV",
+      "REPLACE_gross_base",
+      "REPLACE_gross_test",
+      "REPLACE_risk_base",
+      "REPLACE_risk_test",
+      "RESID_BN",
+      "RESID_REV",
+      "REV",
+      "REV_BN",
+      "SAFE_gross_base",
+      "SAFE_gross_test",
+      "SAFE_risk_base",
+      "SAFE_risk_test",
+      "T30",
+      "TOP_gross_base",
+      "TOP_gross_test",
+      "TOP_risk_base",
+      "TOP_risk_test"
+    ],
+    "reference_primary_metrics": 102,
+    "reference_primary_max_errors": {
+      "cagr": 4.65877008082316e-08,
+      "vol": 4.763039118671486e-08,
+      "mdd": 4.157815514105323e-08,
+      "final": 3.42843122780323e-08,
+      "price": 4.9420918912801426e-08,
+      "funding": 4.7757374943557807e-08,
+      "fees": 4.960560318068019e-08
+    },
+    "reference_matched_point_estimates": 14,
+    "reference_matched_max_errors": {
+      "cagr_diff_pct_point": 4.834451061697109e-09,
+      "annual_mean_diff_pct_point": 4.244880846826504e-08
+    },
+    "bootstrap_scope": [
+      {
+        "label": "SAFE_risk",
+        "local_p_70_contrasts": 0.5754748417194269,
+        "remote_p_7_contrasts": 0.3152283,
+        "local_ci_70_contrasts": [
+          -0.27857435423389226,
+          1.1162691847094435
+        ],
+        "remote_ci_7_contrasts": [
+          -0.1961334,
+          1.0338283
+        ]
+      },
+      {
+        "label": "ACTIVE_risk",
+        "local_p_70_contrasts": 0.4111962679106964,
+        "remote_p_7_contrasts": 0.23158947,
+        "local_ci_70_contrasts": [
+          -0.25077178780685966,
+          1.31507336564458
+        ],
+        "remote_ci_7_contrasts": [
+          -0.1737468,
+          1.2380484
+        ]
+      },
+      {
+        "label": "ADD_risk",
+        "local_p_70_contrasts": 0.979673442185938,
+        "remote_p_7_contrasts": 0.73442186,
+        "local_ci_70_contrasts": [
+          -1.1375580577161273,
+          2.1565384349502223
+        ],
+        "remote_ci_7_contrasts": [
+          -0.9024751,
+          1.9214554
+        ]
+      },
+      {
+        "label": "ADDBN_risk",
+        "local_p_70_contrasts": 0.9976674441852715,
+        "remote_p_7_contrasts": 0.87404199,
+        "local_ci_70_contrasts": [
+          -1.5249658116392704,
+          2.3342306630424874
+        ],
+        "remote_ci_7_contrasts": [
+          -1.2404882,
+          2.0497531
+        ]
+      },
+      {
+        "label": "REPLACE_risk",
+        "local_p_70_contrasts": 0.9263578807064312,
+        "remote_p_7_contrasts": 0.6751083,
+        "local_ci_70_contrasts": [
+          -0.9965080698165629,
+          2.2652115849189465
+        ],
+        "remote_ci_7_contrasts": [
+          -0.7762626,
+          2.0449662
+        ]
+      },
+      {
+        "label": "TOP_risk",
+        "local_p_70_contrasts": 0.9996667777407531,
+        "remote_p_7_contrasts": 0.90203266,
+        "local_ci_70_contrasts": [
+          -4.603584510887854,
+          3.4936031780867434
+        ],
+        "remote_ci_7_contrasts": [
+          -4.1529438,
+          3.0429625
+        ]
+      },
+      {
+        "label": "BN_risk",
+        "local_p_70_contrasts": 1.0,
+        "remote_p_7_contrasts": 0.90203266,
+        "local_ci_70_contrasts": [
+          -7.340551722583318,
+          6.6624538646477385
+        ],
+        "remote_ci_7_contrasts": [
+          -6.1894011,
+          5.5113032
+        ]
+      }
+    ]
+  },
+  "C8": {
+    "status": "PASS",
+    "cells": 468,
+    "loao_cells": 416,
+    "interval_rows": 498420,
+    "reference_selected_cagr": 80,
+    "max_errors": {
+      "price_pnl": 1.1368683772161603e-13,
+      "funding_pnl": 1.3322676295501878e-15,
+      "nav_accounting": 1.8189894035458565e-12,
+      "daily_return": 0.0,
+      "gross": 3.3306690738754696e-16,
+      "entry_fee": 2.6645352591003757e-15,
+      "terminal_close_fee": 8.881784197001252e-16,
+      "turnover": 0.0,
+      "terminal_nav_accounting": 9.822542779147625e-11,
+      "summary_cagr": 0.0,
+      "summary_vol": 0.0,
+      "summary_mdd": 0.0,
+      "summary_price": 0.0,
+      "summary_funding": 0.0,
+      "summary_fees": 0.0,
+      "summary_final": 0.0,
+      "loao_cagr": 6.661338147750939e-14
+    },
+    "governance_candidates": 24,
+    "full_c7_daily_parity": true
+  },
+  "C9": {
+    "status": "PASS",
+    "cells": 39,
+    "interval_rows": 41535,
+    "reference_summary_cells": 33,
+    "reference_numeric_comparisons": 330,
+    "reference_max_abs_error": 7.71171926317038e-09,
+    "remote_daily_ledger": "UNVERIFIED",
+    "conditional": [
+      {
+        "case": "10bp_lag0",
+        "conditional_cagr": 2.7534449390563376,
+        "net_cagr": 2.681477574268465,
+        "cagr_difference_pp": 0.07196736478787269,
+        "fee_difference": 2.3277747794658126
+      },
+      {
+        "case": "10bp_lag1",
+        "conditional_cagr": 2.531876327121396,
+        "net_cagr": 2.525110678987774,
+        "cagr_difference_pp": 0.006765648133622015,
+        "fee_difference": 2.052910434297246
+      },
+      {
+        "case": "40bp_lag0",
+        "conditional_cagr": 0.7499081059322066,
+        "net_cagr": 0.6975768239152025,
+        "cagr_difference_pp": 0.0523312820170041,
+        "fee_difference": 8.6326140469223
+      }
+    ],
+    "cases": [
+      "10bp_lag0",
+      "10bp_lag1",
+      "40bp_lag0"
+    ],
+    "moved_funding_boundary_events": 3016,
+    "max_errors": {
+      "price_pnl": 1.1368683772161603e-13,
+      "funding_pnl": 1.3322676295501878e-15,
+      "nav_accounting": 1.8189894035458565e-12,
+      "daily_return": 0.0,
+      "gross": 3.3306690738754696e-16,
+      "entry_fee": 5.329070518200751e-15,
+      "terminal_close_fee": 1.7763568394002505e-15,
+      "turnover": 1.6653345369377348e-16,
+      "terminal_nav_accounting": 6.366462912410498e-11,
+      "summary_cagr": 0.0,
+      "summary_vol": 0.0,
+      "summary_mdd": 0.0,
+      "summary_price": 0.0,
+      "summary_funding": 0.0,
+      "summary_fees": 0.0,
+      "summary_final": 0.0,
+      "segregated_sleeve_quantity": 2.7284841053187847e-12,
+      "segregated_virtual_gross": 1.6653345369377348e-16
+    }
+  },
+  "v010": {
+    "status": "PASS",
+    "jobs": 13,
+    "model_cells": 533,
+    "economic_intervals": 1065,
+    "total_ledger_rows": 568178,
+    "all_final_quantities_zero": true,
+    "max_errors": {
+      "sampled_HMM_posterior": 5.898059818321144e-17,
+      "quantity_chain": 0.0,
+      "prices": 0.0,
+      "orders": 0.0,
+      "priceByAsset": 0.0,
+      "fundByAsset": 8.881784197001252e-16,
+      "feeByAsset": 8.881784197001252e-16,
+      "price": 0.0,
+      "fund": 1.3322676295501878e-15,
+      "fee": 7.105427357601002e-15,
+      "turnover": 4.440892098500626e-16,
+      "ret": 0.0,
+      "target": 5.551115123125783e-17,
+      "gross": 3.3306690738754696e-16,
+      "nav_accounting": 3.637978807091713e-12,
+      "terminal_nav": 1.724401954561472e-09,
+      "initial_no_pnl": 0.0,
+      "summary_cagr": 0.0,
+      "summary_total": 0.0,
+      "summary_vol": 1.7763568394002505e-15,
+      "summary_turnover": 1.4210854715202004e-14,
+      "summary_mdd": 0.0,
+      "price_pnl": 2.842170943040401e-14,
+      "funding_pnl": 8.881784197001252e-16,
+      "daily_return": 0.0,
+      "entry_fee": 3.3306690738754696e-16,
+      "terminal_close_fee": 0.0,
+      "terminal_nav_accounting": 2.3646862246096134e-11
+    },
+    "job_details": [
+      {
+        "run_id": "0817132bb57848708983c1d9a625713fa11c2d0ffa0db1a24df6b355ae20fd92",
+        "sha256": "ab0165b6e958e864aa6754759cf4478499bb40b1cb4784db725b8fead90384fb",
+        "job": {
+          "cost": 10,
+          "group": "LOO_DOGEUSDT",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 952
+      },
+      {
+        "run_id": "0930d5f5f0b19589b4dd04aa8ff8652327c3dc2f3b928d492bcedf0369005ad7",
+        "sha256": "e481e8b3932e624f905472e5f83aa107f76aec1c96230a0fb6952ff1fb967c7c",
+        "job": {
+          "cost": 0,
+          "group": "ALL",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 948
+      },
+      {
+        "run_id": "09d63e8b6327c3ac17ff15d56bb7f7c330b0df991ce68872104dcc709daec62c",
+        "sha256": "73ced18d2d5372d66ed18f68e96c479c2cc6bfb73e4f402568ce8544fe33c75a",
+        "job": {
+          "cost": 10,
+          "group": "LOO_ADAUSDT",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 944
+      },
+      {
+        "run_id": "2e6f50be70eb412ad989bb4ddbd767f669524a0bf2a344daeb29334890a0873e",
+        "sha256": "6957e0af89ba5effd3fa457beef09c2c99c09f06a777ce0784e9cdd4720e53d5",
+        "job": {
+          "cost": 10,
+          "group": "ALL",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 948
+      },
+      {
+        "run_id": "3908e18ebe0c7a3ed788f077f6f5a80e2ff1a3166a1b95c7a3e1c583c3f0c7b5",
+        "sha256": "423d123c2e5e3be3142f075c732938749885903c69da1d2417b2eea6e1721f15",
+        "job": {
+          "cost": 10,
+          "group": "LOO_BNBUSDT",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 948
+      },
+      {
+        "run_id": "43667af2f224761bcb5ba33ac9b6badf3f969c8c405b579c13a4934bd950017e",
+        "sha256": "09c894245170467f0f6773e1c42e19f5b02cf56d55be5ab4dce7e8d6c102fe64",
+        "job": {
+          "cost": 10,
+          "group": "LOO_BTCUSDT",
+          "lag": 0,
+          "symbols": [
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 952
+      },
+      {
+        "run_id": "464ac5358c0ffb60a199b7b71d02c9dca1f61491526a9e56a11c685e07e2ab0b",
+        "sha256": "d9c16fec174663f912b8c3730864f3c4360cf5bfc555fba51a4a8b250e9b39a6",
+        "job": {
+          "cost": 10,
+          "group": "LOO_LINKUSDT",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 946
+      },
+      {
+        "run_id": "555916d36e04fc445155555cff2cd0287dc4f4ad3657a944f12bf9f243d2cf96",
+        "sha256": "bdef18c050d24fecea3e5c73c9637415c2167e01a083c33c6f8b254881fffd35",
+        "job": {
+          "cost": 10,
+          "group": "LOO_SOLUSDT",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 952
+      },
+      {
+        "run_id": "61362c846f8462f6457f1bed7067ab25049b9ce37e25719f71a824286862fd4a",
+        "sha256": "e09ceecff9c4b69729668c5573d3554cf98b17f288ae5f9e08d7088522631b44",
+        "job": {
+          "cost": 10,
+          "group": "LOO_XRPUSDT",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 941
+      },
+      {
+        "run_id": "954ee000c7582c9d49773834861572a166732fdd9ae848454b48a7ac4ee8453c",
+        "sha256": "2f38cb3e679c2a36dee83509c4289266ca37372f1aaf92ab592e86da7ba71ccc",
+        "job": {
+          "cost": 10,
+          "group": "ALL",
+          "lag": 1,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1054,
+        "non_equal_weight_hmm_days": 946
+      },
+      {
+        "run_id": "9bcb445cc623129569a694de0fb6741075348dea07f820542b4739230f009966",
+        "sha256": "c9cff5c3d78d4d64b7342d2155a696a6a7d0c24d4f4305251b1798b730a080b6",
+        "job": {
+          "cost": 20,
+          "group": "ALL",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 948
+      },
+      {
+        "run_id": "cc183542839d890e5b8013e7218257c70177f7bae3579a8a719a0bb9644b6a16",
+        "sha256": "8650f900f674a38f2a1a3f353ad022d7d10fca825a78d6ba9728b61f26e2e2b9",
+        "job": {
+          "cost": 40,
+          "group": "ALL",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 948
+      },
+      {
+        "run_id": "cfa5b85b412fef02257b34ec886580e80e225ca7d4dfe789855ce1e394a6c0cb",
+        "sha256": "3a07b142cbd40ed2f009c69a7405b3f5145f71d2f2cc0b542a2ac8bfbc5d113e",
+        "job": {
+          "cost": 10,
+          "group": "LOO_ETHUSDT",
+          "lag": 0,
+          "symbols": [
+            "BTCUSDT",
+            "SOLUSDT",
+            "BNBUSDT",
+            "XRPUSDT",
+            "ADAUSDT",
+            "DOGEUSDT",
+            "LINKUSDT"
+          ]
+        },
+        "models": 41,
+        "ledger_rows_per_model": 1066,
+        "intervals_per_model": 1065,
+        "refits": 36,
+        "sampled_refits_reproduced": 3,
+        "posterior_days": 1055,
+        "non_equal_weight_hmm_days": 940
+      }
+    ],
+    "t30_independent_cagr": {
+      "0": 3.779195413203751,
+      "1": 3.750748099137491
+    },
+    "legacy_bootstrap_accounting_rows_per_contrast": 1066,
+    "legacy_bootstrap_contrasts": 45
+  }
+}

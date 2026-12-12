@@ -1,0 +1,17 @@
+{
+  "authority": 0,
+  "formal_t1": false,
+  "global_trial_count": "UNRESOLVED",
+  "historical_cells": 845,
+  "distinct_independent_trials": "NOT_ESTABLISHED",
+  "C10": "HISTORICAL_ATTRIBUTION_NOT_PROMOTED",
+  "C11": "FEATURE_PREFLIGHT_ONLY_NOT_CANONICAL_T0",
+  "C12": {
+    "C11-01": "HOLD",
+    "C11-02": "RETAIN_NEGATIVE_CURRENT_IMPLEMENTATION"
+  },
+  "C12B": "EXECUTION_CONTROL_WATCH",
+  "promotions": 0,
+  "P5": "FORWARD_PROTOCOL_NOT_VALIDATED",
+  "P6_P7": "BLOCKED"
+}
