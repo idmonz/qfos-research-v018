@@ -1,0 +1,436 @@
+{
+ "call.json": {
+  "checksum": false,
+  "received": 1797189307213,
+  "sent": 1797189306904,
+  "sha256": "38d5f41825004820bbd6a8af511ffab038aa7bb00a0d03e55deaffd07ff0433e",
+  "url": "https://www.deribit.com/api/v2/public/get_order_book?instrument_name=BTC-25DEC26-48000-C&depth=5"
+ },
+ "cm.json": {
+  "checksum": false,
+  "received": 1797189305950,
+  "sent": 1797189305602,
+  "sha256": "75f8b71c120fb91b35715e63ce1d14af1651f9d6ae443de283c6a2178a4c4a79",
+  "url": "https://dapi.binance.com/dapi/v1/exchangeInfo"
+ },
+ "fund0.json": {
+  "checksum": false,
+  "received": 1797189339628,
+  "sent": 1797189339332,
+  "sha256": "3e750ca0c0288416c7d185e96a1884255bdba192561ad01b50b80eb17d005eca",
+  "url": "https://dapi.binance.com/dapi/v1/fundingRate?symbol=BTCUSD_PERP&startTime=1738368000000&endTime=1764287999999&limit=1000"
+ },
+ "fund1.json": {
+  "checksum": false,
+  "received": 1797189339855,
+  "sent": 1797189339630,
+  "sha256": "0b0b9b06329fe76e8cc5e6a3cad28b6fd96a725873f18db141334a13d446481a",
+  "url": "https://dapi.binance.com/dapi/v1/fundingRate?symbol=BTCUSD_PERP&startTime=1764288000000&endTime=1782863999999&limit=1000"
+ },
+ "fundingRate2025-02.zip": {
+  "checksum": true,
+  "received": 1797189305852,
+  "sent": 1797189305601,
+  "sha256": "72b624f944d9db8a2affb0e9924e759414c7023ec012cb6a8e1830e614bba859",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-02.zip"
+ },
+ "fundingRate2025-03.zip": {
+  "checksum": true,
+  "received": 1797189306002,
+  "sent": 1797189305913,
+  "sha256": "82f212aebb6f280b5f4e69adde0ee90e90f9b05a1199d5c77d7cc11c51616be3",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-03.zip"
+ },
+ "fundingRate2025-04.zip": {
+  "checksum": true,
+  "received": 1797189306009,
+  "sent": 1797189305942,
+  "sha256": "4a702468fe9bf91dcd55d8a995623bd2dc6ea62fd5deb951145ffdadbf325a5a",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-04.zip"
+ },
+ "fundingRate2025-05.zip": {
+  "checksum": true,
+  "received": 1797189306181,
+  "sent": 1797189306091,
+  "sha256": "31e22ef0db0c929e266ba40f0b8c088a2568013d877044401cd903ad8c961cc9",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-05.zip"
+ },
+ "fundingRate2025-06.zip": {
+  "checksum": true,
+  "received": 1797189306396,
+  "sent": 1797189306282,
+  "sha256": "0df840b6fc932579c3c30a1b78ac12a9100fe9de222e63af6dc4a0ddc6bf3e44",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-06.zip"
+ },
+ "fundingRate2025-07.zip": {
+  "checksum": true,
+  "received": 1797189306544,
+  "sent": 1797189306471,
+  "sha256": "68259461277280855803ce2e8128d273ddb1e3effedc393aaa04a48f327b7dcc",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-07.zip"
+ },
+ "fundingRate2025-08.zip": {
+  "checksum": true,
+  "received": 1797189306644,
+  "sent": 1797189306565,
+  "sha256": "1df6ab1b02b8a3994429fc7946d3a5f569657d03f23bf4e671c857910a01397d",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-08.zip"
+ },
+ "fundingRate2025-09.zip": {
+  "checksum": true,
+  "received": 1797189306794,
+  "sent": 1797189306716,
+  "sha256": "49e9929f149c76ee0ef422dfc2e0957577dd6bb589b3487de9da26370ec8e593",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-09.zip"
+ },
+ "fundingRate2025-10.zip": {
+  "checksum": true,
+  "received": 1797189306964,
+  "sent": 1797189306871,
+  "sha256": "04feffaf399e8be18c0e896aca3e1c62949bd3af667ef49a9366c081ada2ffa1",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-10.zip"
+ },
+ "fundingRate2025-11.zip": {
+  "checksum": true,
+  "received": 1797189307078,
+  "sent": 1797189307003,
+  "sha256": "f4f59b124125b23999347f78ff95913f506b2f4cddd00130a78a4b892109595e",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-11.zip"
+ },
+ "fundingRate2025-12.zip": {
+  "checksum": true,
+  "received": 1797189307228,
+  "sent": 1797189307147,
+  "sha256": "9af0b6588dfed0bd69737558f11b0a8f569c8f4a321ee803ac6072fcdf3159b4",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2025-12.zip"
+ },
+ "fundingRate2026-01.zip": {
+  "checksum": true,
+  "received": 1797189307367,
+  "sent": 1797189307289,
+  "sha256": "06af88f2934ed2b6a46f7373e390022c613982d911170b5add5d48833bb98e55",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2026-01.zip"
+ },
+ "fundingRate2026-02.zip": {
+  "checksum": true,
+  "received": 1797189307488,
+  "sent": 1797189307401,
+  "sha256": "6478c50b5da0740b1847dcaee03c59c86523049c3e58a06eeb5ddbd0bc37c583",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2026-02.zip"
+ },
+ "fundingRate2026-03.zip": {
+  "checksum": true,
+  "received": 1797189307610,
+  "sent": 1797189307539,
+  "sha256": "bc2c37664b00887e3dc0b04c7b36f2ed80fa72ea1bac9294bd2a8e9db15b5f19",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2026-03.zip"
+ },
+ "fundingRate2026-04.zip": {
+  "checksum": true,
+  "received": 1797189307760,
+  "sent": 1797189307682,
+  "sha256": "62dbc53cde9a379176eb3c9e0da03db4d87d5046814f9d409d29106687eda4ab",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2026-04.zip"
+ },
+ "fundingRate2026-05.zip": {
+  "checksum": true,
+  "received": 1797189307928,
+  "sent": 1797189307854,
+  "sha256": "9f8b1723781acfd1d221f803f041fc1fb47b851882589ade317afcd0c592f708",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2026-05.zip"
+ },
+ "fundingRate2026-06.zip": {
+  "checksum": true,
+  "received": 1797189308055,
+  "sent": 1797189307972,
+  "sha256": "5902c13b8a2650d5bac619c08bbc82e3203f774527efa452a8ef49d5b2e4cb7d",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/fundingRate/BTCUSD_PERP/BTCUSD_PERP-fundingRate-2026-06.zip"
+ },
+ "hedge.json": {
+  "checksum": false,
+  "received": 1797189306901,
+  "sent": 1797189306603,
+  "sha256": "91080cfb8612bd3ae716c155c0607f10647512aefa1dee902ca52012c149584d",
+  "url": "https://www.deribit.com/api/v2/public/get_order_book?instrument_name=BTC-PERPETUAL&depth=5"
+ },
+ "july.json": {
+  "checksum": false,
+  "received": 1797189331907,
+  "sent": 1797189331714,
+  "sha256": "ff62a25761d108b506abdeb1eea6dfc050d29fcafe65091b1d93528c058a6aad",
+  "url": "https://dapi.binance.com/dapi/v1/fundingRate?symbol=BTCUSD_PERP&startTime=1782864000000&endTime=1785456000000&limit=1000"
+ },
+ "klines2025-02.zip": {
+  "checksum": true,
+  "received": 1797189305856,
+  "sent": 1797189305600,
+  "sha256": "d60f87ac15227f74e434b4a1f68717f696228b46638a72d2e42d13f019593e66",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-02.zip"
+ },
+ "klines2025-03.zip": {
+  "checksum": true,
+  "received": 1797189305859,
+  "sent": 1797189305602,
+  "sha256": "fb6998447af56d0401081fe0c43cf2b01016dcf66ea136b29a15e0f1753b55bc",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-03.zip"
+ },
+ "klines2025-04.zip": {
+  "checksum": true,
+  "received": 1797189306031,
+  "sent": 1797189305937,
+  "sha256": "487217d311362784d24bae5e96cc7fe3a38371a05584f1bcc48e9801c905e36f",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-04.zip"
+ },
+ "klines2025-05.zip": {
+  "checksum": true,
+  "received": 1797189306216,
+  "sent": 1797189306084,
+  "sha256": "a855ee6930b8e931444c51a6f863bf382ad4b8245266a911c4f6c888ba604e51",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-05.zip"
+ },
+ "klines2025-06.zip": {
+  "checksum": true,
+  "received": 1797189306459,
+  "sent": 1797189306280,
+  "sha256": "40bfaeae7080b03e1a5fbe29b3b6fc932b05a20d20a4809aed652f57fe1b18d5",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-06.zip"
+ },
+ "klines2025-07.zip": {
+  "checksum": true,
+  "received": 1797189306484,
+  "sent": 1797189306341,
+  "sha256": "56b59e14b6c721d6da00a9fe69510c7d6acef8e1246ebfd5cc03a501485818e6",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-07.zip"
+ },
+ "klines2025-08.zip": {
+  "checksum": true,
+  "received": 1797189306631,
+  "sent": 1797189306530,
+  "sha256": "8ecd6ff21501e67b5e4f59831ae639f6592b679cedfd35f884b9de1d889ea062",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-08.zip"
+ },
+ "klines2025-09.zip": {
+  "checksum": true,
+  "received": 1797189306809,
+  "sent": 1797189306671,
+  "sha256": "5788ef8e73412569d319cbb0f536185e5c5fb55418c7bd79a2376ec51cd1a067",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-09.zip"
+ },
+ "klines2025-10.zip": {
+  "checksum": true,
+  "received": 1797189306934,
+  "sent": 1797189306816,
+  "sha256": "20f111dc93d4ed0248bc5efb9dc74dfde4797409e036d835ad93a2413c7d65c0",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-10.zip"
+ },
+ "klines2025-11.zip": {
+  "checksum": true,
+  "received": 1797189307079,
+  "sent": 1797189306947,
+  "sha256": "913993cd18e5bac2fbdc467592c6e450309c0e80d65311158bedf832f887140a",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-11.zip"
+ },
+ "klines2025-12.zip": {
+  "checksum": true,
+  "received": 1797189307213,
+  "sent": 1797189307100,
+  "sha256": "d2c6c3903bcd691bf2bd32c7f006b9d908275c36f6b3e1f4c2662e458bcdfb26",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-12.zip"
+ },
+ "klines2026-01.zip": {
+  "checksum": true,
+  "received": 1797189307319,
+  "sent": 1797189307235,
+  "sha256": "48dd6ed3d21321cd78aa0c851d3a9b3a62b553871967fb254c6b8b2250a7ec67",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-01.zip"
+ },
+ "klines2026-02.zip": {
+  "checksum": true,
+  "received": 1797189307465,
+  "sent": 1797189307346,
+  "sha256": "f9eaf3b92c55dc8ae2a9a429974ce20312f8e805db5daf1341fbcec83f1c92bb",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-02.zip"
+ },
+ "klines2026-03.zip": {
+  "checksum": true,
+  "received": 1797189307606,
+  "sent": 1797189307486,
+  "sha256": "48973801d4f9bfa0106ba43b5b34d85d65a9196de4921148648862c25f5a7105",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-03.zip"
+ },
+ "klines2026-04.zip": {
+  "checksum": true,
+  "received": 1797189307786,
+  "sent": 1797189307656,
+  "sha256": "5a1156b23e72335cd32d638a5f19be636ccad62fceb6ecadfe5040a7d8ff0952",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-04.zip"
+ },
+ "klines2026-05.zip": {
+  "checksum": true,
+  "received": 1797189307899,
+  "sent": 1797189307786,
+  "sha256": "dc1212e94cd9786ea04d4dde45e0d5ca898903249b62e8e1f47b24d6d9a4ee76",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-05.zip"
+ },
+ "klines2026-06.zip": {
+  "checksum": true,
+  "received": 1797189308060,
+  "sent": 1797189307948,
+  "sha256": "79bc7b4c03a2a9fa8adfd3c6164c1d62f86ed7171bba3b2cccbc6cde7a49b1a2",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-06.zip"
+ },
+ "klines2026-07.zip": {
+  "checksum": true,
+  "received": 1797189308226,
+  "sent": 1797189308119,
+  "sha256": "5357dc19a0a015924fcec69fe5e491272aaa513e435f9413ba389672927c9b03",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-07.zip"
+ },
+ "local.json": {
+  "checksum": false,
+  "received": 1797189306115,
+  "sent": 1797189305952,
+  "sha256": "d28d3f8ac59cff9808ac5daeec7cfae2afc4cd148cf054f1d1ecf9c197b22bad",
+  "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BTCUSDT"
+ },
+ "markPriceKlines2025-02.zip": {
+  "checksum": true,
+  "received": 1797189305846,
+  "sent": 1797189305602,
+  "sha256": "6d42da15bf14ddee19ddf925e03e075738408dbbf56063bc7e8809937e5bcc32",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-02.zip"
+ },
+ "markPriceKlines2025-03.zip": {
+  "checksum": true,
+  "received": 1797189306020,
+  "sent": 1797189305932,
+  "sha256": "107e9a9fe69fa552cda039c3a40451f520a36abd412626be7068003b4f5bf463",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-03.zip"
+ },
+ "markPriceKlines2025-04.zip": {
+  "checksum": true,
+  "received": 1797189306185,
+  "sent": 1797189306074,
+  "sha256": "76144ef7b24f58267112496004c02f8257c795f91247820d071c2f10bcfe9a1f",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-04.zip"
+ },
+ "markPriceKlines2025-05.zip": {
+  "checksum": true,
+  "received": 1797189306243,
+  "sent": 1797189306122,
+  "sha256": "8f48d6078433b835904e306e3e7d2cdf440d7bb1a915ba1922127b94873a6205",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-05.zip"
+ },
+ "markPriceKlines2025-06.zip": {
+  "checksum": true,
+  "received": 1797189306390,
+  "sent": 1797189306300,
+  "sha256": "403893cb95a17f24b20d79209873fcb8f9c90c1262ea4eb35cc96f7b45c5706a",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-06.zip"
+ },
+ "markPriceKlines2025-07.zip": {
+  "checksum": true,
+  "received": 1797189306583,
+  "sent": 1797189306481,
+  "sha256": "0895b98e40f1747597422aeb7622e08cac169ddc90e0ee2e6ddc5f750905136a",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-07.zip"
+ },
+ "markPriceKlines2025-08.zip": {
+  "checksum": true,
+  "received": 1797189306728,
+  "sent": 1797189306621,
+  "sha256": "461af2a8ce29197cceed5cb36749ff0754dfa0f5696cc8764242dd5dcef42d0a",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-08.zip"
+ },
+ "markPriceKlines2025-09.zip": {
+  "checksum": true,
+  "received": 1797189306851,
+  "sent": 1797189306724,
+  "sha256": "0e0cf868b8b55d35c09b6b122baa62abf0c8e1552bb40e561d1c15a599f65654",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-09.zip"
+ },
+ "markPriceKlines2025-10.zip": {
+  "checksum": true,
+  "received": 1797189307017,
+  "sent": 1797189306901,
+  "sha256": "4c79cd82b4124a0a144789cc5d852e2c745e3f9603286366843ab2607acd76c8",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-10.zip"
+ },
+ "markPriceKlines2025-11.zip": {
+  "checksum": true,
+  "received": 1797189307144,
+  "sent": 1797189307060,
+  "sha256": "8fe20bb72f1fe3bdecee450ec89b7f4235bb1c7a0dc8dc267ebd738a88c040c0",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-11.zip"
+ },
+ "markPriceKlines2025-12.zip": {
+  "checksum": true,
+  "received": 1797189307253,
+  "sent": 1797189307163,
+  "sha256": "cb6af359d7cb0c1c711b46417e2ed2246399f2584166b3af428a70a54321e664",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2025-12.zip"
+ },
+ "markPriceKlines2026-01.zip": {
+  "checksum": true,
+  "received": 1797189307389,
+  "sent": 1797189307296,
+  "sha256": "7a3662ee1e2a3e9cdfc4a79a91c3fc8371288fd93582c57dbd9d1392e561c1a4",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-01.zip"
+ },
+ "markPriceKlines2026-02.zip": {
+  "checksum": true,
+  "received": 1797189307575,
+  "sent": 1797189307455,
+  "sha256": "9fa7918c0afabf62831154b5fda19c5858380b59587162fdfdaa7e768119682a",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-02.zip"
+ },
+ "markPriceKlines2026-03.zip": {
+  "checksum": true,
+  "received": 1797189307684,
+  "sent": 1797189307568,
+  "sha256": "c640b55b45837281019634142ebf3faf770461e05bd95b4def6b6c4e7d0deca3",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-03.zip"
+ },
+ "markPriceKlines2026-04.zip": {
+  "checksum": true,
+  "received": 1797189307859,
+  "sent": 1797189307695,
+  "sha256": "04e872bbc5b021f963ba8f11d229678cf9291fd6cfaea1a8a8bc28ed5494c9dd",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-04.zip"
+ },
+ "markPriceKlines2026-05.zip": {
+  "checksum": true,
+  "received": 1797189308026,
+  "sent": 1797189307930,
+  "sha256": "714d4cb97e602f360cb5660c34c8c74463a7a2c28ed1b46e60472a3ec9b83bcf",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-05.zip"
+ },
+ "markPriceKlines2026-06.zip": {
+  "checksum": true,
+  "received": 1797189308173,
+  "sent": 1797189308068,
+  "sha256": "2a34a1d6f30771e8487c0a40dbcc25aab06d46a1c0f556d9358027f66c3a067c",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-06.zip"
+ },
+ "markPriceKlines2026-07.zip": {
+  "checksum": true,
+  "received": 1797189308227,
+  "sent": 1797189308145,
+  "sha256": "f8e1db973f9af075fc2257bcb894c4464d816efb2210bc1997a9f29090fa7520",
+  "url": "https://data.binance.vision/data/futures/cm/monthly/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2026-07.zip"
+ },
+ "options.json": {
+  "checksum": false,
+  "received": 1797189306583,
+  "sent": 1797189306256,
+  "sha256": "4a585b3c620a6242a5e10bfe10f0f926e1482ea810a856e7d913736afab99d40",
+  "url": "https://www.deribit.com/api/v2/public/get_instruments?currency=BTC&kind=option&expired=false"
+ },
+ "perp.json": {
+  "checksum": false,
+  "received": 1797189306251,
+  "sent": 1797189306117,
+  "sha256": "3e61b9c1933b1879ed8dc14d014d8b143727c29b15eb96fe93a8310c52fa00a8",
+  "url": "https://fapi.binance.com/fapi/v1/exchangeInfo"
+ }
+}
