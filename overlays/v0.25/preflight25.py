@@ -1,6 +1,6 @@
 """Read-only Q24.1 acceptance and bounded recovery drill. Never changes remote refs."""
 
-import subprocess as sp, sys, hashlib, json, zipfile, io, datetime, concurrent.futures
+import subprocess as sp, sys, json, zipfile, io, datetime, concurrent.futures
 from pathlib import Path
 
 D = Path(__file__).resolve().parent
