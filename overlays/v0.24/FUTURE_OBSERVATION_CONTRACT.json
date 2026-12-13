@@ -1,0 +1,76 @@
+{
+  "alpha": 0.05,
+  "approximation": "Worst Q23 block SE, inverse square root time, Bonferroni planning only. Stationarity unverified. No feasibility or future effect implied.",
+  "arms": {
+    "EQ1_ADD_L": {
+      "approx_MDE_365days_pp": 4.842365560261502,
+      "control": "EQ1",
+      "days_for_1pp_approx": 8559,
+      "max_se_annual_pp": 0.7927438880971576
+    },
+    "EQ1_REPLACE_L": {
+      "approx_MDE_365days_pp": 11.012630100323543,
+      "control": "EQ1",
+      "days_for_1pp_approx": 44267,
+      "max_se_annual_pp": 1.8028781791176502
+    },
+    "EQ2_ADD_L": {
+      "approx_MDE_365days_pp": 4.969598177378464,
+      "control": "EQ2",
+      "days_for_1pp_approx": 9015,
+      "max_se_annual_pp": 0.8135731456843587
+    },
+    "EQ2_REPLACE_L": {
+      "approx_MDE_365days_pp": 9.492145123507177,
+      "control": "EQ2",
+      "days_for_1pp_approx": 32887,
+      "max_se_annual_pp": 1.5539595137846616
+    },
+    "L": {
+      "approx_MDE_365days_pp": 26.543588461547735,
+      "control": "CASH",
+      "days_for_1pp_approx": 257166,
+      "max_se_annual_pp": 4.345452085183313
+    }
+  },
+  "authority": 0,
+  "calendar_blocks": [
+    7,
+    14,
+    28
+  ],
+  "draws": 19999,
+  "effect_annual_pp": 1,
+  "holm_slots": 8,
+  "observations": 0,
+  "paired_clock": "UTC daily from first full day after signed T0 and warmup. As received only. Missing required inputs freeze the endpoint. No imputation, no interim efficacy looks. A single family evaluation requires all admitted arms at a jointly locked horizon.",
+  "parent_stats": "a00491039485af87d777f092882f67905d2ac6ac03e19ec8107b3df5b50eda76",
+  "power": 0.8,
+  "required_fields": [
+    "venue",
+    "symbol",
+    "contract_id",
+    "event_ms",
+    "receive_ms",
+    "available_ms",
+    "decision_ms",
+    "arrival_ms",
+    "fill_ms",
+    "settle_ms",
+    "sequence",
+    "rule_digest",
+    "fee_schedule_digest",
+    "funding_receipt_digest",
+    "source_sha256",
+    "revision",
+    "eligible",
+    "gap_reason"
+  ],
+  "reserved_p_one": [
+    "A",
+    "EQ1_ADD_A",
+    "EQ2_ADD_A"
+  ],
+  "seed_rule": "250000+block",
+  "status": "DRAFT_NOT_STARTED"
+}

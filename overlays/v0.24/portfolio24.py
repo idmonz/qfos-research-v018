@@ -1,7 +1,7 @@
 """Q24 locked C8 book. Use Q23 captures and Q22 net solver, C12B band contract."""
 
 from pathlib import Path
-import sys, os, json, csv, hashlib, itertools
+import sys, json, csv, hashlib, itertools
 
 D = Path(__file__).resolve().parent
 Q = D.parent / "v0.23"
@@ -33,7 +33,7 @@ for n, h in reg["source"].items():
     require(sha(W / n) == h, n)
 sys.path.insert(0, str(Q))
 import experiment as e
-from experiment import np, run, risk, scales, metrics, canon, publish, norm
+from experiment import np, run, risk, scales, metrics, canon, publish, norm as norm
 
 
 def output(name, payload):
