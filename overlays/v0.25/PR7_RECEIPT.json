@@ -1,0 +1,45 @@
+{
+  "PR": "https://github.com/idmonz/qfos-research-v018/pull/7",
+  "state": "closed",
+  "merged": true,
+  "parents": [
+    "1d4637188517f76a8bbe99d76d88a3ef153ffb3d",
+    "476ee632c26c3874907ba8dc324733caa2d26d9a"
+  ],
+  "merge": "f26c136eec2ccc7be11c70dc2536540dc7f90478",
+  "tree": "32801f9bf96aeabb527a72d2fc63431986add75d",
+  "tags": {
+    "research/v0.19": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "research/v0.20": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "research/v0.21-review": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "research/v0.21-foundation-r1": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "research/v0.22": "6938780b6242e6ccee0806838df5a73c50212b87",
+    "research/v0.23": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+    "research/v0.24": "85dc24dc13c1380ee719bc2efb2306517e4ff5e5",
+    "research/v0.24.1": "476ee632c26c3874907ba8dc324733caa2d26d9a"
+  },
+  "refs": {
+    "refs/heads/main": "f26c136eec2ccc7be11c70dc2536540dc7f90478",
+    "refs/heads/research/foundation-r1": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "refs/heads/research/v019-vault-bridge": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "refs/heads/research/v020-astra": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "refs/heads/research/v021-review": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "refs/heads/research/v022-convergence": "6938780b6242e6ccee0806838df5a73c50212b87",
+    "refs/heads/research/v023-frontier": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+    "refs/heads/research/v024-portfolio": "476ee632c26c3874907ba8dc324733caa2d26d9a",
+    "refs/tags/research/v0.19": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "refs/tags/research/v0.20": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "refs/tags/research/v0.21-foundation-r1": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "refs/tags/research/v0.21-review": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "refs/tags/research/v0.22": "6938780b6242e6ccee0806838df5a73c50212b87",
+    "refs/tags/research/v0.23": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+    "refs/tags/research/v0.24": "85dc24dc13c1380ee719bc2efb2306517e4ff5e5",
+    "refs/tags/research/v0.24.1": "476ee632c26c3874907ba8dc324733caa2d26d9a",
+    "refs/tags/v0.18": "789ae30801ad418b672cb60fbb31553d378726b9"
+  },
+  "main_entrypoints": [
+    "AGENTS.md",
+    "qfos_memory.py"
+  ],
+  "approved": "PR7 retarget, merge and two tags only. No deletion or operational change."
+}

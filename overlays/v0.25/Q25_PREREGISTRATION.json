@@ -1,0 +1,101 @@
+{
+  "version": "Q25",
+  "registered": "2026-12-13T18:45:03.870554+00:00",
+  "parent": "f26c136eec2ccc7be11c70dc2536540dc7f90478",
+  "original": "476ee632c26c3874907ba8dc324733caa2d26d9a",
+  "previous": "394df6162db79d680de5f640ecc350b73975d3141c68a97fe00b1bca8def7acf",
+  "authority": {
+    "allocation": 0,
+    "deploy": 0,
+    "live": 0,
+    "order": 0,
+    "position": 0,
+    "promotion": 0,
+    "register": 0,
+    "testnet": 0
+  },
+  "roles": {
+    "Return Alpha": [
+      "arithmetic annual net delta pp >=1",
+      "Sharpe delta lower bound > -0.10 and MDD increase <=1pp"
+    ],
+    "Diversification Alpha": [
+      "net Sharpe delta >=0.10",
+      "annual paired net delta lower bound > -1 pp and MDD increase <=1pp"
+    ],
+    "Hedge Sleeve": [
+      "relative reduction of worst 5% daily expected shortfall >=10%",
+      "annual net lower > -1pp and MDD increase <=0"
+    ],
+    "Execution Overlay": [
+      "relative turnover reduction >=10%",
+      "annual net lower > -1pp and MDD increase <=1pp"
+    ],
+    "Capital Efficiency Sleeve": [
+      "annual net pp per mean gross improvement >=1",
+      "annual net lower > -1pp, forecast risk and gross matched within 1e-10 and MDD increase <=1pp"
+    ]
+  },
+  "inputs": {
+    "overlays/v0.24.1/ROLE_SPECIFIC_VALIDATION_CONTRACT.json": "b296dfded0e1d918f43e0d864611503c3d3f6db338a5db8a13f6295eeddbafa1",
+    "overlays/v0.24.1/Q24S_LOCAL_TRIAL_LEDGER.jsonl": "b1346811a3d2453efe96ef4e3b83a6ad178c2e8bf5e0f270e64f8ad9114a4c9c",
+    "overlays/v0.24/NEXT_Q25_HANDOFF.md": "f96cf3d54ed86d3da2c7471330e9334b077195ae8ec185298db7988393dd09b6",
+    "overlays/v0.24/Q24_VERIFICATION.json": "dd9a6ca6f606f88adb8a05123075955cb08cf8ace99677bdeb1cede3983eef57",
+    "overlays/v0.24/internal/portfolio.npz": "98d3cf8fb0e776c75b378020095ded5020f72aade9b36d5a530efeb3f321de43",
+    "overlays/v0.22/boot.py": "e47c0550c74ffd639bfc6fa234bb789994f6a19a039c7b977f109cb16ea08f88",
+    "overlays/v0.22/Q22_SOURCE_LOCK.json": "4733966ce0de9bb223b8305ef26025310cbdb51fa198a974c9b4f6a7f88ec8a8",
+    "QFOS_Foundation/proof/q21/overlays/v0.21/batches.csv": "989c0e1cca8a97850df6c08478e8d1ac40f501be11ce2dfa150b5a839c96d9b0",
+    "QFOS_Foundation/proof/q21/overlays/v0.21/calendar.csv": "5f17dce43731a3d3e51dad575f1f29f180191ca89e70f31827245fa4f058e74c",
+    "QFOS_Foundation/proof/q21/overlays/v0.21/tools/calendar21.py": "832e988aa6fb9f879c54973f4ba6fa5a7827eed507f960c286762110f8f97285",
+    "QFOS_Foundation/proof/q21/overlays/v0.21/tools/engine.py": "2b15f2d148c323580bfebde6ec2a9b525991480760005ca13c9e58adbb26c8aa",
+    "QFOS_Foundation/proof/q21/overlays/v0.21/tools/clocks.py": "d659e6cf60b36c3e4ebe8c494be9ba0c83accf46432c771de0e7e02bbec838e5",
+    "QFOS_Foundation/proof/q21/overlays/v0.21/tools/stream.c": "85aa1bc7587000e6176252f1daf7caf66d805ee6e677050ed3fca609e8d918ea",
+    "referneces/tradingview indicators/Time Based Reversion.ps": "44129950ac801be19c95fa4b284e9ad272df5322074399ee17085658d2ef578d"
+  },
+  "scope": "Historical exploratory only. Public daily archive prices are revised proxies without point-in-time availability. No strategies selected by historical Sharpe. No Q24.1 reranking or credentialed requests. One pass. Keep missing slots at p=1.",
+  "window": "2025-02-01 UTC through 2026-07-31 terminal 00:00 exclusive. 2025-01 warmup. Spot and linear BTCUSDT 15m Binance Vision; UTC 4h OKX spot; Deribit BTC DVOL daily. At least one full extra bar before execution. Last complete day through 2026-07-30. No zero imputation. 10000 USDT initial flat and terminal flat. Reference 5bp one-way perp, 10bp spot. Double fees stress. Continuous quantities, historical open fill only, no guarantee of executable prices. Funding (open,next] exact time and actual quantities. Gross and reserve reported, no cross-market netting.",
+  "trials": {
+    "BASIS": [
+      "Return Alpha",
+      "Weekly long OKX BTC spot and short same BTC quantity Binance linear if prior seven days aggregate settled funding positive through 1h before UTC Monday. 2000 USDT long leg on activation, resized Mondays. Compare zero and identical local cash carry; leveraged demand pays, basis and venue failure risk."
+    ],
+    "PREMIUM": [
+      "Return Alpha",
+      "Every four hours if last available Binance perp close vs OKX spot premium exceeds trailing 42 prior observations by two sample SD, hold equal units long spot short perp for one bar, 2000 USDT per leg. Lag full four hours. One-sided due unavailable spot short. Transient demand pays; widening, short squeeze and latency."
+    ],
+    "PINE": [
+      "Return Alpha",
+      "Time Based Reversion source default 50 SMA, 50-bar average same-side streak plus 1, threshold twice mean. First neutral after down excess long, after up excess short. Semantic state, not dynamic RGB equality or TradingView parity. Inspect once hourly using 15m BTC spot bars ended at least 15m earlier; hold 1000 USDT linear each hour or zero. Exhausted directional traders versus continuation."
+    ],
+    "FLOW": [
+      "Return Alpha",
+      "Hourly sign of net taker quote fraction on prior four completed Binance linear 15m bars lagged one extra bar; only |net|>0.20. Same direction 1000 USDT held 1h. Information persistence versus liquidation reversal. No inferred order-book OFI."
+    ],
+    "GRID": [
+      "Return Alpha",
+      "Long spot only. Each UTC day 00:00 prior close with extra 15m lag as anchor. Hourly inventory in units 1000/anchor times clip(1+0.25*trunc((1-prior close/anchor)/0.01),0,2). Rebalance at observed next hourly open. Compare same daily passive inventory. Actual held quantity marked throughout including reset, no inferred limit fills. Mean reversion premium versus stranded inventory."
+    ],
+    "VOL": [
+      "Hedge Sleeve",
+      "Short 1000 USDT BTC linear daily if lagged DVOL close (day t-2) > preceding 20 day average. Test 7/8 EQ2 plus 1/8 sleeve vs EQ2 on 5% ES. Risk-off demand versus rallies. Index only, no option fill."
+    ],
+    "CASH": [
+      "Capital Efficiency Sleeve",
+      "Fixed 2000 USDT idle cash proxy earns 3mo Treasury par yield less 100bp per annum, USD=USDT assumption, floor zero, latest observation at least 3 calendar days old no more than 10. 10bp entry and exit on reserve (double stress). Compare adding this to same 75% scaled EQ2 holdings vs idle. Require 1x reserve sufficient each daily reset. Opportunity diagnostic only; no real cash account qualification."
+    ],
+    "M3FLOW": [
+      "Return Alpha",
+      "2026-09-01 through 2026-11-30 inclusive receive-clock BTCUSDT. Each 5min at second 120 sign of previous 60 received seconds market mBTC; enter one second later, hold 60s then exit opposite BBO with taker fees 5bp each. Size 0.001 BTC. Cash control. No observations crossing flagged seconds or breaks accepted."
+    ],
+    "MM": [
+      "Return Alpha",
+      "Same M3 episodes. Post 0.001 BTC each side at t+1 displayed best prices; fill only on strict opposite touch trade-through proxy at sampled BBO within next 30s. No queue claim. Hold partial inventory to t+61 then take opposite best. Maker 2bp, taker 5bp each. No touch fills. Spread capture versus adverse selection."
+    ],
+    "OPTIONS": [
+      "Return Alpha",
+      "No inference from DVOL to executable options returns. Block option sleeve unless synchronized history, contract and hedge quotes exist. Independent ex-post diagnostic: nonoverlapping 30-day DVOL squared minus annualized realized log variance on spot daily opens, no PnL."
+    ]
+  },
+  "combinations": "EQ1/EQ2 reconstructed at locked 24-hour quantities normalized by opening NAV. Hold overnight; use prior price and funding contributions and reprice entry, exit and actual BTC turnover jointly with overlay. 7/8 benchmark + 1/8 sleeve vs base and 7/8+idle; static scale, no netting credit added. For cash use same 75% sides. Primary roles above. Diversification diagnostics only, no stacking search. M3 segregated conditional return and daily EQ mix via 1/8 capital with non-overlapping BTC tickets, same instrument opposite quantity offsets where simultaneous; no fabricated fills.",
+  "stats": "10 Holm slots. Return annual arithmetic net percentage points vs cash except GRID daily passive; VOL relative ES05 loss reduction vs EQ2; CASH annual delta pp per average gross vs idle. Use original role minima, lower limits and drawdown gates. Zero variance cash comparator Sharpe undefined -> noninferiority unqualified. Paired 19999 circular bootstrap 14 primary, 7/28 sensitivity seed 250000+length, centered two-sided plus one, percentile CI. Positive lower each, same sign double friction, preserve unknown if insufficient. Economic decisions historical only. Engineering quality can start without historical power. No intra-run changes."
+}
