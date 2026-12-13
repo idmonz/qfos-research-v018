@@ -1,7 +1,11 @@
 """Q24 locked C8 book. Use Q23 captures and Q22 net solver, C12B band contract."""
 
+import csv
+import hashlib
+import itertools
+import json
+import sys
 from pathlib import Path
-import sys, json, csv, hashlib, itertools
 
 D = Path(__file__).resolve().parent
 Q = D.parent / "v0.23"
@@ -33,7 +37,7 @@ for n, h in reg["source"].items():
     require(sha(W / n) == h, n)
 sys.path.insert(0, str(Q))
 import experiment as e
-from experiment import np, run, risk, scales, metrics, canon, publish, norm as norm
+from experiment import canon, metrics, np, publish, risk, run, scales
 
 
 def output(name, payload):
@@ -124,17 +128,18 @@ def reflect(x, S):
         for f in [lambda v: abs(v).sum(1), lambda v: v.sum(1), lambda v: risk(v, S)]
     ]
     require(max(err) < 1e-10, "joint constraint")
-    return w, dict(
-        max_gross_net_risk_error=err,
-        changed_days=int((abs(w - x).sum(1) > 1e-10).sum()),
-        before=hhi(x).mean(),
-        after=best.mean(),
-    )
+    return w, {
+        "max_gross_net_risk_error": err,
+        "changed_days": int((abs(w - x).sum(1) > 1e-10).sum()),
+        "before": hhi(x).mean(),
+        "after": best.mean(),
+    }
 
 
 def band(z, o, fc, S, ts, bp, cap, op, sl):
     # Preserve original C12B semantics and extend to OPEX, slippage and a quantity tape.
-    from c12_portfolio import cap as bound, risk as forecast
+    from c12_portfolio import cap as bound
+    from c12_portfolio import risk as forecast
 
     rate = bp / 20000
     slip = sl / 1e4
@@ -244,25 +249,25 @@ def overlap(parts, ts, a, o, fc):
     for i, j in itertools.combinations(range(7), 2):
         x, y = parts[:, i], parts[:, j]
         pairs.append(
-            dict(
-                pair=names[i] + "/" + names[j],
-                pnl_corr=np.corrcoef(r[:, i], r[:, j])[0, 1],
-                same_direction_l1=np.where(x * y > 0, np.minimum(abs(x), abs(y)), 0)
+            {
+                "pair": names[i] + "/" + names[j],
+                "pnl_corr": np.corrcoef(r[:, i], r[:, j])[0, 1],
+                "same_direction_l1": np.where(x * y > 0, np.minimum(abs(x), abs(y)), 0)
                 .sum(1)
                 .mean(),
-                opposing_l1=np.where(x * y < 0, np.minimum(abs(x), abs(y)), 0)
+                "opposing_l1": np.where(x * y < 0, np.minimum(abs(x), abs(y)), 0)
                 .sum(1)
                 .mean(),
-            )
+            }
         )
-    return dict(
-        pairs=pairs,
-        contribution=dict(zip(names, contribution(r))),
-        pre_gross=abs(parts).sum((1, 2)).mean(),
-        netted_gross=a[:, 6].mean(),
-        unnetted_fee_proxy=0.0005 * (abs(dx).sum() + abs(qty[-1] * o[-1]).sum()),
-        net_fee=fee.sum(),
-    )
+    return {
+        "pairs": pairs,
+        "contribution": dict(zip(names, contribution(r))),
+        "pre_gross": abs(parts).sum((1, 2)).mean(),
+        "netted_gross": a[:, 6].mean(),
+        "unnetted_fee_proxy": 0.0005 * (abs(dx).sum() + abs(qty[-1] * o[-1]).sum()),
+        "net_fee": fee.sum(),
+    }
 
 
 def baseof(name):
@@ -364,11 +369,11 @@ def main():
                         q * (np.diff(o, axis=0) - fc) - cost * (bp / 2 + sl) * 0.0001
                     ) / np.r_[10000, a[:-1, 0]][:, None]
                     require(abs(r.sum(1) - a[:, 1]).max() < 1e-10, "stress attribution")
-                sandbox[name, bp, delay, sl] = dict(
-                    mean_pp=a[:, 1].mean() * 36500,
-                    hhi=concentration(contribution(r)),
-                    turn=met["annual_turnover"],
-                )
+                sandbox[name, bp, delay, sl] = {
+                    "mean_pp": a[:, 1].mean() * 36500,
+                    "hhi": concentration(contribution(r)),
+                    "turn": met["annual_turnover"],
+                }
                 if (bp, delay, sl) == (10, 0, 0):
                     cache[name + "_ledger"] = a
                     cache[name + "_asset"] = r
@@ -413,19 +418,23 @@ def main():
                 err = abs(control[:, col] - test[:, col]).max()
                 require(err < 1e-10, "matched")
                 controls.append(
-                    dict(
-                        model=name,
-                        control=name[:3],
-                        constraint=label,
-                        max_error=err,
-                        net_delta_pp=(test[:, 1] - control[:, 1]).mean() * 36500,
-                        base_final=control[-1, 0],
-                        final=test[-1, 0],
-                        base_hhi=concentration(contribution(assets(control, o, fc))),
-                        candidate_hhi=concentration(contribution(assets(test, o, fc))),
-                    )
+                    {
+                        "model": name,
+                        "control": name[:3],
+                        "constraint": label,
+                        "max_error": err,
+                        "net_delta_pp": (test[:, 1] - control[:, 1]).mean() * 36500,
+                        "base_final": control[-1, 0],
+                        "final": test[-1, 0],
+                        "base_hhi": concentration(contribution(assets(control, o, fc))),
+                        "candidate_hhi": concentration(
+                            contribution(assets(test, o, fc))
+                        ),
+                    }
                 )
-    output("Q24_EXPOSURES.json", dict(euler=signals, overlap=attr, diagnostics=aux))
+    output(
+        "Q24_EXPOSURES.json", {"euler": signals, "overlap": attr, "diagnostics": aux}
+    )
     table("Q24_PORTFOLIO_COMPARISONS.csv", primary)
     table("Q24_COST_AND_CAPITAL_EFFICIENCY.csv", stress)
     table("Q24_MATCHED.csv", controls)

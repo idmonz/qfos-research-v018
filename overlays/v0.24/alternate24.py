@@ -1,7 +1,10 @@
 """Verify legacy inputs and test mechanisms only. No alternative P&L estimation."""
 
+import csv
+import hashlib
+import json
+import sys
 from pathlib import Path
-import hashlib, json, sys, csv
 
 D = Path(__file__).resolve().parent
 W = D.parents[1]
@@ -42,22 +45,23 @@ def main():
         check(
             hashlib.sha1(b"blob " + str(len(b)).encode() + b"\0" + b).hexdigest() == oid
         )
-        refs[n] = dict(
-            commit=q18 if parent else q22,
-            pr=None if parent else 5,
-            blob=oid,
-            sha256=hashlib.sha256(b).hexdigest(),
-        )
+        refs[n] = {
+            "commit": q18 if parent else q22,
+            "pr": None if parent else 5,
+            "blob": oid,
+            "sha256": hashlib.sha256(b).hexdigest(),
+        }
     sys.path[:0] = [str(Q), str(P / "package/code")]
-    from native import signal_check
+    from types import SimpleNamespace
+
+    import numpy as np
+    import pandas as pd
     from account import publish
     from alternative_v10 import put_spread_terminal
     from alternative_v12 import executable_straddle
-    from execution_v10 import Replay, inventory_quote
     from carry_transfer_v11 import Collateral
-    import pandas as pd
-    from types import SimpleNamespace
-    import numpy as np
+    from execution_v10 import Replay, inventory_quote
+    from native import signal_check
 
     source = json.loads((Q / "STRATEGY_SOURCE_LOCK.json").read_bytes())["files"]
     pine = {}
@@ -97,9 +101,9 @@ def main():
     c.advance(8)
     check(c.margin_check({"A": 60, "B": 40}))
     m = Replay()
-    m.event(dict(t=0, seq=1, type="book", bids=[(99, 2)], asks=[(101, 2)]))
+    m.event({"t": 0, "seq": 1, "type": "book", "bids": [(99, 2)], "asks": [(101, 2)]})
     m.submit("b", 1, 99, 1, 0)
-    trade = dict(type="trade", price=99, qty=1, aggressor=-1)
+    trade = {"type": "trade", "price": 99, "qty": 1, "aggressor": -1}
     m.event(dict(trade, t=11, seq=2))
     check(m.q == 0)
     m.event(dict(trade, t=12, seq=3, qty=1.5))
@@ -107,7 +111,7 @@ def main():
     m.cancel("b", 12)
     m.event(dict(trade, t=23, seq=4))
     check(m.q == 0.5 and len(m.fills) == 1)
-    m.event(dict(t=24, seq=5, type="book", bids=[(89, 2)], asks=[(91, 2)]))
+    m.event({"t": 24, "seq": 5, "type": "book", "bids": [(89, 2)], "asks": [(91, 2)]})
     check(abs(m.nav() - (90 - 99 - 99 * 0.0002) * 0.5) < 1e-10)
     rejects(lambda: m.event(dict(trade, t=25, seq=7)))
     check(
@@ -115,40 +119,40 @@ def main():
         and inventory_quote(100, 1, 1, 1, 1, 1, 1) == (98, 100)
     )
     check([put_spread_terminal(x, 100, 90, 3) for x in (80, 95, 105)] == [7, 2, -3])
-    call = dict(
-        side="CALL",
-        exchange_at=2,
-        available_at=3,
-        expiry=5000,
-        strike=90,
-        underlying="fixture",
-        currency="unit",
-        unit=1,
-        bid=2,
-        ask=3,
-        bid_size=2,
-        ask_size=1,
-        source_sha256="1" * 64,
-    )
+    call = {
+        "side": "CALL",
+        "exchange_at": 2,
+        "available_at": 3,
+        "expiry": 5000,
+        "strike": 90,
+        "underlying": "fixture",
+        "currency": "unit",
+        "unit": 1,
+        "bid": 2,
+        "ask": 3,
+        "bid_size": 2,
+        "ask_size": 1,
+        "source_sha256": "1" * 64,
+    }
     put = dict(call, side="PUT")
     check(executable_straddle(call, put, 1, 4)["premium"] == 6)
     rejects(lambda: executable_straddle(call, put, 1, 1003))
     rejects(lambda: executable_straddle(call, dict(put, strike=91), 1, 4))
-    receipt = dict(
-        verified=refs,
-        source_pine=pine,
-        Q22_inherited_CAGR_pct=prior,
-        probes={
+    receipt = {
+        "verified": refs,
+        "source_pine": pine,
+        "Q22_inherited_CAGR_pct": prior,
+        "probes": {
             "Pine": "constant-price VWB, spurious crossover rejected",
             "Grid": "open residual inventory marked after adverse price move",
             "MM": "queue ahead, partial fill, cancel latency, gap stop, inventory skew",
             "Carry": "margin unavailable during collateral transfer",
             "Options": "bounded spread, executable ask, stale or mismatched rejected",
         },
-        fixture_only=True,
-        new_economics=dict.fromkeys(["Pine", "Grid", "MM", "Carry", "Options"]),
-        authority=0,
-    )
+        "fixture_only": True,
+        "new_economics": dict.fromkeys(["Pine", "Grid", "MM", "Carry", "Options"]),
+        "authority": 0,
+    }
     publish(
         D / "Q24_ALTERNATIVES.json",
         (json.dumps(receipt, sort_keys=True, indent=2) + "\n").encode(),

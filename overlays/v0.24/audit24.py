@@ -1,24 +1,26 @@
 """Separately reconstruct D via partial regression, trade cash, carry, risk and Holm."""
 
+import csv
+import hashlib
+from bisect import bisect_left
+from datetime import datetime, timezone
+from math import fsum, isclose
+
 from portfolio24 import (
+    REG,
     D,
     I,
     Q,
-    REG,
-    np,
-    e,
-    read,
-    sha,
-    require,
-    output,
     canon,
+    e,
+    np,
+    output,
     publish,
+    read,
     reg,
+    require,
+    sha,
 )
-from datetime import datetime, timezone
-from bisect import bisect_left
-from math import fsum, isclose
-import csv, hashlib
 
 
 def digest(b):
@@ -63,11 +65,11 @@ def verify_d(data, t, s, ts, z):
         len(errors) == 1065 and max(errors + beta_errors) < 1e-10,
         "D partial regression",
     )
-    return dict(
-        max_target=max(errors),
-        max_coefficient=max(beta_errors),
-        rebalances_checked=len(beta_errors),
-    )
+    return {
+        "max_target": max(errors),
+        "max_coefficient": max(beta_errors),
+        "rebalances_checked": len(beta_errors),
+    }
 
 
 def solve(cash, pos, w, keep):
@@ -88,7 +90,7 @@ def rows(n):
 
 
 def main():
-    data, w, o, fc, s, t, ts = e.dataset()
+    data, _w, o, _fc, s, t, ts = e.dataset()
     with np.load(I / "portfolio.npz") as f:
         z = {n: f[n] for n in f.files}
     require(np.array_equal(z["ts"], ts) and np.all(np.diff(ts) == 86400000), "calendar")
@@ -114,9 +116,11 @@ def main():
     stat = read(D / "Q24_STATISTICAL_REVIEW.json")
     basic = rows("Q24_PORTFOLIO_COMPARISONS.csv")
     exposures = read(D / "Q24_EXPOSURES.json")
-    audit = dict(
-        D=verify_d(data, t, s, ts, z), funding_events=sum(map(len, events)), books={}
-    )
+    audit = {
+        "D": verify_d(data, t, s, ts, z),
+        "funding_events": sum(map(len, events)),
+        "books": {},
+    }
     audit["max_settlement_offset_ms"] = jitter
     audit["daily_event_counts"] = {
         str(k): sum(len(line) == k for line in events)
@@ -172,12 +176,12 @@ def main():
         if name in ["EQ1", "EQ2"]:
             with np.load(Q / "internal/books.npz") as parent:
                 require(np.array_equal(parent[name + "_ledger"], a), "Q23 baseline")
-        audit["books"][name] = dict(
-            max_nav_funding_fee_quantity=err.tolist(),
-            target=digest(target.tobytes()),
-            ledger=digest(a.tobytes()),
-            max_share_error=max(abs(rc - expected)),
-        )
+        audit["books"][name] = {
+            "max_nav_funding_fee_quantity": err.tolist(),
+            "target": digest(target.tobytes()),
+            "ledger": digest(a.tobytes()),
+            "max_share_error": max(abs(rc - expected)),
+        }
     pairs = rows(I / "paired.csv")
     require(len(pairs) == 9585, "pairs")
     adjusted = 0.0
@@ -241,17 +245,17 @@ def main():
     def append(model, kind, detail):
         nonlocal prev
         line = canon(
-            dict(
-                seq=len(lines) + 1,
-                previous=prev,
-                parent=reg["parent"],
-                registration=REG,
-                model=model,
-                arm=model,
-                kind=kind,
-                detail=detail,
-                authority=0,
-            )
+            {
+                "seq": len(lines) + 1,
+                "previous": prev,
+                "parent": reg["parent"],
+                "registration": REG,
+                "model": model,
+                "arm": model,
+                "kind": kind,
+                "detail": detail,
+                "authority": 0,
+            }
         )
         lines.append(line)
         prev = digest(line)
@@ -261,20 +265,24 @@ def main():
         append(
             k,
             "paired_test" if k in stat else "reproduction",
-            dict(
-                tape=audit["books"][k]["ledger"],
-                status=("PASS" if stat[k]["pass"] else "NOT_ACCEPTED")
+            {
+                "tape": audit["books"][k]["ledger"],
+                "status": ("PASS" if stat[k]["pass"] else "NOT_ACCEPTED")
                 if k in stat
                 else "EXACT_Q23",
-                failed=stat[k]["failed_gates"] if k in stat else [],
-            ),
+                "failed": stat[k]["failed_gates"] if k in stat else [],
+            },
         )
     for fname, kind, records in [
         ("Q24_MATCHED.csv", "matched_control", matched),
         ("Q24_COST_AND_CAPITAL_EFFICIENCY.csv", "diagnostic_cell", cost),
     ]:
         for i, x in enumerate(records):
-            append(x["model"], kind, dict(file=fname, index=i, digest=digest(canon(x))))
+            append(
+                x["model"],
+                kind,
+                {"file": fname, "index": i, "digest": digest(canon(x))},
+            )
     for k, reason in {
         "U09": "independent observations unavailable",
         "U10": "actual holdings and execution sequence not certified",
@@ -285,7 +293,7 @@ def main():
         "Options": "no new executable chain and hedge panel",
         "future": "prospective clock not started",
     }.items():
-        append(k, "blocked_new_economics", dict(reason=reason))
+        append(k, "blocked_new_economics", {"reason": reason})
     publish(D / "Q24_LOCAL_TRIAL_LEDGER.jsonl", b"\n".join(lines) + b"\n")
     audit.update(
         ledger_last=prev,

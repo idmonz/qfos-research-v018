@@ -1,6 +1,8 @@
 """Bootstrapped paired endpoints using shared circular block indices for both books."""
 
-from portfolio24 import np, reg, baseof, norm, output, table, I, require
+from scipy.stats import norm
+
+from portfolio24 import I, baseof, np, output, reg, require, table
 
 
 def sufficient(x, a):
@@ -46,16 +48,16 @@ def summarize(dist, point, target):
     lo, hi = np.quantile(dist, [0.025, 0.975])
     se = np.std(dist, ddof=1)
     z = norm.ppf(1 - 0.05 / 18)
-    return dict(
-        lo=lo,
-        hi=hi,
-        se=se,
-        mde80=(z + norm.ppf(0.8)) * se,
-        p=(1 + int(sum(abs(dist - point) >= abs(point)))) / 20000,
-        power=float(norm.sf(z - target / se) + norm.cdf(-z - target / se))
+    return {
+        "lo": lo,
+        "hi": hi,
+        "se": se,
+        "mde80": (z + norm.ppf(0.8)) * se,
+        "p": (1 + int(sum(abs(dist - point) >= abs(point)))) / 20000,
+        "power": float(norm.sf(z - target / se) + norm.cdf(-z - target / se))
         if se > 0
         else None,
-    )
+    }
 
 
 def evaluate(cache, stress, primary, ts):
@@ -64,7 +66,7 @@ def evaluate(cache, stress, primary, ts):
     pairs = []
     months = ts[:-1].astype("datetime64[ms]").astype("datetime64[M]")
     for kind, names in reg["families"].items():
-        target = dict(income=1, concentration=0.02, execution=0.1)[kind]
+        target = {"income": 1, "concentration": 0.02, "execution": 0.1}[kind]
         for name in names:
             b = baseof(name)
             m = sufficient(cache[name + "_asset"], cache[name + "_ledger"])
@@ -77,7 +79,13 @@ def evaluate(cache, stress, primary, ts):
             point, annual = endpoints(x.mean(0), kind)
             delta = m[:, 0] - ctl[:, 0]
             pairs.extend(
-                dict(model=name, date=int(date), candidate=r, control=s, delta=r - s)
+                {
+                    "model": name,
+                    "date": int(date),
+                    "candidate": r,
+                    "control": s,
+                    "delta": r - s,
+                }
                 for date, r, s in zip(ts[:-1], m[:, 0], ctl[:, 0], strict=True)
             )
             best = max(np.unique(months), key=lambda v: delta[months == v].sum())
@@ -85,14 +93,14 @@ def evaluate(cache, stress, primary, ts):
             blocks = {}
             for block in [7, 14, 28]:
                 results, net = sample(x, block, kind)
-                blocks[str(block)] = dict(
-                    endpoint=summarize(results, point, target),
-                    annual_pp=summarize(net, annual, 1),
-                )
+                blocks[str(block)] = {
+                    "endpoint": summarize(results, point, target),
+                    "annual_pp": summarize(net, annual, 1),
+                }
             adverse = {}
             for bp, day, slip in [(40, 0, 0), (10, 1, 0), (10, 0, 3)]:
                 left = stress[name, bp, day, slip]
-                right = stress[b, bp, day, slip] if b != "CASH" else dict(mean_pp=0)
+                right = stress[b, bp, day, slip] if b != "CASH" else {"mean_pp": 0}
                 effect = left["mean_pp"] - right["mean_pp"]
                 metric = (
                     effect
@@ -101,20 +109,23 @@ def evaluate(cache, stress, primary, ts):
                     if kind == "concentration"
                     else 1 - left["turn"] / right["turn"]
                 )
-                adverse[f"{bp}_{day}_{slip}"] = dict(endpoint=metric, annual_pp=effect)
-            report[name] = dict(
-                base=b,
-                kind=kind,
-                point=point,
-                minimum=target,
-                annual_pp=annual,
-                best_month=str(best),
-                without_best_pp=leave,
-                blocks=blocks,
-                stress=adverse,
-                mdd_increase_pp=a[name]["MDD_pct"]
+                adverse[f"{bp}_{day}_{slip}"] = {
+                    "endpoint": metric,
+                    "annual_pp": effect,
+                }
+            report[name] = {
+                "base": b,
+                "kind": kind,
+                "point": point,
+                "minimum": target,
+                "annual_pp": annual,
+                "best_month": str(best),
+                "without_best_pp": leave,
+                "blocks": blocks,
+                "stress": adverse,
+                "mdd_increase_pp": a[name]["MDD_pct"]
                 - a.get(b, {"MDD_pct": 0})["MDD_pct"],
-            )
+            }
     adj = 0
     for rank, name in enumerate(
         sorted(report, key=lambda n: report[n]["blocks"]["14"]["endpoint"]["p"])
@@ -124,22 +135,22 @@ def evaluate(cache, stress, primary, ts):
         adj = max(adj, min(1, (9 - rank) * base["p"]))
         v["holm"] = adj
         income = v["kind"] == "income"
-        gates = dict(
-            effect=v["point"] >= v["minimum"],
-            holm=adj < 0.05,
-            interval=min(z["endpoint"]["lo"] for z in v["blocks"].values()) > 0,
-            retention=(
+        gates = {
+            "effect": v["point"] >= v["minimum"],
+            "holm": adj < 0.05,
+            "interval": min(z["endpoint"]["lo"] for z in v["blocks"].values()) > 0,
+            "retention": (
                 v["without_best_pp"] > 0
                 if income
                 else min(z["annual_pp"]["lo"] for z in v["blocks"].values()) > -1
                 and v["mdd_increase_pp"] <= 1
             ),
-            robust=all(
+            "robust": all(
                 v["stress"][k]["endpoint"] > 0
                 and v["stress"][k]["annual_pp"] > (0 if income else -1)
                 for k in ["40_0_0", "10_1_0"]
             ),
-        )
+        }
         v["failed_gates"] = [k for k, passed in gates.items() if not passed]
         v["pass"] = all(gates.values())
         print(

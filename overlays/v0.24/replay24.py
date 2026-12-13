@@ -1,7 +1,11 @@
 """Isolated Q24 replay in a fresh sibling, leaving the release untouched."""
 
+import hashlib
+import json
+import subprocess
+import sys
+import tempfile
 from pathlib import Path
-import tempfile, sys, hashlib, subprocess, json
 
 D = Path(__file__).resolve().parent
 SCRIPTS = ["portfolio24.py", "audit24.py", "stats24.py", "Q24_PREREGISTRATION.json"]
