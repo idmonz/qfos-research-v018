@@ -1,0 +1,123 @@
+{
+  "body": {
+    "q21": "e2c7c73b4384f78d8449a2f2bfb1e5db3697b61c",
+    "q21_receipts": {
+      "repair.json": "873ee75a13d00321cd0a1bef4d9444416e086f3660da85e32809a6d201387864",
+      "availability.json": "3f9affe1b6247124f50bd49bacdae389cd2823634c7c042698d4670f8b457a6d",
+      "raw_seal.json": "f1dd458471094a3df1bafd1c265defd41c6b22523e433ea37f85b085fc5c5ba2"
+    },
+    "q21_parent_status": "PARTIAL_QA_QUANT_REVIEW_REQUIRED",
+    "evidence_parent": "abc7f7ea145b9b82a5354b3c7e36f19a91a652e2",
+    "trace": {
+      "depth_clock": 1787534969973,
+      "received": 1787534969973,
+      "available": 1787534969999,
+      "bar_end": 1787534099999,
+      "bar_available": 1787534969999,
+      "qa": "NO_LISTED_FLAG",
+      "strict": "STRUCTURAL_PASS",
+      "symbol": "BTCUSDT",
+      "price": "77239.3",
+      "volume_unit": "BTC",
+      "quote_volume_unit": "USDT",
+      "ofi": 7112,
+      "mlofi": [
+        7112,
+        15012,
+        14755,
+        14356
+      ],
+      "resilience": [
+        1541,
+        1007,
+        965,
+        16005
+      ],
+      "flow": 21
+    },
+    "code": {
+      "base.py": "90a5c47cc210663da162fb3bc5e4022aef4744d24eeeb7b4da6513098f0d8f48",
+      "bridge.py": "4faf549c5184cee1f9a3aa92fbf1c96aae1edc806bb3fd4c18a4e2d5f5b792f1",
+      "smoke.py": "8920b0f52e09ad9775317dc5c7f8c4bb14e0cda563179fcc7efe10f083f6a99f"
+    },
+    "candidates": {
+      "btc": "7e25980c7fa44f18d9308cd7ac48e9344e5abc6e",
+      "fast": "2ed44f1d6da921be993cb90707ad8527ea47277d",
+      "lab": "c645070d0f38485d85f0a730bbb1668715afa4f6",
+      "quant": "31d8365704a875c308ee0142b900f65e38c1fe2b"
+    },
+    "batch": 177,
+    "local_replay": true,
+    "day": 1787529600000,
+    "decision": 1787534970000,
+    "grid": "7774f654c703e48090ba5a00e1735f1fbe23cfc028fc1528041a9fd88890f86e",
+    "raw": "5e2941f029f679a4e7b316a6b221536bdbc3d483bbe434b4031eb263b305332c",
+    "weights": "6f9d7904719fa6945de5e05df0abb85a00a591d9a947a9535fbc1642a68767b3",
+    "ledger": "e9bc7c7be9acbd1036e7056fa9eeb3519c5668aa59e058c47157a604f2e34e6e",
+    "statistics": {
+      "received": 229694,
+      "trade": 194410,
+      "rpi_unknown": 193634,
+      "last_rx": 1787534969973,
+      "excluded_na00": 776,
+      "closed_bars": 3,
+      "line_digest": "407f2051a7247e241c213fcec75a41428e18e62a1d02f56ad6c8a2184ab01587"
+    },
+    "connection": {
+      "signal": {
+        "strategy": "EQ1_FROZEN_10BP_LAG1",
+        "weight": "0.015415143186136734",
+        "context": "8d9a4175fca74917fdbaedcdd899d51db4e69e648221daf0332027d9b941f01c"
+      },
+      "portfolio_scope": "BTC slice only, flat fixture",
+      "signed_target_btc": "0.001",
+      "notional_usdt": "77.2393",
+      "one_way_fee_usdt": "0.03861965",
+      "synthetic_existing_funding_usdt": "-0.00772393",
+      "initial_usdt": "77.2393",
+      "maintenance_usdt": "0.3861965",
+      "order_status": "ORDER_BLOCKED",
+      "action": "NO_TRADE",
+      "order_quantity": 0.0,
+      "order_calls": 0,
+      "authority": {
+        "live": 0,
+        "testnet": 0,
+        "promotion": 0,
+        "allocation": 0,
+        "order": 0,
+        "position": 0,
+        "deploy": 0,
+        "register": 0
+      }
+    },
+    "inverse_fixture": {
+      "usd_face": "200",
+      "btc_fee": "0.0000020",
+      "btc_funding": "4E-7",
+      "btc_maintenance": "0.000020"
+    },
+    "economics": false,
+    "registered": false,
+    "trial_delta": 0,
+    "limitations": [
+      "single BTC slice",
+      "bar availability emulated, not production PIT",
+      "frozen EQ1 weights, no feature refit",
+      "synthetic rules, cash, fee, funding and tier"
+    ]
+  },
+  "body_sha256": "f516bfcc1446f4b854b5fb1358259f813f21fce7056a4d549184fa140855d1b0",
+  "local_record_sha256": "76c99fe117dd44b5f582e34749834a2e8ef8437b1465a5df45a84e783ddae8ad",
+  "run_id": "82e01165-6d4b-5ac0-88b2-085933030f73",
+  "authority": {
+    "live": 0,
+    "testnet": 0,
+    "promotion": 0,
+    "allocation": 0,
+    "order": 0,
+    "position": 0,
+    "deploy": 0,
+    "register": 0
+  }
+}
