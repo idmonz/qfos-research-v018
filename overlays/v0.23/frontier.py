@@ -49,6 +49,24 @@ def main():
         tr = trees(k, tips)
         changes = d["delta_from_foundation"]
         tr.update({v["after"]: v["tree"] for v in changes.values()})
+        # Close the changed ancestry only. No checkout or file access.
+        if k == "research":
+            h = old.q21
+            raw = command(
+                "git", "-C", str(p), "show", "-s", "--format=%T %P", h
+            ).split()
+            tr[h] = raw[0]
+            nodes[h] = raw[1:]
+        missing = {x for v in nodes.values() for x in v if x not in nodes}
+        queue = list(missing)
+        while queue:
+            h = queue.pop()
+            if h in nodes:
+                continue
+            obj = api(d["repo"], "/git/commits/" + h)
+            tr[h] = obj["tree"]["sha"]
+            nodes[h] = [v["sha"] for v in obj["parents"]]
+            queue.extend(x for x in nodes[h] if x not in nodes)
         ci = collections.defaultdict(collections.Counter)
         for run in d["ci"]:
             ci[run["head_sha"]][run["conclusion"] or "pending"] += 1
@@ -244,6 +262,33 @@ def main():
             boundary="metadata as of refresh. Non-current sealed and archived refs stay in local recovery map. See separate publication receipt for later pushes.",
         ),
     )
+    for n, desc in [
+        ("experiment.py", "portfolio additions replacements and risk"),
+        ("independent.py", "inventory verification"),
+    ]:
+        path = D / n
+        h = "1c5da77f7c30f7c7fa8ad80465b20eedde1da8eb"
+        remote = "overlays/v0.23/" + n
+        assert (
+            blob(path.read_bytes())
+            == api("qfos-research-v018", "/contents/" + remote + "?ref=" + h)["sha"]
+        )
+        modules.append(
+            dict(
+                id="Q23/" + n,
+                repo="research",
+                branch="research/v023-frontier",
+                commit=h,
+                path=remote,
+                blob=blob(path.read_bytes()),
+                sha256=sha(path),
+                pr=6,
+                status="VERIFIED_REUSABLE",
+                domain=desc,
+                validation="Q23_VERIFICATION.json",
+                scope="frozen offline calculations only, no signal acceptance",
+            )
+        )
     related = []
     for x in read(I / "extra.json"):
         related.append(

@@ -114,6 +114,15 @@ def audit():
         all(set(x["branches"].values()) <= set(x["trees"]) for x in g.values()),
         "tree gap",
     )
+    check(
+        all(
+            p in d["ancestry"]
+            for d in g.values()
+            for a in d["ancestry"].values()
+            for p in a
+        ),
+        "missing parent",
+    )
     r = get("EXACT_SHA_CI_RECEIPT")
     check(
         g["quant"]["branches"]["integration/research-foundation"] == r["pin"]["commit"],
