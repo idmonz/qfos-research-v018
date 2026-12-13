@@ -1,0 +1,1031 @@
+[
+  {
+    "id": "frequency",
+    "title": "거래 빈도와 보유 방식",
+    "bottleneck": "short horizon fee pressure",
+    "prior_method": "2025 BTC·ETH 단기 모멘텀·돌파, 10bp에서 모두 음수",
+    "method": "30일 양수 현물 추세 T01과 주간 횡단면 무기한 X01을 분리한다. X01은 주중 수량을 고정한다.",
+    "experiment_id": "QF-T01 / QF-X01 / SCSB1",
+    "comparison_contract": "10bp 원 보고서의 연간 재설정 수치를 보존한다. 빈도만 바꾼 쌍은 없다.",
+    "period_universe": "2022~2025 BTC ETH SOL BNB 중심 T01 현물과 X01 무기한, 별도 BTC 시간봉 SCSB1",
+    "control": "단기 실패군은 역사 참조다. 동일 신호 지연·비용 대조는 Quant #17→18에서 가능하다.",
+    "effect_size": "T01 CAGR 45.54%, X01 27.57%. #17 충격 지속 210회 진입, 순수익 +9.9208%.",
+    "negative_result": "#18 비용 1.5배 −1.8107%, 두 봉 지연 −2.7083%. T01·X01 공통 자본 일별 원장은 미복원.",
+    "alternative_explanation": "시장 국면, 상품과 현물 베타, 기간이 함께 변했다.",
+    "causal_identification": false,
+    "evidence_strength": "초기 보고 요약 한정, #18 동일 가설 스트레스",
+    "reuse_conditions": "동일 소스와 노출을 고정하고 보유 시계만 바꿀 수 있어야 한다.",
+    "rule": "신호 갱신 주기와 실제 수량 변경을 따로 기록하고 회전율·순비용·지연 민감도를 함께 계산한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/02_Independent_Alpha_Research_II.txt",
+        "blob": "a1ab2bfe15006b73ea5ed93eba31876b81009895",
+        "sha256": "78641f6c5ff97de7e56a4b4935758bb232c644fd61ceae51970f882bea4f630f"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/03_Alpha_Discovery_III_Long_Short_Cash.txt",
+        "blob": "639b381b52752a57d92c70b35a5bf5e423c7b49a",
+        "sha256": "2c282e51b2762cd6be73fe1fe187bd7f54b23082b4a797248522028dec70cdcc"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/07_v0.2_Package_Report.md",
+        "blob": "b193232834f6f0c682c13c9e6be17de39a4b0dd3",
+        "sha256": "e4c1808c5856c660076c1428ffb492ea7a7a97d12d04f9123654f59bc8cfbdc9"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/23_v0.6_Package_Report.md",
+        "blob": "95a2049cb9759e1a397459b960f66fbdf3bcf3fc",
+        "sha256": "d39fc647b1c7ef934c545109957d805ddea14adcc40b8143f42a8833a4681ad0"
+      },
+      {
+        "repository": "quant",
+        "commit": "aa2a18222a4c3ba269ca1b948da0f43c09238248",
+        "path": "research/alpha_factory/scsb1_results_v1.json",
+        "blob": "e0710b95cc5409f31ae909a9db64e0e642df95fc",
+        "sha256": "90e6c61969a365ff1a43a84027e6917f2b35a5783f869940a66227a58d137d39"
+      },
+      {
+        "repository": "quant",
+        "commit": "064a55ecc64d0f1791f66022111b8e89007c281e",
+        "path": "docs/PROMOTION_PREFLIGHT_V1.md",
+        "blob": "7d722b7e15d59217bf3d6cbd3bf8c8aea36f6969",
+        "sha256": "bd3895c017c2f6c955279857a155ec8cff95dc3c4511b5aafa4f39412a7c6538"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#frequency",
+    "state": "conditional",
+    "scope": "2022~2025 BTC ETH SOL BNB 중심 T01 현물과 X01 무기한, 별도 BTC 시간봉 SCSB1",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "objective",
+    "title": "롱·숏·현금의 목적",
+    "bottleneck": "combining annual CAGR",
+    "prior_method": "연간 CAGR 합성과 단독 누적손익을 사용했다. P01은 공통 일별 수량 근거가 없다.",
+    "method": "Long/Short/Cash와 현금 유보를 허용하고 공통 NAV와 위험·베타 대조를 붙인다.",
+    "experiment_id": "S06 / C7 T30 LSC / Profit V18 T",
+    "comparison_contract": "C7 10bp lag0 CAGR과 V18 1,000 USDT 36개월 순손익을 각 장부 안에서 비교한다.",
+    "period_universe": "2022~24 6개 현물 V18 및 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "C7 T30, V18 동일 사전 총노출·위험·비예측 정책",
+    "effect_size": "C7 T30 3.751%, LSC 2.966%. V18 T +188.51, 총노출 +322.32, 위험 +331.59, 비예측 +305.70 USDT.",
+    "negative_result": "V18 T는 세 대조군 모두에 열위다. C7 LSC도 T30 대비 −0.785%p다.",
+    "alternative_explanation": "레버리지, 방향 베타, 위험 예산과 현금 보유일이 다르다.",
+    "causal_identification": false,
+    "evidence_strength": "원장 기반 비교, 목적 변경 효과는 미식별",
+    "reuse_conditions": "허용 숏과 증거금, 현금 이자 가정을 고정한다.",
+    "rule": "절대 손익과 예측 증분을 구분하고 현금·총노출·위험 대조를 등록한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/04_Alpha_Discovery_IV_Regime_Ensemble.txt",
+        "blob": "8ad18fab70b3611daf8ff61148d9f6ee07a90b55",
+        "sha256": "f5b2a3af73e25d3aabff368889cbdab785c0385802c5cf30ace9927e00da0971"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/05_Deep_Research_Research_Memory_and_Model_Lineage.md",
+        "blob": "bf24cd8554368225ecdd0590074f4d47c4597a2d",
+        "sha256": "0f7f30937b10a96a54ee501de2a6f21da4daa354ffb58b6a89ddc8fa082997bf"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/07_v0.2_Package_Report.md",
+        "blob": "b193232834f6f0c682c13c9e6be17de39a4b0dd3",
+        "sha256": "e4c1808c5856c660076c1428ffb492ea7a7a97d12d04f9123654f59bc8cfbdc9"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/results/C7_full/summary.json",
+        "blob": "d4009ff47473d3daedfa3131dc0ae8c87db1975e",
+        "sha256": "e509169e304960454c7ccce0d0c09b337313d2f922bde3713271f4d4691ff051"
+      },
+      {
+        "repository": "quant",
+        "commit": "0f61499213c998147d7486f1db03b576bdcf61d0",
+        "path": "reports/PROFIT_V18_ECONOMIC_DISCOVERY_KO.md",
+        "blob": "bd68807ca01b723f6cc2be05c8100fc96e41d813",
+        "sha256": "9008608928bc4f88f929b0443bfc3e60f932adc2d3b2a0da1d7e11a86a25f451"
+      },
+      {
+        "repository": "quant",
+        "commit": "0f61499213c998147d7486f1db03b576bdcf61d0",
+        "path": "research/profit_v18/ECONOMIC_RESULTS_AND_HANDOFF.json",
+        "blob": "27253d33d097a06d0539a166c81376aa6a397566",
+        "sha256": "610e396c22aa3a40334c5ead5e7f723b609a880fbe36bfa412385e0a73729eee"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#objective",
+    "state": "repeated",
+    "scope": "2022~24 6개 현물 V18 및 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "universe",
+    "title": "단기 종목 선택의 이식성",
+    "bottleneck": "universe and directional concentration",
+    "prior_method": "단일 BTC 중심 탐색에서 종목 간 분산과 특정 종목 의존도를 분리하기 어려웠다.",
+    "method": "단순 EQ6 대비 상위 2개 선택을 8종 공동 표본과 분리된 두 4종 집단에 적용했다.",
+    "experiment_id": "C2 EQ_TOP2_6 / C4 B_EQTOP2_6",
+    "comparison_contract": "C2 6% 위험 한도 10bp 누적수익률, C4 10bp lag0 CAGR을 각각 EQ6과 비교한다.",
+    "period_universe": "C2 8종 2026-07-14~12-01, C4 BTC ETH SOL BNB / XRP ADA DOGE LINK 2024-01-01~2026-12-01",
+    "control": "EQ6 및 C2 8회 종목 제외",
+    "effect_size": "C2 6.28% 대 5.54%, 회전율 −15.58%. C4 A 회전율 50.61 대 57.38, B 51.08 대 58.24.",
+    "negative_result": "C4 A CAGR 4.773% 대 8.318%, B 6.289% 대 6.459%. 저회전이 순성과를 보장하지 않았다.",
+    "alternative_explanation": "유니버스 크기와 관측기간, 장세가 바뀌었다.",
+    "causal_identification": false,
+    "evidence_strength": "C4 70셀 전사 요약, 원시 전체 원장 부재",
+    "reuse_conditions": "동시점 적격 종목과 탈락 사유, 동일 위험 규칙을 보존한다.",
+    "rule": "공통 기간·단순 EW·종목별 제외·유니버스 분할을 함께 보고한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/09_v0.3_Alpha_Discovery_Reform.txt",
+        "blob": "9bfe81a6483e585cafeab36e490cf91f3b99bcfe",
+        "sha256": "3c0f59f88a615822549f06e74597775881fa6d4fcdc3a2e21a6e7b0565f60df5"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/10_v0.3_Package_Report.md",
+        "blob": "2fcca2f4e5b0ab2ce1b3c7702d2aec5addfe12c7",
+        "sha256": "2c78b3790ef73188455f8870c5f3b3101113111d65c2ba7c010577c2bc288158"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/12_v0.4_PreLive_Empirical_Development.txt",
+        "blob": "a3d26f566cbb3211bafc5e68d5fe34d3bbcc1044",
+        "sha256": "c2b414d43891f9dbecc2c18b3a977d4c517acdf455baf2a15768218d6a96b26e"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/13_v0.4_Package_Report.md",
+        "blob": "f41d41fca6469c50849362b55883276197a1bf47",
+        "sha256": "91953c11ffcf4fa6eefe4d00ad81ee9486447ac8d61abe960fda954dff831131"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/17_v0.5_Cumulative_Alpha_and_PreLive.txt",
+        "blob": "2628be633660490979c8672cbc27135bad835ad3",
+        "sha256": "fed9a72c8634eb50290ae0a5401591193aae052ddea19480e1080e3d0cf1aefb"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/18_v0.5_Package_Report.md",
+        "blob": "4ec0f13eac95be45d518a5b5c9c1284e68129da8",
+        "sha256": "8828780da65a110a22500b35d23b4cd72649feaa9e0de898ecc7ab9133262b84"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/23_v0.6_Package_Report.md",
+        "blob": "95a2049cb9759e1a397459b960f66fbdf3bcf3fc",
+        "sha256": "d39fc647b1c7ef934c545109957d805ddea14adcc40b8143f42a8833a4681ad0"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md",
+        "blob": "594133be26e83a814d3545831daf057f31584356",
+        "sha256": "92cff6a690aef0754f92ba420aeefecae53eb26852cdde6377ec8c2777fa2503"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/experiments/C4_connector/C4_70_cells.csv",
+        "blob": "32b56f73ba0ffc2ee521d85ec9db6d261bdaf6b1",
+        "sha256": "10cf193867b829c05f092864113dba10242a85285072ff63de75d61ffcec3630"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#universe",
+    "state": "repeated",
+    "scope": "C2 8종 2026-07-14~12-01, C4 BTC ETH SOL BNB / XRP ADA DOGE LINK 2024-01-01~2026-12-01",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "complexity",
+    "title": "적응형 배분의 대조군",
+    "bottleneck": "Ridge Gate and abstention collapse exposure",
+    "prior_method": "복잡한 위험 게이트가 노출 축소나 거래 절감으로 개선돼 보일 수 있었다.",
+    "method": "축소 추정, 정적 배분, 노출 일치 대조군과 단순 동일가중을 분리했다.",
+    "experiment_id": "C0 Ridge / C3 C_SHRINK / C7 FAM_EW",
+    "comparison_contract": "C3 lag0 10bp 총수익률과 C7 lag0 10bp CAGR을 별도 비교한다.",
+    "period_universe": "C3 8종 2026-08-15~12-01 및 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "C_STATIC, gross 일치 대조 및 FAM_EW",
+    "effect_size": "C3 축소 −0.1201%, gross 대조 −0.0386%, 정적 +3.4603%. C7 FAM_EW 2.6815%.",
+    "negative_result": "C0 40bp 두 그룹 Ridge 게이트 음수. C3 축소는 gross 대조보다 0.0815%p 낮다.",
+    "alternative_explanation": "낮은 적응 예산과 짧은 훈련 이력이 차이를 희석할 수 있다.",
+    "causal_identification": false,
+    "evidence_strength": "모델별 결과표, 통계적 우월성 미확립",
+    "reuse_conditions": "정보 가용 시각과 재학습 구간을 고정한다.",
+    "rule": "복잡도 추가마다 고정 EW와 노출 일치 대조 대비 비용 후 증분을 보존한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/22_v0.6_Conditional_Portfolio_Empirical_Development.txt",
+        "blob": "2f2661594101cf6e48cbc4531c96ca8a3b7d9ad2",
+        "sha256": "c68e92f8de1fb9796e94b584b5c82b01fad2c1d963aefe41e93909e107df552d"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/23_v0.6_Package_Report.md",
+        "blob": "95a2049cb9759e1a397459b960f66fbdf3bcf3fc",
+        "sha256": "d39fc647b1c7ef934c545109957d805ddea14adcc40b8143f42a8833a4681ad0"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/26_v0.7_Empirical_Research_and_Portfolio_Development.md",
+        "blob": "6fd3e436fa67e9bc74e3e080241fb1fc7a3cdd9e",
+        "sha256": "c75484c6c20b9b8887aa5f8288bf2656e79d35d8fff1250c378d54a4b6be3d63"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/27_v0.7_Source_Critical_Audit_and_Research_Corrections.md",
+        "blob": "820925627a2cd0d9345279553ceffb83443a7186",
+        "sha256": "e207f9ae8bdd175e243fd2b1a99f9a916c05d642b139f12272e46208c0378379"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/results/C7_full/summary.json",
+        "blob": "d4009ff47473d3daedfa3131dc0ae8c87db1975e",
+        "sha256": "e509169e304960454c7ccce0d0c09b337313d2f922bde3713271f4d4691ff051"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/legacy_v07/experiments/C3_48_cells.csv",
+        "blob": "2e7e2ac5769b1dc8a4794c623b1d18dbe35e1152",
+        "sha256": "c48fb5c57fb634412952dc66ce0e76ec340fb2d1df0c5cfd771cd868145f9034"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#complexity",
+    "state": "refuted_in_scope",
+    "scope": "C3 8종 2026-08-15~12-01 및 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "HMM",
+    "title": "HMM 장기 재생과 시계",
+    "bottleneck": "external HMM case or incomplete replay",
+    "prior_method": "초기 단기 및 미완료 시점의 기록이 마지막 상태로 남았다.",
+    "method": "v0.14에서 HMM 활성, 전체 5조건과 종목 제외 8작업을 재생했다.",
+    "experiment_id": "v0.10 P1 run_v11 --loo / HMM",
+    "comparison_contract": "41모델 × 13작업, 훈련 종료·주기·과거 shadow label 가용성과 일별 확률·예산을 검사했다.",
+    "period_universe": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "원본 종가로 작업별 초기·중간·마지막 재적합의 특징을 독립 재구성했다.",
+    "effect_size": "533셀, 568,178행, 재적합 468회 시계 점검. 특징 재생 39회 posterior 최대 절대차 5.8981×10⁻¹⁷.",
+    "negative_result": "39회만 특징 재계산했다. 적응 게이트가 단순 고정 배분을 이긴다는 검증은 남았다.",
+    "alternative_explanation": "동일 표본 재계산은 예측력이나 차기 체제에서의 정확도를 측정하지 않는다.",
+    "causal_identification": false,
+    "evidence_strength": "구현과 시계는 강함, 경제성은 미판정",
+    "reuse_conditions": "동결된 v0.10 특징·재적합 주기·라벨 지연과 v0.14 수리본을 사용한다.",
+    "rule": "기존 구현과 수용 영수증을 먼저 조회한다. 추가 경제성은 같은 위험과 비용의 고정 대조군으로만 검정한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/27_v0.7_Source_Critical_Audit_and_Research_Corrections.md",
+        "blob": "820925627a2cd0d9345279553ceffb83443a7186",
+        "sha256": "e207f9ae8bdd175e243fd2b1a99f9a916c05d642b139f12272e46208c0378379"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/38_v0.10_Activity_Aware_Allocation_and_Two_Window_Empirical_Development.md",
+        "blob": "cfe11495b7887c8eccb06ab634dab5b68f4ae200",
+        "sha256": "683eb7dcd9f8ab5bd02c1692b89f8ec525f7986c42d6048c9f74adfa01a7a84d"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/43_v0.13_R1_Exposure_Netting_and_Residual_Falsification.md",
+        "blob": "596c4c9478f56bef8ddbda527da5af574209cec1",
+        "sha256": "ded6b387942e330c2595a25b5da27fdc27a13c5ef4b7e8d2dacb1b1a4c78c41a"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_REPRODUCIBILITY_REPORT_KO.md",
+        "blob": "ab7bc36b1dd9a0d5c91788f7f9a38541539cfa88",
+        "sha256": "6ea6419e5224f3a0f9c3beffc9b78059a682e40f418964bd26fb13dbfd2b8b51"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_ACCEPTANCE.json",
+        "blob": "3e3ddd94f7fb84082cbe38922d0df57da261195b",
+        "sha256": "31b407ab52a25f927461e087614a3bad6a5b4bec322c6dde6f816661cf6a650b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/run_v11.py",
+        "blob": "9013a77bdd055ca5303e2a2e26cdcceef1148733",
+        "sha256": "3608e4cdb81564254a629e298460162bab66bec486c059d0ba0a682f113d4383"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/replay_v10.py",
+        "blob": "8f96dd275af8b5331bc78b33d0276693885d718a",
+        "sha256": "fbbab2daeb01de0e67d74922e61f876e93a30e8f9fce66468fe5d04a02d90e8b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/audit_v14.py",
+        "blob": "8ed811c2c636440a1f850aac9487af132da393a3",
+        "sha256": "4348847c034b3377b95dfdc027a6a74860c2b25f899f8a6bbf5b2ed5a89fcd6b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_REPRODUCIBILITY_REPORT_KO.md",
+        "blob": "ab7bc36b1dd9a0d5c91788f7f9a38541539cfa88",
+        "sha256": "6ea6419e5224f3a0f9c3beffc9b78059a682e40f418964bd26fb13dbfd2b8b51"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#HMM",
+    "state": "REPLAY_VERIFIED_ECONOMICS_OPEN",
+    "scope": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "PASS",
+    "long_replay": "PASS",
+    "clock": "PASS",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "ERC",
+    "title": "ERC 수치 오류와 경제성",
+    "bottleneck": "inactive columns and unstable covariance",
+    "prior_method": "수치 최적화 종료 상태만으로 유효한 해를 거절했다.",
+    "method": "유한한 양수 가중치와 위험기여 잔차를 직접 검사한다. 기존 허용치 10⁻⁶은 유지한다.",
+    "experiment_id": "v0.10 ERC active / C7 ERC_RAW ERC_SAFE",
+    "comparison_contract": "0bp lag0 실패점, 활성 4개 공분산 최소 고유치 8.21×10⁻⁶. 별도 C7 경제성은 10bp lag0.",
+    "period_universe": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한 중 2024-09-02 ERC active 업데이트",
+    "control": "수리 전후 C7·C8·C9 해시, 무효 후보 회귀시험 및 C7 FAM_EW",
+    "effect_size": "L-BFGS-B 9회 후 ABNORMAL, 잔차 1.75×10⁻¹⁰. 시험 76→79 통과, 세 연구 원장·요약 해시 동일.",
+    "negative_result": "C7 CAGR RAW 1.101%, SAFE 3.140%, EW 2.681%. SAFE 양의 차이도 우월성을 확증하지 않는다.",
+    "alternative_explanation": "비활성 열, 상한 및 현금량 변화의 효과가 위험 균등화와 섞인다.",
+    "causal_identification": false,
+    "evidence_strength": "수치 결함 교정 강함, 동일 명칭의 다른 실험 간 우월성 미식별",
+    "reuse_conditions": "동일 공분산 정의와 허용치, 부적합 해 거절 시험을 보존한다.",
+    "rule": "해 검증에 실패하면 중단한다. 종료 코드 무시나 허용치 완화로 수리하지 않는다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md",
+        "blob": "594133be26e83a814d3545831daf057f31584356",
+        "sha256": "92cff6a690aef0754f92ba420aeefecae53eb26852cdde6377ec8c2777fa2503"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/31_v0.8_Research_Method_Corrections_and_Economic_Family_Prototypes.md",
+        "blob": "188c3cd0c51d47045fc75c97cd4220d32e205cbd",
+        "sha256": "2427c69d9e20e1687e83beabc485b3778f604e67d5bb6e587f7c560035328873"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/34_v0.9_Economic_Family_Empirical_Development.md",
+        "blob": "695ab3083be8fd61e9ecb237103158bb0448a117",
+        "sha256": "c8d76b057dae3c9adf969f75afaa543faf72657ab3413792fd514dbade21785f"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/38_v0.10_Activity_Aware_Allocation_and_Two_Window_Empirical_Development.md",
+        "blob": "cfe11495b7887c8eccb06ab634dab5b68f4ae200",
+        "sha256": "683eb7dcd9f8ab5bd02c1692b89f8ec525f7986c42d6048c9f74adfa01a7a84d"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/41_v0.11_R1_Full_Evidence_and_Independent_Validation.md",
+        "blob": "a226da7729ee43e947fd252d3d99b53a1c56ff44",
+        "sha256": "b2a83ef556a3ae6b28d75c5f5a3f74820c2c91524415041a7f822430a608bd0f"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_REPRODUCIBILITY_REPORT_KO.md",
+        "blob": "ab7bc36b1dd9a0d5c91788f7f9a38541539cfa88",
+        "sha256": "6ea6419e5224f3a0f9c3beffc9b78059a682e40f418964bd26fb13dbfd2b8b51"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_ACCEPTANCE.json",
+        "blob": "3e3ddd94f7fb84082cbe38922d0df57da261195b",
+        "sha256": "31b407ab52a25f927461e087614a3bad6a5b4bec322c6dde6f816661cf6a650b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/run_v11.py",
+        "blob": "9013a77bdd055ca5303e2a2e26cdcceef1148733",
+        "sha256": "3608e4cdb81564254a629e298460162bab66bec486c059d0ba0a682f113d4383"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/replay_v10.py",
+        "blob": "8f96dd275af8b5331bc78b33d0276693885d718a",
+        "sha256": "fbbab2daeb01de0e67d74922e61f876e93a30e8f9fce66468fe5d04a02d90e8b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/audit_v14.py",
+        "blob": "8ed811c2c636440a1f850aac9487af132da393a3",
+        "sha256": "4348847c034b3377b95dfdc027a6a74860c2b25f899f8a6bbf5b2ed5a89fcd6b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/results/C7_full/summary.json",
+        "blob": "d4009ff47473d3daedfa3131dc0ae8c87db1975e",
+        "sha256": "e509169e304960454c7ccce0d0c09b337313d2f922bde3713271f4d4691ff051"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/economic_diagnostics.py",
+        "blob": "d671622301be1caed3adf36b0d4b6da7814d7e6c",
+        "sha256": "c29f3bc7c3e26c38cf62c496392863be83f8f4f9d32d8bbda39177d276ef8485"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/patches/erc-certified-result.patch",
+        "blob": "d2478d808ce8d408ddb2bd2715e4adfd4e72e493",
+        "sha256": "f807f87e5e4e7f28a6614a5cb94bd924a0e5e462f458cfc172dbc554e65b68a6"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/logs/erc_failure_diagnostic.stdout",
+        "blob": "e014b8c6550e7de0dde858ebaa73288a51847e0f",
+        "sha256": "ed3c9723a5b4951bdfe26bd0c303a2b4c08dcc5dea28d452f5605c35937c4391"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/logs/patch_scope.stdout",
+        "blob": "2d61fb32692aa99154fc6891512ce5c6e17c0e70",
+        "sha256": "ddd59c2ce0f962a4edb43564680ba3e2fb35119544a6f1aeb89390421d508705"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#ERC",
+    "state": "REPLAY_VERIFIED_ECONOMICS_OPEN",
+    "scope": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한 중 2024-09-02 ERC active 업데이트",
+    "implementation": "REPAIRED_VALIDATED",
+    "long_replay": "PASS",
+    "clock": "NOT_SEPARATELY_VERIFIED",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "timing",
+    "title": "실제 Binance 자료와 독립 회계",
+    "bottleneck": "missing marks and connector-only reconstructions",
+    "prior_method": "커넥터 부분 응답과 결측 지급가격만으로 과거 수량과 비용을 재검산할 수 없었다.",
+    "method": "Binance projection 배열 해시를 고정하고 자산별 가격손익·펀딩·수수료로 NAV를 다시 계산했다.",
+    "experiment_id": "C4 / v0.14 P0 P1 / C7 C8 C9",
+    "comparison_contract": "종단 행 포함 여부를 구분하고 첫 시가 진입부터 최종 시가 청산까지 검산한다.",
+    "period_universe": "2023-07-01 준비구간, BTC ETH 현물과 mark는 2024년부터, 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "원배열과 stage·lake 역직렬화, 저장된 시가·수량과 독립 현금 흐름",
+    "effect_size": "20개 배열 44,248행. 533셀 종단 순수량 0, 최대 종단 NAV 차이 1.725×10⁻⁹ USDT.",
+    "negative_result": "준비구간 지급가격 2,936건 결측. C9 원격 33셀은 요약값 330개만 대조했다.",
+    "alternative_explanation": "기록된 시가와 실제 수신·체결 시각의 차이는 남는다.",
+    "causal_identification": false,
+    "evidence_strength": "보존된 배열과 원장에 강함, 원격 전체 일별 대조 미완료",
+    "reuse_conditions": "결측 구간 보유 금지와 가격 없는 펀딩 이벤트의 용도를 명시한다.",
+    "rule": "입력 해시와 시계, 최종 수량 0 및 수수료 포함 현금 흐름까지 독립 대사한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/29_QFOS_v0.8-v0.10_Full_Evidence_Economic_Families_and_PreLive_Deep_Research.md",
+        "blob": "5af68009f82d2afc5b599d2febb0fbf115363948",
+        "sha256": "41aed579f8645f155848898acddcbd3471fccfd81c9bb50605f7c2c3dfed882b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/30_v0.8_Long_Horizon_Empirical_Reconstruction_and_Independent_Replay.md",
+        "blob": "594133be26e83a814d3545831daf057f31584356",
+        "sha256": "92cff6a690aef0754f92ba420aeefecae53eb26852cdde6377ec8c2777fa2503"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/32_v0.8_Reproduction_Handoff_and_Acceptance_Contract.md",
+        "blob": "6ebcc64309924e6ffd0dd2f94f155f0c4ebc4efb",
+        "sha256": "d1f6473b4e82cff73cf6b916602437b6153dd957065f84cebd97b0fe51794441"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/41_v0.11_R1_Full_Evidence_and_Independent_Validation.md",
+        "blob": "a226da7729ee43e947fd252d3d99b53a1c56ff44",
+        "sha256": "b2a83ef556a3ae6b28d75c5f5a3f74820c2c91524415041a7f822430a608bd0f"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_REPRODUCIBILITY_REPORT_KO.md",
+        "blob": "ab7bc36b1dd9a0d5c91788f7f9a38541539cfa88",
+        "sha256": "6ea6419e5224f3a0f9c3beffc9b78059a682e40f418964bd26fb13dbfd2b8b51"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_REPRODUCIBILITY_REPORT_KO.md",
+        "blob": "ab7bc36b1dd9a0d5c91788f7f9a38541539cfa88",
+        "sha256": "6ea6419e5224f3a0f9c3beffc9b78059a682e40f418964bd26fb13dbfd2b8b51"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/P0P1_ACCEPTANCE.json",
+        "blob": "3e3ddd94f7fb84082cbe38922d0df57da261195b",
+        "sha256": "31b407ab52a25f927461e087614a3bad6a5b4bec322c6dde6f816661cf6a650b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/run_v11.py",
+        "blob": "9013a77bdd055ca5303e2a2e26cdcceef1148733",
+        "sha256": "3608e4cdb81564254a629e298460162bab66bec486c059d0ba0a682f113d4383"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/replay_v10.py",
+        "blob": "8f96dd275af8b5331bc78b33d0276693885d718a",
+        "sha256": "fbbab2daeb01de0e67d74922e61f876e93a30e8f9fce66468fe5d04a02d90e8b"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/code/audit_v14.py",
+        "blob": "8ed811c2c636440a1f850aac9487af132da393a3",
+        "sha256": "4348847c034b3377b95dfdc027a6a74860c2b25f899f8a6bbf5b2ed5a89fcd6b"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#timing",
+    "state": "repeated",
+    "scope": "2023-07-01 준비구간, BTC ETH 현물과 mark는 2024년부터, 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "netting",
+    "title": "상계와 공통 순수량",
+    "bottleneck": "gross turnover misstates costs",
+    "prior_method": "슬리브별 거래량 합산으로 비용을 과대계상할 수 있다.",
+    "method": "공통 NAV에서 자산별 목표수량을 더한 뒤 순변경량에 비용을 한 번 부과한다.",
+    "experiment_id": "C9 FAM_EW / Q23 EQ1 EQ2",
+    "comparison_contract": "C9 FAM_EW 10bp lag0 종단 청산 포함. Q23은 별도 lag1 장부 분해다.",
+    "period_universe": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "같은 목표와 공통 NAV에서 슬리브별 절대 주문량으로 계산한 가상 비용",
+    "effect_size": "C9 수수료 307.1532→198.9045 USDT, CAGR 2.3131→2.6815%. Q23 EQ1 761.4→461.1, EQ2 740.8→401.2 USDT.",
+    "negative_result": "상계액은 이미 장부에 반영됐다. 여러 계좌의 증거금 이전·호가 충격 절감은 미확인이다.",
+    "alternative_explanation": "선형 비용, 교차 주문 가능성, 한 거래소 가정에 의존한다.",
+    "causal_identification": false,
+    "evidence_strength": "가상 비용 차이는 회계적으로 식별, 시장 성과에 대한 인과 추론 불가",
+    "reuse_conditions": "동일 종목·시각·정산 계정·주문 방향과 동시 가용성을 확인한다.",
+    "rule": "순주문 비용만 차감하고 가상 절감액의 손익 재가산을 금지한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/41_v0.11_R1_Full_Evidence_and_Independent_Validation.md",
+        "blob": "a226da7729ee43e947fd252d3d99b53a1c56ff44",
+        "sha256": "b2a83ef556a3ae6b28d75c5f5a3f74820c2c91524415041a7f822430a608bd0f"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/42_v0.12_R1_Evidence_Governance_and_Robustness.md",
+        "blob": "38a55aeb7e5e5863d21db4b0166416a961e459c9",
+        "sha256": "632df08c93a60997690b7976993aa3c5143e503b37dfcf584513f7e69a4052ed"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/43_v0.13_R1_Exposure_Netting_and_Residual_Falsification.md",
+        "blob": "596c4c9478f56bef8ddbda527da5af574209cec1",
+        "sha256": "ded6b387942e330c2595a25b5da27fdc27a13c5ef4b7e8d2dacb1b1a4c78c41a"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/45_v0.15_C10_Attribution_KO.md",
+        "blob": "fb005d8c7f67359022bd61860a760e91c613ea28",
+        "sha256": "fc2b65239cfd5365e6bd6c20f0951188e266dd9b3f9e4a661c869f4efc1d4e76"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/experiments/C9_v13/actual_summary.csv",
+        "blob": "f4713e976bd987d49d406e85b8db74c40fe2c10b",
+        "sha256": "da74749a84032e2c52025d3e1c62d74b350c40190bd8c14d078743daa1f49be0"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_REPORT_KO.md",
+        "blob": "fb6ce30a099f3f5c1503cfd88593306c547ce92a",
+        "sha256": "7056034fa5d30fd86063dab4b59abfcb6edabf802282793f697a0509ecf24424"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_STATS.json",
+        "blob": "d818006aa4af8c756872a0d2b09e5c6f94527341",
+        "sha256": "a00491039485af87d777f092882f67905d2ac6ac03e19ec8107b3df5b50eda76"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_ATTRIBUTION.json",
+        "blob": "13f7a2817cbc439861b46523416f533d21585652",
+        "sha256": "1ebfc73b1a4a5dafea143b010c5703590805c055823f5423935eefdafd27311a"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#netting",
+    "state": "repeated",
+    "scope": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "execution",
+    "title": "미시구조의 적격성과 대안 경로",
+    "bottleneck": "no received timestamps, maker queue or joint quotes",
+    "prior_method": "수신 시각과 대기열 및 동시 호가가 입증되지 않았다.",
+    "method": "원자료 구조검사와 실시간 적격성을 분리하고 가능한 일봉 가설의 비용 후 성과만 계산한다.",
+    "experiment_id": "C11 C12 / Q19 M3 / Q21 QA / VSE4",
+    "comparison_contract": "구조, 품질 플래그, 연속성은 별도 지표다. C12 10bp lag0과 VSE4 모형 거래도 구분한다.",
+    "period_universe": "Q21 동결 M3 2,964배치, C12 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "C12 FAM_EW, VSE4 체결비·펀딩·운영비 차감 단계",
+    "effect_size": "Q21 구조 통과 2,963, 격리 1. 적격 13주 중 최장 연속 10주. VSE4 78거래 gross +49.21→운영비 전 −1.01→순 −31.01 USDT.",
+    "negative_result": "Q21 검토 대상 914배치, 신규 알파 시행 0. C12 LV CAGR −0.886%, EW +2.681%.",
+    "alternative_explanation": "일봉 대체변수나 모의체결로 수신 지연·실제 충격을 식별할 수 없다.",
+    "causal_identification": false,
+    "evidence_strength": "품질 집계 강함, 실제 체결 적격성 미확인",
+    "reuse_conditions": "동일 수신 시계·호가 공백·대기열 근거를 확보한 표본만 체결 연구에 사용한다.",
+    "rule": "체결 가설만 차단하고 독립 일봉 실험의 가정과 부정 결과를 별도 보존한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/46_v0.16_C11_External_Discovery.md",
+        "blob": "4e437057981baf6ceb268187a2423cb5836d41b1",
+        "sha256": "ccf9095a3d587213ff9606e9b59f0e9242e11ab184b73c623e7d81c2d4475fa4"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/47_v0.17_C12_C12B_Portfolio_Integration_KO.md",
+        "blob": "7674d7d449361128a8fc6530bacdf9363c20566f",
+        "sha256": "fb2d6e76fca3112e6d81369d98af7f0dae7d96e09bb9a82cc5e8a51f2ac4c450"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/48_v0.18_Recovery_and_Handoff_KO.md",
+        "blob": "160990c38e2bad61f7a6f229fbd04c32056f610d",
+        "sha256": "ff4844f47aba60e5fe9b729a2da7aaaacd214ca2a211e9e83d6c7e96fe6b32c3"
+      },
+      {
+        "repository": "research",
+        "commit": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+        "path": "overlays/v0.19/Q19_ACCEPTANCE.json",
+        "blob": "374e10763d1c576df59cb4961203678620b809a5",
+        "sha256": "460e8456c31f349f6c9d839cbce8b2fc3a0b5727240d84f972b91d348705f152"
+      },
+      {
+        "repository": "research",
+        "commit": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+        "path": "overlays/v0.21/ACCEPTANCE.json",
+        "blob": "b40db59de4c0e8afd1e21b4a9c9ac4327cd16642",
+        "sha256": "a21ae50052304864755a41b6bd33cacc7e00a896906f999cfae2026f51e5c7ed"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/results/C12_portfolio/metrics.csv",
+        "blob": "173bd04bb0375075808dfef2f95bc05215a24f21",
+        "sha256": "dda25bc448f037dc523ac4ecaa2accf93ff902ca2a99303e15dc2258d3442860"
+      },
+      {
+        "repository": "quant",
+        "commit": "453eba6e30929b32157850186fe7ec2f47061875",
+        "path": "reports/VSE4_USER_APPROVED_REALTIME_VAT_DZD_KO.md",
+        "blob": "70c1acfb4042304128459adeb49c315290dea0a4",
+        "sha256": "1de32f68175fe273ee694b10e1f33b39ac5d28b1acf07434e6a496f978fd000e"
+      },
+      {
+        "repository": "quant",
+        "commit": "453eba6e30929b32157850186fe7ec2f47061875",
+        "path": "research/profit_vse4/RESULTS.json",
+        "blob": "04cf6545f1dbe8bfba6cfece482195c4dc6de0ed",
+        "sha256": "e5c7fcf08601808a3260884a247f9165ca699299ae0bad03db02fed19cdad0bb"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#execution",
+    "state": "missing_data",
+    "scope": "Q21 동결 M3 2,964배치, C12 2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "implementation",
+    "title": "수용량 단위 수리",
+    "bottleneck": "capacity unit mismatch",
+    "prior_method": "자산 수량과 호가통화 거래액 단위가 혼재했다.",
+    "method": "호가통화 거래대금 분모와 종단 청산을 별도 오버레이에서 검증했다.",
+    "experiment_id": "Q20 capacity / Q21 repair / Q22 parity",
+    "comparison_contract": "Q20 원본 손익을 고정하고 지표만 수리했다. 920경로 × 1,065구간 독립 계산.",
+    "period_universe": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한 10,000개 준비·평가 일봉",
+    "control": "Q20 metrics, comparison, attribution 원본 바이트 및 수리 후 배열",
+    "effect_size": "640행 중 600행 교정, 979,800구간 최대 현금 흐름 오차 1.137×10⁻¹³. 세 CSV 바이트 동일.",
+    "negative_result": "종단 청산이 최대치인 12행이 있다. 거래대금 비율로 실제 수용량을 인증할 수 없다.",
+    "alternative_explanation": "시간대별 유동성 편차와 비선형 충격은 보정 외부에 있다.",
+    "causal_identification": false,
+    "evidence_strength": "단위와 회계 동등성 강함, 실거래 수용량 미판정",
+    "reuse_conditions": "원본과 projection 인덱스, USDT/USDT 차원과 종단 수량을 확인한다.",
+    "rule": "단위 회귀시험, 기존 손익 해시, 독립 장부 대사를 모두 통과해야 수리를 수용한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+        "path": "overlays/v0.20/Q20_ACCEPTANCE.json",
+        "blob": "0b681c8e72304e579f30a2f95022f67f0c163b02",
+        "sha256": "f6cebd3ccc958857d63396cc2581e5655e550f6ee57a0c16f80ec338a37285aa"
+      },
+      {
+        "repository": "research",
+        "commit": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+        "path": "overlays/v0.21/receipts/repair.json",
+        "blob": "6c78e022780649311ce2afef039447d362790c2b",
+        "sha256": "873ee75a13d00321cd0a1bef4d9444416e086f3660da85e32809a6d201387864"
+      },
+      {
+        "repository": "research",
+        "commit": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+        "path": "overlays/v0.21/capacity_repair.csv",
+        "blob": "0f3477fd3942ab4f32bf0ec9e12b1688e8a7ee02",
+        "sha256": "474653173593e4cc5bcdf3dca2e9bbbb5b53d47975d7b53f73fc820690e4cbf3"
+      },
+      {
+        "repository": "research",
+        "commit": "6938780b6242e6ccee0806838df5a73c50212b87",
+        "path": "overlays/v0.22/Q22_ACCOUNTING_PARITY.json",
+        "blob": "80b9405f70ac4d60580ad9c3f31af74308f7ff04",
+        "sha256": "a88654e98e39541590911bcc3b51f865ced729dbc99708f5fc5a3dda3d1e3072"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#implementation",
+    "state": "CAPACITY_REPAIRED",
+    "scope": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한 10,000개 준비·평가 일봉",
+    "implementation": "REPAIRED_VALIDATED",
+    "long_replay": "PASS",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "multiplicity",
+    "title": "기여도와 선택 편의",
+    "bottleneck": "post-selection and low power",
+    "prior_method": "사후에 큰 슬리브나 유리한 기간을 골라 독립 가설처럼 해석할 수 있었다.",
+    "method": "5개 가족의 32개 연합을 3모델·5조건으로 재계산하고 기여도 75개를 함께 보정했다.",
+    "experiment_id": "C10 Shapley / Q22 / Q23",
+    "comparison_contract": "C10 10bp lag0 연 산술 기여도와 Q23 lag1 8개 사전등록 대조의 통계군을 분리한다.",
+    "period_universe": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "가족을 포함하거나 제외한 동일 연합, Q23 현금 및 기존 포트폴리오",
+    "effect_size": "EQ1 반전 +4.043%p, EQ2 펀딩 +2.855%p. Q23 1%p 효과 검정력 약 0.8~13.9%.",
+    "negative_result": "C10 Holm 통과 0/75. Q22 0/5, Q23 0/8. 독립 전역 시행 수는 UNKNOWN이다.",
+    "alternative_explanation": "연합 사이의 의존성과 사후 표본 소비, 낮은 검정력이 남는다.",
+    "causal_identification": false,
+    "evidence_strength": "회계 분해 강함, 미래 효과와 인과 미식별",
+    "reuse_conditions": "동일 비용·현금·공통 자본과 연합별 재실행 가능성이 필요하다.",
+    "rule": "연합을 시행으로 중복 집계하지 않는다. 검정군·최소 효과·블록·검정력과 보정 결과를 보존한다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/45_v0.15_C10_Attribution_KO.md",
+        "blob": "fb005d8c7f67359022bd61860a760e91c613ea28",
+        "sha256": "fc2b65239cfd5365e6bd6c20f0951188e266dd9b3f9e4a661c869f4efc1d4e76"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/47_v0.17_C12_C12B_Portfolio_Integration_KO.md",
+        "blob": "7674d7d449361128a8fc6530bacdf9363c20566f",
+        "sha256": "fb2d6e76fca3112e6d81369d98af7f0dae7d96e09bb9a82cc5e8a51f2ac4c450"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/results/C10_attribution/attribution.csv",
+        "blob": "b7b6668bd75d484d2435a1927b4dc8a9f6e7a295",
+        "sha256": "948d4fa5e5f93ce489abfd616a9b2d58b9cbf130f1eacd87316c0b25c3bbb613"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/results/C10_attribution/coalitions.csv",
+        "blob": "ac1eca5b852376148ad70700d9da6d778cc1a05f",
+        "sha256": "3791d7ea2fdfe1bcc70e3de411eb097c253f68f31278c0c7e671ea187f4fe918"
+      },
+      {
+        "repository": "research",
+        "commit": "6938780b6242e6ccee0806838df5a73c50212b87",
+        "path": "overlays/v0.22/Q22_ACCEPTANCE.json",
+        "blob": "9e16120bf35aed6319af6723eeb2cde915234a49",
+        "sha256": "e111c3aad74747805524ade83072c2c3108d611bd7b7bf8f2a4f1aea2187d175"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_REPORT_KO.md",
+        "blob": "fb6ce30a099f3f5c1503cfd88593306c547ce92a",
+        "sha256": "7056034fa5d30fd86063dab4b59abfcb6edabf802282793f697a0509ecf24424"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_STATS.json",
+        "blob": "d818006aa4af8c756872a0d2b09e5c6f94527341",
+        "sha256": "a00491039485af87d777f092882f67905d2ac6ac03e19ec8107b3df5b50eda76"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_ATTRIBUTION.json",
+        "blob": "13f7a2817cbc439861b46523416f533d21585652",
+        "sha256": "1ebfc73b1a4a5dafea143b010c5703590805c055823f5423935eefdafd27311a"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#multiplicity",
+    "state": "underpowered",
+    "scope": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  },
+  {
+    "id": "portfolio",
+    "title": "단독 성과와 전체 장부 증분",
+    "bottleneck": "novel sleeve can dilute incumbent",
+    "prior_method": "양수인 단독 슬리브를 추가하면 기존 포트폴리오도 개선된다고 가정했다.",
+    "method": "단독·추가·대체 장부를 비교하고 동일 위험과 총노출, 최선 월 제거와 추가 지연으로 반증한다.",
+    "experiment_id": "C7 EQ1 EQ2 / C9 / Q23 L",
+    "comparison_contract": "C7 10bp lag0 CAGR과 Q23 10bp lag1 연 산술 증분을 각각 비교한다.",
+    "period_universe": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "control": "C7 T30 및 FAM_EW, Q23 현금·EQ1·EQ2 유지",
+    "effect_size": "C7 EQ1 9.1833%, EQ2 8.3984%, T30 3.7507%. Q23 L 단독 +3.876%p, EQ2 반전 대체 +0.048%p, 낙폭 2.846%p 완화.",
+    "negative_result": "EQ1 및 EQ2 추가 −0.430, −0.450%p. EQ2 대체 최선 월 제외 −0.658%p, 지연 −0.012%p, Holm p=1.",
+    "alternative_explanation": "공통 반전 노출, 특정 월과 일별 위험 조정에 민감하다.",
+    "causal_identification": false,
+    "evidence_strength": "대조군별 역사적 차이 강함, 외부 일반화 미판정",
+    "reuse_conditions": "기존 EQ1·EQ2의 회계와 거래비용을 먼저 재현해야 한다.",
+    "rule": "현금과 현행 포트폴리오의 비용 후 순자산, 낙폭, 체결일 위험을 동시에 통과하기 전 승격하지 않는다.",
+    "evidence": [
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/34_v0.9_Economic_Family_Empirical_Development.md",
+        "blob": "695ab3083be8fd61e9ecb237103158bb0448a117",
+        "sha256": "c8d76b057dae3c9adf969f75afaa543faf72657ab3413792fd514dbade21785f"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/41_v0.11_R1_Full_Evidence_and_Independent_Validation.md",
+        "blob": "a226da7729ee43e947fd252d3d99b53a1c56ff44",
+        "sha256": "b2a83ef556a3ae6b28d75c5f5a3f74820c2c91524415041a7f822430a608bd0f"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/43_v0.13_R1_Exposure_Netting_and_Residual_Falsification.md",
+        "blob": "596c4c9478f56bef8ddbda527da5af574209cec1",
+        "sha256": "ded6b387942e330c2595a25b5da27fdc27a13c5ef4b7e8d2dacb1b1a4c78c41a"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/45_v0.15_C10_Attribution_KO.md",
+        "blob": "fb005d8c7f67359022bd61860a760e91c613ea28",
+        "sha256": "fc2b65239cfd5365e6bd6c20f0951188e266dd9b3f9e4a661c869f4efc1d4e76"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/reports/47_v0.17_C12_C12B_Portfolio_Integration_KO.md",
+        "blob": "7674d7d449361128a8fc6530bacdf9363c20566f",
+        "sha256": "fb2d6e76fca3112e6d81369d98af7f0dae7d96e09bb9a82cc5e8a51f2ac4c450"
+      },
+      {
+        "repository": "research",
+        "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "path": "package/results/C7_full/summary.json",
+        "blob": "d4009ff47473d3daedfa3131dc0ae8c87db1975e",
+        "sha256": "e509169e304960454c7ccce0d0c09b337313d2f922bde3713271f4d4691ff051"
+      },
+      {
+        "repository": "research",
+        "commit": "6938780b6242e6ccee0806838df5a73c50212b87",
+        "path": "overlays/v0.22/Q22_ACCEPTANCE.json",
+        "blob": "9e16120bf35aed6319af6723eeb2cde915234a49",
+        "sha256": "e111c3aad74747805524ade83072c2c3108d611bd7b7bf8f2a4f1aea2187d175"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_REPORT_KO.md",
+        "blob": "fb6ce30a099f3f5c1503cfd88593306c547ce92a",
+        "sha256": "7056034fa5d30fd86063dab4b59abfcb6edabf802282793f697a0509ecf24424"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_STATS.json",
+        "blob": "d818006aa4af8c756872a0d2b09e5c6f94527341",
+        "sha256": "a00491039485af87d777f092882f67905d2ac6ac03e19ec8107b3df5b50eda76"
+      },
+      {
+        "repository": "research",
+        "commit": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "path": "overlays/v0.23/Q23_ATTRIBUTION.json",
+        "blob": "13f7a2817cbc439861b46523416f533d21585652",
+        "sha256": "1ebfc73b1a4a5dafea143b010c5703590805c055823f5423935eefdafd27311a"
+      }
+    ],
+    "origin": "QFOS_BREAKTHROUGH_AND_FAILURE_MAP.json#portfolio",
+    "state": "repeated",
+    "scope": "2024-01-01~2026-12-01 UTC 시가 1,065구간, Binance BTC ETH SOL BNB XRP ADA DOGE LINK 무기한",
+    "implementation": "HISTORICAL_EVIDENCE",
+    "long_replay": "SCOPE_DEPENDENT",
+    "clock": "SCOPE_DEPENDENT",
+    "economic_superiority": "NOT_ESTABLISHED",
+    "prospective": "UNTESTED"
+  }
+]
