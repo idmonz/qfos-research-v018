@@ -1,0 +1,23 @@
+{
+  "parent": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+  "authority": {
+    "allocation": 0,
+    "deploy": 0,
+    "live": 0,
+    "order": 0,
+    "position": 0,
+    "promotion": 0,
+    "register": 0,
+    "testnet": 0
+  },
+  "role": "Offline exploratory only; Q23 unchanged.",
+  "tracks": [
+    "A historical evidence correction",
+    "B memory lifecycle",
+    "C single approval package, no main changes without approval",
+    "D portfolio income, risk and cost",
+    "E alternate strategy and future data readiness"
+  ],
+  "portfolio_reg": "Q24_PREREGISTRATION.json",
+  "raw_export": false
+}
