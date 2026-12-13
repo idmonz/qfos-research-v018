@@ -1,0 +1,12 @@
+{
+  "authority": 0,
+  "package": "QFOS_Research_v0.18",
+  "archive": "QFOS_Research_v0.18.zip",
+  "archive_bytes": 502877858,
+  "archive_sha256": "20f8cbb7b747f2c1e264bdee3dd681e302ee014264976b808719b78efc764de2",
+  "original_manifest_sha256": "343afafc083782b25b6ff437f1b417a062cdca5df0fee1b5980aa1f945f240bb",
+  "original_files": 557,
+  "github_repository": "idmonz/qfos-research-v018",
+  "github_base_ref": "main",
+  "github_base_commit": "789ae30801ad418b672cb60fbb31553d378726b9"
+}

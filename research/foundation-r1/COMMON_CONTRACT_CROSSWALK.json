@@ -1,0 +1,85 @@
+{
+  "contracts": [
+    {
+      "adapter": "instrument, inverse",
+      "name": "InstrumentSpec",
+      "native": "Quant Instrument → BTC InstrumentRules, Fast InversePosition",
+      "semantics": "BTCUSDT 선형은 BTC 수량과 USDT 표시·증거금, 승수 1. BTCUSD 역선물은 정수 계약과 계약당 100 USD, BTC 결제. 두 계좌 합산 금지."
+    },
+    {
+      "adapter": "observation",
+      "name": "MarketData",
+      "native": "Lab aggregate_m3_records → 별도 완결 15분 봉",
+      "semantics": "UTC epoch ms. p는 USDT/BTC, q는 BTC, quote 합계는 Σpq. NA 0/0은 별도 격리 후 Q21 건수 대조."
+    },
+    {
+      "adapter": "observation, signal",
+      "name": "FeatureSnapshot",
+      "native": "Q21 calendar21.merge, masks, features + Lab rpi_quantity",
+      "semantics": "수신 기준 1초. 10배 가격 정수를 센트로 정규화. mBTC 단위 OFI·MLOFI·표시 잔량 변화·순시장 흐름. nq 없음은 미관측. 가용시각 < 결정, 호가 나이 ≤1000ms."
+    },
+    {
+      "adapter": "observation",
+      "name": "StrategySpec",
+      "native": "Q21 보존 EQ1 / 10bp_lag1",
+      "semantics": "C8 config.assets 순서와 UTC 일별 ns 시각 사용. 기존 경로 재사용, 신호 재추정 없음."
+    },
+    {
+      "adapter": "signal",
+      "name": "AlphaSignal",
+      "native": "EQ1 사전 계산 비중 + 특징 컨텍스트 해시",
+      "semantics": "수신 특징은 적격성 검사에만 사용한다. 비중에 새 예측 효과를 부여하지 않는다."
+    },
+    {
+      "adapter": "connect",
+      "name": "PositionTarget",
+      "native": "Quant sized_quantity, native_notional",
+      "semantics": "BTC 한 종목, 최초 보유 0 가정. 목표 절댓값 × NAV / 가격을 step으로 내림하고 부호 분리."
+    },
+    {
+      "adapter": "settle, inverse",
+      "name": "CostModel",
+      "native": "Quant native_fee + Fast funding_pnl, fee_btc, funding_cashflow",
+      "semantics": "선형 비용은 편도 5bp fixture. 과거 10bp 시나리오와 별도. 양수 펀딩은 기존 롱 지급·숏 수취. 진입 < 정산 ≤ 평가, 가용 시각 선확인. 신규 주문에 과거 정산 소급 금지."
+    },
+    {
+      "adapter": "connect",
+      "name": "Capital",
+      "native": "동일 자본 내 현금과 담보",
+      "semantics": "가정 NAV 10000 USDT. 담보는 별도 자산으로 가산하지 않는다. 역선물 예시는 독립 BTC 잔고다."
+    },
+    {
+      "adapter": "connect, inverse",
+      "name": "MarginState",
+      "native": "Fast MarginModel, initial_margin, CoinMargin.state",
+      "semantics": "가정 레버리지 1 및 유지율 0.5%. 실제 브래킷 인증 없음."
+    },
+    {
+      "adapter": "connect",
+      "name": "PortfolioSnapshot",
+      "native": "단일 BTC slice와 별도 inverse fixture",
+      "semantics": "공식 계좌·전체 포트폴리오 합산·실제 보유 q 기준 리밸런싱은 미검증."
+    },
+    {
+      "adapter": "smoke.run",
+      "name": "ExperimentReceipt",
+      "native": "Q21 해시 → Evidence schema 및 validate",
+      "semantics": "부모와 모듈 해시, 코드 감사 단계, 시행 0, 원장 외 worker_submission. UUID와 파일 내용 대조로 중복 차단."
+    },
+    {
+      "adapter": "gate",
+      "name": "AuthorityReceipt",
+      "native": "BTC #7 SHADOW_ONLY + R1 전 권한 0",
+      "semantics": "키 누락·0 외 값·불리언 대체 차단. 승인 또는 승격 효력 없음."
+    },
+    {
+      "adapter": "connect, gate",
+      "name": "ExecutionIntent",
+      "native": "BTC #12 InstrumentRules, OrderIntent",
+      "semantics": "주문 필터 검사 후 NO_TRADE 의도 수량 0. 송신 백엔드 없음."
+    }
+  ],
+  "fixture": true,
+  "ledger_delta": 0,
+  "real_market_acceptance": false
+}

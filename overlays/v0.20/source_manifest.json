@@ -1,0 +1,232 @@
+{
+  "C12B": "40d6e900a76ffb62f9d0fbd39810ac002e8c24065e716955bde2e39cdc134ef2",
+  "C15_protocol": "d9bb286bb5635f5978df46c07a8582745cfc7dc06d2ae74e224d2625dea718e8",
+  "C7": "41afa1523b26b1e0cc25c79069f99051abb1b3d6fcb73f94bf2fad5a58d9ab1a",
+  "C8": "05ff57fa0df1b1114cbd7c9e5adaaac086432cac20d17984331c348815869509",
+  "F2": {
+    "asset_bytes": 4379,
+    "asset_sha256": "a387f05e20a236890c354c282f3297a7784cb6fa7365c837d77df6f2fcd00ba2",
+    "authority": 0,
+    "contract": "QFOS_F2_BTC_CROSS_VENUE_PROSPECTIVE_PIT_V3",
+    "manifest_sha256": "823f770fab150af81bc5f4711b2607316dabd03fb7f2ee48ff71e819d01d283c",
+    "observed_at_utc": "2026-12-12T04:35:47.250611Z",
+    "pointer_age_seconds_at_read": 671.084,
+    "pointer_sha256": "5f5a39bc1a968e538ab339c24cdf35aebf7fc9b535a0e4f127ec3ec2033e121b",
+    "rows": 8,
+    "status": "PASS",
+    "venues": [
+      "BINANCE",
+      "BYBIT",
+      "OKX"
+    ]
+  },
+  "M3": {
+    "authority": 0,
+    "complete_minutes": 239,
+    "events_by_type": {
+      "depthUpdate": 141173,
+      "depth_snapshot": 1,
+      "trade": 677559
+    },
+    "events_scanned": 818733,
+    "flagged_invalid_trade_rows": 1987,
+    "missing_depth_minutes": 0,
+    "missing_trade_intensity_minutes": 239,
+    "objects": [
+      {
+        "batch_sha256": "158b51835bfca4169b05f447b4903be1c854ae59a3eefee7f02054076199497c",
+        "compressed_bytes": 34054260,
+        "events": 290574,
+        "manifest_sha256": "249d0ae66d63d2f9c6c37a9c4f7705286a13021d8e179e7937214e65ea7a92bf"
+      },
+      {
+        "batch_sha256": "fcf09ec2772d7acf70728093290612dccaa20d4d4f932c27e669e4e45e5000e5",
+        "compressed_bytes": 21736631,
+        "events": 165505,
+        "manifest_sha256": "4c3b4dd60e95bda1a739211264b771b768e669a518ec19310bb77ee5f42db3f3"
+      },
+      {
+        "batch_sha256": "03db6ee3827697d7543817834cd9eac9e4e351237e22f3d5de5649b28dfbdac4",
+        "compressed_bytes": 20611690,
+        "events": 173177,
+        "manifest_sha256": "0cd47031aaafd021d3a9879104c4b70bddc0b006130b0f56b93c3e7b6972db3a"
+      },
+      {
+        "batch_sha256": "52f1f52cf4becb023cc991b0dd5a9357adca52319b52be543f8a080e9182ad71",
+        "compressed_bytes": 23682297,
+        "events": 189477,
+        "manifest_sha256": "9db5ecc89a39f3bf1c1bd4e10b7d32ba850d46833f0840f3f73ab3be467e91ad"
+      }
+    ],
+    "read_completed_at_utc": "2026-12-12T08:58:37.069088+00:00",
+    "root_bridge": "PASS",
+    "status": "PASS",
+    "v4_original_function_parity": "PASS",
+    "windows": {
+      "root": {
+        "checkpoint_rows": 2575,
+        "end_ms": 1793768580000,
+        "flagged_invalid_trade_rows": 7,
+        "rows": 3359,
+        "start_ms": 1793768520000
+      },
+      "rotation": {
+        "checkpoint_rows": 24779,
+        "end_ms": 1793772120000,
+        "flagged_invalid_trade_rows": 2,
+        "rows": 3560,
+        "start_ms": 1793772060000
+      }
+    }
+  },
+  "M3_catalog": {
+    "authority": 0,
+    "last_proven_event_age_seconds_at_read": 3866.589,
+    "last_proven_event_utc": "2026-12-12T07:54:53.153000+00:00",
+    "listed_and_get_verified": 3008,
+    "manifest_list_sha256": "8733db26fedc47db37738cd66765f715323d19711348b1d4d863943756a86777",
+    "proof_counts": {
+      "BOUNDARY_CONTINUITY_PASS": 2742,
+      "BOUNDARY_CONTINUITY_REJECT": 44,
+      "ROOT_SNAPSHOT_ACCEPTED": 222
+    },
+    "proven_clean_union_hours": 2799.3602297222224,
+    "proven_utc_days": 119,
+    "read_completed_at_utc": "2026-12-12T08:59:19.742265+00:00",
+    "research_eligible": 2964,
+    "scope": "R2 list plus GET of M3 manifests; raw objects revalidated for the fixed pilot only",
+    "status": "PASS"
+  },
+  "base_digest": "343afafc083782b25b6ff437f1b417a062cdca5df0fee1b5980aa1f945f240bb",
+  "catalog_records": 625499099,
+  "catalog_total_bytes": 68498066359,
+  "coinbase": [
+    {
+      "file": "BTC-USD-2023-07-01.json",
+      "name": "BTC-USD",
+      "observed_at": "2026-12-12T09:03:36.468268+00:00",
+      "rows": 240,
+      "sha256": "d4b1cfb010f55b6d4440cb87d7673f9e3cb495932196797d01d519d311ece42b",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2023-07-01T00:00:00Z&end=2024-02-25T00:00:00Z"
+    },
+    {
+      "file": "USDT-USD-2023-07-01.json",
+      "name": "USDT-USD",
+      "observed_at": "2026-12-12T09:03:37.124784+00:00",
+      "rows": 240,
+      "sha256": "aea34b752eea74051b420ff5c3d88d8a0d892f78776ec3e34613992c36bbe778",
+      "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=86400&start=2023-07-01T00:00:00Z&end=2024-02-25T00:00:00Z"
+    },
+    {
+      "file": "BTC-USD-2024-02-26.json",
+      "name": "BTC-USD",
+      "observed_at": "2026-12-12T09:03:37.752291+00:00",
+      "rows": 240,
+      "sha256": "12c18f328522eb8eb2ce0477aa35a9a71995ea19df36ae3d3a7188e58140895b",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2024-02-26T00:00:00Z&end=2024-10-22T00:00:00Z"
+    },
+    {
+      "file": "USDT-USD-2024-02-26.json",
+      "name": "USDT-USD",
+      "observed_at": "2026-12-12T09:03:38.398799+00:00",
+      "rows": 240,
+      "sha256": "dc271dff53b7139196b2828e964fdb5d0ed930bd3e226fef20b453d11e8d6791",
+      "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=86400&start=2024-02-26T00:00:00Z&end=2024-10-22T00:00:00Z"
+    },
+    {
+      "file": "BTC-USD-2024-10-23.json",
+      "name": "BTC-USD",
+      "observed_at": "2026-12-12T09:03:39.061084+00:00",
+      "rows": 240,
+      "sha256": "9fd2d796c40a1309876d7190565deead1c2dd4557fc2c3f8b98e9692ae807ae0",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2024-10-23T00:00:00Z&end=2025-06-19T00:00:00Z"
+    },
+    {
+      "file": "USDT-USD-2024-10-23.json",
+      "name": "USDT-USD",
+      "observed_at": "2026-12-12T09:03:39.723941+00:00",
+      "rows": 240,
+      "sha256": "c6fddc194583fbd020ddd6942bc4123d53cbb962ad0a40a4f3b05320d7e334f3",
+      "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=86400&start=2024-10-23T00:00:00Z&end=2025-06-19T00:00:00Z"
+    },
+    {
+      "file": "BTC-USD-2025-06-20.json",
+      "name": "BTC-USD",
+      "observed_at": "2026-12-12T09:03:40.356613+00:00",
+      "rows": 240,
+      "sha256": "18fa421cc04826a6365ddf7209d5a31f4afd2dd9388adf100691e54bc6d58179",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2025-06-20T00:00:00Z&end=2026-02-14T00:00:00Z"
+    },
+    {
+      "file": "USDT-USD-2025-06-20.json",
+      "name": "USDT-USD",
+      "observed_at": "2026-12-12T09:03:41.645227+00:00",
+      "rows": 240,
+      "sha256": "91c31f89dc3c152be5a7f2503ddb019f30b012fdf48c522b6c7164dbee3c78b8",
+      "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=86400&start=2025-06-20T00:00:00Z&end=2026-02-14T00:00:00Z"
+    },
+    {
+      "file": "BTC-USD-2026-02-15.json",
+      "name": "BTC-USD",
+      "observed_at": "2026-12-12T09:03:42.290529+00:00",
+      "rows": 240,
+      "sha256": "8f712fb08cb41930a91f4f6dad22ce1046ab4f824ef4ffecde4a7116fa08c0ca",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-02-15T00:00:00Z&end=2026-10-12T00:00:00Z"
+    },
+    {
+      "file": "USDT-USD-2026-02-15.json",
+      "name": "USDT-USD",
+      "observed_at": "2026-12-12T09:03:42.948387+00:00",
+      "rows": 240,
+      "sha256": "013f8e69d735cb09c0ce08208e3a509d9bb5fc969e608563a960741d6b373011",
+      "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=86400&start=2026-02-15T00:00:00Z&end=2026-10-12T00:00:00Z"
+    },
+    {
+      "file": "BTC-USD-2026-10-13.json",
+      "name": "BTC-USD",
+      "observed_at": "2026-12-12T09:03:43.566775+00:00",
+      "rows": 50,
+      "sha256": "f95c6e92c52d69d757bd009f54d40e51e2c0142958624ef9e960e1c64631b290",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-10-13T00:00:00Z&end=2026-12-01T00:00:00Z"
+    },
+    {
+      "file": "USDT-USD-2026-10-13.json",
+      "name": "USDT-USD",
+      "observed_at": "2026-12-12T09:03:44.172921+00:00",
+      "rows": 50,
+      "sha256": "574bbc57bcfef8e576d7e72712dcac0b2b958283ae1efbd9e4c42625bced64ef",
+      "url": "https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=86400&start=2026-10-13T00:00:00Z&end=2026-12-01T00:00:00Z"
+    }
+  ],
+  "foundation": {
+    "F0.BTC_SPOT_PERP_15M_FOUNDATION_V2": "READY",
+    "F1.BTC_DERIVATIVES_STATE_FOUNDATION_V1": "READY_PARTIAL_FOUNDATION",
+    "F2.BTC_CROSS_VENUE_PIT_FOUNDATION_V1": "PLANNED",
+    "F3.BTC_M3_MICROSTRUCTURE_FOUNDATION_V1": "READY_FOR_T0_FEASIBILITY",
+    "F4.BTC_OPTIONS_SURFACE_PIT_FOUNDATION_V1": "ACCUMULATING",
+    "F5.BTC_VINTAGE_MACRO_EVENT_FOUNDATION_V1": "BLOCKED_PROVIDER_QUERY_PATH"
+  },
+  "lab_helpers": {
+    "m3_r2_manifest_v3.py": "c7f5f1c243b368fafd7191ad01b7796d2145ab828f3a9efc46ba8b4ccf082342",
+    "sync_f2_status_from_r2.py": "835756ee70fc75863ea9321991258b915a3bdc921d39ca00dfe8415f2a8b7433",
+    "sync_m3_r2_catalog.py": "776a3c6fb1b79724dacf4d5f1a08ea9d363e6dea872cb708d7b3981e25fbe66b",
+    "sync_m3_r2_catalog_v4.py": "35d513b966e90ebbbfb55499c09aae222727df49605a405fb6aebf294c9719b0"
+  },
+  "overlay_parent": [
+    "789ae30801ad418b672cb60fbb31553d378726b9",
+    "46e16087ea35553f88b4c80037a1a28b4d886b20"
+  ],
+  "vault": "9f99d6fcefdd62cc9750f121211fcaa2c17f1e15eb0a25cdd8a941e67890d9da",
+  "vision": [
+    {
+      "checksum_file_sha256": "b1acaa3d2df790f6c508b556c4724d16c8c1d28abd1d699e52f237f484c03e4a",
+      "sha256": "863574485066bf22f11d9fb9f6fa505104d44e233673f94f2cf2a38cca4b1e14",
+      "url": "https://data.binance.vision/data/futures/um/daily/trades/BTCUSDT/BTCUSDT-trades-2026-11-04.zip"
+    },
+    {
+      "checksum_file_sha256": "905346f1d6c26ace0708cb3ed97d89442355aaba51240b11b1e5f9bb136128e5",
+      "sha256": "d169e7da1aaefcd896f0a7b4ad011cb4ceb3ed12ef861d85f029cf201b78b647",
+      "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-11-04.zip"
+    }
+  ]
+}

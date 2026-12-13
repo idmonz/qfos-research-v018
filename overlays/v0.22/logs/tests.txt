@@ -1,0 +1,20 @@
+test_authority (__main__.Cases.test_authority) ... ok
+test_cash (__main__.Cases.test_cash) ... ok
+test_clock (__main__.Cases.test_clock) ... ok
+test_concurrent (__main__.Cases.test_concurrent) ... ok
+test_fills (__main__.Cases.test_fills) ... ok
+test_future (__main__.Cases.test_future) ... ok
+test_hedge (__main__.Cases.test_hedge) ... ok
+test_integrated (__main__.Cases.test_integrated) ... ok
+test_inverse (__main__.Cases.test_inverse) ... ok
+test_missing (__main__.Cases.test_missing) ... ok
+test_net (__main__.Cases.test_net) ... ok
+test_offline (__main__.Cases.test_offline) ... ok
+test_order (__main__.Cases.test_order) ... ok
+test_restart (__main__.Cases.test_restart) ... ok
+test_transfer (__main__.Cases.test_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.696s
+
+OK

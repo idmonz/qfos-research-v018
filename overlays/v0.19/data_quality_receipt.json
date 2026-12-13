@@ -1,0 +1,329 @@
+{
+  "status": "PASS",
+  "authority": 0,
+  "m3": {
+    "events_scanned": 818733,
+    "events_by_type": {
+      "trade": 677559,
+      "depth_snapshot": 1,
+      "depthUpdate": 141173
+    },
+    "windows": {
+      "rotation": {
+        "start_ms": 1793772060000,
+        "end_ms": 1793772120000,
+        "rows": 3560,
+        "checkpoint_rows": 24779,
+        "flagged_invalid_trade_rows": 2
+      },
+      "root": {
+        "start_ms": 1793768520000,
+        "end_ms": 1793768580000,
+        "rows": 3359,
+        "checkpoint_rows": 2575,
+        "flagged_invalid_trade_rows": 7
+      }
+    },
+    "complete_minutes": 239,
+    "missing_depth_minutes": 0,
+    "missing_trade_intensity_minutes": 239,
+    "flagged_invalid_trade_rows": 1987,
+    "status": "PASS",
+    "authority": 0,
+    "root_bridge": "PASS",
+    "v4_original_function_parity": "PASS",
+    "objects": [
+      {
+        "batch_sha256": "158b51835bfca4169b05f447b4903be1c854ae59a3eefee7f02054076199497c",
+        "manifest_sha256": "249d0ae66d63d2f9c6c37a9c4f7705286a13021d8e179e7937214e65ea7a92bf",
+        "compressed_bytes": 34054260,
+        "events": 290574
+      },
+      {
+        "batch_sha256": "fcf09ec2772d7acf70728093290612dccaa20d4d4f932c27e669e4e45e5000e5",
+        "manifest_sha256": "4c3b4dd60e95bda1a739211264b771b768e669a518ec19310bb77ee5f42db3f3",
+        "compressed_bytes": 21736631,
+        "events": 165505
+      },
+      {
+        "batch_sha256": "03db6ee3827697d7543817834cd9eac9e4e351237e22f3d5de5649b28dfbdac4",
+        "manifest_sha256": "0cd47031aaafd021d3a9879104c4b70bddc0b006130b0f56b93c3e7b6972db3a",
+        "compressed_bytes": 20611690,
+        "events": 173177
+      },
+      {
+        "batch_sha256": "52f1f52cf4becb023cc991b0dd5a9357adca52319b52be543f8a080e9182ad71",
+        "manifest_sha256": "9db5ecc89a39f3bf1c1bd4e10b7d32ba850d46833f0840f3f73ab3be467e91ad",
+        "compressed_bytes": 23682297,
+        "events": 189477
+      }
+    ],
+    "read_completed_at_utc": "2026-12-12T04:43:06.981801+00:00"
+  },
+  "f2": {
+    "status": "PASS",
+    "authority": 0,
+    "observed_at_utc": "2026-12-12T04:35:47.250611Z",
+    "pointer_age_seconds_at_read": 671.084,
+    "rows": 8,
+    "venues": [
+      "BINANCE",
+      "BYBIT",
+      "OKX"
+    ],
+    "pointer_sha256": "5f5a39bc1a968e538ab339c24cdf35aebf7fc9b535a0e4f127ec3ec2033e121b",
+    "manifest_sha256": "823f770fab150af81bc5f4711b2607316dabd03fb7f2ee48ff71e819d01d283c",
+    "asset_sha256": "a387f05e20a236890c354c282f3297a7784cb6fa7365c837d77df6f2fcd00ba2",
+    "asset_bytes": 4379,
+    "contract": "QFOS_F2_BTC_CROSS_VENUE_PROSPECTIVE_PIT_V3"
+  },
+  "export_readback": {
+    "status": "PASS",
+    "authority": 0,
+    "shards": 443,
+    "rows_by_kind": {
+      "M3_RAW_PILOT": 6919,
+      "M3_BOOK_CHECKPOINT": 27354,
+      "M3_STATE_1M": 239,
+      "F2_PIT_15M": 8
+    }
+  },
+  "export_manifest_sha256": "9f99d6fcefdd62cc9750f121211fcaa2c17f1e15eb0a25cdd8a941e67890d9da",
+  "datasets": [
+    {
+      "kind": "M3_RAW_PILOT",
+      "rows": 6919,
+      "source_manifest_ids": [
+        "249d0ae66d63d2f9c6c37a9c4f7705286a13021d8e179e7937214e65ea7a92bf",
+        "4c3b4dd60e95bda1a739211264b771b768e669a518ec19310bb77ee5f42db3f3",
+        "0cd47031aaafd021d3a9879104c4b70bddc0b006130b0f56b93c3e7b6972db3a",
+        "9db5ecc89a39f3bf1c1bd4e10b7d32ba850d46833f0840f3f73ab3be467e91ad"
+      ],
+      "ordered_rows_sha256": "961ffd1ba06d4f1c4afac0eb8d991700119e3a90267a37f63fb40e74f2f2bf50"
+    },
+    {
+      "kind": "M3_BOOK_CHECKPOINT",
+      "rows": 27354,
+      "source_manifest_ids": [
+        "249d0ae66d63d2f9c6c37a9c4f7705286a13021d8e179e7937214e65ea7a92bf",
+        "4c3b4dd60e95bda1a739211264b771b768e669a518ec19310bb77ee5f42db3f3",
+        "0cd47031aaafd021d3a9879104c4b70bddc0b006130b0f56b93c3e7b6972db3a",
+        "9db5ecc89a39f3bf1c1bd4e10b7d32ba850d46833f0840f3f73ab3be467e91ad"
+      ],
+      "ordered_rows_sha256": "b068bd0b966912d498322a7685c21c87f5ff0a1a9ecff007106dfa175edbe62a"
+    },
+    {
+      "kind": "M3_STATE_1M",
+      "rows": 239,
+      "source_manifest_ids": [
+        "249d0ae66d63d2f9c6c37a9c4f7705286a13021d8e179e7937214e65ea7a92bf",
+        "4c3b4dd60e95bda1a739211264b771b768e669a518ec19310bb77ee5f42db3f3",
+        "0cd47031aaafd021d3a9879104c4b70bddc0b006130b0f56b93c3e7b6972db3a",
+        "9db5ecc89a39f3bf1c1bd4e10b7d32ba850d46833f0840f3f73ab3be467e91ad"
+      ],
+      "ordered_rows_sha256": "0928afdc8f97b96040e71229723dedadbfde45de0bd52825517368a7502d14d6"
+    },
+    {
+      "kind": "F2_PIT_15M",
+      "rows": 8,
+      "source_manifest_ids": [
+        "823f770fab150af81bc5f4711b2607316dabd03fb7f2ee48ff71e819d01d283c"
+      ],
+      "ordered_rows_sha256": "f144eca351ba67038c9a26ae8c76d541b8f7ae0b4a4d66842faf0ef255673f02"
+    }
+  ],
+  "trade_intensity_status": "UNAVAILABLE_ALL_239_MINUTES_NONPOSITIVE_TRADE_RECORDS",
+  "m3_r2_heartbeat": {
+    "authority": 0,
+    "observed_at_utc": "2026-12-12T05:04:04.669507Z",
+    "read_completed_at_utc": "2026-12-12T05:04:44.311077+00:00",
+    "age_seconds": 39.64157,
+    "state": "RUNNING",
+    "collector_contract": "QFOS_BINANCE_USDM_M3_COLLECTOR_V4_BOUNDARY_IDENTITY",
+    "sha256": "00fdeed49802275a9c8a02e8ad5da2ebae38e60e00c0e5bf2d8b4517249ebc7b"
+  },
+  "independent_source_parity": {
+    "status": "PASS",
+    "authority": 0,
+    "m3": {
+      "minute_state_rows": 239,
+      "book_fields_compared": 3346,
+      "maximum_absolute_decimal_delta": "4.998205097523034581788E-29",
+      "raw_windows": {
+        "root": 3359,
+        "rotation": 3560
+      }
+    },
+    "f2_original_rows": 8,
+    "export_manifest_sha256": "9f99d6fcefdd62cc9750f121211fcaa2c17f1e15eb0a25cdd8a941e67890d9da"
+  },
+  "independent_js_reader": {
+    "status": "PASS",
+    "authority": 0,
+    "windows": [
+      {
+        "window": "root",
+        "events": 3359,
+        "checkpoint_rows": 2575,
+        "invalid_trade_events": 7,
+        "max_abs_state_error": 7.534441820444826e-13
+      },
+      {
+        "window": "rotation",
+        "events": 3560,
+        "checkpoint_rows": 24779,
+        "invalid_trade_events": 2,
+        "max_abs_state_error": 7.479745989247277e-13
+      }
+    ],
+    "files": 444,
+    "rows_by_kind": {
+      "M3_RAW_PILOT": 6919,
+      "M3_BOOK_CHECKPOINT": 27354,
+      "M3_STATE_1M": 239,
+      "F2_PIT_15M": 8
+    },
+    "export_manifest_sha256": "9f99d6fcefdd62cc9750f121211fcaa2c17f1e15eb0a25cdd8a941e67890d9da"
+  },
+  "vault_readback": {
+    "status": "PASS",
+    "authority": 0,
+    "files_read_back": 17,
+    "raw_or_projected_rows_in_git": false,
+    "sha256_recomputed_from_returned_utf8": true,
+    "owner_only_verified_before_upload": true,
+    "files": [
+      {
+        "file": "export_manifest.json",
+        "bytes": 79401,
+        "sha256": "9f99d6fcefdd62cc9750f121211fcaa2c17f1e15eb0a25cdd8a941e67890d9da",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.000.md",
+        "bytes": 797107,
+        "sha256": "0d8f64a710005939343e3d26e2ebf9567b825eaa9059cfe1cb427f949fe5ea28",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.001.md",
+        "bytes": 797629,
+        "sha256": "e91019e08c7515a170adb2021340bac5ad3d58032e0bc56d94356a09ebe997a0",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.002.md",
+        "bytes": 797139,
+        "sha256": "a68c82b18fb21fd768c4c2841394741f3a98c5e879c8f704326e166677b1706f",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.003.md",
+        "bytes": 758682,
+        "sha256": "714992ee96af8229c7421bfc574c5d8c07524e52c43cbcf75e6368804fc9e7c6",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.004.md",
+        "bytes": 787435,
+        "sha256": "10f671fc3a4cab25d25ded7fcfbdeb8bdcc733d40f464937aca194ef8e7df2cd",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.005.md",
+        "bytes": 784655,
+        "sha256": "26007a2ccb4b72420ec9739dbee5ba4f41ffa092f25c4de8910caefe3570522a",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.006.md",
+        "bytes": 806591,
+        "sha256": "813f898535609932089d5bc2c344cc78c5589eb2874993617022b7f2e386df93",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.007.md",
+        "bytes": 808563,
+        "sha256": "7a8daef263a59cb3066456ad3cb08e2c4ae332232ee818f2596476ad7ba3a772",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.008.md",
+        "bytes": 807605,
+        "sha256": "9574b8b7290a01f86d0031b25ddd5fabe926881386df6046654684374b065d62",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_RAW_PILOT.009.md",
+        "bytes": 405938,
+        "sha256": "d7502fcac1bd769c0ec5032a098e7e588b8d33ff9a234adefca81953a1f91b33",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_BOOK_CHECKPOINT.000.md",
+        "bytes": 811601,
+        "sha256": "edf0365aae8d29cb713f8f9ec00e1290695659046df11e377751f4793fb7a1dd",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_BOOK_CHECKPOINT.001.md",
+        "bytes": 812510,
+        "sha256": "a6187b7ce53734944612de9e678954b62d7d688dd18c6ee62d00ae9146aae791",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_BOOK_CHECKPOINT.002.md",
+        "bytes": 812503,
+        "sha256": "92b0c3cca92b8adeeb9263dad543bba779480c49108b62f3ff7ea00f5e154f12",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_BOOK_CHECKPOINT.003.md",
+        "bytes": 108085,
+        "sha256": "22650fbc09520800e087955fde5e6fa409d3a3d32b32b27525f71f864658ad1f",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "M3_STATE_1M.000.md",
+        "bytes": 292837,
+        "sha256": "f2e1c100dfd318a902199effad339f757bd24b22b9331fe3039346f1151b4ae7",
+        "source_representation": "source",
+        "valid": true
+      },
+      {
+        "file": "F2_PIT_15M.000.md",
+        "bytes": 25655,
+        "sha256": "fabe98bbbb6c3f166d135b7c13d0a50af3601cd137d89eb713dcc8554181140d",
+        "source_representation": "source",
+        "valid": true
+      }
+    ]
+  },
+  "deterministic_repeat": {
+    "unchanged_original_clock": 1797051465365,
+    "manifest_sha256": "9f99d6fcefdd62cc9750f121211fcaa2c17f1e15eb0a25cdd8a941e67890d9da",
+    "verified_shards": 443,
+    "status": "PASS"
+  },
+  "runtime_heads": {
+    "q18_base": "789ae30801ad418b672cb60fbb31553d378726b9",
+    "lab_main": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+    "lab_automation_research": "cc7b6c056b9133d07e2832c2b2ab5f942cd7a103",
+    "vps_read_at_head": "1bff889b3cf015b6340aabe8cc129a8cbd1896ab"
+  }
+}

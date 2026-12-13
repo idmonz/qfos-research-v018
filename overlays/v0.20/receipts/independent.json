@@ -1,0 +1,56 @@
+{
+  "CSCV": "Post hoc, 7 fixed candidate return paths, 10 chronological blocks, 252 symmetric partitions per case, median ties adverse; noncausal diagnostic only. No global PBO or DSR claim.",
+  "carry_paths": 4,
+  "daily": [
+    {
+      "case": "0bp_lag0",
+      "days": 1065,
+      "local_CSCV_PBO_including_ties": 0.9841269841269841,
+      "max_NAV": 9.094947017729282e-12,
+      "max_ledger_field": 9.094947017729282e-12,
+      "max_return": 2.220446049250313e-16,
+      "max_risk_error": 0.0,
+      "paths": 184
+    },
+    {
+      "case": "10bp_lag0",
+      "days": 1065,
+      "local_CSCV_PBO_including_ties": 0.9642857142857143,
+      "max_NAV": 2.1827872842550278e-11,
+      "max_ledger_field": 2.1827872842550278e-11,
+      "max_return": 3.3306690738754696e-16,
+      "max_risk_error": 0.0,
+      "paths": 184
+    },
+    {
+      "case": "20bp_lag0",
+      "days": 1065,
+      "local_CSCV_PBO_including_ties": 0.9285714285714286,
+      "max_NAV": 3.637978807091713e-11,
+      "max_ledger_field": 3.637978807091713e-11,
+      "max_return": 3.3306690738754696e-16,
+      "max_risk_error": 0.0,
+      "paths": 184
+    },
+    {
+      "case": "40bp_lag0",
+      "days": 1065,
+      "local_CSCV_PBO_including_ties": 0.876984126984127,
+      "max_NAV": 2.3646862246096134e-11,
+      "max_ledger_field": 2.3646862246096134e-11,
+      "max_return": 3.3306690738754696e-16,
+      "max_risk_error": 0.0,
+      "paths": 184
+    },
+    {
+      "case": "10bp_lag1",
+      "days": 1065,
+      "local_CSCV_PBO_including_ties": 0.9523809523809523,
+      "max_NAV": 3.092281986027956e-11,
+      "max_ledger_field": 3.092281986027956e-11,
+      "max_return": 3.3306690738754696e-16,
+      "max_risk_error": 0.0,
+      "paths": 184
+    }
+  ]
+}

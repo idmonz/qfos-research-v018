@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "MARKET": 109140,
+    "NA00": 736,
+    "depthUpdate": 59612,
+    "depth_snapshot": 1
+  },
+  "coverage": {
+    "complete_minutes": 100,
+    "events_by_type": {
+      "depthUpdate": 59612,
+      "depth_snapshot": 1,
+      "trade": 109876
+    },
+    "events_scanned": 169489,
+    "flagged_invalid_trade_rows": 736,
+    "missing_depth_minutes": 0,
+    "missing_trade_intensity_minutes": 97,
+    "windows": {
+      "root": {
+        "checkpoint_rows": 2918,
+        "end_ms": 1786942080000,
+        "flagged_invalid_trade_rows": 1,
+        "rows": 1200,
+        "start_ms": 1786942020000
+      },
+      "rotation": {
+        "checkpoint_rows": 19071,
+        "end_ms": 1786945620000,
+        "flagged_invalid_trade_rows": 2,
+        "rows": 1127,
+        "start_ms": 1786945560000
+      }
+    }
+  },
+  "hashes": [
+    {
+      "batch_sha256": "dd8805f0b250535d2782595d3a373be2d575e3ce1db00ab2fe2976676763edaf",
+      "manifest_sha256": "df7d3c44c486361dd30b8fbdbeac570e95f2629cc0dfbeb2ee561f38b74fbd03"
+    },
+    {
+      "batch_sha256": "ca222be7f4d4492fbe60b4365ceae1d6e0500b51084a88c0e1752c704b8d9c6d",
+      "manifest_sha256": "9b717d80ec90dcbe9897efc1d2278a0496daf00e9e41291cd653498ab8aa0930"
+    }
+  ],
+  "max_rx_E_ms": 231,
+  "proofs": [
+    "ROOT_SNAPSHOT_ACCEPTED",
+    "BOUNDARY_CONTINUITY_PASS"
+  ],
+  "readback": {
+    "authority": 0,
+    "rows_by_kind": {
+      "M3_BOOK_CHECKPOINT": 21989,
+      "M3_RAW_PILOT": 2327,
+      "M3_STATE_1M": 100
+    },
+    "shards": 275,
+    "status": "PASS"
+  },
+  "status": "QA_ONLY"
+}

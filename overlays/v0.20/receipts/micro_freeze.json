@@ -1,0 +1,16 @@
+{
+  "external_timestamp": false,
+  "hashes": {
+    "design.json": "80ce5ff3d979b8cb9024cc09e724718ce2ae194b3884e396cc48ac5df79da295",
+    "source_manifest.json": "abacb463a8f1db3f3c6997380b84496702a63c6183a272a6d609f1cec1bcb7b6",
+    "tools/cancellation.py": "6fe921ccae128cc48e2f6b3e6d404a8be2576127e72933eb93f05303bea43f43",
+    "tools/freeze.py": "c4aa825395b43f646550d7bcd09cbad3f6412b075843ba224597f279b1b0e21d",
+    "tools/micro.py": "8ac5a223d57901b0922f296368558eb26fc69bbc8df6dd8a95e9de17bb6ac24d",
+    "tools/parity.py": "b55544d1dc238c74e0e6f02467530756da19e2548050f776b3c38adedfa121ba",
+    "tools/shared.py": "295e619b1ab23468300a28a374c91de193730e11b0a4546796b0a899f8c9021d",
+    "tools/spot.py": "ba8dc9d0a6f616ffed791795e1537abeec227098ea214c9718d20b88776c6f17",
+    "tools/wire.py": "d476bf4b1768b794693c01dba49ac63dc7ec16e638b822b92a6a559e1610a561"
+  },
+  "local_utc": "2026-12-12T09:06:39.765920+00:00",
+  "stage": "micro"
+}

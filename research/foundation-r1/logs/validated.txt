@@ -1,0 +1,21 @@
+test_collateral (test_bridge.Integration.test_collateral) ... ok
+test_cost (test_bridge.Integration.test_cost) ... ok
+test_expiry (test_bridge.Integration.test_expiry) ... ok
+test_feature_lineage (test_bridge.Integration.test_feature_lineage) ... ok
+test_frozen_signal (test_bridge.Integration.test_frozen_signal) ... ok
+test_funding (test_bridge.Integration.test_funding) ... ok
+test_inverse (test_bridge.Integration.test_inverse) ... ok
+test_missing (test_bridge.Integration.test_missing) ... ok
+test_no_inferred_rpi (test_bridge.Integration.test_no_inferred_rpi) ... ok
+test_no_lookahead (test_bridge.Integration.test_no_lookahead) ... ok
+test_no_order (test_bridge.Integration.test_no_order) ... ok
+test_offline (test_bridge.Integration.test_offline) ... ok
+test_recovery (test_bridge.Integration.test_recovery) ... ok
+test_repair (test_bridge.Integration.test_repair) ... ok
+test_tick_filter (test_bridge.Integration.test_tick_filter) ... ok
+test_units (test_bridge.Integration.test_units) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 4.697s
+
+OK

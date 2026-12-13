@@ -1,0 +1,52 @@
+{
+  "PRODUCTION_READINESS": "BLOCKED",
+  "Q22_OFFLINE_RESEARCH_READINESS": "CONDITIONAL_PREREGISTRATION_AND_START_INSTRUCTION_REQUIRED",
+  "REPOSITORY_ARCHIVE_READINESS": "LOCAL_GIT_VERIFIED_REMOTE_RETIREMENT_HELD",
+  "RESEARCH_INTEGRATION_READINESS": "SELECTED_OFFLINE_SMOKE_PASS",
+  "RUNTIME_DEPENDENCY_READINESS": "UNKNOWN",
+  "adapter_tests_pass": 16,
+  "added_trials": 0,
+  "additional_worktrees_deleted": 0,
+  "all_raw_size_checks": 2964,
+  "archive_reviews": 33,
+  "authority": {
+    "allocation": 0,
+    "deploy": 0,
+    "live": 0,
+    "order": 0,
+    "position": 0,
+    "promotion": 0,
+    "register": 0,
+    "testnet": 0
+  },
+  "conditions": "Q22_START_CONTRACT.md",
+  "incident_cause": "UNKNOWN",
+  "inherited_tests_verified": 353,
+  "legacy_format_debt": 177,
+  "parent": "e2c7c73b4384f78d8449a2f2bfb1e5db3697b61c",
+  "pins": {
+    "btc": "7e25980c7fa44f18d9308cd7ac48e9344e5abc6e",
+    "fast": "2ed44f1d6da921be993cb90707ad8527ea47277d",
+    "lab": "c645070d0f38485d85f0a730bbb1668715afa4f6",
+    "quant": "31d8365704a875c308ee0142b900f65e38c1fe2b"
+  },
+  "protected_results_read": false,
+  "q21_status": "PARTIAL_QA_QUANT_REVIEW_REQUIRED",
+  "q22_started": false,
+  "raw_verified_sample": [
+    177
+  ],
+  "real_orders": 0,
+  "receipt_id": "82e01165-6d4b-5ac0-88b2-085933030f73",
+  "registered": false,
+  "remote_approved": 0,
+  "remote_mutations": 0,
+  "rerun_old_tests": 0,
+  "scope": "BTCUSDT frozen EQ1 linkage only. Inverse fixture separate. No historical availability certification.",
+  "source_sha256": {
+    "base.py": "90a5c47cc210663da162fb3bc5e4022aef4744d24eeeb7b4da6513098f0d8f48",
+    "bridge.py": "4faf549c5184cee1f9a3aa92fbf1c96aae1edc806bb3fd4c18a4e2d5f5b792f1",
+    "smoke.py": "8920b0f52e09ad9775317dc5c7f8c4bb14e0cda563179fcc7efe10f083f6a99f"
+  },
+  "utc": "2026-12-13T03:03:58.156992+00:00"
+}

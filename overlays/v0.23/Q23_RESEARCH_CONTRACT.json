@@ -1,0 +1,55 @@
+{
+  "directive": "QFOS MASTER DIRECTIVE v3.0",
+  "parent": "6938780b6242e6ccee0806838df5a73c50212b87",
+  "scope": "OFFLINE HISTORICAL EXPLORATION ONLY",
+  "authority": {
+    "allocation": 0,
+    "deploy": 0,
+    "live": 0,
+    "order": 0,
+    "position": 0,
+    "promotion": 0,
+    "register": 0,
+    "testnet": 0
+  },
+  "protection": "metadata only for sealed material. No original rewrites. R2 private branches only. No host changes.",
+  "resources": "one local financial simulation worker, no raw replay, 12 GiB disk stop. Reuse existing indexes and Git object stores.",
+  "tracks": {
+    "A": [
+      "Refresh six repositories and related histories, read eligible reports, trace historical decisions, build retrieval and test regression",
+      "Git trees, actual report passages, source, results and negative controls",
+      "one initial inventory plus delta scan",
+      "protected paths or unavailable contents stay unclassified"
+    ],
+    "B": [
+      "novel payout and risk, prior trial lookup before locking comparisons",
+      "frozen source and signed economic rationale, null and costs",
+      "at most two new economic mechanisms, no parameter search",
+      "duplicate or unavailable inputs block only that mechanism"
+    ],
+    "C": [
+      "keep EQ1 and EQ2, common NAV integration and overlapping risk",
+      "frozen net positions, cash, contribution and counterfactual",
+      "one registered set with blocked and failed retained",
+      "no unavailable marks, future observations or negative NAV"
+    ],
+    "D": [
+      "verify original Pine formulas and non-directional execution contracts",
+      "expression-level comparison and cash/settlement proof",
+      "bounded source audit, use validated historical results",
+      "missing fills block executable inference"
+    ],
+    "E": [
+      "compare 1k/10k, operational costs, entry friction and delays",
+      "fund-level fees, turnover, opportunity and netting attribution",
+      "finite scenario grid fixed before experiment",
+      "no extrapolation to real liquidity"
+    ],
+    "F": [
+      "reuse exact SHA CI, diagnose drift, test hosted and foundation separately",
+      "two tool versions, workflow logs and foundation-only tests",
+      "one fix plus diagnostics as required",
+      "no VPS intervention or edits of original SHA"
+    ]
+  }
+}

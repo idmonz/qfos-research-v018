@@ -1,0 +1,7 @@
+# Quant #124 CI 복구
+
+원래 Foundation 31d8365704a875c308ee0142b900f65e38c1fe2b에서 같은 src, scripts, tests의 Python 소스를 분리하여 Ruff 0.16.0과 0.17.7을 실행했다. 0.16.0은 통과, 0.17.7은 sparse_screen.py 360행 SIM102, test_candidate_lifecycle.py 663행과 test_handoff_ledger.py 320행 RUF100이다. [기존 실패](https://github.com/idmonz/quant_alpha_local_bootstrap/actions/runs/49063183591)와 일치했다. #122의 1bde65605d91708cf0e2f1a989a8c14d6c15dd8b가 이미 dev 의존성을 고정했다. 해당 변경을 포함하지 않은 부모에서 분기한 경로에 도구 변동이 재발했다. #123도 두 OS 통과를 확인했다.
+
+[후속 커밋](https://github.com/idmonz/quant_alpha_local_bootstrap/commit/00d6d4e7355ced6b4675230b9edff90525eca59b)은 pyproject.toml의 Ruff 버전 한 줄만 0.16.0으로 고정했다. [기존 Draft PR #124](https://github.com/idmonz/quant_alpha_local_bootstrap/pull/124)에 일반 push 후 [GitHub Actions](https://github.com/idmonz/quant_alpha_local_bootstrap/actions/runs/49084164008) Windows 3.14 및 Ubuntu 3.11에서 compile, pytest, lint를 확인했다. 기존 워크플로의 명시적 lint 경로에는 foundation_units가 없다. 로컬에서 원본 각 단위 루트를 기준으로 PYTHONPATH에 단위 루트와 src를 지정하고 python -B -m pytest -q -p no:cacheprovider tests --tb=short를 실행했다. quant98 15개, quant112 36개, quant123 6개 통과. 수정 커밋에서 이 단위의 소스 변경은 없다.
+
+#96의 결제 차단과 #97의 정확 SHA 오프라인 시험은 별개다. #97 영수증은 PARTIAL_LOCAL_VERIFICATION이며 당시 hosted 복구 증명이 아니다. Lab #50 CRLF 정규화, #83 격리 runner, #84 예약 wake 라우팅, #85 자격 격리, #86 정확한 구성요소 및 게시자 SHA 대조를 확인했다. 당시 #50·84 실패 이력도 유지한다. 현재 hosted 정상인 Quant에 VPS runner를 재설치하지 않았다. VPS 서비스의 현 상태는 미확인이다. 전체 SHA, 변경 경로와 job은 EXACT_SHA_CI_RECEIPT.json에 기록했다.

@@ -1,0 +1,9 @@
+{
+  "affected_returns": 35,
+  "delta_pp": 0.0014570696548643625,
+  "error": 0.0,
+  "interpretation": "Necessary branch sensitivity demonstrated on frozen targets. Original JS unavailable. No tolerance or legacy rule changed.",
+  "max_weight_perturbation": 3.4694469519536144e-19,
+  "reported_magnitude_reproduced": true,
+  "sites": 3
+}

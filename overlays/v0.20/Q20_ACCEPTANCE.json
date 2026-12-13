@@ -1,0 +1,60 @@
+{
+  "artifact": "QFOS Research v0.20 ASTRA",
+  "status": "RESEARCH_OVERLAY_VERIFIED_NO_PROMOTION",
+  "authority": 0,
+  "formal_T1": false,
+  "execution_authority": false,
+  "live": false,
+  "testnet": false,
+  "pool": false,
+  "protected_outcomes_accessed": false,
+  "global_ledger_written": false,
+  "main_modified": false,
+  "raw_in_overlay": false,
+  "performance_scope": "consumed_history_only",
+  "promotions": 0,
+  "parents": {
+    "Q18_files": 557,
+    "Q19_files": 29
+  },
+  "catalog": {
+    "listed": 3008,
+    "eligible": 2964,
+    "utc_days": 119,
+    "raw_batches_verified": 6,
+    "raw_records_verified": 988222,
+    "full_raw_verified": false
+  },
+  "P0": "PASS_LIMITED_TWO_CHAINS",
+  "P1": "STATE_ONLY_DIRECTIONAL_BLOCKED",
+  "P2": "CARRY_HISTORICAL_EXECUTION_UNVERIFIED",
+  "P3": "NO_INCREMENTAL_ACCEPTANCE",
+  "P4": "HISTORICAL_ONLY_GLOBAL_MULTIPLICITY_UNRESOLVED",
+  "C18A": "REPLAY_PARITY_BLOCKED_ORIGINAL_JS_MISSING",
+  "C18A_new_python": "SEPARATE_FROZEN_EDGE_RESEARCH",
+  "historical": {
+    "daily_paths": 920,
+    "daily_intervals_per_path": 1065,
+    "unmatched_controls_and_candidates": 80,
+    "matched_paths": 840,
+    "contrasts": 665,
+    "holm_positive": 0,
+    "carry_paths": 4,
+    "MPC_solves": 5325,
+    "state_model_cells": 64,
+    "blocked_state_cells": 48
+  },
+  "tests": {
+    "Q18": 92,
+    "Q19": 7,
+    "Q20": 13
+  },
+  "unresolved": [
+    "no exact original JS execution trace",
+    "full raw history",
+    "official NA semantics",
+    "PIT historical memberships and simultaneous executable quotes",
+    "global DSR / global selection history",
+    "prospective validation and Quant consent"
+  ]
+}
