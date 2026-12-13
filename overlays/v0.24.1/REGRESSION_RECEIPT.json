@@ -66,13 +66,13 @@
     "ruff": "0.16.0"
   },
   "tested": {
-    "audit_stack.py": "a49528dd8b1e914a22d8fef8916da769d61f2fcdbf4cd9b107a8b38fa48cf5a6",
+    "audit_stack.py": "5cbeb97a6918be5b83edd7e7aabffbcd160c106ad5a4c5e34fa61d8fdbd3af77",
     "breadth.py": "f6f96a5ba6cbeec47872d4f1263e1f04883d569023643ae5c66ec4f20737ff11",
     "export_daily.py": "5544be802a2965f07805d11af876cabbfe46713e52781b7c1a541f3c423ec33e",
     "matrix.py": "d6cc329e442dc22168de9b7e5d3208d839d7c71e07aec17aebf0eee1b7b43f37",
     "replay_stack.py": "1297b7ccb7d86e8504055e538898e16a4ce5778c67b595301ab90390f8f4dd47",
     "stack.py": "6401aaa1183d899ed5f91a79a261d7f92c6a19813eb2a9bd11dc96733ae9c577",
-    "test_stack.py": "2496fdb9850f3c1c81cac63eedcb880e7ab5706d296634367bc156b0437486c5",
+    "test_stack.py": "81f895177f941e8f4e54b7495a5008a4787000a2dd136d95fad18a312f0acac2",
     "validate.py": "aa8bda7ee3f6151a70966bc72e178efa8e4b605555ddd47694a1ffdb45423cb2",
     "verify_stack.py": "74a2640e14493480f4703237018ab6239343ff463ed1b6f00b873729baa16521"
   },
@@ -108,8 +108,20 @@
   "incidents": [
     "First baseline check caught a second cap on already capped A,L. Original Q23 targets restored and verified bitwise before validation.",
     "Import sorting placed parent modules before path initialization. Centralized imports. All aggregate outputs and private tapes reproduced in a fresh directory.",
-    "CPCV 6 inner split attempts lacked required lengths. Omitted only under the locked rule; no outer fold was lost."
+    "CPCV 6 inner split attempts lacked required lengths. Omitted only under the locked rule; no outer fold was lost.",
+    "Root invocation of the test suite identified working-directory-sensitive reads in test_stack.py and audit_stack.py. Resolved relative to the script. All eight documented commands reproduced from root. Explicit first-party Ruff import classification documented."
   ],
   "prior_preserved": true,
-  "authority": 0
+  "authority": 0,
+  "root_commands_passed": [
+    "matrix",
+    "stack",
+    "validate",
+    "breadth",
+    "audit_stack",
+    "export_daily",
+    "test_stack",
+    "replay_stack"
+  ],
+  "hashes_unchanged": 16
 }

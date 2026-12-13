@@ -48,7 +48,7 @@ class Stack(unittest.TestCase):
 
     def test_fold_design(self):
         x = self.m["net"].copy()
-        for f in read("FOLD_AUDIT.json")["folds"][:6]:
+        for f in read(D / "FOLD_AUDIT.json")["folds"][:6]:
             tr = expand(f["train"])
             test = expand(f["test"])
             altered = x.copy()

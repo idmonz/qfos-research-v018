@@ -34,3 +34,12 @@ python -B overlays/v0.24.1/replay_stack.py
 ```
 
 일별 수익률과 기여도는 internal의 STANDALONE_RETURN_MATRIX.csv, INTEGRATED_SLEEVE_CONTRIBUTION_MATRIX.csv, EQ2_ADD_L_INTEGRATED_CONTRIBUTION_MATRIX.csv, NESTED_INTEGRATED_CONTRIBUTION_MATRIX.csv에서 확인한다. 수량·펀딩·비용·일별 자료는 [행렬 계약](ALPHA_RETURN_MATRIX_CONTRACT.json)을 따른다. 검토 ZIP과 Git에는 원자료와 일별 비공개 장부를 포함하지 않았다. 실거래 및 승격 권한은 없다.
+
+
+## 정적 검사
+
+작업 위치에 따라 Ruff가 로컬 모듈의 소속을 다르게 추론한다. 저장소 루트에서는 아래와 같이 지정한다. 아래 명령은 PowerShell 기준이다.
+
+```text
+python -m ruff check --config 'lint.isort.known-first-party=["matrix","stack","validate","breadth","verify_stack"]' (Get-ChildItem -LiteralPath overlays/v0.24.1 -File -Filter '*.py').FullName
+```

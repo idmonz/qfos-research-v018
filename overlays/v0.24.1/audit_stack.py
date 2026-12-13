@@ -212,7 +212,7 @@ def ledger():
         record(x, "parent", "EXACT")
     for x in ["EQ1", "EQ2"]:
         record(x, "C10_channels", "32 fixed path subsets")
-    for x in read("FOLD_TRACE.json"):
+    for x in read(D / "FOLD_TRACE.json"):
         record(
             x["id"],
             "training_or_outer_fold",
@@ -222,11 +222,11 @@ def ledger():
                 "attempts": 0 if "blocked" in x else 35,
             },
         )
-    for x in read("FOLD_AUDIT.json")["folds"]:
+    for x in read(D / "FOLD_AUDIT.json")["folds"]:
         record(x["id"], "nested_selection", x.get("pick", x.get("blocked")))
     for x in csv.DictReader((D / "COST_STRESS.csv").open()):
         record(x["model"], "account", {"scope": x["scope"], "digest": digest(canon(x))})
-    for k, v in read("PORTFOLIO_LEVEL_STATISTICAL_REVIEW.json").items():
+    for k, v in read(D / "PORTFOLIO_LEVEL_STATISTICAL_REVIEW.json").items():
         record(
             k,
             "Diversification Alpha",
