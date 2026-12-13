@@ -1,0 +1,123 @@
+{
+  "version": "Q24S",
+  "status": "LOCKED_EXPLORATORY_ONLY",
+  "locked_utc": "2026-12-13T18:07:52.176334+00:00",
+  "parent": "85dc24dc13c1380ee719bc2efb2306517e4ff5e5",
+  "prior_tail": "01057e4b1770c175cfc4de15d93f08b13b1b157995bb5a4e352f5f86638b8f8e",
+  "authority": {
+    "allocation": 0,
+    "deploy": 0,
+    "live": 0,
+    "order": 0,
+    "position": 0,
+    "promotion": 0,
+    "register": 0,
+    "testnet": 0
+  },
+  "scope": "Explicit user authorization for preregistered exploration on consumed 1065 C8 intervals only. No prospective inference, no selection for production. Keep all Q23 and Q24 decisions. No D, no reversal of A.",
+  "sources": {
+    "overlays/v0.23/experiment.py": "7edec6a6dbaa83aa8da62dea70e72ff5632eda88522c5a12dfee67c793fb8fab",
+    "overlays/v0.23/Q23_VERIFICATION.json": "b39270c5dd0b157e2f9a1ac1c5c7e12502862702b923d480107e311127ac4428",
+    "overlays/v0.23/Q23_MATCHED_CONTROLS.csv": "c290bb5cf69461f5a7db7f36bebefb7d05b907ce27f51566255e60c7ce66d470",
+    "overlays/v0.23/Q23_STATS.json": "a00491039485af87d777f092882f67905d2ac6ac03e19ec8107b3df5b50eda76",
+    "overlays/v0.23/Q23_PREREGISTRATION.json": "344cbe74d7fc063a3c3998a8c8d3eaab49cb1e336a9cda4664ab32a7023d714c",
+    "overlays/v0.24/Q24_VERIFICATION.json": "dd9a6ca6f606f88adb8a05123075955cb08cf8ace99677bdeb1cede3983eef57",
+    "overlays/v0.24/Q24_LOCAL_TRIAL_LEDGER.jsonl": "ce405eb19c7cf0a56583fb20ab99990c4ddbf3a2cfe5867397faa13dd10f063e",
+    "overlays/v0.24/METHODOLOGY_MAP.json": "94cb0efa25edebe35d854aeccc2088372a434785ae8312294f3ec8ddb19b8f65",
+    "overlays/v0.22/account.py": "be693caeaa2176d13a43e9bc2d1cff265521b2e32689eac8a715aab408c1a06b",
+    "overlays/v0.22/Q22_SOURCE_LOCK.json": "4733966ce0de9bb223b8305ef26025310cbdb51fa198a974c9b4f6a7f88ec8a8",
+    ".qfos_v021_work/parent/package/code/economic_diagnostics.py": "c29f3bc7c3e26c38cf62c496392863be83f8f4f9d32d8bbda39177d276ef8485",
+    ".qfos_v021_work/parent/package/code/governance_v12.py": "a23dd698d6b49172391f4e2ee245666b9dc89e78598e5614e6855b493e2153e4",
+    ".qfos_v021_work/parent/package/code/c10_attribution.py": "7c55526069d79764ba93dc39b97d96928dc8da8761c39ac91c42b82083db1a7b",
+    ".qfos_v021_work/parent/package/code/c7_replay_v11.py": "b4bf0a14189336a5781de10a257b6832a39d2afe6cb68e2534533dd75e3004b3",
+    ".qfos_v021_work/parent/package/code/dataset_v11.py": "acf5d50fa7f255280726020f16092b096615ed04efc9a6bd09a679f8bd541821"
+  },
+  "universe": "C8 8 USDT perpetuals; reconstructed original 2024-01-01 through 2026-12-01 terminal open. Daily previous signal-day open using strictly completed inputs. No imputation.",
+  "roles": {
+    "Return Alpha": [
+      "arithmetic annual net delta pp >=1",
+      "Sharpe delta lower bound > -0.10 and MDD increase <=1pp"
+    ],
+    "Diversification Alpha": [
+      "net Sharpe delta >=0.10",
+      "annual paired net delta lower bound > -1 pp and MDD increase <=1pp"
+    ],
+    "Hedge Sleeve": [
+      "relative reduction of worst 5% daily expected shortfall >=10%",
+      "annual net lower > -1pp and MDD increase <=0"
+    ],
+    "Execution Overlay": [
+      "relative turnover reduction >=10%",
+      "annual net lower > -1pp and MDD increase <=1pp"
+    ],
+    "Capital Efficiency Sleeve": [
+      "annual net pp per mean gross improvement >=1",
+      "annual net lower > -1pp, forecast risk and gross matched within 1e-10 and MDD increase <=1pp"
+    ]
+  },
+  "test": "Diversification only in this family. Other roles reserved, no reassignment. Every role uses synchronized circular 7/14/28 day 19999 draws, 14 primary, percentile 95% lower >0 primary endpoint each block, centered two-sided plus-one Holm .05 over all registered hypotheses; lower bounds for noninferiority in all blocks. Frozen role minima plus no change to promotion. Seed 240610+block.",
+  "hypothesis": "Independent inventory, overreaction, trend and funding shocks may reduce net covariance drag. Risk is crowding and order turnover. Compare every chronological stage/policy to simultaneously reset EQ2. 35 plus one nested selector = 36 Holm slots incl duplicates or blocked at p=1. Require Sharpe advantage positive under roundtrip 40bp, additional one-way 3bp, additional day, best relative day/month and best single position episode removal. Compare EQ1, stage EW descriptively. No post hoc metric switching.",
+  "names": [
+    "trend",
+    "momentum2",
+    "funding2",
+    "reversal2",
+    "shock",
+    "mean_reversion",
+    "breakout",
+    "L",
+    "A",
+    "momentum1",
+    "funding1",
+    "reversal1"
+  ],
+  "family": [
+    "trend",
+    "relative_momentum",
+    "carry",
+    "reversion",
+    "shock",
+    "reversion",
+    "trend",
+    "lottery",
+    "downside",
+    "relative_momentum",
+    "carry",
+    "reversion"
+  ],
+  "mechanisms": [
+    "directional persistence, slow hedging",
+    "relative trend chasing",
+    "leveraged funding imbalance, short squeeze",
+    "temporary price pressure",
+    "volume liquidation absorption",
+    "oversold inventory",
+    "range exit and slow hedging",
+    "rare jump demand, squeeze",
+    "crash insurance, loss beta",
+    "same momentum rank narrower",
+    "same funding rank narrower",
+    "same reversal rank narrower"
+  ],
+  "stages": [
+    1,
+    3,
+    5,
+    10,
+    12
+  ],
+  "policies": [
+    "EW",
+    "IVOL",
+    "FAMILY",
+    "CLUSTER",
+    "SHRINK",
+    "ERC",
+    "HRP"
+  ],
+  "rules": "Unscaled raw C7 family lines before /7; separately cap each by original signal 60d covariance and gross. L,A frozen Q23 standalone. Net weighted targets with same downcap. Flat initially, terminal liquidation. 10000, 10bp RT, no OPEX. Eligibility train >=120 observations and positive sample sd; no replacement on missing values. Start trend, then smallest average absolute net correlation to chosen, prefer as-yet absent families, fixed id-order ties. Refit per split. Equal dollars; inverse sd; equal per economic group; equal per average linkage cluster cut sqrt(n) rounded up; fixed .5 diagonal shrink long-only minimum variance; ERC on same shrink; HRP single linkage bisect inverse variance subcluster risk. 1 sleeve is identity. No parameter fitting outside split.",
+  "walk": "First 285 observations warmup then 6 contiguous 130 day tests. Train expanding ending two rows before test. Inner two 56 day forward validations ending at train end, same gap. Select policy and stage on pooled inner net Sharpe, fixed stage then policy tie break. Refit estimates on outer train. One continuous outer ledger across 780 days incl reallocation, no resetting folds. Histories for dependence exclude artificial final exit. Extra delay uses prior target, initial zero.",
+  "cpcv": "Historical sensitivity only. Six full-calendar near-equal groups, each pair test. Purge and embargo 98 days before and after held intervals. Refit ranking and all allocations inside outer and inner training only. Inner leave one remaining original group out with same exclusion, require >=120 training days and >=40 validation days. Independent start and exit per contiguous segment. If insufficient record blocked. Select among all stages and policies via pooled inner net Sharpe and evaluate outer refit. Future training possible. Unbounded state in inherited signals prevents claim of independent purging. Do not pool overlapping tests as independent.",
+  "audit": "Reproduce historical books and signed fee allocation. L bridge at EQ2 via five C10 Shapley channels: base price resizing, L price, funding, pre-cross fee change, incremental two-sleeve netting. No second credit. Compare pre-existing risk and gross matches. Rolling 90 days, downside on equal-asset net market negative, residual BTC and alt-minus-BTC contemporaneous, top 5% losses joint conditional frequency, underwater Jaccard. Entropy rank on correlation and covariance and family-averaged returns. Descriptive only. No claim that dimension equals independent bets.",
+  "statistics": "HAC lag14, best trade = largest positive continuous same-sign asset episode net PnL contribution in daily NAV units; removal holds realized path fixed. DSR, Harvey-Liu global haircut, global PBO unknown. Local CSCV on unique chronological columns only, 10 blocks sensitivity. Failed, diagnostic, control and blocked paths recorded. Do not change family after observing outcomes."
+}
