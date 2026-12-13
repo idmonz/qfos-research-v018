@@ -1,0 +1,82 @@
+{
+  "observed_utc": "2026-12-13T12:57:34.432931+00:00",
+  "delta": {
+    "btc": {
+      "branch_count": 11,
+      "open_count": 6,
+      "new_heads": {},
+      "removed_heads": [],
+      "changed_heads": {},
+      "new_prs": {},
+      "no_longer_open": [],
+      "open_head_drift": {}
+    },
+    "evidence": {
+      "branch_count": 1,
+      "open_count": 0,
+      "new_heads": {},
+      "removed_heads": [],
+      "changed_heads": {},
+      "new_prs": {},
+      "no_longer_open": [],
+      "open_head_drift": {}
+    },
+    "fast": {
+      "branch_count": 20,
+      "open_count": 16,
+      "new_heads": {},
+      "removed_heads": [],
+      "changed_heads": {},
+      "new_prs": {},
+      "no_longer_open": [],
+      "open_head_drift": {}
+    },
+    "lab": {
+      "branch_count": 61,
+      "open_count": 10,
+      "new_heads": {},
+      "removed_heads": [],
+      "changed_heads": {},
+      "new_prs": {},
+      "no_longer_open": [],
+      "open_head_drift": {}
+    },
+    "quant": {
+      "branch_count": 109,
+      "open_count": 70,
+      "new_heads": {},
+      "removed_heads": [],
+      "changed_heads": {},
+      "new_prs": {},
+      "no_longer_open": [],
+      "open_head_drift": {}
+    },
+    "research": {
+      "branch_count": 8,
+      "open_count": 1,
+      "new_heads": {
+        "research/v024-portfolio": "b2f0fe8aad519f6c5756943b8ae42f274a669c5c"
+      },
+      "removed_heads": [],
+      "changed_heads": {
+        "main": "1d4637188517f76a8bbe99d76d88a3ef153ffb3d"
+      },
+      "new_prs": {
+        "7": "b2f0fe8aad519f6c5756943b8ae42f274a669c5c"
+      },
+      "no_longer_open": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "open_head_drift": {}
+    }
+  },
+  "branches": 210,
+  "open_prs": 103,
+  "originals_reachable": true,
+  "original_branches_removed": 0
+}

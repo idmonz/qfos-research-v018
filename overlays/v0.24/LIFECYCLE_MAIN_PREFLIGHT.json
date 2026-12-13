@@ -1,0 +1,373 @@
+{
+  "original_sha": "789ae30801ad418b672cb60fbb31553d378726b9",
+  "head": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+  "head_tree": "0ca7b2d7b2332d4315cfff0d9eacc951321c1945",
+  "original_entries": 559,
+  "cumulative_entries": 777,
+  "preserved_mode_and_blob": true,
+  "local_merge_tree_matches": true,
+  "commits": [
+    "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "f5cbf173ac594ca1aabe9e59d80cbd6ce84038af",
+    "ccad122955e983a8297c0304513c03f48e332876",
+    "965b8a491e0c0738b587bb36e56870b14fdb993b",
+    "4ed499b07250dad026602252f1c43628d668c3bf",
+    "6938780b6242e6ccee0806838df5a73c50212b87",
+    "f5f7667fad0463bc5789faf1b7214bd66fff7efc",
+    "1c5da77f7c30f7c7fa8ad80465b20eedde1da8eb",
+    "f0e6df770a1091855384faceb29136125b3b9143",
+    "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+  ],
+  "diff": 218,
+  "intermediate_versions": 223,
+  "historical_edits": {
+    "overlays/v0.23/refresh.py": [
+      "e201293aba4acb60aa3bd45c8c09020997078084",
+      "dcadf0d4f3ba17b3874d1e707bafc698381e6b20"
+    ],
+    "overlays/v0.23/GIT_RESEARCH_GRAPH.json": [
+      "0f3a69d41eaf29c9d8913e1232ef359bf7d92f73",
+      "eab09102ce8240d3636c280a48283302691c8793"
+    ],
+    "overlays/v0.23/QFOS_RESEARCH_FRONTIER_INDEX.json": [
+      "c3c4f15e8843d7a203135d5fbb5fc8eb6306bcf2",
+      "9cee5b0190e7dfd1caec5aa92738830053065d14"
+    ],
+    "overlays/v0.23/frontier.py": [
+      "2b711d31b7b93602e992b275c619ce796870f867",
+      "2c6685fdf32fbf39987a8e96b34b858410f314de"
+    ],
+    "overlays/v0.23/memory.py": [
+      "0e3f00b0b0b81380e48042314f0956e81fa86469",
+      "286b53cb439cd0378dc04e81565849ba99e15ede"
+    ]
+  },
+  "Q21": {
+    "published_review_files": 34,
+    "internal_only": "e2c7c73b4384f78d8449a2f2bfb1e5db3697b61c",
+    "internal_ancestor": false
+  },
+  "pinned_PRs": [
+    {
+      "pr": 1,
+      "head": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+      "parent_pr_head": "789ae30801ad418b672cb60fbb31553d378726b9",
+      "tree": "b7803a8a3f8e1d717ca5c59bf58be04b3b6712d3",
+      "files": 29,
+      "draft": false,
+      "base": "main",
+      "branch": "research/v019-vault-bridge"
+    },
+    {
+      "pr": 2,
+      "head": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+      "parent_pr_head": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+      "tree": "2587e3ce04e70c9aabd60db7ac0dd20d149193b3",
+      "files": 44,
+      "draft": false,
+      "base": "research/v019-vault-bridge",
+      "branch": "research/v020-astra"
+    },
+    {
+      "pr": 3,
+      "head": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+      "parent_pr_head": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+      "tree": "85fee5380aa6d8278a8bce32bab5d14563dc447a",
+      "files": 34,
+      "draft": true,
+      "base": "research/v020-astra",
+      "branch": "research/v021-review"
+    },
+    {
+      "pr": 4,
+      "head": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+      "parent_pr_head": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+      "tree": "fa7f79041876faed0a2e2651ae18eec55228eea0",
+      "files": 14,
+      "draft": true,
+      "base": "research/v021-review",
+      "branch": "research/foundation-r1"
+    },
+    {
+      "pr": 5,
+      "head": "6938780b6242e6ccee0806838df5a73c50212b87",
+      "parent_pr_head": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+      "tree": "ccb85f60e1831b4090a5fcddd5b7b1948d6951a2",
+      "files": 51,
+      "draft": true,
+      "base": "research/foundation-r1",
+      "branch": "research/v022-convergence"
+    },
+    {
+      "pr": 6,
+      "head": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+      "parent_pr_head": "6938780b6242e6ccee0806838df5a73c50212b87",
+      "tree": "0ca7b2d7b2332d4315cfff0d9eacc951321c1945",
+      "files": 46,
+      "draft": true,
+      "base": "research/v022-convergence",
+      "branch": "research/v023-frontier"
+    }
+  ],
+  "tag_plan": {
+    "research/v0.19": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "research/v0.20": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "research/v0.21-review": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "research/v0.21-foundation-r1": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "research/v0.22": "6938780b6242e6ccee0806838df5a73c50212b87",
+    "research/v0.23": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+  },
+  "scan": {
+    "zip_readback": [
+      {
+        "path": "overlays/v0.22/QFOS_v022_Convergence_Review.zip",
+        "sha256": "64b37a03ea4c2951545436d19e77dba93492b3fe38bf77d9e94f870a309dc31e",
+        "matches": 49
+      },
+      {
+        "path": "overlays/v0.23/QFOS_v023_Frontier_Review.zip",
+        "sha256": "8ffd841a4f0b1ddaeb9c64cdcde646ba52cbf5230157337c9d4255c5d596f754",
+        "matches": 43
+      }
+    ],
+    "hits_without_values": [
+      {
+        "path": "overlays/v0.19/receipts/q18_regression.log",
+        "category": "windows_profile",
+        "count": 2
+      }
+    ],
+    "scope": "Changed text including historical versions and both ZIPs. Pattern scan only. No permission to redistribute third-party data; no sealed blob reads."
+  },
+  "github": {
+    "repo": "qfos-research-v018",
+    "checked": "2026-12-13T12:50:44.439790+00:00",
+    "private": true,
+    "default_branch": "main",
+    "archived": false,
+    "allow_merge_commit": true,
+    "allow_squash_merge": true,
+    "allow_rebase_merge": true,
+    "delete_branch_on_merge": false,
+    "allow_auto_merge": false,
+    "has_pages": false,
+    "branches": {
+      "main": {
+        "sha": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "protected": false
+      },
+      "research/foundation-r1": {
+        "sha": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+        "protected": false
+      },
+      "research/v019-vault-bridge": {
+        "sha": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+        "protected": false
+      },
+      "research/v020-astra": {
+        "sha": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+        "protected": false
+      },
+      "research/v021-review": {
+        "sha": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+        "protected": false
+      },
+      "research/v022-convergence": {
+        "sha": "6938780b6242e6ccee0806838df5a73c50212b87",
+        "protected": false
+      },
+      "research/v023-frontier": {
+        "sha": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "protected": false
+      }
+    },
+    "prs": {
+      "6": {
+        "base": "research/v022-convergence",
+        "head": "research/v023-frontier",
+        "base_sha": "6938780b6242e6ccee0806838df5a73c50212b87",
+        "head_sha": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+        "draft": true,
+        "state": "open",
+        "merged": false,
+        "source_repo": "idmonz/qfos-research-v018"
+      },
+      "5": {
+        "base": "research/foundation-r1",
+        "head": "research/v022-convergence",
+        "base_sha": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+        "head_sha": "6938780b6242e6ccee0806838df5a73c50212b87",
+        "draft": true,
+        "state": "open",
+        "merged": false,
+        "source_repo": "idmonz/qfos-research-v018"
+      },
+      "4": {
+        "base": "research/v021-review",
+        "head": "research/foundation-r1",
+        "base_sha": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+        "head_sha": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+        "draft": true,
+        "state": "open",
+        "merged": false,
+        "source_repo": "idmonz/qfos-research-v018"
+      },
+      "3": {
+        "base": "research/v020-astra",
+        "head": "research/v021-review",
+        "base_sha": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+        "head_sha": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+        "draft": true,
+        "state": "open",
+        "merged": false,
+        "source_repo": "idmonz/qfos-research-v018"
+      },
+      "2": {
+        "base": "research/v019-vault-bridge",
+        "head": "research/v020-astra",
+        "base_sha": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+        "head_sha": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+        "draft": false,
+        "state": "open",
+        "merged": false,
+        "source_repo": "idmonz/qfos-research-v018"
+      },
+      "1": {
+        "base": "main",
+        "head": "research/v019-vault-bridge",
+        "base_sha": "789ae30801ad418b672cb60fbb31553d378726b9",
+        "head_sha": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+        "draft": false,
+        "state": "open",
+        "merged": false,
+        "source_repo": "idmonz/qfos-research-v018"
+      }
+    },
+    "rulesets": {
+      "http_error": "403"
+    },
+    "workflow_count": 0,
+    "workflow_files": [],
+    "protection": {
+      "http_error": "403"
+    },
+    "effective_rules": {
+      "http_error": "403"
+    },
+    "deployments": 0,
+    "environments": 0,
+    "hooks": [],
+    "tags": {
+      "v0.18": "789ae30801ad418b672cb60fbb31553d378726b9"
+    },
+    "release": [
+      "v0.18"
+    ],
+    "pages": {
+      "http_error": "404"
+    },
+    "pr_detail": {
+      "1": {
+        "mergeable": true,
+        "mergeable_state": "clean",
+        "merged": false,
+        "draft": false,
+        "state": "open",
+        "changed_files": 29,
+        "additions": 5110,
+        "deletions": 0
+      },
+      "2": {
+        "mergeable": true,
+        "mergeable_state": "clean",
+        "merged": false,
+        "draft": false,
+        "state": "open",
+        "changed_files": 44,
+        "additions": 6202,
+        "deletions": 0
+      },
+      "3": {
+        "mergeable": true,
+        "mergeable_state": "clean",
+        "merged": false,
+        "draft": true,
+        "state": "open",
+        "changed_files": 34,
+        "additions": 2575,
+        "deletions": 0
+      },
+      "4": {
+        "mergeable": true,
+        "mergeable_state": "clean",
+        "merged": false,
+        "draft": true,
+        "state": "open",
+        "changed_files": 14,
+        "additions": 1482,
+        "deletions": 0
+      },
+      "5": {
+        "mergeable": true,
+        "mergeable_state": "clean",
+        "merged": false,
+        "draft": true,
+        "state": "open",
+        "changed_files": 51,
+        "additions": 2949,
+        "deletions": 0
+      },
+      "6": {
+        "mergeable": true,
+        "mergeable_state": "clean",
+        "merged": false,
+        "draft": true,
+        "state": "open",
+        "changed_files": 46,
+        "additions": 3400,
+        "deletions": 0
+      }
+    },
+    "compare": {
+      "ahead": 13,
+      "behind": 0,
+      "count": 13,
+      "files_by_status": {
+        "added": 218
+      }
+    }
+  },
+  "private_feature_note": "403 feature unavailable on current private plan for protection, rulesets, effective rules. Branch API protected=false. Verify again before any write.",
+  "consumer_sources": {
+    "btc": {
+      "boundary_hash": "669beeffd448bbc5b3ab6fb4e6b1ef2432022a8c2bf3aa132044ee448827e693",
+      "matching_documents": 0
+    },
+    "evidence": {
+      "boundary_hash": "9227bf8207fddf3f48a61ed8ed3cb354bfcfeb388925d0ef14ce070a94ec1aa0",
+      "matching_documents": 0
+    },
+    "fast": {
+      "boundary_hash": "00a1438bc3e8111081b9abfb91fb751f3c50b539c0ec9ec0bce4f5150fe0c0b6",
+      "matching_documents": 0
+    },
+    "lab": {
+      "boundary_hash": "982d78d101e1645bf87d66c7ba4609fb68d3e12e660e72ee00b5e052d625b47d",
+      "matching_documents": 0
+    },
+    "quant": {
+      "boundary_hash": "111803c0e1cd096495e63dadd4f4b823aa9e5caa81bf125fd0a497498bc33f9f",
+      "matching_documents": 0
+    },
+    "research": {
+      "boundary_hash": "a294dd985c863b089d45f612f75348883ff10c9fcec185fe48835668816f8377",
+      "matching_documents": 0
+    }
+  },
+  "VPS": "UNKNOWN",
+  "requested": "one cumulative PR6 merge preserving ancestry, conditional stale PR closure, optional pinned tags. No branch deletion",
+  "writes": 0
+}

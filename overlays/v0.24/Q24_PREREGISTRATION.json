@@ -1,0 +1,54 @@
+{
+  "parent": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+  "locked": "2026-12-13T12:53:42.595376+00:00",
+  "source": {
+    "overlays/v0.23/experiment.py": "7edec6a6dbaa83aa8da62dea70e72ff5632eda88522c5a12dfee67c793fb8fab",
+    "overlays/v0.23/Q23_PREREGISTRATION.json": "344cbe74d7fc063a3c3998a8c8d3eaab49cb1e336a9cda4664ab32a7023d714c",
+    "overlays/v0.23/Q23_VERIFICATION.json": "b39270c5dd0b157e2f9a1ac1c5c7e12502862702b923d480107e311127ac4428",
+    "overlays/v0.23/Q23_LOCAL_TRIAL_LEDGER.jsonl": "751d4286c549daab5bfba78fb70b6434bcf3ad5596d584b24d08aea5305ce16d",
+    "overlays/v0.23/Q23_STATS.json": "a00491039485af87d777f092882f67905d2ac6ac03e19ec8107b3df5b50eda76",
+    "overlays/v0.22/account.py": "be693caeaa2176d13a43e9bc2d1cff265521b2e32689eac8a715aab408c1a06b",
+    "overlays/v0.22/Q22_SOURCE_LOCK.json": "4733966ce0de9bb223b8305ef26025310cbdb51fa198a974c9b4f6a7f88ec8a8",
+    ".qfos_v021_work/parent/package/code/c12_portfolio.py": "45faf8617112fdb44eefa9bf73cff10fb658fdf996f206b2fc93fffb905418ac",
+    ".qfos_v021_work/parent/package/code/c12b_execution.py": "1274af8be18066f9ccc73c96066c0729439d14e7b876a6f5e6ebbc5cd8305000",
+    ".qfos_v021_work/parent/package/code/c7_replay_v11.py": "b4bf0a14189336a5781de10a257b6832a39d2afe6cb68e2534533dd75e3004b3",
+    ".qfos_v021_work/parent/package/code/dataset_v11.py": "acf5d50fa7f255280726020f16092b096615ed04efc9a6bd09a679f8bd541821"
+  },
+  "historical_inputs": "C8 8 USDT perpetuals. UTC [2024-01-01,2026-12-01) 1065 daily intervals. Q22_SOURCE_LOCK hashes, 1 day lag after signal open, prior closes only, open-next open, settling (open,next] before next rebalance. Zero starting position. No new observations or official authority.",
+  "duplicate_search": {
+    "n": 64,
+    "pattern": "liquidity.beta|liquidity.covar|liquidity.commonality|유동성.{0,4}(베타|동조)|유동성.?공통|illiquidity.beta|liquidity.dry|pastor.stambaugh",
+    "hits": 0,
+    "sources_digest": "b7101e4c0aba76a2f3e643b2ddf9e1ae2ca9601e77daec5b204e073fdd52e79c",
+    "prior": "C5 F02 funding acceleration negative. C11-01 / C12 variability of own illiquidity and volume reversal rejected. Q23 L and A frozen. D is a co-movement risk premium, not the own level. No claim of global novelty."
+  },
+  "hypotheses": {
+    "D": "Assets whose returns fall when marketwide turnover dries up may be discounted by traders needing liquidity; bear common inventory and squeeze risk. Each Monday t, regress each asset daily log return on intercept, leave-own-out average log return, absolute value thereof, and leave-own-out median of log(quote volume/quote volume 7 days earlier), prior 90 completed days. Highest two volume coefficients long, lowest two short, 0.25 each. Project out intercept and prior 60d equal-market beta, normalize L1 to 1, weekly hold signal, daily downcap forecast 6% gross 1. Not trade or order-book liquidity.",
+    "ADD": "7/8 original EQ1 or EQ2 plus 1/8 D, net in same account. Test dilution and opportunity cost.",
+    "RB": "Reduce issuer exposure concentration. Within long and short separately, replace sizes by sqrt(original absolute weight / 60d asset sigma), normalized to original leg. Downcap portfolio at 6% forecast and gross 1. Compare to base and min gross / min forecast risk controls separately.",
+    "J": "Joint control at identical forecast variance, gross and net. For every same-sign nonzero pair i<j reflect w along d=e_i-e_j using alpha=-2*d^T S w/(d^T S d); keep strictly same signs. Include unmodified target. Select lowest Herfindahl of absolute weight times individual sd, stable first on ties. No return ranking. Test ex post absolute covariance contribution concentration net of costs.",
+    "BAND": "Reuse C12B fixed 0.005 same sign quantity hold, with cap override on RB only, compare RB. Never trade through zero. No threshold search."
+  },
+  "families": {
+    "income": [
+      "D",
+      "EQ1_ADD",
+      "EQ2_ADD"
+    ],
+    "concentration": [
+      "EQ1_RB",
+      "EQ2_RB",
+      "EQ1_J",
+      "EQ2_J"
+    ],
+    "execution": [
+      "EQ1_BAND",
+      "EQ2_BAND"
+    ]
+  },
+  "metrics": "All effects oriented larger better. D vs zero and ADD vs EQ: arithmetic paired annual pp target >=1. Risk RB/J vs source EQ: realized abs Euler variance-share HHI reduction >=0.02. BAND vs RB: annual turnover reduction >=10% relative. All improvements require Holm over all nine two-sided p<.05 and 7/14/28d nominal 95% lower bounds >0. Risk and execution also require net paired lower > -1pp for every block and MDD worsening <=1pp; income positive after deleting best month. For all, require positive endpoint and annual pp > -1 (income >0) under 40bp and extra-day delay. No promotion.",
+  "stats": "paired calendar circular block bootstrap 19999 draws, primary 14d, 7/28 sensitivity, seed 24001213+length, centered two-sided plus one, percentile intervals. Bonferroni alpha .05/9, approximate 80% MDE using bootstrap SE. Hold blocked slots p=1. No period tuning. Absolute covariance shares normalized across 8 assets on daily marked price+funding-fee-allocated returns before common OPEX. No global independent test count.",
+  "cost": "1k and 10k USDT x 0/5/10 USDT fund monthly at first open x 0/10/20/40 bp roundtrip. Primary 10k 0 10. Extra lag day or extra one-way 1bp spread+2bp slippage diagnostics only. 1x reserve proxy, flat yield, terminal close, no round lot assumption.",
+  "stops": "12GiB floor, missing clocks or unknown prices block affected path. Cash identity 1e-7 USD, cap and paired exposure residuals 1e-10, qty 1e-9. Preserve all trials. Same historical sample. U09/U10 and real account deployment remain blocked.",
+  "command": "python -B portfolio24.py && python -B audit24.py"
+}

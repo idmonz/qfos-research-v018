@@ -1,0 +1,91 @@
+{
+  "btc": {
+    "original_bundle": "9c97940cd587734c02d6c05825f931757bcdbec358f18d45973b0b52ecdbfa47",
+    "original_ref_count": 86,
+    "rechecked_pinned_commits": 10,
+    "original_receipt": "007447721b270c362ad8f200f18f8e067a7925b64431b663e352b594b85eb8da",
+    "fresh_full_unpack": false,
+    "review_bundle": "cecb4463d1775f1d5361ac7bc643339920174186440256351744be99707ee784",
+    "review_commit": "7e25980c7fa44f18d9308cd7ac48e9344e5abc6e",
+    "review_tree": "b9bf564cf61278d3f6b77d8316b4441ed3e65559",
+    "unique_pins": 11,
+    "status": "PASS"
+  },
+  "evidence": {
+    "original_bundle": "c662269b97504a1c56fd34ce021869bae2529db0db7b5e61bfc7f0df37827b2d",
+    "original_ref_count": 1,
+    "rechecked_pinned_commits": 1,
+    "original_receipt": "390ed9b4b1eaf44edd0ded610a7eea3202e2edc8f97f5cd27274dd423d0c1e68",
+    "fresh_full_unpack": false,
+    "unique_pins": 1,
+    "status": "PASS"
+  },
+  "fast": {
+    "original_bundle": "69b3782b8c42f9e3bfb8a78bd88f1ddd9dc3ee55c6e367f6d69e2f7d45320c7e",
+    "original_ref_count": 155,
+    "rechecked_pinned_commits": 19,
+    "original_receipt": "c0a16892bb46536dea45859a331f311a98149100cc15a1379c0f08d36d8c645e",
+    "fresh_full_unpack": false,
+    "review_bundle": "0f244ff02f55d5d76b6faf5beedf8ab0bf18c237c3960436babda6f6b0a3b7fe",
+    "review_commit": "2ed44f1d6da921be993cb90707ad8527ea47277d",
+    "review_tree": "7f57432e13f5a5ffd316cd119f9a4341de873e14",
+    "unique_pins": 20,
+    "status": "PASS"
+  },
+  "lab": {
+    "original_bundle": "cdf60e9d1189ec1ff171b0476b9f90ff577087581c50109c17fc0d8f52b066da",
+    "original_ref_count": 828,
+    "rechecked_pinned_commits": 60,
+    "original_receipt": "3d12c0735684c4d48f1cc586d169abfb9c58b645c92f91a83306f804848c1c0c",
+    "fresh_full_unpack": false,
+    "review_bundle": "5430f6c1094404c9954b53d73d7b6cf5999f7ed9606b3fcf2b371470e9ab55b9",
+    "review_commit": "c645070d0f38485d85f0a730bbb1668715afa4f6",
+    "review_tree": "531de3fe55f3dff071bfb8b850fa39f1f996a800",
+    "unique_pins": 61,
+    "status": "PASS"
+  },
+  "quant": {
+    "original_bundle": "62a57173114ca9d788df0c2a97d1e14f877a1df7708c726b98da2215de4ce964",
+    "original_ref_count": 922,
+    "rechecked_pinned_commits": 108,
+    "original_receipt": "047e2790735bbab9e7905ac9f6e20e1ad0b38a3cc546b7ed6fc5b098b1a41b19",
+    "fresh_full_unpack": false,
+    "review_bundle": "ae4999b1cffeee43dbb9189774f38688f56b98de77ce9a7775f041177e28239d",
+    "review_commit": "31d8365704a875c308ee0142b900f65e38c1fe2b",
+    "review_tree": "e57f1eab9f9869ab9b365c647869ddc843f60e18",
+    "delta_name": "quant-post-foundation.bundle",
+    "base": "31d8365704a875c308ee0142b900f65e38c1fe2b",
+    "delta_ref": "refs/heads/integration/research-foundation",
+    "delta_head": "00d6d4e7355ced6b4675230b9edff90525eca59b",
+    "delta_sha256": "182eddddb55fbc29586a974e57cbceafa3058a5ac2401cc72dd97aa97699f848",
+    "delta_bytes": 709,
+    "recovered_trees": {
+      "00d6d4e7355ced6b4675230b9edff90525eca59b": "340fbaab3a3ffac9ae6dbb916f9c5fb2b6bf2be2"
+    },
+    "delta_ancestry": "PASS",
+    "unique_pins": 109,
+    "status": "PASS"
+  },
+  "research": {
+    "original_bundle": "c952132c778dae6f755dc63dcc367361d8978b3eb9f5ff906ac52a1512ff028b",
+    "original_ref_count": 22,
+    "rechecked_pinned_commits": 3,
+    "original_receipt": "da2a0418db8b22b267ecf1fbcb7099c358a0acfa339d46aef50b775d0b7b2e06",
+    "fresh_full_unpack": false,
+    "delta_name": "research-post-foundation.bundle",
+    "base": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "delta_ref": "refs/heads/research/v023-frontier",
+    "delta_head": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+    "delta_sha256": "67895952aa4d615b3e7ec94f716d68f98715c74a43500d2aa1a9db9b09190036",
+    "delta_bytes": 2058452,
+    "recovered_trees": {
+      "456f976d92ab1b0804a97d82c8d3fc4752559e7d": "fa7f79041876faed0a2e2651ae18eec55228eea0",
+      "6938780b6242e6ccee0806838df5a73c50212b87": "ccb85f60e1831b4090a5fcddd5b7b1948d6951a2",
+      "a12f9e68720035dd18e66dccc00eca8822a3d1a2": "85fee5380aa6d8278a8bce32bab5d14563dc447a",
+      "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742": "0ca7b2d7b2332d4315cfff0d9eacc951321c1945"
+    },
+    "delta_ancestry": "PASS",
+    "unique_pins": 7,
+    "status": "PASS"
+  }
+}

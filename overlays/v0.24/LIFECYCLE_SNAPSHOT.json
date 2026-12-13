@@ -1,0 +1,152 @@
+{
+  "repositories": {
+    "btc": {
+      "repo": "btc_deterministic_trader",
+      "checked": "2026-12-13T12:50:41.477344+00:00",
+      "private": true,
+      "workflow_count": 1,
+      "rulesets": {
+        "http_error": "403"
+      },
+      "branch_count": 11,
+      "open_count": 6,
+      "default": "main",
+      "prior_cleanup_review": [
+        "codex/qfos-v2-execution-alignment",
+        "codex/v0623-r1-shadow-evidence",
+        "codex/v0623-scenario-evidence-audit"
+      ],
+      "default_sha": "76fb507d4d9d3c3687a792764ae3487564ddd3e0",
+      "unchanged_since_Q23_except_final_SHA": true
+    },
+    "evidence": {
+      "repo": "qfos_research_evidence",
+      "checked": "2026-12-13T12:50:41.558691+00:00",
+      "private": true,
+      "workflow_count": 0,
+      "rulesets": {
+        "http_error": "403"
+      },
+      "branch_count": 1,
+      "open_count": 0,
+      "default": "main",
+      "prior_cleanup_review": [],
+      "default_sha": "abc7f7ea145b9b82a5354b3c7e36f19a91a652e2",
+      "unchanged_since_Q23_except_final_SHA": true
+    },
+    "fast": {
+      "repo": "binance_fast_bot_lab",
+      "checked": "2026-12-13T12:50:41.545551+00:00",
+      "private": true,
+      "workflow_count": 2,
+      "rulesets": {
+        "http_error": "403"
+      },
+      "branch_count": 20,
+      "open_count": 16,
+      "default": "main",
+      "prior_cleanup_review": [
+        "research/mr-v1-usdc-portability",
+        "research/regime-allocation-feasibility"
+      ],
+      "default_sha": "d77b7375568bba06ca7191906eb39a63cff13425",
+      "unchanged_since_Q23_except_final_SHA": true
+    },
+    "lab": {
+      "repo": "qfos_alpha_research_lab",
+      "checked": "2026-12-13T12:50:41.495981+00:00",
+      "private": true,
+      "workflow_count": 41,
+      "rulesets": {
+        "http_error": "403"
+      },
+      "branch_count": 61,
+      "open_count": 10,
+      "default": "main",
+      "prior_cleanup_review": [
+        "codex/qfos-main-scheduler-pathfix-v1",
+        "codex/qfos-main-single-scheduler-v1"
+      ],
+      "default_sha": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "unchanged_since_Q23_except_final_SHA": true
+    },
+    "quant": {
+      "repo": "quant_alpha_local_bootstrap",
+      "checked": "2026-12-13T12:50:41.538685+00:00",
+      "private": true,
+      "workflow_count": 39,
+      "rulesets": {
+        "http_error": "403"
+      },
+      "branch_count": 109,
+      "open_count": 70,
+      "default": "main",
+      "prior_cleanup_review": [
+        "agent/af0-af1a-pine-contracts",
+        "agent/af1b-pine-contracts",
+        "agent/af1c-reselection",
+        "agent/af2-cleanroom-ports",
+        "agent/af2b-port",
+        "agent/af2b-prereg",
+        "agent/af2c-parity",
+        "agent/af3-walk-forward",
+        "agent/alpha-opportunity-v3",
+        "agent/alpha-research-factory-v1",
+        "agent/alpha-screen-v3",
+        "agent/cheap-screen-batch-v1",
+        "agent/failure-informed-sparse-genesis-v1",
+        "agent/independent-hypothesis-router-v1",
+        "agent/multi-source-research-frame-v1",
+        "agent/screen-evidence-v2",
+        "agent/session-001-bootstrap-audit",
+        "agent/sparse-cheap-screen-batch-v1",
+        "agent/validation-factory-v2",
+        "codex/fund-mvp-independent-alpha-v1",
+        "codex/qfos-af2b-semantic-repair-v2-20261005",
+        "codex/qfos-af2c-lineage-parity-v2-20261005",
+        "codex/qfos-quant-validation-prereg-v1",
+        "codex/qfos-r1-handoff-finalization",
+        "codex/qfos-r1-research-power-preflight",
+        "codex/qfos-r2-regime-coverage"
+      ],
+      "default_sha": "426b33b75c03f4b38715fb15b05f719fbbe01c1b",
+      "unchanged_since_Q23_except_final_SHA": true
+    },
+    "research": {
+      "repo": "qfos-research-v018",
+      "checked": "2026-12-13T12:50:44.439790+00:00",
+      "private": true,
+      "workflow_count": 0,
+      "rulesets": {
+        "http_error": "403"
+      },
+      "branch_count": 7,
+      "open_count": 6,
+      "default": "main",
+      "prior_cleanup_review": [],
+      "default_sha": "789ae30801ad418b672cb60fbb31553d378726b9",
+      "unchanged_since_Q23_except_final_SHA": true
+    }
+  },
+  "totals": {
+    "BRANCH": {
+      "UNIQUE_REUSABLE": 17,
+      "UNKNOWN": 127,
+      "MERGED_REACHABLE": 33,
+      "RUNTIME_REQUIRED": 19,
+      "PROTECTED": 5,
+      "REJECTED_RESEARCH": 1,
+      "ACTIVE_RESEARCH": 7
+    },
+    "PR": {
+      "UNIQUE_REUSABLE": 17,
+      "UNKNOWN": 79,
+      "RUNTIME_REQUIRED": 5,
+      "REJECTED_RESEARCH": 1,
+      "ACTIVE_RESEARCH": 6
+    }
+  },
+  "sha256": "8bf531647afafc104eedccc5638c9c9b348faa9395cc2d22b80111903c13d6f8",
+  "boundary": "209 remote heads and 108 open PRs before PR7; includes final PR6 head; no writes",
+  "eligible_now": 0
+}

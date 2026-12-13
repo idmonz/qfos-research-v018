@@ -1,0 +1,119 @@
+{
+  "merge": "1d4637188517f76a8bbe99d76d88a3ef153ffb3d",
+  "parents": [
+    "789ae30801ad418b672cb60fbb31553d378726b9",
+    "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+  ],
+  "tree": "0ca7b2d7b2332d4315cfff0d9eacc951321c1945",
+  "reachable": [
+    "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "6938780b6242e6ccee0806838df5a73c50212b87",
+    "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+  ],
+  "pr_after_merge": {
+    "7": [
+      "open",
+      "b2f0fe8aad519f6c5756943b8ae42f274a669c5c"
+    ],
+    "6": [
+      "closed",
+      "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+    ],
+    "5": [
+      "open",
+      "6938780b6242e6ccee0806838df5a73c50212b87"
+    ],
+    "4": [
+      "open",
+      "456f976d92ab1b0804a97d82c8d3fc4752559e7d"
+    ],
+    "3": [
+      "open",
+      "a12f9e68720035dd18e66dccc00eca8822a3d1a2"
+    ],
+    "2": [
+      "open",
+      "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c"
+    ],
+    "1": [
+      "closed",
+      "46e16087ea35553f88b4c80037a1a28b4d886b20"
+    ]
+  },
+  "tags": {
+    "research/v0.19": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "research/v0.20": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "research/v0.21-review": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "research/v0.21-foundation-r1": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "research/v0.22": "6938780b6242e6ccee0806838df5a73c50212b87",
+    "research/v0.23": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+  },
+  "verified": "2026-12-13T12:56:16.084014+00:00",
+  "prs": {
+    "7": {
+      "state": "open",
+      "merged": false,
+      "head": "b2f0fe8aad519f6c5756943b8ae42f274a669c5c",
+      "base": "research/v023-frontier"
+    },
+    "6": {
+      "state": "closed",
+      "merged": true,
+      "head": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+      "base": "main"
+    },
+    "5": {
+      "state": "closed",
+      "merged": false,
+      "head": "6938780b6242e6ccee0806838df5a73c50212b87",
+      "base": "research/foundation-r1"
+    },
+    "4": {
+      "state": "closed",
+      "merged": false,
+      "head": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+      "base": "research/v021-review"
+    },
+    "3": {
+      "state": "closed",
+      "merged": false,
+      "head": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+      "base": "research/v020-astra"
+    },
+    "2": {
+      "state": "closed",
+      "merged": false,
+      "head": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+      "base": "research/v019-vault-bridge"
+    },
+    "1": {
+      "state": "closed",
+      "merged": true,
+      "head": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+      "base": "main"
+    }
+  },
+  "refs": {
+    "refs/heads/main": "1d4637188517f76a8bbe99d76d88a3ef153ffb3d",
+    "refs/heads/research/foundation-r1": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "refs/heads/research/v019-vault-bridge": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "refs/heads/research/v020-astra": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "refs/heads/research/v021-review": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "refs/heads/research/v022-convergence": "6938780b6242e6ccee0806838df5a73c50212b87",
+    "refs/heads/research/v023-frontier": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+    "refs/heads/research/v024-portfolio": "b2f0fe8aad519f6c5756943b8ae42f274a669c5c",
+    "refs/tags/research/v0.19": "46e16087ea35553f88b4c80037a1a28b4d886b20",
+    "refs/tags/research/v0.20": "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c",
+    "refs/tags/research/v0.21-foundation-r1": "456f976d92ab1b0804a97d82c8d3fc4752559e7d",
+    "refs/tags/research/v0.21-review": "a12f9e68720035dd18e66dccc00eca8822a3d1a2",
+    "refs/tags/research/v0.22": "6938780b6242e6ccee0806838df5a73c50212b87",
+    "refs/tags/research/v0.23": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+    "refs/tags/v0.18": "789ae30801ad418b672cb60fbb31553d378726b9"
+  },
+  "approval": "Q19 to Q23 research consolidation only. Explicit private inheritance of existing Q19 path markers. No Q24 merge, branch deletion or operational authority.",
+  "originals_preserved": true,
+  "actions": "PR6 merge, PR1 automatic, PR2 to PR5 closed after reachability, 6 tags atomic"
+}

@@ -1,0 +1,81 @@
+{
+  "Q22_inherited_CAGR_pct": {
+    "U03A.BTC.candidate": 35.96239512714128,
+    "U03A.BTC.past_match": 133.66740308343995,
+    "U03A.ETH.candidate": 32.31201418927825,
+    "U03A.ETH.past_match": 63.66283478928598,
+    "U03B.GROSS_CONTROL": 3.778258311507865,
+    "U03B.PRIMARY": 4.967232843166425,
+    "U03B.RISK_CONTROL": 3.272585037631881
+  },
+  "authority": 0,
+  "fixture_only": true,
+  "new_economics": {
+    "Carry": null,
+    "Grid": null,
+    "MM": null,
+    "Options": null,
+    "Pine": null
+  },
+  "probes": {
+    "Carry": "margin unavailable during collateral transfer",
+    "Grid": "open residual inventory marked after adverse price move",
+    "MM": "queue ahead, partial fill, cancel latency, gap stop, inventory skew",
+    "Options": "bounded spread, executable ask, stale or mismatched rejected",
+    "Pine": "constant-price VWB, spurious crossover rejected"
+  },
+  "source_pine": {
+    "Acceleration Shifts.ps": "279ceb770a9f29a5ad2e44ef17063d4717d0c5969113ed7199c2246bb481cc35",
+    "Volume Weighted Bands.ps": "862dad514099a43a34b3677961abb6d53b15794d93992711d3f39ea3bef4bda8"
+  },
+  "verified": {
+    "overlays/v0.22/Q22_PORTFOLIO_COMPARISONS.csv": {
+      "blob": "472c6a10254331f6904bb6c72608d8b67c7656b5",
+      "commit": "6938780b6242e6ccee0806838df5a73c50212b87",
+      "pr": 5,
+      "sha256": "16c4182040c0437e8acc84b0b72f8439661410a282beef8133c429e4a21c289b"
+    },
+    "overlays/v0.22/Q22_REPORT_KO.md": {
+      "blob": "5e8282c1b81f843df1be6bf7e312832a2933150e",
+      "commit": "6938780b6242e6ccee0806838df5a73c50212b87",
+      "pr": 5,
+      "sha256": "f3f204448e7a14dac3203956db452f40937ecfea3c208a8fbf355be6a6f8a340"
+    },
+    "overlays/v0.22/STRATEGY_SOURCE_LOCK.json": {
+      "blob": "eb31d7c3ffc565415126b22781a1368a00dee98a",
+      "commit": "6938780b6242e6ccee0806838df5a73c50212b87",
+      "pr": 5,
+      "sha256": "a7eda515f5a1f5e0dc8e13cc232dbb33205cce6cf42c3fc7acbb704170f67e41"
+    },
+    "overlays/v0.22/native.py": {
+      "blob": "4cc6edc2808e2928244dcea22b19245d4ca56cba",
+      "commit": "6938780b6242e6ccee0806838df5a73c50212b87",
+      "pr": 5,
+      "sha256": "26af89f7e19361c6554a14dbfb59d8697d3d51ba9eb65aab7938952f70a67092"
+    },
+    "package/code/alternative_v10.py": {
+      "blob": "25eb9ad24f5bac66db8a02d4cb4b54d56476be78",
+      "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+      "pr": null,
+      "sha256": "787bd0c04d08732099b83518e7f6b15a321a95f863dc4accef6cfa775ead96ef"
+    },
+    "package/code/alternative_v12.py": {
+      "blob": "c8be5077e4d8f2497b1775ac15b2a3b7132b20c9",
+      "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+      "pr": null,
+      "sha256": "eba4978e84ce14a89c53b5454e1840051fa7db7d76db0671c0ad45376bedabfa"
+    },
+    "package/code/carry_transfer_v11.py": {
+      "blob": "eb46620696160fedece9a11164099370d1e987c9",
+      "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+      "pr": null,
+      "sha256": "32f534a7f5d475e63c2cc539bd92bea2e2e0e5f529b5f2bf4271e25283cf7223"
+    },
+    "package/code/execution_v10.py": {
+      "blob": "12caa124aa60f88543c798f8a2d49d448c9cbbfc",
+      "commit": "789ae30801ad418b672cb60fbb31553d378726b9",
+      "pr": null,
+      "sha256": "3e736de80e80b2f395a5ab31d926dfec8ce5860dd91cd17e4010d8a68048b9f5"
+    }
+  }
+}

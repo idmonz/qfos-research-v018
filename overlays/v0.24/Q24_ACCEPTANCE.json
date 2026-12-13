@@ -1,0 +1,48 @@
+{
+  "scope": "HISTORICAL_EXPLORATION_ONLY",
+  "decision": "NO_NEW_ACCEPTANCE",
+  "parent": "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742",
+  "preregistration": "9e75789cdabb3b5bcc657a2691565fa10115eb58877f274dcca500d0b2d5bc67",
+  "trial_tail": "01057e4b1770c175cfc4de15d93f08b13b1b157995bb5a4e352f5f86638b8f8e",
+  "records": 317,
+  "distinct_new_payout_hypotheses": 1,
+  "paired_tests": 9,
+  "accepted": 0,
+  "books": 11,
+  "diagnostic_cells_including_primary": 286,
+  "matched": 12,
+  "blocked": 8,
+  "independent_future": 0,
+  "originals_unchanged": true,
+  "global_trials": "UNKNOWN",
+  "q21_unrecovered": 17,
+  "assets": 8,
+  "days": 1065,
+  "authority": {
+    "allocation": 0,
+    "deploy": 0,
+    "live": 0,
+    "order": 0,
+    "position": 0,
+    "promotion": 0,
+    "register": 0,
+    "testnet": 0
+  },
+  "main": "1d4637188517f76a8bbe99d76d88a3ef153ffb3d",
+  "q24_status": "DRAFT_PR_7",
+  "review_only": [
+    "33 reachable branch candidates",
+    "external VPS unknown",
+    "rules API 403"
+  ],
+  "excluded": [
+    "raw data",
+    "private quantity tape and paired series",
+    "secret values",
+    "sealed results",
+    "internal Git storage",
+    "recovery bundles",
+    "local caches",
+    "third-party source copies"
+  ]
+}

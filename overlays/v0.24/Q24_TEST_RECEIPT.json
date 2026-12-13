@@ -1,0 +1,199 @@
+{
+  "python": "3.14.5",
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "ruff": "0.16.0"
+  },
+  "new_regression": 30,
+  "inherited": 14,
+  "tests": {
+    "memory23.log": [
+      "test_ancestry",
+      "test_bad_update",
+      "test_drift",
+      "test_lineage",
+      "test_new_session",
+      "test_no_protected",
+      "test_non_main",
+      "test_pin",
+      "test_portfolio",
+      "test_prior_failure",
+      "test_registration",
+      "test_report44",
+      "test_risk",
+      "test_runner"
+    ],
+    "test_cli_final.log": [
+      "test_archived_merged_survives",
+      "test_command_clean_process",
+      "test_concurrent_generation",
+      "test_corrupt_current",
+      "test_external_update_no_frozen_writes",
+      "test_extra_version_no_registration",
+      "test_incomplete_remote_data",
+      "test_interrupted_publication",
+      "test_latest",
+      "test_main_reachability_vs_pr_state",
+      "test_method_override_with_old_evidence_retained",
+      "test_non_main_drift",
+      "test_portfolio_failures_link_to_statistics",
+      "test_protected_not_served",
+      "test_q23_history",
+      "test_recent_alert_first",
+      "test_source_drift_rejected",
+      "test_uid_separation"
+    ],
+    "tests_release.log": [
+      "test_all_scenarios",
+      "test_alternative_nulls",
+      "test_equal_exposure",
+      "test_fee_and_funding",
+      "test_financial_floor",
+      "test_future_empty",
+      "test_gates",
+      "test_inputs",
+      "test_legacy_parity",
+      "test_no_lookahead",
+      "test_policy_endpoints",
+      "test_tamper"
+    ]
+  },
+  "verified_frozen_files": 42,
+  "ruff_checked": [
+    "alternate24.py",
+    "audit24.py",
+    "future24.py",
+    "lifecycle_after.py",
+    "lifecycle_disposition.py",
+    "lifecycle_preflight.py",
+    "lifecycle_recovery.py",
+    "lifecycle_remote.py",
+    "methodology.py",
+    "portfolio24.py",
+    "replay24.py",
+    "stats24.py",
+    "test_memory24.py",
+    "test_portfolio24.py",
+    "verify24.py",
+    "qfos_memory.py"
+  ],
+  "ruff": "All checks passed!",
+  "isolated_methodology": {
+    "PRODUCTIVITY.json": "e28b0a19c4dfd91bcde67f58124f481e2f966ce4675415d5699c8e096de0b3f2",
+    "METHODOLOGY_MAP.json": "94cb0efa25edebe35d854aeccc2088372a434785ae8312294f3ec8ddb19b8f65",
+    "METHODOLOGY_REGISTRY.json": "b3408f5afeb7cd060e09090db51c9c3df4cc1d580739b28a4d76b1615fce241f"
+  },
+  "cold_replay": {
+    "Q24_COST_AND_CAPITAL_EFFICIENCY.csv": "e3fa54983c0870cc50b39b1c4d8b82aa901a33b46880d449d27f96ebc3fa3ecf",
+    "Q24_EXPOSURES.json": "f206a6cda24f2403edf1f23dd7e5e3d5432b669c8d1c9ebe2f06a4fee45542c4",
+    "Q24_LOCAL_TRIAL_LEDGER.jsonl": "ce405eb19c7cf0a56583fb20ab99990c4ddbf3a2cfe5867397faa13dd10f063e",
+    "Q24_MATCHED.csv": "9816b1821691058f7357c1c750b25b5972e5f6666df63803a9381c0b81d5d456",
+    "Q24_PORTFOLIO_COMPARISONS.csv": "54187c71143f2b07da4026a13972a87ab1baf42ac9d9ee1c979fad27a5825bd5",
+    "Q24_STATISTICAL_REVIEW.json": "a804777e15dbcaf5856d8c89d036725b1190668cbadaa6d95ab122a6d0a3cde1",
+    "Q24_VERIFICATION.json": "dd9a6ca6f606f88adb8a05123075955cb08cf8ace99677bdeb1cede3983eef57",
+    "internal/paired.csv": "80af1666b738f34bfba094f85a58b2257683da0c81d088e7cd77704f132bd950",
+    "internal/portfolio.npz": "98d3cf8fb0e776c75b378020095ded5020f72aade9b36d5a530efeb3f321de43"
+  },
+  "commands": [
+    "python -B portfolio24.py",
+    "python -B audit24.py",
+    "python -B replay24.py",
+    "python -B alternate24.py",
+    "python -B future24.py",
+    "python -B test_portfolio24.py",
+    "python -B test_memory24.py",
+    "python -B ../v0.23/verify23.py",
+    "python -B methodology.py"
+  ],
+  "milestones": {
+    "lifecycle_commit": "a384c017bd08e4aa1f44ba9e71c54e1ea43b0291",
+    "economics": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+    "memory_commit": "e1c0ec0c176e3c9d328e931af414c8ad0c4932d4"
+  },
+  "pre": "b2f0fe8aad519f6c5756943b8ae42f274a669c5c",
+  "pins": [
+    {
+      "blob": "37d345cd521f1cab217179d178f2ba119b031e36",
+      "commit": "b2f0fe8aad519f6c5756943b8ae42f274a669c5c",
+      "families": true,
+      "group": "lineage",
+      "name": "Q24_PREREGISTRATION.json",
+      "sha256": "9e75789cdabb3b5bcc657a2691565fa10115eb58877f274dcca500d0b2d5bc67",
+      "version": "Q24"
+    },
+    {
+      "blob": "94facd407f01c1c5b1b1867a4eda76ed0ddaaa7c",
+      "commit": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+      "group": "portfolio",
+      "name": "Q24_PORTFOLIO_COMPARISONS.csv",
+      "sha256": "54187c71143f2b07da4026a13972a87ab1baf42ac9d9ee1c979fad27a5825bd5",
+      "version": "Q24"
+    },
+    {
+      "blob": "89395c47f7724a33ee7373ee5991a91c88148be6",
+      "commit": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+      "group": "cost",
+      "name": "Q24_COST_AND_CAPITAL_EFFICIENCY.csv",
+      "sha256": "e3fa54983c0870cc50b39b1c4d8b82aa901a33b46880d449d27f96ebc3fa3ecf",
+      "version": "Q24"
+    },
+    {
+      "blob": "a4e82ae4ce6226bc83caafcdbc240d401bf48e0a",
+      "commit": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+      "group": "matched",
+      "name": "Q24_MATCHED.csv",
+      "sha256": "9816b1821691058f7357c1c750b25b5972e5f6666df63803a9381c0b81d5d456",
+      "version": "Q24"
+    },
+    {
+      "blob": "89a1a9bdd9fbb9c5b1c8057b8182a7497c6abe4f",
+      "commit": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+      "group": "trial",
+      "name": "Q24_LOCAL_TRIAL_LEDGER.jsonl",
+      "sha256": "ce405eb19c7cf0a56583fb20ab99990c4ddbf3a2cfe5867397faa13dd10f063e",
+      "version": "Q24"
+    },
+    {
+      "blob": "fad4fe559eb2cb9694ad3385cb9e442a5ba3323b",
+      "commit": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+      "group": "stats",
+      "name": "Q24_STATISTICAL_REVIEW.json",
+      "sha256": "a804777e15dbcaf5856d8c89d036725b1190668cbadaa6d95ab122a6d0a3cde1",
+      "version": "Q24"
+    },
+    {
+      "blob": "1014f677241906b918b9dd5eaf5762ec852bbf57",
+      "commit": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+      "group": "mechanism",
+      "name": "METHODOLOGY_MAP.json",
+      "sha256": "94cb0efa25edebe35d854aeccc2088372a434785ae8312294f3ec8ddb19b8f65",
+      "version": "Q24"
+    },
+    {
+      "blob": "f0926e9670ba0d50cd37de3c8f430fdd9db6ed60",
+      "commit": "0b03aa756eeab1c8c87f53bf65b3e542a773b983",
+      "group": "method",
+      "name": "METHODOLOGY_REGISTRY.json",
+      "sha256": "b3408f5afeb7cd060e09090db51c9c3df4cc1d580739b28a4d76b1615fce241f",
+      "version": "Q24"
+    }
+  ],
+  "c8_hashes": {
+    "perp/manifest.json": "35c44f157185b3c2912c467effe1afb99fbdc29eec42a55f742a9af55fd56763",
+    "perp/projection.json": "56c6c864330ba58c7d5b4c83a1a6811ab8fb6769e21b4bbab2799abe8ff2eb3f",
+    "perp/raw/056b8154ef64607bbe5f6387418a1732e8e393faaa2b8fbccd69fa1b07638a89.raw": "056b8154ef64607bbe5f6387418a1732e8e393faaa2b8fbccd69fa1b07638a89",
+    "perp/raw/4c3e7261593496a10cddddb3fa3eb6fee5530cb04f476c4734b9c3cedfea7a69.raw": "4c3e7261593496a10cddddb3fa3eb6fee5530cb04f476c4734b9c3cedfea7a69",
+    "perp/raw/4f0d4f7ecb64df42221f143b48b1275062cc169ad5424e001b8abea6274b1e82.raw": "4f0d4f7ecb64df42221f143b48b1275062cc169ad5424e001b8abea6274b1e82",
+    "perp/raw/65222195934d00d19dcd89498e7d0e6735ac8b31785f770dfe58384584cf124f.raw": "65222195934d00d19dcd89498e7d0e6735ac8b31785f770dfe58384584cf124f",
+    "perp/raw/a6d84e38085cc4f0c2095b95d9bceebedd3d02a5ac12f3da31f64a35a4f45cd4.raw": "a6d84e38085cc4f0c2095b95d9bceebedd3d02a5ac12f3da31f64a35a4f45cd4",
+    "perp/raw/af00fbf43c0c3a893f02eecd0186dfe60f8e5baf7c0e402c5a5a39bf00e3ee8b.raw": "af00fbf43c0c3a893f02eecd0186dfe60f8e5baf7c0e402c5a5a39bf00e3ee8b",
+    "perp/raw/cffd785bd56a9cb7c63777be704ffe30f6c0e76572e35e85df2c033330b31830.raw": "cffd785bd56a9cb7c63777be704ffe30f6c0e76572e35e85df2c033330b31830",
+    "perp/raw/d4ca58087fad59d5e9a19e5ba484e88e8d020f92868632d6f30b7d5cf812f1de.raw": "d4ca58087fad59d5e9a19e5ba484e88e8d020f92868632d6f30b7d5cf812f1de"
+  },
+  "corrections": [
+    "Removed the incorrect assumption of exactly 24 events per calendar day after checking settlement grid vs actual milliseconds. No book change.",
+    "Matched Q22 canonical JSON separators for cell verification. Added most-recent-first alert test. Formatted imports and collection literals then repeated isolated replay."
+  ]
+}

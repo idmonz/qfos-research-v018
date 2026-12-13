@@ -1,0 +1,127 @@
+{
+  "replay": {
+    "ALPHA_RETURN_MATRIX.csv": "23035f2cc28966e30408bdc5a731457e55aff07f8fe2d8d34f03b4d77b039cd5",
+    "CORRELATION_AND_TAIL_DEPENDENCE.csv": "ace4199d542f9dfa49df2ba61415fe03a694a921a454809e5017a918b0f6fe78",
+    "COST_STRESS.csv": "bc943725c667ce414deb5bb6d745ab7e9d67bf2be41600a8508da3da90877e47",
+    "ECONOMIC_MECHANISM_OVERLAP.json": "89c4a9d3566056bda247d1badb6d4b342ed08b848b1ae18097d46cbf63729400",
+    "EFFECTIVE_ALPHA_BREADTH.json": "6d37478d997aa07e5ad003f1bde99bc687ec32d528c33aa8919719e3c055e3d5",
+    "FOLD_AUDIT.json": "1e88e0819e734dd1702df7abb18dd3e14e01693797b7580a26f6c410b6d8f77e",
+    "FOLD_TRACE.json": "81710ac20fdca2041a1359c6c5492ea5d4baa6d000ecaaea81a9d8376356abe4",
+    "INTEGRATED_SLEEVE_CONTRIBUTIONS.json": "ebfea90215a18a2b49f86a286136fee8e1f230b541cb3a8df46119f4692a8cdd",
+    "L_ATTRIBUTION.json": "9050966c70c9ebe143b62443a03d4bc4c5af9dd4a72de46497df25edcc8f2fac",
+    "PORTFOLIO_LEVEL_STATISTICAL_REVIEW.json": "6ad04e59dfcd6c715fef01bfaa137903df9c9514c20b7f8a1e96406c5e1a551b",
+    "PORTFOLIO_STACKING_COMPARISONS.csv": "5285eccb4355d546af2d5f6b2808e931e93268a3f5a027b23dc11a08f3db7545",
+    "SELECTION_DIAGNOSTICS.json": "f7a94fe0df8a7495a981a38a369958db37906e843b59de3a67c4b75f3e97631f",
+    "internal/ALPHA_RETURN_MATRIX.npz": "6bc0f7113950c739d09c34fed42a75ca86062108379196b7cf45ec3dcc61d0c3",
+    "internal/ROLLING_CORRELATIONS.npz": "4a3bf64b79bea477c9191a1f1467e1ca35ea4f68b9710b5216b467e3e78f1eed",
+    "internal/fits.json": "c0cdc2dcd0de79aecd03f438dedc7c1243d800622d7e51aebd20003e91ed5d73",
+    "internal/stack.npz": "af280a0e6740b0cbf3f7768b08cb0b3e75a9526157752672b6a89446bade9847"
+  },
+  "private_exports": {
+    "EQ2_ADD_L_INTEGRATED_CONTRIBUTION_MATRIX.csv": "a1f412d54cfee8b0071a9e241e59b5ad6f2b013b8a059501ea002af8be31c593",
+    "INTEGRATED_SLEEVE_CONTRIBUTION_MATRIX.csv": "94fb90fe38148be7ba4c50939b08a30fca1f15e75091fb7e914b1cddc073d147",
+    "NESTED_INTEGRATED_CONTRIBUTION_MATRIX.csv": "7bd4a3680ecd260a5c3492956c406e5411120b3498ede8d53fd9f0036d52d580",
+    "STANDALONE_RETURN_MATRIX.csv": "6c856d88b1e2533e55f35ff9c1c4432869c6f97dcd6ea500beb5debf14bffdb5"
+  },
+  "tests": {
+    "test.log": [
+      "test_assigned_net_only",
+      "test_batch",
+      "test_block_sampler",
+      "test_constant_rejected",
+      "test_duplicates",
+      "test_fold_design",
+      "test_integrity",
+      "test_memory",
+      "test_nav",
+      "test_no_imputation",
+      "test_private_hash",
+      "test_tamper"
+    ],
+    "cli.log": [
+      "test_archived_merged_survives",
+      "test_command_clean_process",
+      "test_concurrent_generation",
+      "test_corrupt_current",
+      "test_external_update_no_frozen_writes",
+      "test_extra_version_no_registration",
+      "test_incomplete_remote_data",
+      "test_interrupted_publication",
+      "test_latest",
+      "test_main_reachability_vs_pr_state",
+      "test_method_override_with_old_evidence_retained",
+      "test_non_main_drift",
+      "test_portfolio_failures_link_to_statistics",
+      "test_protected_not_served",
+      "test_q23_history",
+      "test_recent_alert_first",
+      "test_source_drift_rejected",
+      "test_uid_separation"
+    ]
+  },
+  "python": "3.14.5",
+  "modules": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "ruff": "0.16.0"
+  },
+  "tested": {
+    "audit_stack.py": "5cbeb97a6918be5b83edd7e7aabffbcd160c106ad5a4c5e34fa61d8fdbd3af77",
+    "breadth.py": "f6f96a5ba6cbeec47872d4f1263e1f04883d569023643ae5c66ec4f20737ff11",
+    "export_daily.py": "5544be802a2965f07805d11af876cabbfe46713e52781b7c1a541f3c423ec33e",
+    "matrix.py": "d6cc329e442dc22168de9b7e5d3208d839d7c71e07aec17aebf0eee1b7b43f37",
+    "replay_stack.py": "1297b7ccb7d86e8504055e538898e16a4ce5778c67b595301ab90390f8f4dd47",
+    "stack.py": "6401aaa1183d899ed5f91a79a261d7f92c6a19813eb2a9bd11dc96733ae9c577",
+    "test_stack.py": "81f895177f941e8f4e54b7495a5008a4787000a2dd136d95fad18a312f0acac2",
+    "validate.py": "aa8bda7ee3f6151a70966bc72e178efa8e4b605555ddd47694a1ffdb45423cb2",
+    "verify_stack.py": "74a2640e14493480f4703237018ab6239343ff463ed1b6f00b873729baa16521"
+  },
+  "git": {
+    "verified": {
+      "46e16087ea35553f88b4c80037a1a28b4d886b20:overlays/v0.19/registry/C13_trial_delta.csv": "678bdc18e464f8081b2388e2e217239af1ac459d7e2081fe51313f35ceaf8a3b",
+      "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c:overlays/v0.20/metrics.csv": "31da95183f3408bb4b8285763a3f790c9385ee015b3a5852c05ed7ba70c2de4c",
+      "a12f9e68720035dd18e66dccc00eca8822a3d1a2:overlays/v0.21/execution_clock.csv": "7593185480e30b896308da9ca66ace1754102b7629fa182844248bd9f56ef809",
+      "789ae30801ad418b672cb60fbb31553d378726b9:package/experiments/C7_R1/actual_primary_metrics.csv": "52d90f7ea3cbf488e97bec7b7021ac78d7c167823270eace8d1d6094c3c443e4",
+      "789ae30801ad418b672cb60fbb31553d378726b9:package/results/C12_portfolio/metrics.csv": "dda25bc448f037dc523ac4ecaa2accf93ff902ca2a99303e15dc2258d3442860",
+      "b2f0fe8aad519f6c5756943b8ae42f274a669c5c:overlays/v0.24/Q24_PREREGISTRATION.json": "9e75789cdabb3b5bcc657a2691565fa10115eb58877f274dcca500d0b2d5bc67",
+      "0b03aa756eeab1c8c87f53bf65b3e542a773b983:overlays/v0.24/Q24_PORTFOLIO_COMPARISONS.csv": "54187c71143f2b07da4026a13972a87ab1baf42ac9d9ee1c979fad27a5825bd5",
+      "0b03aa756eeab1c8c87f53bf65b3e542a773b983:overlays/v0.24/Q24_COST_AND_CAPITAL_EFFICIENCY.csv": "e3fa54983c0870cc50b39b1c4d8b82aa901a33b46880d449d27f96ebc3fa3ecf",
+      "0b03aa756eeab1c8c87f53bf65b3e542a773b983:overlays/v0.24/Q24_MATCHED.csv": "9816b1821691058f7357c1c750b25b5972e5f6666df63803a9381c0b81d5d456",
+      "0b03aa756eeab1c8c87f53bf65b3e542a773b983:overlays/v0.24/Q24_LOCAL_TRIAL_LEDGER.jsonl": "ce405eb19c7cf0a56583fb20ab99990c4ddbf3a2cfe5867397faa13dd10f063e",
+      "0b03aa756eeab1c8c87f53bf65b3e542a773b983:overlays/v0.24/Q24_STATISTICAL_REVIEW.json": "a804777e15dbcaf5856d8c89d036725b1190668cbadaa6d95ab122a6d0a3cde1",
+      "0b03aa756eeab1c8c87f53bf65b3e542a773b983:overlays/v0.24/METHODOLOGY_MAP.json": "94cb0efa25edebe35d854aeccc2088372a434785ae8312294f3ec8ddb19b8f65",
+      "0b03aa756eeab1c8c87f53bf65b3e542a773b983:overlays/v0.24/METHODOLOGY_REGISTRY.json": "b3408f5afeb7cd060e09090db51c9c3df4cc1d580739b28a4d76b1615fce241f",
+      "c58b3ea9257d6bad67186f2a06a2748f389c56c9:overlays/v0.24.1/MEMORY_STACK.csv": "81d8e56d545879f7f2547ca170049f024f17d87a70e40ad02c1f31bba6f18a84",
+      "28be319ccd6ff325311117572f2e4ba5e35b335a:overlays/v0.24.1/PORTFOLIO_LEVEL_STATISTICAL_REVIEW.json": "6ad04e59dfcd6c715fef01bfaa137903df9c9514c20b7f8a1e96406c5e1a551b",
+      "28be319ccd6ff325311117572f2e4ba5e35b335a:overlays/v0.24.1/Q24S_LOCAL_TRIAL_LEDGER.jsonl": "b1346811a3d2453efe96ef4e3b83a6ad178c2e8bf5e0f270e64f8ad9114a4c9c",
+      "28be319ccd6ff325311117572f2e4ba5e35b335a:overlays/v0.24.1/COST_STRESS.csv": "bc943725c667ce414deb5bb6d745ab7e9d67bf2be41600a8508da3da90877e47",
+      "28be319ccd6ff325311117572f2e4ba5e35b335a:overlays/v0.24.1/L_ATTRIBUTION.json": "9050966c70c9ebe143b62443a03d4bc4c5af9dd4a72de46497df25edcc8f2fac"
+    },
+    "historical_rows": 472
+  },
+  "milestones": [
+    "69f23318dc1bfb018efe7b1c8061b64101666ec0",
+    "28be319ccd6ff325311117572f2e4ba5e35b335a",
+    "c58b3ea9257d6bad67186f2a06a2748f389c56c9"
+  ],
+  "ruff": "All checks passed!",
+  "incidents": [
+    "First baseline check caught a second cap on already capped A,L. Original Q23 targets restored and verified bitwise before validation.",
+    "Import sorting placed parent modules before path initialization. Centralized imports. All aggregate outputs and private tapes reproduced in a fresh directory.",
+    "CPCV 6 inner split attempts lacked required lengths. Omitted only under the locked rule; no outer fold was lost.",
+    "Root invocation of the test suite identified working-directory-sensitive reads in test_stack.py and audit_stack.py. Resolved relative to the script. All eight documented commands reproduced from root. Explicit first-party Ruff import classification documented."
+  ],
+  "prior_preserved": true,
+  "authority": 0,
+  "root_commands_passed": [
+    "matrix",
+    "stack",
+    "validate",
+    "breadth",
+    "audit_stack",
+    "export_daily",
+    "test_stack",
+    "replay_stack"
+  ],
+  "hashes_unchanged": 16
+}
