@@ -1,0 +1,11 @@
+model,official,gross_usdt,net_usdt,cost_dominance,effect,minimum,metric,direction,planning_mde14,power,fidelity,execution,prospective_days,formal,authority
+Q25_STATE_BASIS,UNRESOLVED,110.16449363225946,67.51348001937367,no reversal,0.45068981418303883,1.0,annual pp,positive,0.5020766063603727,planning sensitivity only,"positive below minimum, venue contribution 0.42",no private fills,0,0,0
+Q25_STATE_CASH,NOT_ACCEPTED,90.088219178082,86.088219178082,no reversal,3.5009283496087127,1.0,annual pp per gross,positive,0.860425358146308,planning sensitivity only,"delayed yield proxy. Product, haircut and joint match unverified",no private fills,0,0,0
+Q25_STATE_FLOW,UNRESOLVED,-32.23196371519134,-829.2672824945221,no reversal,-5.793543109651663,1.0,annual pp,negative,2.66769507958754,limited,taker bars negative before costs,no private fills,0,0,0
+Q25_STATE_GRID,UNRESOLVED,-275.9966781273938,-973.1869663299858,no reversal,-4.616974748141886,1.0,annual pp,negative,5.916068101719225,limited,marketable inventory adjustment underperforms passive. No resting grid inference,no private fills,0,0,0
+Q25_STATE_M3FLOW,UNRESOLVED,-11.080799999996543,-1988.0159253999964,no reversal,-88.7930818784892,1.0,annual pp,negative,9.115479820597733,limited,future-conditioned BBO proxy loss,no private fills,0,0,0
+Q25_STATE_MM,UNRESOLVED,-303.7284000000018,-1350.1521188600018,no reversal,-58.12940090682949,1.0,annual pp,negative,5.1085714115844425,limited,"conditional crossing proxy loss, unknown queue",no private fills,0,0,0
+Q25_STATE_OPTIONS,BLOCKED,,,unknown,,,annual pp,unknown,,unknown,historical instrument chain unavailable,no private fills,0,0,0
+Q25_STATE_PINE,UNRESOLVED,30.145178956566838,-348.7963018881492,reversal,-2.373619050165124,1.0,annual pp,negative,2.6973455473057255,limited,"semantic proxy only. Cost reversal, no TV parity",no private fills,0,0,0
+Q25_STATE_PREMIUM,UNRESOLVED,13.327997812938065,-587.0078145204734,reversal,-4.050200737125646,1.0,annual pp,negative,1.3175520767778854,limited,one-sided premium. Fee reversal,no private fills,0,0,0
+Q25_STATE_VOL,NOT_ACCEPTED,196.91999228562617,159.20150959809507,no reversal,0.14154341063612552,0.1,relative ES reduction,positive,0.04979303074717156,planning sensitivity only,ES benefit mostly resize. Income noninferiority failed,no private fills,0,0,0
