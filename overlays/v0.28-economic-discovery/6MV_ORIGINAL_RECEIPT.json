@@ -1,0 +1,357 @@
+{
+  "sheets": [
+    18,
+    8,
+    19
+  ],
+  "publishedRepo": [
+    {
+      "n": 5529,
+      "slope": -0.34478015853002014,
+      "intercept": 0.28224027373981964,
+      "r": -0.025081476034706982,
+      "R2": 0.0006290804400795807,
+      "uniqueDates": 986,
+      "perToken": {
+        "uniswap": 953,
+        "euler": 214,
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 365,
+        "merit-circle": 265,
+        "decentraland": 805,
+        "looksrare": 3,
+        "curve-dao-token": 986,
+        "stakewise": 562,
+        "stepn": 59,
+        "lido-dao": 365,
+        "filecoin": 925
+      }
+    },
+    {
+      "n": 2244,
+      "slope": 0.10656591692444403,
+      "intercept": 0.07260467785578237,
+      "r": 0.009068767211391505,
+      "R2": 0.00008224253873440965,
+      "uniqueDates": 800,
+      "perToken": {
+        "nym": 1,
+        "project-galaxy": 49,
+        "bitdao": 3,
+        "pooltogether": 729,
+        "merit-circle": 539,
+        "sweatcoin": 226,
+        "stakewise": 691,
+        "aptos": 6
+      }
+    },
+    {
+      "n": 5344,
+      "slope": 1.0471761566371114,
+      "intercept": 0.04411092153321819,
+      "r": 0.0223215977300486,
+      "R2": 0.0004982537252221108,
+      "uniqueDates": 953,
+      "perToken": {
+        "uniswap": 953,
+        "euler": 214,
+        "pooltogether": 364,
+        "merit-circle": 265,
+        "decentraland": 804,
+        "curve-dao-token": 945,
+        "stakewise": 560,
+        "stepn": 57,
+        "lido-dao": 263,
+        "filecoin": 919
+      }
+    },
+    {
+      "n": 213,
+      "slope": -0.7676922686452459,
+      "intercept": 1.6324636508621464,
+      "r": -0.12448724842896224,
+      "R2": 0.015497075021414161,
+      "uniqueDates": 208,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 1,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 45,
+        "stakewise": 25,
+        "stepn": 2,
+        "lido-dao": 102,
+        "filecoin": 7
+      }
+    },
+    {
+      "n": 206,
+      "slope": 2.73756765096313,
+      "intercept": -1.0796836468252025,
+      "r": 0.180881683727206,
+      "R2": 0.03271818350798898,
+      "uniqueDates": 201,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 44,
+        "stakewise": 26,
+        "stepn": 1,
+        "lido-dao": 99,
+        "filecoin": 5
+      }
+    },
+    {
+      "n": 215,
+      "slope": -0.3824852741095327,
+      "intercept": 1.284656342013376,
+      "r": -0.030676014118860256,
+      "R2": 0.0009410178422205138,
+      "uniqueDates": 210,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 1,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 45,
+        "stakewise": 26,
+        "stepn": 2,
+        "lido-dao": 102,
+        "filecoin": 8
+      }
+    },
+    {
+      "n": 197,
+      "slope": 5.155138095701009,
+      "intercept": -3.0589276744881317,
+      "r": 0.22186441443635507,
+      "R2": 0.04922381839318672,
+      "uniqueDates": 192,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 41,
+        "stakewise": 26,
+        "stepn": 1,
+        "lido-dao": 96,
+        "filecoin": 2
+      }
+    },
+    {
+      "n": 215,
+      "slope": -1.4853486734787844,
+      "intercept": 4.446250347815957,
+      "r": -0.102846474960164,
+      "R2": 0.01057739741173164,
+      "uniqueDates": 210,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 1,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 45,
+        "stakewise": 26,
+        "stepn": 2,
+        "lido-dao": 102,
+        "filecoin": 8
+      }
+    },
+    {
+      "n": 177,
+      "slope": -0.5967269397159308,
+      "intercept": 19.24422333960204,
+      "r": -0.01726975504155693,
+      "R2": 0.000298244439195381,
+      "uniqueDates": 172,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 32,
+        "stakewise": 26,
+        "stepn": 1,
+        "lido-dao": 87
+      }
+    },
+    {
+      "n": 215,
+      "slope": -2.990067101936118,
+      "intercept": 6.746249413630615,
+      "r": -0.13662342091034774,
+      "R2": 0.018665959141246042,
+      "uniqueDates": 210,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 1,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 45,
+        "stakewise": 26,
+        "stepn": 2,
+        "lido-dao": 102,
+        "filecoin": 8
+      }
+    }
+  ],
+  "corrected": [
+    {
+      "n": 183,
+      "slope": -0.6021867733918473,
+      "intercept": 0.8411374180679287,
+      "r": -0.10204955370155683,
+      "R2": 0.01041411141068693,
+      "uniqueDates": 178,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 41,
+        "stakewise": 3,
+        "stepn": 1,
+        "lido-dao": 101,
+        "filecoin": 6
+      }
+    },
+    {
+      "n": 178,
+      "slope": 1.9967029665692537,
+      "intercept": 2.249973348684362,
+      "r": 0.12774501707032507,
+      "R2": 0.016318789386297643,
+      "uniqueDates": 173,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 40,
+        "stakewise": 3,
+        "stepn": 1,
+        "lido-dao": 99,
+        "filecoin": 4
+      }
+    },
+    {
+      "n": 187,
+      "slope": 0.09333531226231094,
+      "intercept": -0.9064802338636628,
+      "r": 0.007352919021088278,
+      "R2": 0.0000540654181306818,
+      "uniqueDates": 182,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 1,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 41,
+        "stakewise": 3,
+        "stepn": 2,
+        "lido-dao": 102,
+        "filecoin": 7
+      }
+    },
+    {
+      "n": 166,
+      "slope": 3.8609133972803025,
+      "intercept": 3.4327694074370836,
+      "r": 0.15121317585004979,
+      "R2": 0.02286542455065808,
+      "uniqueDates": 161,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 36,
+        "stakewise": 3,
+        "stepn": 1,
+        "lido-dao": 95
+      }
+    },
+    {
+      "n": 187,
+      "slope": -1.090053989593348,
+      "intercept": 1.9029823017094951,
+      "r": -0.07264926064769585,
+      "R2": 0.005277915072656849,
+      "uniqueDates": 182,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 1,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 41,
+        "stakewise": 3,
+        "stepn": 2,
+        "lido-dao": 102,
+        "filecoin": 7
+      }
+    },
+    {
+      "n": 150,
+      "slope": -3.8385292593474865,
+      "intercept": 33.738644913665,
+      "r": -0.11142327528602139,
+      "R2": 0.012415146275464506,
+      "uniqueDates": 145,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 28,
+        "stakewise": 3,
+        "stepn": 1,
+        "lido-dao": 87
+      }
+    },
+    {
+      "n": 187,
+      "slope": -1.5681001619918953,
+      "intercept": 0.20904763408394267,
+      "r": -0.07885380564124554,
+      "R2": 0.006217922664107327,
+      "uniqueDates": 182,
+      "perToken": {
+        "project-galaxy": 7,
+        "bitdao": 6,
+        "tornado-cash": 14,
+        "pooltogether": 1,
+        "decentraland": 1,
+        "looksrare": 3,
+        "curve-dao-token": 41,
+        "stakewise": 3,
+        "stepn": 2,
+        "lido-dao": 102,
+        "filecoin": 7
+      }
+    }
+  ]
+}

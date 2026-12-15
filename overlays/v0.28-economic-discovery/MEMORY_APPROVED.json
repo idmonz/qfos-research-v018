@@ -1,0 +1,14 @@
+{
+  "authority": 0,
+  "sources": [
+    {
+      "name": "ECONOMIC_LEAD_REGISTRY.json",
+      "version": "Q28.ECONOMIC_DISCOVERY_V37",
+      "group": "frontier",
+      "commit": "31c472070b79c50141090a15530fa0a1ba2556a7",
+      "sha256": "279b560e2471ce440745aad6b942040251b3356faf76a8f3fee876492eefd85d",
+      "blob": "389a3af044c0896ec3dc21c81aeacf0462b96276"
+    }
+  ],
+  "identity_note": "Local reviewed overlay only. Prior Q26 ref remains separate, no sequence allocation or official authorization."
+}

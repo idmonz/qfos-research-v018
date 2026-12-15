@@ -1,0 +1,61 @@
+{
+  "scope": "Computed diagnostics from historical terminal windows, not official health; current funded capability unverified.",
+  "authority": 0,
+  "rows": [
+    {
+      "uid": "M28",
+      "prior_net": 319.4364,
+      "later_net": -275.2737,
+      "wide_net": -198.73,
+      "health": "DECAYING",
+      "execution": "UNVERIFIED",
+      "prospective": 0
+    },
+    {
+      "uid": "AF02",
+      "prior_net": 300.25,
+      "later_net": -145.9,
+      "health": "DECAYING",
+      "prospective": 0
+    },
+    {
+      "uid": "OU",
+      "gross_price": -404.16,
+      "funding": 15.75,
+      "net": -693.96,
+      "health": "DORMANT",
+      "prospective": 0
+    },
+    {
+      "uid": "CARRY",
+      "nominal_net": 91.8,
+      "net_vs_capital_matched_cash": -111.25,
+      "margin_call_shortfall": 745.54,
+      "health": "WATCH",
+      "prospective": 0
+    },
+    {
+      "uid": "T28",
+      "net_pct": 25.9615,
+      "net_stress_pct": 24.526,
+      "crypto_removed_pct": 4.5102,
+      "health": "WATCH",
+      "prospective": 0
+    },
+    {
+      "uid": "CROWD",
+      "base_reversal_bp": -18.14,
+      "continuation_bp": -1.85,
+      "long_OI": "DATA_BLOCKED",
+      "health": "DATA_BLOCKED",
+      "prospective": 0
+    },
+    {
+      "uid": "UNLOCK",
+      "eth_control": 63.05,
+      "other_issuer_control": -16.78,
+      "health": "WATCH",
+      "prospective": 0
+    }
+  ]
+}

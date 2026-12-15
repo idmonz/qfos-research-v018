@@ -1,0 +1,62 @@
+{
+  "id": "Q37-B15-FALSIFY",
+  "authority": 0,
+  "spec": "After observing the +16.07 bp short-window indication we froze the 15 min wait and 4 h reversal. Unchanged criteria across two historical windows. 2025 is disjoint from the Nov-Dec 2026 OI dates, but its hourly series is already consumed. Not a new holdout.",
+  "units": "bp per unit of starting notional; 5/10 bp per side. Paper quote/base legs, not live fills. perSymbol8h counts symbol events not independent times, global26h enters all eligible names only at first signal, equal weights. No OI used in this base reversal test.",
+  "inputs": "Node B37_CLOCK_FALSIFICATION.cjs B37_LONG_CLUSTERS.csv input.json; object keys v2025 and recent, values [P,F,D] with P,F,D keyed BTC,ETH,BNB,SOL,XRP,ADA (USD-M USDT pairs). P is array of numeric USDM 15m opens from /fapi/v1/klines in UTC order; D is USDM 1h array rows mapped to numeric [open,close,quoteVolume,takerBuyQuoteVolume]; F is /fapi/v1/fundingRate numeric markPrice*fundingRate at 8h boundaries. Start inclusive Jan 1 2025 00Z, P length 35060 ending Jan 1 2026 05Z exclusive (5h lookahead for trade exits), F length 1096 ending Jan 1 2026 08Z exclusive, D length 8760. Recent = Nov 18 2026 00Z to Dec 15 00Z exclusive P 2592, F 81, D 648. Check original CSV 8h 2025 reference rows with 4 then 2 decimal rounding. No raw hash claim for these supplemental quotes.",
+  "interpretation_ko": "15분 후 4시간 반전의 최근 27일 +16.07bp는 전시장 충격 중복을 줄이고 첫 시점만 남기면 같은 기간 −18.84bp로 뒤집혔다. 2025년 6종 15분봉 210,360개를 추가 확보해 두 추출법을 각각 반복했다. 2025년 종목별 8시간 이격 3,796건 −10.55bp, 전시장 26시간 이격 313묶음 −17.96bp. 2024년부터 이어온 기존 군집 시계의 2025년 부분은 314묶음 −18.49bp. 두 군집 수 차이는 2025년 1월 초 관측창과 잠금 시계가 이어졌는지 여부다. 군집 규칙이 사건 선택을 바꾸므로 단순 중복만이 원인이라고 단정할 수 없다. 27일 양의 결과를 보존하되 독립 전환 근거 불충분.",
+  "existingCohort": {
+    "groups": 314,
+    "legs": 754,
+    "early": {
+      "price": -8.501829684382514,
+      "funding": 0.010824539695617976,
+      "net": -18.486440340093388,
+      "stress": -28.481875535499892,
+      "nominal95": [
+        -33.51026002969985,
+        -3.4626206504869295
+      ],
+      "exBest": -19.58561770620248
+    },
+    "later": {
+      "price": -7.751991699933999,
+      "funding": 0.004701866649399235,
+      "net": -17.74238308733071,
+      "stress": -27.737476341376784,
+      "nominal95": [
+        -33.09094868536414,
+        -2.393817489297277
+      ],
+      "exBest": -19.127800859139462
+    }
+  },
+  "v2025": {
+    "perSymbol8h": {
+      "clusters": 3796,
+      "legs": 3796,
+      "net": -10.549000271985076,
+      "stress": -20.54766490174137
+    },
+    "global26h": {
+      "clusters": 313,
+      "legs": 751,
+      "net": -17.956110570351854,
+      "stress": -27.951810042647423
+    }
+  },
+  "recent": {
+    "perSymbol8h": {
+      "clusters": 260,
+      "legs": 260,
+      "net": 16.07051062800798,
+      "stress": 6.071329497822293
+    },
+    "global26h": {
+      "clusters": 22,
+      "legs": 63,
+      "net": -18.83623277626432,
+      "stress": -28.843210680931612
+    }
+  }
+}

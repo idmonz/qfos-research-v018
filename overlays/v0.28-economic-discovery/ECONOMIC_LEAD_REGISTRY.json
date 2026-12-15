@@ -1,0 +1,92 @@
+[
+  {
+    "id": "A-M28",
+    "data": "5 originals; 514d, later 168d, 26–28 extended universe",
+    "result": "M28 +319.44 USDT exact v3.6; later −275.27; breadth −198.73; ETH/XRP excluded −6.12",
+    "receipt": "M28_DEVELOPMENT_RECEIPT.json",
+    "guard": "historical deterioration; paired improvement over beta-only +136.88, CI crosses zero",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "A-AF02",
+    "data": "514d original QFOS and later UTC history",
+    "result": "original +300.25 at 5bp; later −145.90",
+    "receipt": "AF02",
+    "guard": "overlapping histories; earlier AF02 method and time differ from M28",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "A-OU",
+    "data": "20 alts and BTC, 712 calendar evaluation dates",
+    "result": "−693.96 USDT after costs; price −404.16 and funding +15.75",
+    "receipt": "OU_RECEIPT.json",
+    "guard": "99.43% speed pass vs shuffled average 98.93%; 50% adjustment partly different risk",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "B-CROWD",
+    "data": "6 symbols, 904 nonoverlap clusters 2024–26",
+    "result": "8h reversal −18.14bp, continuation −1.85bp",
+    "receipt": "B37_CROWD_RECEIPT.json",
+    "guard": "continuation cost breakeven ≈4.07bp/side; 27d 15m lead later failed in 2025",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "C-UNLOCK",
+    "data": "64 announced DYDX/ARB dates; 2 issuers",
+    "result": "pre3days +63.05bp with ETH; −16.78bp with other issuer",
+    "receipt": "TOKEN_EVENT_RECEIPT.json",
+    "guard": "timing ambiguity, correlated issuer risk, no flow or causal proof",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "C-6MV",
+    "data": "two original public workbooks; nine correlations",
+    "result": "reproduced original code thresholds/statistics; strict 1% and complete cases flip +3d sign",
+    "receipt": "6MV_ORIGINAL_RECEIPT.json",
+    "guard": "printed narrative counts differ, workbook replication only",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "D-TREND",
+    "data": "8 Binance USD-M, 257 dates and 29 weekly resets",
+    "result": "T28 +25.96% base and +24.53% stress; matched long −23.53%; no crypto +4.51%",
+    "receipt": "TREND_RECEIPT.json",
+    "guard": "matched delta class 14d/28d intervals include 0; market adaptation",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "F-CARRY",
+    "data": "514d replay plus 168d and 8-name extension",
+    "result": "BTC ALWAYS +91.80 vs +203.05 cash, later +32.70 vs +60.89",
+    "receipt": "BTC_CARRY_AND_COST_RECEIPT.json",
+    "guard": "capital opportunity cost and actual wallet/liquidity not eradicated",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  },
+  {
+    "id": "G-NAV",
+    "data": "514 shared Q26 NAV dates, source frozen",
+    "result": "75% EQ2 + ALWAYS +551.38 vs 5k cash proxy +662.49 USDT",
+    "receipt": "CARRY_COMMON_NAV.md",
+    "guard": "cash2k comparator changes sign, joint risk/gross match not achieved",
+    "stage": "HISTORICAL_DEVELOPMENT",
+    "admission": false,
+    "authority": 0
+  }
+]

@@ -1,0 +1,223 @@
+{
+  "id": "Q37-B15-20261215",
+  "authority": 0,
+  "stage": "Post-hoc clock diagnostic using the same 27 days, not a new test set. Research only.",
+  "definition": "6 symbols × 2,592 Binance USDM 15m bars = 15,552. Inputs keyed by symbol as [raw USDM /fapi/v1/klines 15m,[[fundingTime,fundingRate,markPrice]]]. 2026-11-18 through 2026-12-14 UTC, offset chunks 0/1000/2000, same period and funding as B37 short. The 260 triggers and OI coverage come from short output; 258 have all clocks. Legacy 8h cooldown per symbol remains fixed for 15m and 4h holds. Clock is an incremental analysis performed after viewing hourly results. No liquidation or fill proof.",
+  "interpretation_ko": "27일 기본 충격의 15분 대기·4시간 보유 반전은 전체 +16.07bp(편도 10bp 스트레스 +6.07bp), 일자 HAC 명목 95% [−17.08, +49.22]bp. 가장 유리한 하루를 빼도 +6.96bp. 다만 과밀군 +22.71bp 대 매칭 대조 +48.15bp로 차이는 −25.44bp. 같은 15분 대기에서 15분 보유 −12.60bp, 8시간 보유 −17.92bp. 이 탐색 단서는 장기 별도 기간으로 15분 대기 후 4시간 반전이 유지되는지, 종목동시성·비용·15분 데이터 가용 지연을 분리해 시험한다. 자료를 확인한 뒤 선택했으므로 확증 아님.",
+  "inputHash": {
+    "BTCUSDT": "117543d34cff75d4e86d1ebb24784828664799d3f98ef4643338e98cd904de2a",
+    "ETHUSDT": "64023ee1c549d4c09e953f3df58ed14ebeaaa9058f40002d9b405cb01469a3e2",
+    "BNBUSDT": "186790a0d19d7dc74940bd5392efc9829dd0498b420f0d46b223693ac70b15a5",
+    "SOLUSDT": "d356cadb7a31a04d87431cc4688b8c7fcd988bfbb4abe3f492674be8b17abf06",
+    "XRPUSDT": "8c1db8b49e46d7120c285d85bb4347e664d845ca3cadb37f711c5476e447959b",
+    "ADAUSDT": "2f407e8adb7ee1f24995fc7703fa19dd64d1e252baebd46457ef392013251f60"
+  },
+  "eventKeyHash": "135eafa933c79d2223ea6dbd732fa174a67c0dda6953385b268e1f476f9cf3aa",
+  "results": [
+    {
+      "waitMin": 15,
+      "holdMin": 15,
+      "allNominal95": [
+        -24.018612428497246,
+        -1.1830101523120184
+      ],
+      "worstLeaveOneDayOut": -14.15354735877478,
+      "matchedCommon258": {
+        "total": 258,
+        "crowd": 39,
+        "all": -12.932378086600865,
+        "net": -15.655492850033589,
+        "reference": -10.940890650586297,
+        "delta": -4.714602199447292
+      },
+      "reversal": {
+        "total": 260,
+        "crowd": 40,
+        "all": -12.600811290404632,
+        "net": -14.503090977448878,
+        "reference": -10.706263645747969,
+        "delta": -3.796827331700909
+      },
+      "reversalStress": {
+        "total": 260,
+        "crowd": 40,
+        "all": -22.60215449015368,
+        "net": -24.49653457504002,
+        "reference": -20.70622555529228,
+        "delta": -3.7903090197477383
+      },
+      "continuation": {
+        "total": 260,
+        "crowd": 40,
+        "all": -7.401875109093495,
+        "net": -5.483796217733408,
+        "reference": -9.293660173340662,
+        "delta": 3.8098639556072538
+      }
+    },
+    {
+      "waitMin": 15,
+      "holdMin": 240,
+      "allNominal95": [
+        -17.078492644456734,
+        49.219513900472705
+      ],
+      "worstLeaveOneDayOut": 6.963952796661805,
+      "matchedCommon258": {
+        "total": 258,
+        "crowd": 39,
+        "all": 14.681598122385783,
+        "net": 17.126092213272532,
+        "reference": 50.83797985666355,
+        "delta": -33.71188764339102
+      },
+      "reversal": {
+        "total": 260,
+        "crowd": 40,
+        "all": 16.070510628007984,
+        "net": 22.714523619599174,
+        "reference": 48.15324326523306,
+        "delta": -25.438719645633885
+      },
+      "reversalStress": {
+        "total": 260,
+        "crowd": 40,
+        "all": 6.071329497822295,
+        "net": 12.713147573174108,
+        "reference": 38.17092341951758,
+        "delta": -25.45777584634347
+      },
+      "continuation": {
+        "total": 260,
+        "crowd": 40,
+        "all": -36.06887288837937,
+        "net": -42.7172757124493,
+        "reference": -68.11788295666393,
+        "delta": 25.400607244214633
+      }
+    },
+    {
+      "waitMin": 15,
+      "holdMin": 480,
+      "allNominal95": [
+        -84.46550719362904,
+        48.62405896513405
+      ],
+      "worstLeaveOneDayOut": -32.23917054694611,
+      "matchedCommon258": {
+        "total": 258,
+        "crowd": 39,
+        "all": -20.345967636911514,
+        "net": 12.994346952327893,
+        "reference": 20.173042199503033,
+        "delta": -7.17869524717514
+      },
+      "reversal": {
+        "total": 260,
+        "crowd": 40,
+        "all": -17.9207241142475,
+        "net": 21.71911564417977,
+        "reference": 18.200192073184706,
+        "delta": 3.5189235709950637
+      },
+      "reversalStress": {
+        "total": 260,
+        "crowd": 40,
+        "all": -27.906963043584724,
+        "net": 11.714775090310699,
+        "reference": 8.227328066443704,
+        "delta": 3.487447023866995
+      },
+      "continuation": {
+        "total": 260,
+        "crowd": 40,
+        "all": -2.051753744426931,
+        "net": -41.72779675191789,
+        "reference": -38.1459200866667,
+        "delta": -3.581876665251194
+      }
+    },
+    {
+      "waitMin": 60,
+      "holdMin": 480,
+      "allNominal95": [
+        -78.2887884589484,
+        49.12659198418817
+      ],
+      "worstLeaveOneDayOut": -26.777034180475688,
+      "matchedCommon258": {
+        "total": 258,
+        "crowd": 39,
+        "all": -18.258025822359972,
+        "net": 19.281333526127582,
+        "reference": 9.206928405452503,
+        "delta": 10.07440512067508
+      },
+      "reversal": {
+        "total": 260,
+        "crowd": 40,
+        "all": -14.581098237380122,
+        "net": 31.69078284870318,
+        "reference": 8.715718382653137,
+        "delta": 22.975064466050043
+      },
+      "reversalStress": {
+        "total": 260,
+        "crowd": 40,
+        "all": -24.566369078878918,
+        "net": 21.68991672630981,
+        "reference": -1.2647534588070954,
+        "delta": 22.954670185116907
+      },
+      "continuation": {
+        "total": 260,
+        "crowd": 40,
+        "all": -5.389443445617459,
+        "net": -51.69251509348992,
+        "reference": -28.676662065573606,
+        "delta": -23.01585302791631
+      }
+    },
+    {
+      "waitMin": 120,
+      "holdMin": 480,
+      "allNominal95": [
+        -65.59835234681474,
+        50.97595900492632
+      ],
+      "worstLeaveOneDayOut": -25.332392119930674,
+      "matchedCommon258": {
+        "total": 258,
+        "crowd": 39,
+        "all": -7.31119667094421,
+        "net": 56.44887381589273,
+        "reference": 23.1499873576735,
+        "delta": 33.29888645821923
+      },
+      "reversal": {
+        "total": 258,
+        "crowd": 39,
+        "all": -7.31119667094421,
+        "net": 56.44887381589273,
+        "reference": 23.1499873576735,
+        "delta": 33.29888645821923
+      },
+      "reversalStress": {
+        "total": 258,
+        "crowd": 39,
+        "all": -17.301397882730296,
+        "net": 46.42686581559177,
+        "reference": 13.182888919384842,
+        "delta": 33.243976896206924
+      },
+      "continuation": {
+        "total": 258,
+        "crowd": 39,
+        "all": -12.669205752627963,
+        "net": -76.49288981649465,
+        "reference": -43.08418423425075,
+        "delta": -33.408705582243904
+      }
+    }
+  ]
+}
