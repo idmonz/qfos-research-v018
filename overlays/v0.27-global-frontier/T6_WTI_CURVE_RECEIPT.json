@@ -1,0 +1,44 @@
+{
+  "id": "V36-T6-WTI-CALENDAR-SETTLE",
+  "authority": 0,
+  "stage": "historical_settlement_basis_not_adopted",
+  "sources": [
+    "https://www.eia.gov/dnav/pet/hist/rclc1d.htm",
+    "https://www.eia.gov/dnav/pet/hist/RCLC2D.htm",
+    "https://www.eia.gov/dnav/pet/TblDefs/pet_pri_fut_tbldef2.asp",
+    "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/specs"
+  ],
+  "range": "2015-01..2024-03 inclusive",
+  "aligned_settlement_days": 2325,
+  "one_sided_missing_days": 0,
+  "asc_compact_JSON_rows": "[YYYY-MM-DD,near-settle-integer-cents,far-settle-integer-cents][]",
+  "input_sha256": "f0cd745de0ff353fa3b58d02e46cc1904ecb872e3b86cce0de8f20cd083a30fc",
+  "monthly_observations": 111,
+  "curve_first_settle": {
+    "backwardation": 42,
+    "contango": 69
+  },
+  "design": "One 1,000-barrel contract per leg. Sign of front-minus-second settle on first settlement day. Entry at third settlement, exit eighth, same actual relative contracts because dates before expiry; compare fixed long-near/short-far and cash. No roll, prices absolute CME CL economics.",
+  "stress_cost_per_leg_per_side_USD": [
+    12,
+    22
+  ],
+  "base_gross_USD": -740,
+  "base_expense_USD": 5328,
+  "base_net_USD": -6068,
+  "base_wins": 29,
+  "stress_net_USD": -10508,
+  "always_near_long_base_net_USD": -15708,
+  "base_vs_always_USD": 9640,
+  "base_vs_always_without_2020_04_USD": 1060,
+  "base_net_without_2020_04_USD": -10310,
+  "monthly_net_mean_nominal_HAC3_95_USD": [
+    -133.41,
+    24.07
+  ],
+  "monthly_vs_always_mean_nominal_HAC3_95_USD": [
+    -43.13,
+    216.83
+  ],
+  "limits": "Exchange-published settlement, not spread fill, realized fee, margin or capital return. EIA series ends April 5 2024. Includes no options, oil inventory signal or new future evidence."
+}

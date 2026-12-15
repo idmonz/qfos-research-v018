@@ -1,0 +1,49 @@
+{
+  "schema": "qfos-health-registry/v2-axis-contract",
+  "authority": 0,
+  "parentRegistry": "overlays/v0.26-adaptive-xvi/HEALTH_REGISTRY.json",
+  "asof": "2026-12-15T14:39:31.508Z",
+  "policy": "Separate immutable qualification from current readiness and historical diagnostics. No allocation or trading permissions.",
+  "axes": {
+    "research_qualification": {
+      "owner": "pinned upstream Registry and legacy decisions",
+      "new_status": "NONE_CHANGED"
+    },
+    "data_readiness": {
+      "need": "as-of timestamps, period-correct rules, complete observed or missing/provenance indicators",
+      "new_status": "PARTIAL_HISTORICAL_ONLY"
+    },
+    "economic_health": {
+      "need": "role-specific net incremental value after cost and capacity, new independent cohort for promotion",
+      "new_status": "NOT_ASSIGNED"
+    },
+    "portfolio_role_health": {
+      "need": "incremental matched-risk and same-capital tests, collateral headroom; distinguish dilation/de-risking",
+      "new_status": "NOT_ASSIGNED"
+    },
+    "execution_readiness": {
+      "need": "venue-wallet-instrument execution schedules, executable quotes, actual lots, netting and lower-bound capacity",
+      "new_status": "NOT_ASSIGNED"
+    },
+    "prospective_evidence": {
+      "need": "unchanged rules, hash-bound new cohort, received time, episode count and blind endpoint",
+      "T0": null,
+      "qualified_days": 0
+    },
+    "trading_authority": {
+      "research": 0,
+      "order": 0,
+      "testnet": 0,
+      "live": 0,
+      "allocation": 0,
+      "promotion": 0
+    }
+  },
+  "fail_closed": [
+    "MISSING_OR_INVALID_INPUT_IS_NOT_ZERO",
+    "HISTORICAL_TAPE_IS_NOT_PROSPECTIVE",
+    "HEALTH_OR_ROLE_RESULT_IS_NOT_ORDER_AUTHORITY",
+    "NO_OPTIMIZATION_ON_FAILED_OOS"
+  ],
+  "development_scope": "Schema only: not a migration, state reassignment, automatically running calculator or runtime health update."
+}

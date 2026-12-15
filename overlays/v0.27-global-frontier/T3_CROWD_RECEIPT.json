@@ -1,0 +1,235 @@
+{
+  "id": "V36-T3-CROWD-20261118",
+  "authority": 0,
+  "stage": "historical_short_exploratory_not_adopted",
+  "sources": {
+    "spot": "GET /api/v3/klines",
+    "perp": "GET /fapi/v1/klines",
+    "oi": "GET /futures/data/openInterestHist",
+    "fund": "GET /fapi/v1/fundingRate",
+    "startTime": 1794960000000,
+    "endTime": 1797292799999,
+    "interval": "1h",
+    "symbols": [
+      "BTCUSDT",
+      "ETHUSDT"
+    ],
+    "oi_pages": [
+      400,
+      248
+    ],
+    "unit_rows": {
+      "spot": 648,
+      "perp": 648,
+      "oi": 648,
+      "fund": 81
+    },
+    "hash_rule": "compact JSON [spotRaw,perpRaw,[[timestamp,sumOpenInterest]],[[fundingTime,fundingRate,markPrice]]] per symbol, endpoint strings unchanged"
+  },
+  "design": "Absolute shock exceeds previous 24h RMS, above-median quote volume and directional taker flow. Crowding also requires positive 4h change of base-quantity OI, last funding direction agreement, and contemporaneous candle-close basis relative to previous median. 1h wait then 8h hold, no overlap per symbol, side-normalized fixed pair test, directions × symbol weighting; funding cash flow from actual public settlement rates and marks. Theoretical bar opens.",
+  "results": {
+    "authority": 0,
+    "base": {
+      "target": 21,
+      "others": 68,
+      "components": {
+        "price": 54.89647990724198,
+        "funding": 0.3978521081039437,
+        "cost": 10.003193227683854,
+        "net": 45.29113878766208
+      },
+      "unmatchedMean": -13.833956572675033,
+      "matchedMean": 32.989114447067394,
+      "delta": 12.302024340594684,
+      "strata": [
+        {
+          "layer": "BTCUSDT:1",
+          "nTarget": 11,
+          "nComparison": 7,
+          "comparison": 68.05691424995226,
+          "target": 54.42493892872233
+        },
+        {
+          "layer": "BTCUSDT:-1",
+          "nTarget": 1,
+          "nComparison": 25,
+          "comparison": -54.02927196796131,
+          "target": -34.59729027684453
+        },
+        {
+          "layer": "ETHUSDT:1",
+          "nTarget": 5,
+          "nComparison": 19,
+          "comparison": 26.0523451430523,
+          "target": -48.165841980284924
+        },
+        {
+          "layer": "ETHUSDT:-1",
+          "nTarget": 4,
+          "nComparison": 17,
+          "comparison": -33.02177677708993,
+          "target": 156.96652162580673
+        }
+      ],
+      "nominal_hac2_95bp": [
+        -135.03299127801915,
+        159.6370399592085
+      ]
+    },
+    "stress": {
+      "target": 21,
+      "others": 68,
+      "components": {
+        "price": 54.89647990724198,
+        "funding": 0.3978521081039437,
+        "cost": 20.006386455367707,
+        "net": 35.287945559978226
+      },
+      "unmatchedMean": -23.814063760002256,
+      "matchedMean": 23.0170044767925,
+      "delta": 12.270941083185726,
+      "strata": [
+        {
+          "layer": "BTCUSDT:1",
+          "nTarget": 11,
+          "nComparison": 7,
+          "comparison": 58.09592147979748,
+          "target": 44.45692322767713
+        },
+        {
+          "layer": "BTCUSDT:-1",
+          "nTarget": 1,
+          "nComparison": 25,
+          "comparison": -64.00738019301252,
+          "target": -44.585089994640974
+        },
+        {
+          "layer": "ETHUSDT:1",
+          "nTarget": 5,
+          "nComparison": 19,
+          "comparison": 16.070207736410513,
+          "target": -58.18527191221894
+        },
+        {
+          "layer": "ETHUSDT:-1",
+          "nTarget": 4,
+          "nComparison": 17,
+          "comparison": -43.01042518854248,
+          "target": 146.8830377027075
+        }
+      ],
+      "nominal_hac2_95bp": [
+        -135.12710371197363,
+        159.6689858783451
+      ]
+    },
+    "delay": {
+      "target": 21,
+      "others": 68,
+      "components": {
+        "price": 73.89287516660528,
+        "funding": 0.41700709985057893,
+        "cost": 10.012730128173034,
+        "net": 64.29715213828283
+      },
+      "unmatchedMean": 5.632297229794933,
+      "matchedMean": 78.98913163248086,
+      "delta": -14.691979494198037,
+      "strata": [
+        {
+          "layer": "BTCUSDT:1",
+          "nTarget": 11,
+          "nComparison": 7,
+          "comparison": 143.36811245051823,
+          "target": 31.372853902497106
+        },
+        {
+          "layer": "BTCUSDT:-1",
+          "nTarget": 1,
+          "nComparison": 25,
+          "comparison": -41.234241364745124,
+          "target": 81.23069850415396
+        },
+        {
+          "layer": "ETHUSDT:1",
+          "nTarget": 5,
+          "nComparison": 19,
+          "comparison": 49.90702593168949,
+          "target": 2.4662453787782654
+        },
+        {
+          "layer": "ETHUSDT:-1",
+          "nTarget": 4,
+          "nComparison": 17,
+          "comparison": -31.644590241826176,
+          "target": 227.89421914460644
+        }
+      ],
+      "nominal_hac2_95bp": [
+        -166.31671289203905,
+        136.932753903643
+      ]
+    },
+    "excludeBest": {
+      "target": 20,
+      "others": 68,
+      "components": {
+        "price": 24.80808486279789,
+        "funding": 0.4049965792042706,
+        "cost": 9.986936279548141,
+        "net": 15.22614516245402
+      },
+      "unmatchedMean": -13.833956572675033,
+      "matchedMean": 36.289659008275265,
+      "delta": -21.063513845821245,
+      "strata": [
+        {
+          "layer": "BTCUSDT:1",
+          "nTarget": 11,
+          "nComparison": 7,
+          "comparison": 68.05691424995226,
+          "target": 54.42493892872233
+        },
+        {
+          "layer": "BTCUSDT:-1",
+          "nTarget": 1,
+          "nComparison": 25,
+          "comparison": -54.02927196796131,
+          "target": -34.59729027684453
+        },
+        {
+          "layer": "ETHUSDT:1",
+          "nTarget": 5,
+          "nComparison": 19,
+          "comparison": 26.0523451430523,
+          "target": -48.165841980284924
+        },
+        {
+          "layer": "ETHUSDT:-1",
+          "nTarget": 3,
+          "nComparison": 17,
+          "comparison": -33.02177677708993,
+          "target": -6.241641596198666
+        }
+      ],
+      "nominal_hac2_95bp": [
+        -182.13357141490826,
+        140.0065437232658
+      ]
+    },
+    "best": {
+      "symbol": "ETHUSDT",
+      "offset": 75,
+      "bp": 646.591011291823
+    }
+  },
+  "original_agent_approx_HAC2_95bp": [
+    -135.03,
+    159.64
+  ],
+  "sample_cluster": "21 qualifying events on 17 entry dates; one direction-by-symbol stratum with one target; no economic independence claimed.",
+  "robustness": "A one-hour later fill and removing the largest target-event advantage reverse the sign. Fail closed on position fill, receipt-time and collateral.",
+  "official_ledger_seq": null,
+  "prospective_days": 0,
+  "root_same_inputs_results_verified": true
+}

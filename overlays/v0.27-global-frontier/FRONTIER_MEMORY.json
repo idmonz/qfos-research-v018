@@ -1,0 +1,86 @@
+[
+  {
+    "id": "V36-T1-FRONTIER-LINEAGE",
+    "desk": "frontier",
+    "state": "PINNED_BOTH_NO_MERGE",
+    "scope": "Q26+XVI, 57 manifest and 224 ledger lines",
+    "authority": 0,
+    "anchors": [
+      "61d5100802da1b99b02067ea69b84ed183b730c5",
+      "86ae8a4f767cac7aa71f4cded91bfec325f98978"
+    ],
+    "trigger": "explicit separate approval for actual Q26 merge",
+    "prospective": false,
+    "official_ledger_seq": null
+  },
+  {
+    "id": "V36-T2-RBV1",
+    "desk": "crypto_stat_arb",
+    "state": "HISTORICAL_NO_ADOPTION",
+    "authority": 0,
+    "role": "return alpha",
+    "control": "MATCH same estimated BTC beta and dollar projection",
+    "results": "T2_RESIDUAL_RECEIPT.json",
+    "prior_overlap": "Residual Momentum is distinct directional comparator; high overlap with reversal prevents independent label",
+    "prospective": false,
+    "official_ledger_seq": null
+  },
+  {
+    "id": "V36-T3-CROWD-20261118",
+    "desk": "leverage_crowding",
+    "state": "HISTORICAL_UNSTABLE_NO_ADOPTION",
+    "authority": 0,
+    "role": "return alpha",
+    "control": "symbol × direction matched shocks",
+    "results": "T3_CROWD_RECEIPT.json",
+    "prior_overlap": "AF03/AF11/M3FLOW/ABSORB; screens for incremental conditioning, not independent structural alpha",
+    "prospective": false,
+    "official_ledger_seq": null
+  },
+  {
+    "id": "V36-T4-WLD-PUBLISHED-SCHEDULE",
+    "desk": "supply_events",
+    "state": "TWO_EVENTS_BOTH_NEGATIVE_NO_ADOPTION",
+    "authority": 0,
+    "role": "event",
+    "control": "same first-notional WLD versus BTC, cash and descriptive placebo",
+    "results": "T4_UNLOCK_RECEIPT.json",
+    "prior_overlap": "Different data mechanism than price reversal, common risk not ruled out",
+    "prospective": false,
+    "official_ledger_seq": null
+  },
+  {
+    "id": "V36-T5-XV-BAND10",
+    "desk": "execution_cost",
+    "state": "HISTORICAL_NO_ADOPTION",
+    "authority": 0,
+    "role": "cost overlay",
+    "control": "same signal exact rebalance; reallocation gross matched at rebalance only",
+    "results": "T5_COST_RECEIPT.json",
+    "prior_overlap": "Q24 EQ1/EQ2 band different sample, cost scenario and not reused as trial",
+    "prospective": false,
+    "official_ledger_seq": null
+  },
+  {
+    "id": "V36-T6-WTI-CALENDAR-SETTLE",
+    "desk": "macro_curve",
+    "state": "HISTORICAL_NO_ADOPTION",
+    "authority": 0,
+    "role": "return/relative value",
+    "control": "same 1× CL near/far fixed orientation and cash",
+    "results": "T6_WTI_CURVE_RECEIPT.json",
+    "prior_overlap": "Underlying and payer distinct from Gold and perp funding; portfolio orthogonality not verified",
+    "prospective": false,
+    "official_ledger_seq": null
+  },
+  {
+    "id": "V36-PINE-OPT-MM-NEXT",
+    "desk": "conditional",
+    "state": "DATA_BLOCKED_PENDING_INSTRUMENT_PARITY",
+    "authority": 0,
+    "role": "future execution or hedge research",
+    "control": "existing Pine registry + authoritative source parity; no inferred signals; options delivery and maker queue require separate evidence",
+    "prospective": false,
+    "official_ledger_seq": null
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "authority": 0,
+  "sources": [
+    {
+      "name": "FRONTIER_MEMORY.json",
+      "version": "Q27.GLOBAL_FRONTIER_V36",
+      "group": "frontier",
+      "commit": "61d5100802da1b99b02067ea69b84ed183b730c5",
+      "sha256": "ad7ba8bd0947a528ec8f158fe47dae71363e70bd528946349d41d97cd827901c",
+      "blob": "676c14d8ab2a5e766a8fc18b8ff6f34af46c3b7d"
+    }
+  ],
+  "identity_note": "Commit is prior XVI main anchor. Q26 is a frozen branch pointer; this file does not merge it or assign global trial IDs."
+}

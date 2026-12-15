@@ -1,0 +1,460 @@
+{
+  "experiment": "T2-RBV1",
+  "status": "CONSUMED_HISTORY_RESEARCH_ONLY",
+  "N": 514,
+  "receipt": {
+    "BTCUSDT": {
+      "klineSHA256": "61c36690138ecc0aebf48f3d27a0b39d5964964bd466600baf2e24ede3a83ee1",
+      "bars": 1214
+    },
+    "ETHUSDT": {
+      "klineSHA256": "de4fc340fe78f8da50ba2f562aa3cab83da01f6d118e9444adce10014cba5235",
+      "bars": 1214,
+      "fundingSHA256": "f9cfd4c3aa22d541b2027b7966c570002052fe8e5c7abb53a51d3d2beee1fb9e",
+      "events": 1542
+    },
+    "BNBUSDT": {
+      "klineSHA256": "230a4c18bb3e4940e8aece06e034b0f394f2fa268d2f30849416a137f25346e4",
+      "bars": 1214,
+      "fundingSHA256": "346cac74aacd9fcacbde4c576e4b24c293259a2f25ea09cde18fb512d9b854bb",
+      "events": 1542
+    },
+    "SOLUSDT": {
+      "klineSHA256": "6059cfc5d30338b441dd4a964bc3f9e525c3b9be01f28c5ed5f2f70dc6f2c611",
+      "bars": 1214,
+      "fundingSHA256": "f8788f9b6b6cdcb661aa94069d15c73d831eb76ece0960edd0657b66612dcc6b",
+      "events": 1542
+    },
+    "XRPUSDT": {
+      "klineSHA256": "c5d958128282ffc82f71aff22bec81ba85dde6f912edbc6479cef401409393a2",
+      "bars": 1214,
+      "fundingSHA256": "3cd4c20c5cb0a3cda57b910b6f6a88928102f7f1a1fc4536fddc96c4d97774b3",
+      "events": 1542
+    },
+    "ADAUSDT": {
+      "klineSHA256": "a6c0bf0ef5f808f778761aa36055abe3c65a09237e783a479970683a29c79d07",
+      "bars": 1214,
+      "fundingSHA256": "50b757ac8318c11e4e017cd5dca64bd6f458d65b06572a592e232327976b1011",
+      "events": 1542
+    }
+  },
+  "stats": {
+    "RBV1": {
+      "rebalances": 74,
+      "changedLegsInclExit": 375,
+      "skipped": 0,
+      "pricePnL": -148.89140262524938,
+      "funding": -0.8498843055754521,
+      "turnover": 99745.92959094945,
+      "fee5": 49.87296479547473,
+      "slippage5": 49.87296479547473,
+      "net5": -199.61425172629956,
+      "net10": -249.48721652177477,
+      "net30": -448.9790757036732,
+      "breakEvenBp": -15.012270429971684,
+      "maxDrawdownPct": -3.3793374113022523,
+      "dailyES5USDT": -26.56568181655443,
+      "sdDailyUSDT": 10.61557075696625,
+      "betaToBTC": -0.010047229869313156,
+      "corrBTC": -0.21015933246596014,
+      "winHolds": 31,
+      "half": {
+        "2025H1": -115.23062739559494,
+        "2025H2": -85.25852569005022,
+        "2026H1": -48.998063436129286
+      },
+      "bestHold": 66.91455569742524,
+      "withoutBest": -316.4017722192,
+      "peakGross": 1226.9780511199715,
+      "peakAbsDollarAtReset": 3.0411229090532288e-12,
+      "peakAbsBetaAtReset": 3.325340003357269e-12,
+      "peakAbsDollarAcrossDays": 147.55426393284466,
+      "peakAbsBetaDollarAcrossDays": 287.7292750959141,
+      "pnlByName": {
+        "ETHUSDT": 43.3163486012493,
+        "BNBUSDT": -77.95121170767496,
+        "SOLUSDT": -92.90907083655705,
+        "XRPUSDT": -118.13037400690378,
+        "ADAUSDT": -3.812908571888162
+      },
+      "net10CI95vsCash": [
+        -682.5751392510919,
+        160.85178040176146
+      ]
+    },
+    "PLAIN": {
+      "rebalances": 74,
+      "changedLegsInclExit": 375,
+      "skipped": 0,
+      "pricePnL": -158.88031738602345,
+      "funding": -5.098055256767333,
+      "turnover": 102488.98980242634,
+      "fee5": 51.24449490121317,
+      "slippage5": 51.24449490121317,
+      "net5": -215.22286754400398,
+      "net10": -266.4673624452172,
+      "net30": -471.4453420500698,
+      "breakEvenBp": -15.999608636879035,
+      "maxDrawdownPct": -4.907382069296506,
+      "dailyES5USDT": -27.434469777697487,
+      "sdDailyUSDT": 12.331705433021918,
+      "betaToBTC": 0.008957380330545514,
+      "corrBTC": 0.16128855971874748,
+      "winHolds": 34,
+      "half": {
+        "2025H1": -58.96471213984676,
+        "2025H2": -252.38149620608053,
+        "2026H1": 44.87884590071027
+      },
+      "bestHold": 49.14527980392219,
+      "withoutBest": -315.6126422491394,
+      "peakGross": 1190.3316356823966,
+      "peakAbsDollarAtReset": 1.0658141036401503e-12,
+      "peakAbsBetaAtReset": 624.8907589818238,
+      "peakAbsDollarAcrossDays": 126.14658629162221,
+      "peakAbsBetaDollarAcrossDays": 709.6831559235101,
+      "pnlByName": {
+        "ETHUSDT": -220.33720341458803,
+        "BNBUSDT": 155.01233595309438,
+        "SOLUSDT": -191.78083570739696,
+        "XRPUSDT": 132.91748041814594,
+        "ADAUSDT": -142.27913969447218
+      },
+      "net10CI95vsCash": [
+        -689.951804903362,
+        158.1242111822964
+      ]
+    },
+    "MATCH": {
+      "rebalances": 74,
+      "changedLegsInclExit": 375,
+      "skipped": 0,
+      "pricePnL": 10.782438798717406,
+      "funding": -5.122765516728244,
+      "turnover": 101725.0580868245,
+      "fee5": 50.86252904341225,
+      "slippage5": 50.86252904341225,
+      "net5": -45.20285576142309,
+      "net10": -96.06538480483533,
+      "net30": -299.51550097848434,
+      "breakEvenBp": 0.5563696289225522,
+      "maxDrawdownPct": -3.0180971348585772,
+      "dailyES5USDT": -25.379915154236134,
+      "sdDailyUSDT": 10.118939780221744,
+      "betaToBTC": -0.005257188494173151,
+      "corrBTC": -0.11536238566852813,
+      "winHolds": 34,
+      "half": {
+        "2025H1": -25.514795142902525,
+        "2025H2": -123.14020879806785,
+        "2026H1": 52.589619136135084
+      },
+      "bestHold": 67.2600827044255,
+      "withoutBest": -163.32546750926082,
+      "peakGross": 1191.698291884943,
+      "peakAbsDollarAtReset": 2.255973186038318e-12,
+      "peakAbsBetaAtReset": 2.4513724383723456e-12,
+      "peakAbsDollarAcrossDays": 90.6200168703055,
+      "peakAbsBetaDollarAcrossDays": 172.76575414009784,
+      "pnlByName": {
+        "ETHUSDT": -150.86341967010912,
+        "BNBUSDT": 31.040103375201376,
+        "SOLUSDT": 2.319872299843883,
+        "XRPUSDT": 17.62476284554726,
+        "ADAUSDT": 3.813296344681561
+      },
+      "net10CI95vsCash": [
+        -500.47530085778607,
+        308.4012624211928
+      ]
+    },
+    "M28": {
+      "rebalances": 74,
+      "changedLegsInclExit": 375,
+      "skipped": 0,
+      "pricePnL": 361.821205854683,
+      "funding": 4.885346034758862,
+      "turnover": 47270.14990354171,
+      "fee5": 23.635074951770854,
+      "slippage5": 23.635074951770854,
+      "net5": 343.07147693767104,
+      "net10": 319.43640198590043,
+      "net30": 224.89610217881673,
+      "breakEvenBp": 77.57676940685276,
+      "maxDrawdownPct": -1.1352133116801388,
+      "dailyES5USDT": -19.190776011219462,
+      "sdDailyUSDT": 9.820371561094817,
+      "betaToBTC": 0.005014164329210309,
+      "corrBTC": 0.11337474786218994,
+      "winHolds": 46,
+      "half": {
+        "2025H1": 156.160535308376,
+        "2025H2": 131.05126120905797,
+        "2026H1": 32.22460546846624
+      },
+      "bestHold": 73.19901029017907,
+      "withoutBest": 246.23739169572136,
+      "peakGross": 1223.670829044711,
+      "peakAbsDollarAtReset": 4.831690603168681e-12,
+      "peakAbsBetaAtReset": 5.7411853049416095e-12,
+      "peakAbsDollarAcrossDays": 120.73001767783177,
+      "peakAbsBetaDollarAcrossDays": 248.72812389895307,
+      "pnlByName": {
+        "ETHUSDT": 243.25250034950207,
+        "BNBUSDT": -65.85680758006303,
+        "SOLUSDT": -24.459536986622545,
+        "XRPUSDT": 210.3777632442535,
+        "ADAUSDT": -43.877517041169654
+      },
+      "net10CI95vsCash": [
+        -48.829802266023975,
+        685.4013951907566
+      ]
+    }
+  },
+  "contrast": {
+    "PLAIN": {
+      "netDifference": 16.980145923442628,
+      "pairedInterval95": [
+        -443.4161160384325,
+        407.676019992743
+      ],
+      "dailyNetCorr": 0.30752230080658355,
+      "meanTargetCosine": 0.7043435158318492
+    },
+    "MATCH": {
+      "netDifference": -153.42183171693918,
+      "pairedInterval95": [
+        -368.8794997045366,
+        50.73308810402733
+      ],
+      "dailyNetCorr": 0.8677511703062197,
+      "meanTargetCosine": 0.820285418158458
+    },
+    "M28": {
+      "netDifference": -568.9236185076745,
+      "pairedInterval95": [
+        -1261.1003226645655,
+        89.0228343914977
+      ],
+      "dailyNetCorr": -0.4353273205458534,
+      "meanTargetCosine": -0.2841906269971554
+    },
+    "cash": {
+      "netDifference": -249.48721652177477,
+      "pairedInterval95": [
+        -682.5751392510919,
+        160.85178040176146
+      ]
+    }
+  },
+  "phaseNet10": {
+    "RBV1": [
+      -249.48721652177477,
+      -455.9906977503656,
+      -255.83999867086692,
+      -255.09315559626518,
+      -273.3718605239906,
+      -408.03258236052636,
+      -493.10986932276177
+    ],
+    "PLAIN": [
+      -266.4673624452172,
+      -365.62076113581935,
+      -211.29477390085728,
+      -182.48914080987473,
+      -172.88679544133777,
+      -140.0875294755329,
+      -412.9631352791954
+    ],
+    "MATCH": [
+      -96.06538480483533,
+      -203.91321746184494,
+      -67.72900419156926,
+      -207.1856690611982,
+      -268.7739530322116,
+      -302.6052535698385,
+      -476.3125009265924
+    ],
+    "M28": [
+      319.43640198590043,
+      249.64440910300925,
+      94.70349829823725,
+      111.20614649853084,
+      35.602130377825205,
+      148.0486739783571,
+      259.3066542892083
+    ]
+  },
+  "sizingStress": {
+    "RBV1": {
+      "rebalances": 74,
+      "changedLegsInclExit": 374,
+      "skipped": 1,
+      "pricePnL": -154.7467100000004,
+      "funding": -0.8924109512075287,
+      "turnover": 99156.75934999993,
+      "fee5": 49.578379674999965,
+      "slippage5": 49.578379674999965,
+      "net5": -205.21750062620788,
+      "net10": -254.79588030120783,
+      "net30": -453.10939900120775,
+      "breakEvenBp": -15.696269419398693,
+      "maxDrawdownPct": -3.4276834316478877,
+      "dailyES5USDT": -26.96909588497703,
+      "sdDailyUSDT": 10.706685676322973,
+      "betaToBTC": -0.010425077783058278,
+      "corrBTC": -0.21620709532719617,
+      "winHolds": 31,
+      "half": {
+        "2025H1": -118.38027322364901,
+        "2025H2": -87.76634181605924,
+        "2026H1": -48.64926526149962
+      },
+      "bestHold": 66.33207832878111,
+      "withoutBest": -321.12795862998894,
+      "peakGross": 1202.99603,
+      "peakAbsDollarAtReset": 21.627700000000033,
+      "peakAbsBetaAtReset": 37.02239864087926,
+      "peakAbsDollarAcrossDays": 168.60127,
+      "peakAbsBetaDollarAcrossDays": 321.24430274492295,
+      "pnlByName": {
+        "ETHUSDT": 45.70351401913862,
+        "BNBUSDT": -79.1319397082523,
+        "SOLUSDT": -96.54440626847284,
+        "XRPUSDT": -119.52520188203891,
+        "ADAUSDT": -5.297846461582427
+      }
+    },
+    "PLAIN": {
+      "rebalances": 74,
+      "changedLegsInclExit": 367,
+      "skipped": 7,
+      "pricePnL": -165.02731000000023,
+      "funding": -5.200876684007972,
+      "turnover": 101843.03564999999,
+      "fee5": 50.921517824999995,
+      "slippage5": 50.921517824999995,
+      "net5": -221.1497045090082,
+      "net10": -272.07122233400827,
+      "net30": -475.7572936340082,
+      "breakEvenBp": -16.714759688529394,
+      "maxDrawdownPct": -4.980548289247877,
+      "dailyES5USDT": -27.38527563706592,
+      "sdDailyUSDT": 12.259043315585462,
+      "betaToBTC": 0.008794737577373705,
+      "corrBTC": 0.15929861388988667,
+      "winHolds": 34,
+      "half": {
+        "2025H1": -64.84638428960122,
+        "2025H2": -253.95248433284712,
+        "2026H1": 46.7276462884399
+      },
+      "bestHold": 49.149606760376926,
+      "withoutBest": -321.2208290943852,
+      "peakGross": 1172.57944,
+      "peakAbsDollarAtReset": 23.585350000000034,
+      "peakAbsBetaAtReset": 626.0199109505845,
+      "peakAbsDollarAcrossDays": 109.6195800000001,
+      "peakAbsBetaDollarAcrossDays": 694.8509768451057,
+      "pnlByName": {
+        "ETHUSDT": -217.57161290496504,
+        "BNBUSDT": 152.2850931250365,
+        "SOLUSDT": -195.42921479624644,
+        "XRPUSDT": 131.7145553367358,
+        "ADAUSDT": -143.07004309456948
+      }
+    },
+    "MATCH": {
+      "rebalances": 74,
+      "changedLegsInclExit": 371,
+      "skipped": 4,
+      "pricePnL": -0.3512600000003383,
+      "funding": -5.147055810999126,
+      "turnover": 101230.91566000004,
+      "fee5": 50.615457830000025,
+      "slippage5": 50.615457830000025,
+      "net5": -56.11377364099949,
+      "net10": -106.7292314709996,
+      "net30": -309.19106279099964,
+      "breakEvenBp": -0.543145913000177,
+      "maxDrawdownPct": -3.075984611493099,
+      "dailyES5USDT": -25.753524993666417,
+      "sdDailyUSDT": 10.165629206135312,
+      "betaToBTC": -0.005360071217640426,
+      "corrBTC": -0.11707980396896249,
+      "winHolds": 34,
+      "half": {
+        "2025H1": -31.187995954018465,
+        "2025H2": -126.02688606162742,
+        "2026H1": 50.48565054464622
+      },
+      "bestHold": 66.86904482588483,
+      "withoutBest": -173.59827629688442,
+      "peakGross": 1185.9295200000001,
+      "peakAbsDollarAtReset": 26.442640000000125,
+      "peakAbsBetaAtReset": 36.88194594094841,
+      "peakAbsDollarAcrossDays": 110.45775999999998,
+      "peakAbsBetaDollarAcrossDays": 202.42467474708758,
+      "pnlByName": {
+        "ETHUSDT": -150.40189491427392,
+        "BNBUSDT": 27.174088598904735,
+        "SOLUSDT": -2.2250386191624827,
+        "XRPUSDT": 16.179185624622317,
+        "ADAUSDT": 2.5444278389098045
+      }
+    },
+    "M28": {
+      "rebalances": 74,
+      "changedLegsInclExit": 358,
+      "skipped": 11,
+      "pricePnL": 364.84823000000034,
+      "funding": 4.7933956131817075,
+      "turnover": 47054.462569999996,
+      "fee5": 23.527231285,
+      "slippage5": 23.527231285,
+      "net5": 346.114394328182,
+      "net10": 322.587163043182,
+      "net30": 228.47823790318205,
+      "breakEvenBp": 78.5561252693704,
+      "maxDrawdownPct": -1.1233528649898683,
+      "dailyES5USDT": -19.13170319883714,
+      "sdDailyUSDT": 9.886143059247294,
+      "betaToBTC": 0.005169071636227919,
+      "corrBTC": 0.11609976787212524,
+      "winHolds": 45,
+      "half": {
+        "2025H1": 161.48234768350903,
+        "2025H2": 130.36196241341023,
+        "2026H1": 30.742852946262467
+      },
+      "bestHold": 72.96819557554558,
+      "withoutBest": 249.61896746763642,
+      "peakGross": 1211.57087,
+      "peakAbsDollarAtReset": 22.269049999999993,
+      "peakAbsBetaAtReset": 27.586180700825253,
+      "peakAbsDollarAcrossDays": 139.13293999999996,
+      "peakAbsBetaDollarAcrossDays": 277.7539202452284,
+      "pnlByName": {
+        "ETHUSDT": 237.31288012307354,
+        "BNBUSDT": -66.08276751812073,
+        "SOLUSDT": -19.471227620995556,
+        "XRPUSDT": 210.64338030810427,
+        "ADAUSDT": -39.81510224888004
+      }
+    }
+  },
+  "authority": 0,
+  "official_ledger_seq": null,
+  "prospective_days": 0,
+  "connector_refetch_replay_byte_identical": true,
+  "independent_accounting_replication": {
+    "max_net_diff_USDT": 5.01e-12,
+    "status": "reported_verified_by_separate_cashflow_recalculation",
+    "fault_injection_refuses": [
+      "missing bar",
+      "duplicate funding time",
+      "missing funding mark"
+    ]
+  }
+}

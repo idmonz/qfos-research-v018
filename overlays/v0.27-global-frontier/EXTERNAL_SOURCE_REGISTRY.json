@@ -1,0 +1,579 @@
+{
+  "schema": "qfos-17-external-intake/v1",
+  "authority": 0,
+  "count": 78,
+  "unique_url": 78,
+  "by_class": {
+    "P": 29,
+    "B": 23,
+    "C": 15,
+    "D": 11
+  },
+  "status": "Curation preserved; no claim of full-text reading or data rights",
+  "sources": [
+    {
+      "id": "P01",
+      "title": "Common Risk Factors in Cryptocurrency",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jofi.13119",
+      "reason": "학술 | 시장·규모·모멘텀 요인 통제, AF01/L/AF02 중복 검정",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P02",
+      "title": "Trading volume and liquidity provision in cryptocurrency markets",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378426622001418",
+      "reason": "학술 | 저활동 종목 반전, 기존 AF03 재평가; 소형 코인 체결 비용·상장폐지 고려",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P03",
+      "title": "Trading and arbitrage in cryptocurrency markets",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304405X19301746",
+      "reason": "학술 | 거래소 분할 프리미엄, 송금·자금 고립 및 실행 제약",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P04",
+      "title": "Crypto carry (BIS WP 1087)",
+      "url": "https://www.bis.org/publications/working-paper-1087-crypto-carry",
+      "reason": "정책 연구 | 만기 선물과 perp의 조달 및 베이시스 분리, 위험 귀속",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P05",
+      "title": "Cross-cryptocurrency return predictability",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0165188924000551",
+      "reason": "학술 | 일봉 AF12와 다른 분·시간 시계의 리드래그, 지연·비용 이후 비교",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P06",
+      "title": "Diagnostic expectations and cryptocurrency returns",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0165188926001612",
+      "reason": "학술 | 시간봉 반전 가설, 기존 반전·흡수와 대조",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P07",
+      "title": "Intraday return predictability in cryptocurrency perpetual futures",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/14765284.2026.2753973",
+      "reason": "학술·반증 | 선물 장중 예측력이 약하다는 반대 증거, 실제 순손익 검증",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P08",
+      "title": "The Quarter-Hour Effect",
+      "url": "https://arxiv.org/abs/2607.09426",
+      "reason": "프리프린트 | 15분 경계 주문 흐름; Lab Quarter Hour 가설과 중복 확인 필수",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P09",
+      "title": "Trading Periodicity and Algorithmic Divide in Cryptocurrency Markets",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/fut.70089",
+      "reason": "학술 | 체결 시계 및 주기적 유동성, 실행 비용 절감",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P10",
+      "title": "Order-flow toxicity in cryptocurrency perpetual futures",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1059056026009901",
+      "reason": "학술 | adverse selection 회피, 예측 알파와 실행 오버레이 분리",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P11",
+      "title": "The crypto world trades at tea time",
+      "url": "https://link.springer.com/article/10.1007/s11156-024-01304-1",
+      "reason": "학술 | 시간대별 거래량·스프레드, 동일 신호의 비용 비교",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P12",
+      "title": "Copula-based trading of cointegrated cryptocurrency pairs",
+      "url": "https://link.springer.com/article/10.1186/s40854-024-00702-7",
+      "reason": "학술 | 페어 공적분과 copula, 상관 단독 선별 금지",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P13",
+      "title": "Dynamic Grid Trading Strategy",
+      "url": "https://arxiv.org/abs/2506.11921",
+      "reason": "프리프린트 | 고정 Grid/동적 Grid/동일 재고 대조, 실제 체결과 종단 손실",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P14",
+      "title": "Market Reaction to Exchange Listings of Cryptocurrencies",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3450301",
+      "reason": "연구 | 공개 발표 이후 상장 효과, 발표 이전 수익 제거",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P15",
+      "title": "Returns and network growth of digital tokens after cross-listings",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0929119920302972",
+      "reason": "학술 | 상장·유동성 변화, delist 포함",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P16",
+      "title": "The 72-Hour Shock?",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6632838",
+      "reason": "프리프린트 | 토큰 unlock 공급 충격, 소표본·선택 편향·대차 검증",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P17",
+      "title": "Spot Bitcoin ETF flows and Bitcoin returns: Timestamp alignment and asymmetric feedback",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1544612326016685",
+      "reason": "학술·반증 | ETF flow 공개시각 보정, 동시 상관과 예측력 분리",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P18",
+      "title": "Pricing Kernels and Risk Premia implied in Bitcoin Options",
+      "url": "https://www.mdpi.com/2227-9091/11/5/85",
+      "reason": "학술 | 옵션 위험 프리미엄·실제 정산/델타 헤지",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P19",
+      "title": "Aggregate illiquidity and crypto option returns",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1544612325012619",
+      "reason": "학술 | gamma inventory와 스프레드, 옵션 유동성 위험",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P20",
+      "title": "Do hourly Bitcoin options forecast risk beyond a HAR benchmark?",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1544612326013814",
+      "reason": "학술 | IV 기간구조와 HAR 비교; 변동성 예측≠옵션 수익",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P21",
+      "title": "Carry",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X17302908",
+      "reason": "학술 | FX·원자재·채권 carry, crypto 펀딩과 분리",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P22",
+      "title": "Carry Trades and Currency Crashes",
+      "url": "https://www.nber.org/papers/w14473",
+      "reason": "학술 | FX carry 꼬리위험 및 조달 위험",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P23",
+      "title": "Basis-Momentum",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12738",
+      "reason": "학술 | 실제 근월·차월 계약 기간구조, 롤 수익과 현물 방향 분해",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P24",
+      "title": "The Fundamentals of Commodity Futures Returns",
+      "url": "https://www.nber.org/papers/w13249",
+      "reason": "학술 | 재고 및 backwardation 조건, 실제 발표 시점",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P25",
+      "title": "Exploiting commodity momentum along the futures curves",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378426614002751",
+      "reason": "학술 | 만기 선택을 기존 단순 추세 대조군과 비교",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P26",
+      "title": "Dynamic Trading with Predictable Returns and Transaction Costs",
+      "url": "https://www.nber.org/papers/w15205",
+      "reason": "학술 | 예측 신호의 소멸 속도와 부분 조정; 장기 전략 건강 상태와 구분",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P27",
+      "title": "Optimal Versus Naive Diversification",
+      "url": "https://academic.oup.com/rfs/article-abstract/22/5/1915/1592901",
+      "reason": "학술 | EW 대비 추정오차 및 최적화 검증",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P28",
+      "title": "An Empirical Study of DeFi Liquidations",
+      "url": "https://arxiv.org/abs/2106.06389",
+      "reason": "프리프린트 | 공개 청산 이벤트의 위험/가격 반응, 체인 가용시각 및 gas 고려",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "P29",
+      "title": "Liquidations: DeFi on a Knife-edge",
+      "url": "https://arxiv.org/abs/2009.13235",
+      "reason": "연구 | 담보 취약성 및 stablecoin 위험, 무위험 수익으로 가정 금지",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B01",
+      "title": "AQR: How Do Factor Premia Vary Over Time?",
+      "url": "https://www.aqr.com/insights/research/journal-article/how-do-factor-premia-vary-over-time-a-century-of-evidence",
+      "reason": "장기 팩터 변화, 단순 타이밍 신뢰 금지",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B02",
+      "title": "AQR: A Century of Evidence on Trend-Following Investing",
+      "url": "https://www.aqr.com/insights/research/journal-article/a-century-of-evidence-on-trend-following-investing",
+      "reason": "다자산 추세 기준선",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B03",
+      "title": "AQR: Trends Everywhere",
+      "url": "https://www.aqr.com/insights/research/journal-article/trends-everywhere",
+      "reason": "미연구 시장·시간축 확장",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B04",
+      "title": "AQR: Value and Momentum Everywhere",
+      "url": "https://www.aqr.com/insights/research/journal-article/value-and-momentum-everywhere",
+      "reason": "팩터 중복 및 분산",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B05",
+      "title": "Man Group: The Need for Speed in Trend-Following",
+      "url": "https://www.man.com/insights/need-for-speed-trend-following",
+      "reason": "위기 대응 속도와 비용 대조",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B06",
+      "title": "Man Group: Trend Following Deep Dive",
+      "url": "https://www.man.com/insights/deep-dive-trend-following",
+      "reason": "시장 구성·속도·위기별 기여",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B07",
+      "title": "Robot Wealth: Quantifying and Combining Crypto Alphas",
+      "url": "https://robotwealth.com/quantifying-and-combining-crypto-alphas/",
+      "reason": "carry·momentum 신호 결합, 순위 대조",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B08",
+      "title": "Robot Wealth: Managing Turnover",
+      "url": "https://robotwealth.com/a-simple-effective-way-to-manage-turnover-and-not-get-killed-by-costs/",
+      "reason": "no-trade buffer, 부분 재조정",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B09",
+      "title": "Robot Wealth: Model Features as Expected Returns",
+      "url": "https://robotwealth.com/how-to-model-features-as-expected-returns/",
+      "reason": "점수를 기대수익으로 변환하고 비용 반영",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B10",
+      "title": "Robot Wealth: Index of Strategies",
+      "url": "https://robotwealth.com/index-of-strategies/",
+      "reason": "공개/회원용 전략 연구 탐색",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B11",
+      "title": "Quantpedia: Cryptocurrency Trading Research",
+      "url": "https://quantpedia.com/cryptocurrency-trading-research/",
+      "reason": "논문과 전략 탐색 허브; 일부 유료",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B12",
+      "title": "Quantpedia: Commodity Seasonality",
+      "url": "https://quantpedia.com/traders-guide-to-front-running-commodity-seasonality/",
+      "reason": "원자재 계절성 후보; 사후 월 선택 금지",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B13",
+      "title": "Quantpedia: Revisit Trend and Reversion",
+      "url": "https://vvv.quantpedia.com/revisiting-trend-following-and-mean-reversion-strategies-in-bitcoin/",
+      "reason": "단순 BTC 규칙 대조",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B14",
+      "title": "QuantStart: Articles",
+      "url": "https://quantstart.com/articles/",
+      "reason": "구현 및 재현 방법 자료 탐색",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B15",
+      "title": "Rob Carver: Futures Rolling",
+      "url": "https://qoppac.blogspot.com/2015/05/systems-building-futures-rolling.html",
+      "reason": "계약 롤 및 carry 조정",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B16",
+      "title": "Newfound: Rebalance Timing Luck",
+      "url": "https://www.thinknewfound.com/rebalance-timing-luck",
+      "reason": "위상 분산, Gold Trend 28개 위상 감사 연결",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B17",
+      "title": "Newfound: What, How, When of Trend Following",
+      "url": "https://blog.thinknewfound.com/2018/04/diversifying-the-what-how-and-when-of-trend-following/",
+      "reason": "전략 자체와 재조정 시점 분산",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B18",
+      "title": "Keyrock: 16,000+ Token Unlocks",
+      "url": "https://keyrock.com/from-locked-to-liquidity-what-16000-token-unlocks-teach-us/",
+      "reason": "unlock 규모와 수령자 구분; 운용사 연구의 이해관계 고려",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B19",
+      "title": "6th Man Ventures: 5,000 Token Unlocks",
+      "url": "https://www.6thman.buzz/writing/token-unlocks",
+      "reason": "이벤트 공급량 효과 및 독립 대조",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B20",
+      "title": "Deribit Insights: Bitcoin Options Volatility Regimes",
+      "url": "https://insights.deribit.com/industry/bitcoin-options-finding-edge-in-four-years-of-volatility-regimes/",
+      "reason": "VRP·skew·risk reversal 탐색",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B21",
+      "title": "Kaiko: Centralized Exchange Liquidity Data",
+      "url": "https://www.kaiko.com/resources/understanding-centralized-exchange-liquidity-data",
+      "reason": "spread/depth/거래 규모별 체결",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B22",
+      "title": "Kaiko: Liquidity and Large Sell Orders",
+      "url": "https://www.kaiko.com/resources/moving-markets-liquidity-and-large-sell-orders",
+      "reason": "가격 충격 및 스트레스",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "B23",
+      "title": "Amberdata: Onchain Data for Algorithmic Trading",
+      "url": "https://blog.amberdata.io/onchain-data-for-algorithmic-trading-strategy-development",
+      "reason": "새로운 비가격 데이터 후보, 홍보성 자료로 분류",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C01",
+      "title": "r/quant: When alpha starts decaying",
+      "url": "https://www.reddit.com/r/quant/comments/1tco6n8/when_alpha_starts_decaying/",
+      "reason": "구조변화와 alpha decay 구분",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C02",
+      "title": "r/quant: Adapt to alpha decay",
+      "url": "https://www.reddit.com/r/quant/comments/17qmqle",
+      "reason": "신호 유지·재연구 실무 질문",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C03",
+      "title": "r/algotrading: Trend-following paper run",
+      "url": "https://www.reddit.com/r/algotrading/comments/1vbbolu/would_you_give_this_a_paper_run_trend_following/",
+      "reason": "펀딩·기간·종목선정 사례",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C04",
+      "title": "r/algotradingcrypto: OOS crypto strategy review",
+      "url": "https://www.reddit.com/r/algotradingcrypto/comments/1tt3od5/i_backtested_every_popular_crypto_strategy/",
+      "reason": "자가보고 반증 사례, 원본 원장 요구",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C05",
+      "title": "r/algotradingcrypto: Missed bars in shadow run",
+      "url": "https://www.reddit.com/r/algotradingcrypto/comments/1yks7mi/borderline_backtest_edge_32_missed_bars_due_to/",
+      "reason": "운영 결측 및 미래 관측, 자가보고",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C06",
+      "title": "QuantConnect forum: Crypto Trading",
+      "url": "https://www.quantconnect.com/forum/discussion/2747/crypto-trading-on-quantconnect/",
+      "reason": "API·체결 자료 제약",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C07",
+      "title": "TradingView: Grid Bot Backtesting",
+      "url": "https://www.tradingview.com/script/kbMsMwB8-Grid-Bot-Backtesting/",
+      "reason": "OHLC 기반 grid 모형의 한계와 비교",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C08",
+      "title": "TradingView: Grid Strategy Back Tester",
+      "url": "https://www.tradingview.com/script/h9ixtZWC/",
+      "reason": "long/short/neutral 정책 가설",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C09",
+      "title": "Hummingbot",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "reason": "maker·cross-exchange 실행 방식",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C10",
+      "title": "Hummingbot: Avellaneda market making",
+      "url": "https://github.com/hummingbot/hummingbot-site/blob/main/docs/strategies/v1-strategies/avellaneda-market-making.md",
+      "reason": "재고 제어 정책 참고",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C11",
+      "title": "hftbacktest",
+      "url": "https://github.com/nkaz001/hftbacktest",
+      "reason": "큐·지연·tick replay 대조 검증",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C12",
+      "title": "NautilusTrader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "reason": "event-driven 실행/계좌 독립 대조",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C13",
+      "title": "Freqtrade: Lookahead analysis",
+      "url": "https://github.com/freqtrade/freqtrade/blob/develop/docs/lookahead-analysis.md",
+      "reason": "Pine/feature 미래 누출 검증",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C14",
+      "title": "pysystemtrade",
+      "url": "https://github.com/pst-group/pysystemtrade",
+      "reason": "선물 롤·forecast·포트폴리오 연구",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "C15",
+      "title": "Crypto pairs trading",
+      "url": "https://github.com/aurelien-gentile/crypto-pairs-trading",
+      "reason": "Bybit 페어 연구 사례, 별도 라이선스/재현 감사",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D01",
+      "title": "Binance Public Data",
+      "url": "https://github.com/binance/binance-public-data",
+      "reason": "실제 상품별 기간/필드 확인; 상장폐지 포함 universe, aggTrade≠L2",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D02",
+      "title": "Tardis: Deribit",
+      "url": "https://docs.tardis.dev/historical-data-details/deribit",
+      "reason": "역사 옵션·호가, 접근 비용·라이선스 확인",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D03",
+      "title": "Tardis: Historical CSV",
+      "url": "https://docs.tardis.dev/downloadable-csv-files",
+      "reason": "tick/호가/옵션체인, 수신 시각 포함",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D04",
+      "title": "CFTC COT",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "reason": "발표일과 관측일 분리",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D05",
+      "title": "Kenneth French Data Library",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+      "reason": "학술 팩터 대조군, 직접 거래 원장 아님",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D06",
+      "title": "ALFRED",
+      "url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+      "reason": "거시 데이터 vintage 및 최초 공개 시각",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D07",
+      "title": "EIA Petroleum Data",
+      "url": "https://www.eia.gov/petroleum/data.php",
+      "reason": "재고·수급 및 공식 공개 시계",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D08",
+      "title": "EIA release schedule",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+      "reason": "휴일/발표 시간 차이",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D09",
+      "title": "Coin Metrics Community Data",
+      "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/packages/coin-metrics-community-data.md",
+      "reason": "무료 범위 일부, 시계 및 데이터 변경 이력",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D10",
+      "title": "Dune Data Catalog",
+      "url": "https://dune.com/docs/data-catalog/overview",
+      "reason": "체인 이벤트 원자료/가공 데이터, 당시 알 수 있는 정보만",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    },
+    {
+      "id": "D11",
+      "title": "DefiLlama API",
+      "url": "https://api-docs.defillama.com/",
+      "reason": "stablecoin, DeFi, yield 데이터 무료/유료 범위 변동 확인",
+      "evidence_status": "CURATED_NOT_FULL_TEXT_AUDITED"
+    }
+  ],
+  "selected_primary_pointers": [
+    {
+      "id": "P04",
+      "source": "https://www.bis.org/publications/working-paper-1087-crypto-carry",
+      "role": "basis/carry mechanism and practical limits, not a funding strategy verification"
+    },
+    {
+      "id": "P26",
+      "source": "https://www.nber.org/papers/w15205",
+      "role": "predictor decay vs dynamic trading/turnover trade-off; motivated but did not validate fixed no-trade threshold"
+    },
+    {
+      "id": "D08",
+      "source": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+      "role": "inventory causality/source clock, not historical versioned trading tape"
+    }
+  ],
+  "rendered_attachment_text_sha256": "cd9c1ed628a735354ddfd23a166c92571d0cf7adaf3755848c77d1aca64d551f"
+}

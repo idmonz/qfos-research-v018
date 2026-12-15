@@ -1,0 +1,303 @@
+{
+  "id": "V36-T4-WLD-PUBLISHED-SCHEDULE",
+  "authority": 0,
+  "status": "TWO_EVENTS_ONLY_NO_INDEPENDENT_EVENT_ALPHA",
+  "announcement_sources": [
+    {
+      "url": "https://world.org/blog/announcements/extended-lock-up-for-tfh-team-and-investors",
+      "date": "2024-07-16",
+      "event": "2024-07-24",
+      "increment_tokens_per_day": 2000000,
+      "circ_on_announcement": 275000000,
+      "interpretation": "new implementation begins; previously expected 3.3M/day was cut. This tests the new supply starting, not the schedule-change announcement surprise."
+    },
+    {
+      "url": "https://world.org/blog/foundational-topics/tokenomics-milestone-wld-unlock-rate-to-decrease-by-43-in-july",
+      "date": "2026-04-10",
+      "event": "2026-07-24",
+      "increment_tokens_per_day": -2200000,
+      "circ_on_announcement": 3300000000,
+      "interpretation": "total release rate changed, not necessarily executed sell volume."
+    }
+  ],
+  "input_format": "Per year compact JSON [30 WLD spot 1d 12-column rows from D-30 before D,20 WLD perp 1d rows from D-14 before D+6,60 WLD funding tuples,20 BTC perp rows,60 BTC funding tuples]; funding tuple [fundingTime,fundingRate,markPrice]. UTC and original string decimals.",
+  "model": "World supply increase WLD short, decrease WLD long; opposite BTC leg at identical initial notional, no fixed BTC-beta match; D+1 00 UTC entry and 72h hold; 5bp each side then 10bp stress; actual market settlement marks and (E,X] rates; aggregate average two leg returns in basis points.",
+  "results": {
+    "2024": {
+      "hash": "94e339047ec1617badcee14cb63ad49dfb52448b0c9fd1bfc0b1c2618f93180c",
+      "base": {
+        "legs": [
+          {
+            "E": 2.2055,
+            "X": 2.3288,
+            "price": -559.0569031965554,
+            "funding": -39.472989176385404,
+            "cost": 10.279528451598278,
+            "net": -608.8094208245391,
+            "events": 9
+          },
+          {
+            "E": 65350.7,
+            "X": 67873.7,
+            "price": 386.0708454538364,
+            "funding": -7.671040888597094,
+            "cost": 10.193035422726918,
+            "net": 368.2067691425124,
+            "events": 9
+          }
+        ],
+        "price": -86.49302887135948,
+        "funding": -23.57201503249125,
+        "cost": 10.236281937162598,
+        "net": -120.30132584101332
+      },
+      "stress": {
+        "legs": [
+          {
+            "E": 2.2055,
+            "X": 2.3288,
+            "price": -559.0569031965554,
+            "funding": -39.472989176385404,
+            "cost": 20.559056903196556,
+            "net": -619.0889492761373,
+            "events": 9
+          },
+          {
+            "E": 65350.7,
+            "X": 67873.7,
+            "price": 386.0708454538364,
+            "funding": -7.671040888597094,
+            "cost": 20.386070845453837,
+            "net": 358.0137337197855,
+            "events": 9
+          }
+        ],
+        "price": -86.49302887135948,
+        "funding": -23.57201503249125,
+        "cost": 20.472563874325196,
+        "net": -130.53760777817592
+      },
+      "delay": {
+        "legs": [
+          {
+            "E": 2.1146,
+            "X": 2.3468,
+            "price": -1098.0800151328874,
+            "funding": -36.83482044212806,
+            "cost": 10.549040007566443,
+            "net": -1145.463875582582,
+            "events": 8
+          },
+          {
+            "E": 65773,
+            "X": 68215.5,
+            "price": 371.3529867878917,
+            "funding": -5.892564796128778,
+            "cost": 10.185676493393947,
+            "net": 355.274745498369,
+            "events": 8
+          }
+        ],
+        "price": -363.36351417249784,
+        "funding": -21.36369261912842,
+        "cost": 10.367358250480194,
+        "net": -395.0945650421065
+      },
+      "placebo": {
+        "legs": [
+          {
+            "E": 1.951,
+            "X": 1.8231,
+            "price": 655.5612506406972,
+            "funding": -22.286895758412605,
+            "cost": 9.672219374679651,
+            "net": 623.6021355076049,
+            "events": 10
+          },
+          {
+            "E": 57707,
+            "X": 59173.9,
+            "price": 254.1979309269249,
+            "funding": -7.7830999985529115,
+            "cost": 10.12709896546346,
+            "net": 236.28773196290854,
+            "events": 10
+          }
+        ],
+        "price": 454.879590783811,
+        "funding": -15.03499787848276,
+        "cost": 9.899659170071555,
+        "net": 429.9449337352567
+      },
+      "millisecond_normalized_boundary": {
+        "legs": [
+          {
+            "E": 2.2055,
+            "X": 2.3288,
+            "price": -559.0569031965554,
+            "funding": -39.472989176385404,
+            "cost": 10.279528451598278,
+            "net": -608.8094208245391,
+            "events": 9
+          },
+          {
+            "E": 65350.7,
+            "X": 67873.7,
+            "price": 386.0708454538364,
+            "funding": -7.671040888597094,
+            "cost": 10.193035422726918,
+            "net": 368.2067691425124,
+            "events": 9
+          }
+        ],
+        "price": -86.49302887135948,
+        "funding": -23.57201503249125,
+        "cost": 10.236281937162598,
+        "net": -120.30132584101332
+      },
+      "change_pct_of_announcement_circulating": 0.7272727272727273,
+      "change_pct_of_previous_spot_mean_token_volume": 6.844571372670445,
+      "change_pct_of_previous_spot_mean_dollar_volume": 6.264040023295123
+    },
+    "2026": {
+      "hash": "44bcf3f3f5cd041cca5dfa190a6fca5cc3b8f6b4273973c9e047bf96a0d87d67",
+      "base": {
+        "legs": [
+          {
+            "E": 0.3467,
+            "X": 0.3269,
+            "price": -571.0989327949234,
+            "funding": 17.862617342743007,
+            "cost": 9.71445053360254,
+            "net": -562.9507659857829,
+            "events": 10
+          },
+          {
+            "E": 64116.5,
+            "X": 63720.7,
+            "price": 61.73137959807562,
+            "funding": 4.996978719839711,
+            "cost": 9.969134310200962,
+            "net": 56.75922400771437,
+            "events": 10
+          }
+        ],
+        "price": -254.6837765984239,
+        "funding": 11.429798031291359,
+        "cost": 9.84179242190175,
+        "net": -253.0957709890343
+      },
+      "stress": {
+        "legs": [
+          {
+            "E": 0.3467,
+            "X": 0.3269,
+            "price": -571.0989327949234,
+            "funding": 17.862617342743007,
+            "cost": 19.42890106720508,
+            "net": -572.6652165193855,
+            "events": 10
+          },
+          {
+            "E": 64116.5,
+            "X": 63720.7,
+            "price": 61.73137959807562,
+            "funding": 4.996978719839711,
+            "cost": 19.938268620401924,
+            "net": 46.79008969751341,
+            "events": 10
+          }
+        ],
+        "price": -254.6837765984239,
+        "funding": 11.429798031291359,
+        "cost": 19.6835848438035,
+        "net": -262.93756341093604
+      },
+      "delay": {
+        "legs": [
+          {
+            "E": 0.345,
+            "X": 0.3182,
+            "price": -776.8115942028986,
+            "funding": 7.355744108507249,
+            "cost": 9.61159420289855,
+            "net": -779.06744429729,
+            "events": 9
+          },
+          {
+            "E": 64338,
+            "X": 63903.6,
+            "price": 67.51841835307305,
+            "funding": 5.044488114686156,
+            "cost": 9.966240790823464,
+            "net": 62.59666567693574,
+            "events": 9
+          }
+        ],
+        "price": -354.6465879249128,
+        "funding": 6.200116111596703,
+        "cost": 9.788917496861007,
+        "net": -358.2353893101771
+      },
+      "placebo": {
+        "legs": [
+          {
+            "E": 0.3811,
+            "X": 0.3923,
+            "price": 293.88611912883664,
+            "funding": -2.8390421029913417,
+            "cost": 10.14694305956442,
+            "net": 280.90013396628086,
+            "events": 9
+          },
+          {
+            "E": 64129.5,
+            "X": 62307,
+            "price": 284.19058311697444,
+            "funding": 4.76560371364178,
+            "cost": 9.857904708441513,
+            "net": 279.0982821221747,
+            "events": 9
+          }
+        ],
+        "price": 289.0383511229055,
+        "funding": 0.9632808053252191,
+        "cost": 10.002423884002965,
+        "net": 279.99920804422777
+      },
+      "millisecond_normalized_boundary": {
+        "legs": [
+          {
+            "E": 0.3467,
+            "X": 0.3269,
+            "price": -571.0989327949234,
+            "funding": 13.210615339945196,
+            "cost": 9.71445053360254,
+            "net": -567.6027679885807,
+            "events": 9
+          },
+          {
+            "E": 64116.5,
+            "X": 63720.7,
+            "price": 61.73137959807562,
+            "funding": 4.389578719839711,
+            "cost": 9.969134310200962,
+            "net": 56.15182400771436,
+            "events": 9
+          }
+        ],
+        "price": -254.6837765984239,
+        "funding": 8.800097029892454,
+        "cost": 9.84179242190175,
+        "net": -255.72547199043316
+      },
+      "change_pct_of_announcement_circulating": -0.06666666666666667,
+      "change_pct_of_previous_spot_mean_token_volume": -3.583016208322889,
+      "change_pct_of_previous_spot_mean_dollar_volume": -3.2507689396303068
+    }
+  },
+  "root_source_replay_same_hashes_and_results": true,
+  "verdict": "Both cases net-negative; the earlier placebo is before the announcement in 2024, not a causal deployable comparator. Same token, two different event types, selection bias, lack of actual transfer or sell-flow proof. No multi-asset inflation/unlock conclusion.",
+  "prospective_days": 0,
+  "official_ledger_seq": null
+}

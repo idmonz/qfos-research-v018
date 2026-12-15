@@ -1,0 +1,114 @@
+{
+  "schema": "qfos-v36-frontier-anchor/v1",
+  "asof": "2026-12-15T14:39:31.508Z",
+  "authority": 0,
+  "lineage": {
+    "q25_common_parent": "445ebca536b4fdcb40185eae6dcc73ac9324339f",
+    "xvi_main": "61d5100802da1b99b02067ea69b84ed183b730c5",
+    "q26_branch_pin": "86ae8a4f767cac7aa71f4cded91bfec325f98978",
+    "q26_tree": "21b9e7b9988812da9ca43e9b73293dad16ae51b7",
+    "q26_diff_only_additions": 60,
+    "xvi_diff_only_additions": 23,
+    "path_collisions": [],
+    "reconciliation": "PINNED_CROSS_LINEAGE_INDEX_ONLY",
+    "actual_q26_merge_status": "NOT_AUTHORIZED_BY_INTAKE_CONTRACT",
+    "verified_ledger": {
+      "q": 106,
+      "p": 118,
+      "first": 326,
+      "fail": [],
+      "tail": "19808b8eef93ab753a5d14b0652708133fb1252e1d8bc4d5987dd2b06d6f12a9",
+      "manifestMatch": true
+    },
+    "next_official_seq_reserved_and_not_used": 550,
+    "verified_memory_sources": [
+      {
+        "path": "overlays/v0.26/Q25_STATES.csv",
+        "group": "portfolio",
+        "sha256": true,
+        "blob": true
+      },
+      {
+        "path": "overlays/v0.26/STATS26.json",
+        "group": "stats",
+        "sha256": true,
+        "blob": true
+      },
+      {
+        "path": "overlays/v0.26/Q26_MEMORY.csv",
+        "group": "portfolio",
+        "sha256": true,
+        "blob": true
+      },
+      {
+        "path": "overlays/v0.26-adaptive-xvi/DECAY_RECOVERY.jsonl",
+        "group": "health_events",
+        "sha256": true,
+        "blob": true
+      },
+      {
+        "path": "overlays/v0.26-adaptive-xvi/HEALTH_MEMORY.json",
+        "group": "health",
+        "sha256": true,
+        "blob": true
+      },
+      {
+        "path": "overlays/v0.26/Q26_LOCAL_TRIAL_LEDGER.jsonl",
+        "group": "trial",
+        "sha256": true,
+        "blob": true
+      },
+      {
+        "path": "overlays/v0.26-adaptive-xvi/LINEAGE.json",
+        "group": "lineage",
+        "sha256": true,
+        "blob": true
+      }
+    ],
+    "q26_integrity": {
+      "verified": 57,
+      "expected": 57,
+      "failed": [],
+      "zip": null,
+      "zipError": "HTTPError: 400: GitHub Fetch only accepts UTF-8 text. (Response: None)"
+    }
+  },
+  "repos": {
+    "qfos-research-v018": "61d5100802da1b99b02067ea69b84ed183b730c5",
+    "quant_alpha_local_bootstrap": "426b33b75c03f4b38715fb15b05f719fbbe01c1b",
+    "qfos_alpha_research_lab": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+    "btc_deterministic_trader": "76fb507d4d9d3c3687a792764ae3487564ddd3e0",
+    "binance_fast_bot_lab": "d77b7375568bba06ca7191906eb39a63cff13425",
+    "qfos_research_evidence": "abc7f7ea145b9b82a5354b3c7e36f19a91a652e2"
+  },
+  "foundation": {
+    "draft_pr": 124,
+    "head": "00d6d4e7355ced6b4675230b9edff90525eca59b",
+    "state": "open",
+    "runtime_authority": false
+  },
+  "lab": {
+    "historical_receipt": {
+      "ready": "READY",
+      "observed": 661,
+      "expected": 672,
+      "asof": "2026-12-02T00:00:00+00:00",
+      "receipt": "1731966006493b03b2ff3d3aa29954b18af6ce4291332740af85c94a6a8166b7",
+      "commit": "0a53265b0559ec2030999cd544d8cdfa0746068c"
+    },
+    "github_scheduler": "disabled_manually",
+    "automation_research_ref": "cc7b6c056b9133d07e2832c2b2ab5f942cd7a103",
+    "external_vps_current_status": "UNKNOWN",
+    "economic_T0": null,
+    "qualified_independent_days": 0,
+    "source_note": "Current state of remote host unverified; older READY applies to F2 data availability only"
+  },
+  "quota_boundary": {
+    "standalone_codex_tasks": 0,
+    "standalone_work_tasks": 0,
+    "api_billing_calls": 0,
+    "attached_computers": 0,
+    "requested_model_used_for_independent_research": "gpt-6.3-astra / max (native Dot agents)"
+  },
+  "v35_prior_unchanged": true
+}

@@ -1,0 +1,153 @@
+{
+  "id": "V36-T5-XV-BAND10",
+  "authority": 0,
+  "stage": "historical_exploratory_consumed_not_adopted",
+  "source": {
+    "endpoint": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints#klinecandlestick-data",
+    "interval": "1d",
+    "startTime": 1730419200000,
+    "endTime": 1782863999999,
+    "ordered_symbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "BNBUSDT",
+      "XRPUSDT",
+      "ADAUSDT"
+    ],
+    "rows_per_symbol": 607,
+    "hash_pin": "61d5100802da1b99b02067ea69b84ed183b730c5:overlays/v0.26-adaptive-xvi/BINANCE_SOURCE_RECEIPT.json",
+    "hashes_matched_root": 6
+  },
+  "score_timewindow": [
+    "2025-02-01 UTC",
+    "2026-06-29 UTC inclusive",
+    "terminal 2026-06-30 open"
+  ],
+  "pre_scores_design_utc": "2026-12-15T14:38:17.843Z",
+  "controls": [
+    "XV exact replay, 28-day reset",
+    "fixed 10% retaining positive existing legs; mandatory new and exit legs; max target total USD1000 at rebalance, no interim cap",
+    "same-date gross at rebalance pro rata, not matched future daily exposures"
+  ],
+  "row_fields": [
+    "gross_USDT",
+    "turnover_amount_USDT",
+    "fee_10bp_USDT",
+    "net_10bp_USDT",
+    "net_30bp_USDT",
+    "mdd_pct_10bp",
+    "ES05_pct_10bp",
+    "leg_count"
+  ],
+  "downside_test": "28-day paired circular blocks, 9999 draws, seed 3605; largest apparent 28-day benefit removed without changing policy",
+  "results": {
+    "LOW_BETA": {
+      "exact": [
+        -240.22035512723278,
+        3518.9054463198954,
+        3.5189054463198954,
+        -243.7392605735528,
+        -250.77707146619247,
+        7.154503256903766,
+        0.5572654087386146,
+        40
+      ],
+      "band": [
+        -230.9699650054692,
+        3299.804108627855,
+        3.299804108627855,
+        -234.26976911409707,
+        -240.86937733135275,
+        7.00412433018508,
+        0.5517611053975092,
+        29
+      ],
+      "match": [
+        -231.7982672900164,
+        3386.303485846412,
+        3.3863034858464123,
+        -235.18457077586274,
+        -241.95717774755565,
+        6.996791997504193,
+        0.5506398826389772,
+        40
+      ],
+      "netDiff": 9.469491459455693,
+      "netVsMatch": 0.9148016617656651,
+      "volCutPct": 6.226405938846091,
+      "withoutBest": -1.1570613707060247,
+      "annualParts": [
+        -3.6107872396451564,
+        13.080278699100848
+      ],
+      "ci28": [
+        -7.967179986244278,
+        32.856659319730234
+      ]
+    },
+    "EW": {
+      "exact": [
+        -629.5589171894593,
+        4327.7146719685115,
+        4.327714671968511,
+        -633.8866318614278,
+        -642.5420612053648,
+        9.64951939845996,
+        0.7475614139245407,
+        120
+      ],
+      "band": [
+        -626.8854799528731,
+        4125.905269859456,
+        4.125905269859456,
+        -631.0113852227325,
+        -639.2631957624515,
+        9.493602903137521,
+        0.7434552838221499,
+        88
+      ],
+      "match": [
+        -629.4684827029392,
+        4226.1198169047775,
+        4.226119816904777,
+        -633.6946025198438,
+        -642.1468421536536,
+        9.521480674840731,
+        0.7431371698947246,
+        120
+      ],
+      "netDiff": 2.875246638695886,
+      "netVsMatch": 2.6832172971112414,
+      "volCutPct": 4.663186402195507,
+      "withoutBest": -1.9221126654992915,
+      "annualParts": [
+        -6.59316663450098,
+        9.468413273196866
+      ],
+      "ci28": [
+        -29.221856736531628,
+        28.644625496441336
+      ]
+    }
+  },
+  "historical_Q24_reference": {
+    "scope": "different Q24 C8 8-perp sample, 1065 days, EQ1/EQ2 RB as controls",
+    "band_turnover_reduction_pct": [
+      8.2695,
+      9.4836
+    ],
+    "cost_saved_USDT": [
+      35.5114,
+      35.3492
+    ],
+    "delta_net_USDT": [
+      16.0228,
+      -25.1533
+    ],
+    "conclusion": "No Q24 rule adoption; 10% turnover bar not reached; no actual shared order execution here"
+  },
+  "official_ledger_seq": null,
+  "prospective_days": 0,
+  "execution": "Theoretical bar opens with all-in scenario, no order/F2 quotes/lot rounding. A cost proxy is not broker fill data."
+}

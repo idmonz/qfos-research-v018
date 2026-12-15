@@ -1,0 +1,7 @@
+{
+  "schema": "qfos-v36-oi-predicate-projection/v1",
+  "authority": 0,
+  "description": "648 bits per symbol, MSB first within each hex digit. This projection preserves OI[i]>OI[i-4] classification only after original one-month endpoint expiration. NOT raw OI or complete input proof.",
+  "BTCUSDT": "0d0fff9801efdf00f1e0050003fe4001fdf6fffbe03ff7c007fffe3f01e787ff07fffc1e3fc0ff818602de1fffe7ff8e0ffc7c01ffa01ff8201fe3f007f48071fbf040fbffe0f800347bc02de180bf87c7",
+  "ETHUSDT": "0fffe7ffa7007f9000300c3f9fbcf810fe11fffef03f6f8007e7081f34ffffffc7fffc003f1ffe1ff6001fc7fc3ff8307c3ffe16d8001fff2043e300810ff80f0df003827e0f3f3f07ff803d7fe201e11e"
+}

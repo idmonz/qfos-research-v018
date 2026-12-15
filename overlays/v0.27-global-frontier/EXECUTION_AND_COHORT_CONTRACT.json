@@ -1,0 +1,31 @@
+{
+  "schema": "qfos-v36-execution-gate/v1",
+  "authority": 0,
+  "capital_deployed": 0,
+  "T0": null,
+  "independent_observation_days": 0,
+  "stage": "UNACTIVATED",
+  "common_key": [
+    "venue",
+    "wallet",
+    "instrument_id",
+    "contract_multiplier",
+    "settlement_currency",
+    "market_session"
+  ],
+  "paired_replay_requirements": [
+    "full time-specific quotes/depth/size and funding/settlement rules",
+    "source-ordered source_time/available_time/decision_time/outcome_time, no calendar-only join",
+    "compare same capital and separately same expected risk, bind matching failures before outcomes",
+    "recompute changes to lots and actual netting separately by common key; mark FX/currency/wallet capacity and simultaneous margin",
+    "cash plus positions NAV bridge and restart reconciliation from existing engine",
+    "hold out disjoint future windows, record power, complete endpoint and all failures"
+  ],
+  "forbidden": [
+    "invent realized spreads from sensitivity scenario",
+    "use public REST as prospective qualification",
+    "combine spot/perp/WTI P&L on unlabeled same-date fill assumptions",
+    "claim live shadow readiness from the historical tests"
+  ],
+  "expected_next": "Obtain point-in-time emission records or actual contract BBO and margin where missing; keep new candidate versions disjoint. No runtime changes."
+}
