@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "name": "LINEAGE.json",
+      "version": "Q26.ADAPTIVE_XVI",
+      "group": "lineage",
+      "commit": "86ae8a4f767cac7aa71f4cded91bfec325f98978",
+      "sha256": "47c7ad2a407641c303d83f249d6562c34d524c95d3a6c1025daa883eb55541c2",
+      "blob": "01fcd73946906620e8c37dc95ec908edab04aadc"
+    },
+    {
+      "name": "HEALTH_MEMORY.json",
+      "version": "Q26.ADAPTIVE_XVI",
+      "group": "health",
+      "commit": "86ae8a4f767cac7aa71f4cded91bfec325f98978",
+      "sha256": "3d4d25e670b78267ec781388a1eb907d80b66a4911070c52c980da6dd8bc8615",
+      "blob": "6c2658d38c4b9bb833da32587d6e6787827cc1c8"
+    },
+    {
+      "name": "DECAY_RECOVERY.jsonl",
+      "version": "Q26.ADAPTIVE_XVI",
+      "group": "health_events",
+      "commit": "86ae8a4f767cac7aa71f4cded91bfec325f98978",
+      "sha256": "17f16abd5ea8a25fc87c2bed13544979156bfadc6aa97f94b66c17257e3e836f",
+      "blob": "0d95af588e312944066c3fc536847c6ae573cdc1"
+    }
+  ],
+  "authority": 0,
+  "identity_note": "commit is verified Q26 lineage anchor, not the originating Git commit for uploaded XVI research"
+}

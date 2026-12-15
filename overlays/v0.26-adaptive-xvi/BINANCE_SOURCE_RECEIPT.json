@@ -1,0 +1,317 @@
+{
+  "uid": "XV_Q26_SPOT_RECONCILIATION_1",
+  "authority": 0,
+  "prospective_days": 0,
+  "T0": null,
+  "source": "Binance public Spot klines via read-only connector, UTC",
+  "params": {
+    "interval": "1d",
+    "limit": 607,
+    "startTime": 1730419200000,
+    "endTime": 1782863999999
+  },
+  "ordered_symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT",
+    "XRPUSDT",
+    "ADAUSDT",
+    "PAXGUSDT"
+  ],
+  "locks": {
+    "BTCUSDT": {
+      "requested_utc": "2026-12-15T13:26:40.359Z",
+      "received_utc": "2026-12-15T13:26:40.996Z",
+      "canonical_bytes": 114059,
+      "sha256": "3cb0692fc31d9cd6163495f5017bfb29c10079487d61b694b94491a0b91689d5",
+      "repeat_identical": true
+    },
+    "ETHUSDT": {
+      "requested_utc": "2026-12-15T13:26:40.360Z",
+      "received_utc": "2026-12-15T13:26:40.742Z",
+      "canonical_bytes": 112170,
+      "sha256": "33bbb548f609560471c862937fc035fa2a3a9783d973082e0d383b41b16706d4",
+      "repeat_identical": true
+    },
+    "SOLUSDT": {
+      "requested_utc": "2026-12-15T13:26:40.360Z",
+      "received_utc": "2026-12-15T13:26:41.311Z",
+      "canonical_bytes": 109705,
+      "sha256": "566a57c1d93001e4002227114f700acc76765236db097b4a61b90317373d6f50",
+      "repeat_identical": true
+    },
+    "BNBUSDT": {
+      "requested_utc": "2026-12-15T13:26:40.360Z",
+      "received_utc": "2026-12-15T13:26:40.652Z",
+      "canonical_bytes": 108165,
+      "sha256": "ae967bd10cde1fa0e419ae7d705b9d59831016f361e70a12af437af25940391d",
+      "repeat_identical": true
+    },
+    "XRPUSDT": {
+      "requested_utc": "2026-12-15T13:26:40.360Z",
+      "received_utc": "2026-12-15T13:26:40.679Z",
+      "canonical_bytes": 107050,
+      "sha256": "e3016d4cb7c02d9b70a12c76b1b65f5950d939905b66f7ecaf1c50d13c257410",
+      "repeat_identical": true
+    },
+    "ADAUSDT": {
+      "requested_utc": "2026-12-15T13:26:40.360Z",
+      "received_utc": "2026-12-15T13:26:40.691Z",
+      "canonical_bytes": 105896,
+      "sha256": "ad84538d87fb9ea419e816449ee4eb4fe5cb243d913f5aadc15742ae29480a04",
+      "repeat_identical": true
+    },
+    "PAXGUSDT": {
+      "requested_utc": "2026-12-15T13:26:40.360Z",
+      "received_utc": "2026-12-15T13:26:40.745Z",
+      "canonical_bytes": 106233,
+      "sha256": "8f7dc0bc4fe2584dc86f898d477eb178c741b4170fb5a75ccda7f29636862298",
+      "repeat_identical": true
+    }
+  },
+  "source_sha256_encoding": "Per-symbol UTF-8 compact JSON array, unmodified decimal strings; not HTTP bytes. Times refer to the matching second retrieval, not point-in-time market availability.",
+  "xv_zip_sha256": "ddff623614efa427c15a85ce96b1d552161d0da21324f558a0bb0053f6325196",
+  "replay_sha256": "f82d9d381cbe69d9907ed425cc26b038552b85fe75e33d1913fb266bb14130d3",
+  "pnl_encoding": "pandas 2.2.3, UTC index + pnl, CSV LF, UTF-8",
+  "window": "2025-02-01 through 2026-06-29 UTC labels; exit 2026-06-30 open",
+  "reference_nav": 10000,
+  "reference_target": 1000,
+  "fee_rates": [
+    0.001,
+    0.003
+  ],
+  "fresh_public_paxg_matches_XIV_dates_opens_closes": 607,
+  "matched_published_net_totals": 16,
+  "matched_active_days_by_policy": 8,
+  "shock_active_overlap_days": 13,
+  "spot": {
+    "WEEKEND": {
+      "net": -140.19930620009472,
+      "stress_net": -436.21492320470315,
+      "fee": 148.0078085023022,
+      "gross_before_fee": 7.808502302207472,
+      "active_days": 148,
+      "errors_vs_XV_net_stress_fee": [
+        3.7999052722170745e-06,
+        -3.2047031481852173e-06,
+        -1.497697809327292e-06
+      ],
+      "pnl_sha256": "75557da78a764ec0645e999d5a373a88155232c86bba519b4d77bc05d8612e72"
+    },
+    "WEEKDAY": {
+      "net": -556.8943970346136,
+      "stress_net": -852.0757896331488,
+      "fee": 147.59069629926466,
+      "gross_before_fee": -409.3037007353489,
+      "active_days": 366,
+      "errors_vs_XV_net_stress_fee": [
+        2.965386443065654e-06,
+        3.6685116810986074e-07,
+        -3.700735334177807e-06
+      ],
+      "pnl_sha256": "30bbf6116ae97d004eb0552c87e09093aac0e014ddb936bbc5df87d0c4520b89"
+    },
+    "SHOCK_REBOUND": {
+      "net": 9.417277824391931,
+      "stress_net": -3.9482555980139296,
+      "fee": 6.682766711202262,
+      "gross_before_fee": 16.100044535594193,
+      "active_days": 13,
+      "errors_vs_XV_net_stress_fee": [
+        -2.175608068810675e-06,
+        4.401986070323716e-06,
+        -3.2887977372553223e-06
+      ],
+      "pnl_sha256": "fda8f69674f9abb1ff5d2a9ed299cadd025ed60b4d8126f4555644b978b2d909",
+      "nonzero_pnl_days": 26,
+      "consecutive_active_runs": 13,
+      "net_on_inactive_labels": -3.3494333778726286,
+      "net_2025_Feb_to_Dec": 17.444871185389275,
+      "net_2026_Jan_to_Jun29": -8.027593360997344,
+      "core_worst26_pnl": {
+        "EQ1": -0.15896470467851032,
+        "EQ2": -0.6723437328255386
+      }
+    },
+    "SHOCK_PLAIN": {
+      "net": 39.67312638143267,
+      "stress_net": 6.196283489332927,
+      "fee": 16.738421446061032,
+      "gross_before_fee": 56.4115478274937,
+      "active_days": 25,
+      "errors_vs_XV_net_stress_fee": [
+        -3.618567333774081e-06,
+        3.4893329274865437e-06,
+        1.4460610309185995e-06
+      ],
+      "pnl_sha256": "3c72f9a34e585a8958cb8c6eeba1b3fd28beee901b46a478c4852f97959be620",
+      "nonzero_pnl_days": 47,
+      "consecutive_active_runs": 22,
+      "net_on_inactive_labels": -7.254675645117459,
+      "net_2025_Feb_to_Dec": 57.837908385903575,
+      "net_2026_Jan_to_Jun29": -18.164782004470908,
+      "core_worst26_pnl": {
+        "EQ1": -0.3239245746372035,
+        "EQ2": -0.8458670834334043
+      }
+    },
+    "BTC_LEAD": {
+      "net": -179.43891609231287,
+      "stress_net": -273.1737731171597,
+      "fee": 46.867428512420105,
+      "gross_before_fee": -132.57148757989276,
+      "active_days": 26,
+      "errors_vs_XV_net_stress_fee": [
+        3.9076871303223015e-06,
+        -3.117159735666064e-06,
+        -1.4875798939328888e-06
+      ],
+      "pnl_sha256": "f9c5bac8f60e1d587c9e437117f1aa91ffc586333e342c89c8a15a79d8cc12aa"
+    },
+    "BTC_LEAD_CONTROL": {
+      "net": -63.996215457602375,
+      "stress_net": -179.98421102225257,
+      "fee": 57.993997782324726,
+      "gross_before_fee": -6.002217675277649,
+      "active_days": 32,
+      "errors_vs_XV_net_stress_fee": [
+        4.542397626039474e-06,
+        -1.0222525759218115e-06,
+        -2.217675273641362e-06
+      ],
+      "pnl_sha256": "b527d87532cace1c1d73df8f076aeb2b7cf70c556f591c4e654ca0d14a362abb"
+    },
+    "LOW_BETA": {
+      "net": -243.73926057354947,
+      "stress_net": -250.77707146619287,
+      "fee": 3.518905446319895,
+      "gross_before_fee": -240.22035512722957,
+      "active_days": 514,
+      "errors_vs_XV_net_stress_fee": [
+        -5.735494710279454e-07,
+        -1.4661928560144588e-06,
+        -4.553680104990576e-06
+      ],
+      "pnl_sha256": "4cd0e3bad6467a28ba301823055079259511adbd2d48f3661b913285736e449f"
+    },
+    "EW": {
+      "net": -633.8866318614237,
+      "stress_net": -642.542061205364,
+      "fee": 4.327714671968513,
+      "gross_before_fee": -629.5589171894552,
+      "active_days": 514,
+      "errors_vs_XV_net_stress_fee": [
+        -1.861423697846476e-06,
+        -1.2053640148224076e-06,
+        4.671968513392244e-06
+      ],
+      "pnl_sha256": "ea2cd0e6fc6c6d713f7b1b7e9800c42dce8fc2cb7834543c0be33e4f80b8ea74"
+    }
+  },
+  "matched_comparator": {
+    "results": {
+      "0.001": {
+        "plain_net": 39.67312638143267,
+        "placebo_net": 20.549257751094046,
+        "placebo_fee": 16.046260316767345,
+        "paired_net": 19.12386863033862,
+        "paired95": [
+          -14.943961528676937,
+          58.4326246910883
+        ],
+        "additive": {
+          "EQ1": {
+            "core": {
+              "net": 848.6249013039524,
+              "mdd_pct": 8.558054191962427,
+              "es05_loss_pct": 0.6722344618652265
+            },
+            "plus_shock": {
+              "net": 888.298027685385,
+              "mdd_pct": 8.67148633338033,
+              "es05_loss_pct": 0.6700502560473728
+            },
+            "plus_placebo": {
+              "net": 869.1741590550464,
+              "mdd_pct": 8.679780782188951,
+              "es05_loss_pct": 0.6712833733413458
+            }
+          },
+          "EQ2": {
+            "core": {
+              "net": 612.5973060816923,
+              "mdd_pct": 9.277902264103776,
+              "es05_loss_pct": 0.6174282900446498
+            },
+            "plus_shock": {
+              "net": 652.270432463125,
+              "mdd_pct": 9.388911659629052,
+              "es05_loss_pct": 0.6190449300481163
+            },
+            "plus_placebo": {
+              "net": 633.1465638327863,
+              "mdd_pct": 9.398532563718899,
+              "es05_loss_pct": 0.6213594457140649
+            }
+          }
+        }
+      },
+      "0.003": {
+        "plain_net": 6.196283489332927,
+        "placebo_net": -11.543262882421914,
+        "placebo_fee": 48.138780950302035,
+        "paired_net": 17.73954637175484,
+        "paired95": [
+          -15.961807985527047,
+          56.77969689674391
+        ],
+        "additive": {
+          "EQ1": {
+            "core": {
+              "net": 848.6249013039524,
+              "mdd_pct": 8.558054191962427,
+              "es05_loss_pct": 0.6722344618652265
+            },
+            "plus_shock": {
+              "net": 854.8211847932853,
+              "mdd_pct": 8.727649679071037,
+              "es05_loss_pct": 0.672203729997648
+            },
+            "plus_placebo": {
+              "net": 837.0816384215304,
+              "mdd_pct": 8.729781386893476,
+              "es05_loss_pct": 0.6733995783602473
+            }
+          },
+          "EQ2": {
+            "core": {
+              "net": 612.5973060816923,
+              "mdd_pct": 9.277902264103776,
+              "es05_loss_pct": 0.6174282900446498
+            },
+            "plus_shock": {
+              "net": 618.7935895710252,
+              "mdd_pct": 9.4475058977466,
+              "es05_loss_pct": 0.6208421899232622
+            },
+            "plus_placebo": {
+              "net": 601.0540431992704,
+              "mdd_pct": 9.450861704429714,
+              "es05_loss_pct": 0.623528919204056
+            }
+          }
+        }
+      }
+    },
+    "design": "Post-hoc, same dates and target gross, equal across six names; independent fees.",
+    "ci": "14d circular paired blocks, seed 1614, 9999 draws, conditional on realized paths.",
+    "limits": "Fixed core net tape plus sleeve; rates vary on sleeve only, no shared order book."
+  },
+  "limits": [
+    "New historical source replay, not recovery of the original failed SHOCK transfer.",
+    "Reconstruction from public spot bars, not fill, funding, ETF, or wallet evidence.",
+    "Activity is post-rebalance exposure, not independent events; inactive dates can incur fees.",
+    "Core worst days selected ex post only. No new policy, promotion or trading permission."
+  ]
+}

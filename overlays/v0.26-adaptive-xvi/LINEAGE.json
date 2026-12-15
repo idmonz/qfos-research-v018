@@ -1,0 +1,62 @@
+[
+  {
+    "id": "XIV_AF_FAMILY",
+    "group": "historical",
+    "authority": 0,
+    "status": "XIV_EMBEDDED_ENGINE_TESTS_AND_GOLD_SOURCE_REPLAYED",
+    "preserve": [
+      "AF01 Low Idio Vol",
+      "AF02 Residual Momentum",
+      "AF03 Liquidity-Conditional Reversal",
+      "AF04 Gold Trend",
+      "AF05 Crypto Crisis Gold",
+      "AF06 Dual Asset Rotation",
+      "AF07 Macro EW",
+      "AF08 Multi-Asset Trend",
+      "AF09 Relative Strength Rotation",
+      "AF10 Defensive Allocation",
+      "AF11 Volatility Shock Rebound",
+      "AF12 BTC Lead-Lag",
+      "AF13 Weekend Liquidity",
+      "AF14 Low Market Beta"
+    ],
+    "block": "full historical crypto/perp input and long PAXG data not included"
+  },
+  {
+    "id": "XV_COMMON_PNL",
+    "group": "historical",
+    "authority": 0,
+    "status": "XV_38_HASHES_13_SYNTHETIC_CHECKS_AND_BRIDGE_REPLAYED",
+    "scope": "Actual XV archive verified, XV combined tape is byte-identical to XVI. Full ETF/crypto/PAXG raw still unavailable. Short XIV PAXG raw open/close replayed.",
+    "source_claim_xv_sha256": "ddff623614efa427c15a85ce96b1d552161d0da21324f558a0bb0053f6325196"
+  },
+  {
+    "id": "XVI_PORTFOLIO",
+    "group": "historical",
+    "authority": 0,
+    "status": "HISTORICAL_DEPENDENT_NO_ADOPTION",
+    "archive_sha256": "9d3ecbb1fa60667a80dc51f4dfd970984da4cef351f8fd2eb7ce3d982aa2dc48",
+    "paths": 96,
+    "dynamic_3way_under_static": 36,
+    "primary_holm": 1.0,
+    "current_status": "DATA_BLOCKED_FOR_PROSPECTIVE"
+  },
+  {
+    "id": "Q26_GENEALOGY",
+    "group": "historical",
+    "authority": 0,
+    "status": "PINNED_BRANCH_UNCHANGED",
+    "commit": "86ae8a4f767cac7aa71f4cded91bfec325f98978",
+    "last_trial_seq": 549,
+    "tail": "19808b8eef93ab753a5d14b0652708133fb1252e1d8bc4d5987dd2b06d6f12a9",
+    "allocation_for_this_work": "LOCAL_ADAPTIVE_XVI namespace, no global ID claimed"
+  },
+  {
+    "id": "QFOS_FUND_SIDECAR",
+    "group": "engineering",
+    "authority": 0,
+    "status": "SYNTHETIC_PARITY_ONLY",
+    "commit": "00d6d4e7355ced6b4675230b9edff90525eca59b",
+    "real_status": "BLOCKED_NO_REAL_ALPHA_POOL"
+  }
+]

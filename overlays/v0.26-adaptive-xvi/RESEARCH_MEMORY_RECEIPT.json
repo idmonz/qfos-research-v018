@@ -1,0 +1,64 @@
+{
+  "research_main_plus_overlay": {
+    "frozen_engine": {
+      "records": 343,
+      "hash": "f7f3372a144cf2212e46dfe767550217995076c09103a8c47c6f3e7727fb1e00",
+      "modules": 220,
+      "branches": 209,
+      "mode": "OFFLINE ONLY"
+    },
+    "mode": "FROZEN",
+    "generation": null,
+    "as_of": "2026-12-13T18:56:31.093169+00:00",
+    "catalog_state": "CURRENT",
+    "catalog_hash": "59560fd04cc814a86a046dd417bc9294dff9f25f5118c12fdcce6c14f688e76d",
+    "counts": {
+      "solution": 13,
+      "method": 24,
+      "failure": 87,
+      "lineage": 252,
+      "portfolio": 601,
+      "mechanism": 26,
+      "history": 48,
+      "trial": 1255,
+      "cost": 438,
+      "matched": 12,
+      "stats": 55,
+      "health": 41,
+      "health_events": 43
+    },
+    "events": 11,
+    "authority": 0
+  },
+  "q26_pin_plus_overlay": {
+    "frozen_engine": {
+      "records": 343,
+      "hash": "f7f3372a144cf2212e46dfe767550217995076c09103a8c47c6f3e7727fb1e00",
+      "modules": 220,
+      "branches": 209,
+      "mode": "OFFLINE ONLY"
+    },
+    "mode": "FROZEN",
+    "generation": null,
+    "as_of": "2026-12-13T19:26:11.110674+00:00",
+    "catalog_state": "CURRENT",
+    "catalog_hash": "909e00294c19550ae9d26cce02719bd7c72c0b628a64c98ad161a7100e1c4d90",
+    "counts": {
+      "solution": 13,
+      "method": 24,
+      "failure": 92,
+      "lineage": 252,
+      "portfolio": 636,
+      "mechanism": 26,
+      "history": 48,
+      "trial": 1361,
+      "cost": 438,
+      "matched": 12,
+      "stats": 60,
+      "health": 41,
+      "health_events": 43
+    },
+    "events": 13,
+    "authority": 0
+  }
+}

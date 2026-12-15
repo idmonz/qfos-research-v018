@@ -1,0 +1,77 @@
+{
+  "schema": "qfos-adaptive-intake/v1",
+  "authority": 0,
+  "research_main_base": "445ebca536b4fdcb40185eae6dcc73ac9324339f",
+  "q26_branch": "research/v026-executable",
+  "q26_branch_pin": "86ae8a4f767cac7aa71f4cded91bfec325f98978",
+  "q26_ledger": {
+    "records_verified": 106,
+    "seq_first": 444,
+    "seq_last": 549,
+    "tail": "19808b8eef93ab753a5d14b0652708133fb1252e1d8bc4d5987dd2b06d6f12a9"
+  },
+  "official_next_seq_reserved_not_consumed": 550,
+  "foundation_pr124": "00d6d4e7355ced6b4675230b9edff90525eca59b",
+  "upstream_fund_module_blob": "57e31840fb11cbaba6529b9e69db3893dc83dafe",
+  "lab": {
+    "main": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+    "q26_collector_source": "84006383592ea7082180ca5221158f97ad9b3f4f",
+    "scheduler_workflow_id": 350373796,
+    "scheduler_state": "disabled_manually",
+    "remote_host": "UNKNOWN",
+    "historical_m3_bounded": "STOPPED_UNQUALIFIED",
+    "qualified_days": 0,
+    "T0": null,
+    "historical_offpc_f2_evidence": {
+      "evidence_branch": "evidence/f2-first-week-20261125",
+      "commit": "0a53265b0559ec2030999cd544d8cdfa0746068c",
+      "window_start_utc": "2026-11-25T00:00:00+00:00",
+      "end_exclusive_utc": "2026-12-02T00:00:00+00:00",
+      "as_of": "2026-12-02T00:20:57.010896+00:00",
+      "result": "READY",
+      "matched_15min_slots": 661,
+      "expected_15min_slots": 672,
+      "minimum_slots": 605,
+      "missing_slots": 11,
+      "reported_qualification_sha256": "1731966006493b03b2ff3d3aa29954b18af6ce4291332740af85c94a6a8166b7",
+      "scope": "Past data availability and provenance only, not economic cohort or current service status",
+      "automation_research_tip": "cc7b6c056b9133d07e2832c2b2ab5f942cd7a103"
+    }
+  },
+  "xv_zip_sha256": "ddff623614efa427c15a85ce96b1d552161d0da21324f558a0bb0053f6325196",
+  "xvi_zip_sha256": "9d3ecbb1fa60667a80dc51f4dfd970984da4cef351f8fd2eb7ce3d982aa2dc48",
+  "xv_manifest_entries_verified": 38,
+  "xvi_manifest_entries_verified": 8,
+  "xv_xiv_golden_outputs_byte_identical": 10,
+  "xvi_outputs_byte_identical": 4,
+  "xiv_xv_synthetic_policy_checks": 26,
+  "xiv_paxg_input_bars": 607,
+  "q26_tape_reconciliation": {
+    "days": 514,
+    "max_abs_USDT": 3.481659405224491e-12,
+    "series": [
+      "EQ1",
+      "EQ2",
+      "ALWAYS"
+    ]
+  },
+  "historical_sign_projection": {
+    "parent_sha256": "bf3a88177b49d5ce84204cfd7d4582fcba839eb4f45c2b36b0719ee51503059d",
+    "redacted_rolling_amounts": true,
+    "events": 43,
+    "projected_tail": "d6114524db7eb9d531f0cb17e050e027ed852096f38c8b8e24d383a3bc63fee6"
+  },
+  "input_hashes": {
+    "XIV_PAXG": "bbe40ca1d3f40c4e671070eb789a4f492448fa277d88273edcb1221a47e0bcfe",
+    "Q26_REGISTRY": "87f27b0c59b56195f4f06b28eebe0f83859d58d14415dbdee11fd706b3465f39",
+    "Q26_STANDALONE": "263e6c5fd73352f4883e31a34022c3c4acd5c622f574c16854fa704fe038b34d",
+    "XVI_TAPE": "82977732e6da32f4943d52aaf081d71842ed0038dbe538bebfe56e9109932f47",
+    "XV_TAPE": "82977732e6da32f4943d52aaf081d71842ed0038dbe538bebfe56e9109932f47"
+  },
+  "tested_stack": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "fresh_public_spot_archive_replay": "BINANCE_SOURCE_RECEIPT.json"
+}

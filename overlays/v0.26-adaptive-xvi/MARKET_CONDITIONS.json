@@ -1,0 +1,63 @@
+{
+  "T0": null,
+  "archive_sha256": "9d3ecbb1fa60667a80dc51f4dfd970984da4cef351f8fd2eb7ce3d982aa2dc48",
+  "authority": 0,
+  "causality_prefix_check": true,
+  "groups": {
+    "HIGH": {
+      "contiguous_episodes": 8,
+      "pnl_tape_mean": {
+        "ALWAYS": 0.21566166,
+        "EQ1": 1.05133965,
+        "EQ2": -0.12142461,
+        "ETF_EW": 0.26720497,
+        "GOLD_HOLD": 2.34074534,
+        "GOLD_RESET": 1.70344216,
+        "GOLD_TREND": 1.95403727,
+        "PERP_LOWIDIO": -0.17453416,
+        "PERP_RES_MOM": 0.51167702
+      },
+      "pnl_tape_sum": {
+        "ALWAYS": 34.72152793,
+        "EQ1": 169.26568291,
+        "EQ2": -19.54936218,
+        "ETF_EW": 43.02,
+        "GOLD_HOLD": 376.86,
+        "GOLD_RESET": 274.25418759,
+        "GOLD_TREND": 314.6,
+        "PERP_LOWIDIO": -28.1,
+        "PERP_RES_MOM": 82.38
+      },
+      "rows": 161
+    },
+    "LOW_OR_EQUAL": {
+      "contiguous_episodes": 8,
+      "pnl_tape_mean": {
+        "ALWAYS": 0.09849196,
+        "EQ1": -2.01431752,
+        "EQ2": -1.82164679,
+        "ETF_EW": 0.29546512,
+        "GOLD_HOLD": -0.7080814,
+        "GOLD_RESET": -0.23014585,
+        "GOLD_TREND": 0.10360465,
+        "PERP_LOWIDIO": 0.36482558,
+        "PERP_RES_MOM": 0.41686047
+      },
+      "pnl_tape_sum": {
+        "ALWAYS": 16.94061657,
+        "EQ1": -346.46261405,
+        "EQ2": -313.32324716,
+        "ETF_EW": 50.82,
+        "GOLD_HOLD": -121.79,
+        "GOLD_RESET": -39.58508615,
+        "GOLD_TREND": 17.82,
+        "PERP_LOWIDIO": 62.75,
+        "PERP_RES_MOM": 71.7
+      },
+      "rows": 172
+    }
+  },
+  "rule": "20-label EQ2 P&L stdev through t-2 versus expanding median of earlier such signals; warmup 181 labels; two groups only",
+  "schema": "qfos-adaptive-conditions/v1",
+  "scope": "Consumed historical P&L labels and a core-risk proxy, not a verified macro regime or executable strategy. Adjacent episodes need not be independent."
+}

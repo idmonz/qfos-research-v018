@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Q25_BASIS@Q25:return",
+    "model": "Q25_BASIS",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_LOCAL@Q25:reference",
+    "model": "Q25_LOCAL",
+    "role": "reference",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_PREMIUM@Q25:return",
+    "model": "Q25_PREMIUM",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_PINE@Q25:return",
+    "model": "Q25_PINE",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_FLOW@Q25:return",
+    "model": "Q25_FLOW",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_PASSIVE@Q25:reference",
+    "model": "Q25_PASSIVE",
+    "role": "reference",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_GRID@Q25:return",
+    "model": "Q25_GRID",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "observed_fee_and_fill_frontier",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_VOL@Q25:hedge",
+    "model": "Q25_VOL",
+    "role": "hedge",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_matched_portfolio_contract",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25_CASH@Q25:capital",
+    "model": "Q25_CASH",
+    "role": "capital",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q26_ALWAYS@Q26:reference",
+    "model": "Q26_ALWAYS",
+    "role": "reference",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "verified_wallet_and_margin_ladders",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "Q26_GATE@Q26:return",
+    "model": "Q26_GATE",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "observed_fee_and_fill_frontier",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q26_VENUE@Q26:return",
+    "model": "Q26_VENUE",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "verified_wallet_and_margin_ladders",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q26_INVERSE@Q26:capital",
+    "model": "Q26_INVERSE",
+    "role": "capital",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "verified_wallet_and_margin_ladders",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q26_MEMORY@Q26:reference",
+    "model": "Q26_MEMORY",
+    "role": "reference",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_payer_or_structure",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q26_MEMFLOW@Q26:return",
+    "model": "Q26_MEMFLOW",
+    "role": "return",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_payer_or_structure",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25M3_M3FLOW@Q25M3:conditional",
+    "model": "Q25M3_M3FLOW",
+    "role": "conditional",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q25M3_MM@Q25M3:conditional",
+    "model": "Q25M3_MM",
+    "role": "conditional",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "EQ1@XVI-study:core",
+    "model": "EQ1",
+    "role": "core",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "frozen_comparable_baseline",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "EQ2@XVI-study:core",
+    "model": "EQ2",
+    "role": "core",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "frozen_comparable_baseline",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "AF01@XVI-study:diversifier",
+    "model": "AF01",
+    "role": "diversifier",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_matched_portfolio_contract",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "AF02@XVI-study:relative_value",
+    "model": "AF02",
+    "role": "relative_value",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "observable_market_change",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "AF03@XVI-study:liquidity_reversal",
+    "model": "AF03",
+    "role": "liquidity_reversal",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_payer_or_structure",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF04@XVI-study:gold_timing",
+    "model": "AF04",
+    "role": "gold_timing",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "observable_market_change",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "AF05@XVI-study:crisis_hedge",
+    "model": "AF05",
+    "role": "crisis_hedge",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_matched_portfolio_contract",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "AF06@XVI-study:dual_asset_rotation",
+    "model": "AF06",
+    "role": "dual_asset_rotation",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_payer_or_structure",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF07@XVI-study:macro_beta",
+    "model": "AF07",
+    "role": "macro_beta",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_matched_portfolio_contract",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "AF08@XVI-study:multiasset_trend",
+    "model": "AF08",
+    "role": "multiasset_trend",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_payer_or_structure",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF09@XVI-study:relative_strength",
+    "model": "AF09",
+    "role": "relative_strength",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_payer_or_structure",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF10@XVI-study:defensive",
+    "model": "AF10",
+    "role": "defensive",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "observable_market_change",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF11@XVI-study:shock_rebound",
+    "model": "AF11",
+    "role": "shock_rebound",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "fresh_eligible_episodes",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF12@XVI-study:daily_lead_lag",
+    "model": "AF12",
+    "role": "daily_lead_lag",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_payer_or_structure",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF13@XVI-study:weekend_liquidity",
+    "model": "AF13",
+    "role": "weekend_liquidity",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "observed_fee_and_fill_frontier",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "AF14@XVI-study:low_beta",
+    "model": "AF14",
+    "role": "low_beta",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "observable_market_change",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "GOLD_RESET@XVI-study:control",
+    "model": "GOLD_RESET",
+    "role": "control",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "frozen_comparable_baseline",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "GOLD_HOLD@XVI-study:control",
+    "model": "GOLD_HOLD",
+    "role": "control",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "frozen_comparable_baseline",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "SPY_HOLD@XVI-study:control",
+    "model": "SPY_HOLD",
+    "role": "control",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "frozen_comparable_baseline",
+    "historical_metrics_present": true
+  },
+  {
+    "id": "L@XVI-study:diversifier",
+    "model": "L",
+    "role": "diversifier",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "new_matched_portfolio_contract",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "SHOCK_PLAIN@XVI-study:event",
+    "model": "SHOCK_PLAIN",
+    "role": "event",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "fresh_eligible_episodes",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "PINE_NATIVE@XVI-study:signal_parity",
+    "model": "PINE_NATIVE",
+    "role": "signal_parity",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "EQUITY_GAP@XVI-study:same_open_signal_fill",
+    "model": "EQUITY_GAP",
+    "role": "same_open_signal_fill",
+    "status": "INVALID_IMPLEMENTATION",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "independent_fixed_version_replay",
+    "historical_metrics_present": false
+  },
+  {
+    "id": "Q26_ABSORB@XVI-study:incomplete_exits",
+    "model": "Q26_ABSORB",
+    "role": "incomplete_exits",
+    "status": "DATA_BLOCKED",
+    "authority": 0,
+    "prior_qualification": "SOURCE_UNCHANGED",
+    "reopen": "recovered_asof_and_coverage",
+    "historical_metrics_present": false
+  }
+]

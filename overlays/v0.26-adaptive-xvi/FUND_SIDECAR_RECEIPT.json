@@ -1,0 +1,37 @@
+{
+  "blocked_real_path": {
+    "annotations": {},
+    "as_of_utc": "2026-01-01T00:00:00Z",
+    "authority": 0,
+    "evidence_scope": null,
+    "fund_ledger_head_sha256": null,
+    "fund_result_sha256": "ba248d16ffb67e7c2f6a2657038ebe09202ad823e7197eeb5e29f0c348ddfbed",
+    "fund_row_count": 0,
+    "fund_status": "BLOCKED_NO_REAL_ALPHA_POOL",
+    "orders": 0,
+    "positions_changed": false,
+    "schema": "qfos-adaptive-fund-readonly/v1",
+    "sidecar_sha256": "5cf8e06da677147b327ab28fef87090fd6bb70f82462996a1844635c5baa0462"
+  },
+  "invalid_bindings_rejected": 3,
+  "synthetic_only": {
+    "annotations": {
+      "QFOS8.SYNTHETIC.LIQUIDITY": {
+        "available_at_utc": "2025-12-31T00:00:00Z",
+        "health_record_sha256": "9faa7268ff278529a4017632fa0f742fe70a94a2ffd703e7a9bee533fa0e3636"
+      }
+    },
+    "as_of_utc": "2026-01-01T00:00:00Z",
+    "authority": 0,
+    "evidence_scope": "SYNTHETIC_IMPLEMENTATION_FIXTURE",
+    "fund_ledger_head_sha256": "2a4e1e13a6a8ad5ce296f73bbb9171608bd5210e98ec664552fa53508af1bbd7",
+    "fund_result_sha256": "9b79a5e4b2f814c2f8a3745c8c0d76db3901b95ae7bc8222535e18a12bea7ff3",
+    "fund_row_count": 720,
+    "fund_status": "SYNTHETIC_PASS_NOT_EVIDENCE",
+    "orders": 0,
+    "positions_changed": false,
+    "schema": "qfos-adaptive-fund-readonly/v1",
+    "sidecar_sha256": "5bc9f0332ffec2092e97015d32e1ddb4ec71880c6e80128218a2f43dbfd87e70"
+  },
+  "upstream_verified": true
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "qfos-adaptive-prospective/v1",
+  "status": "UNACTIVATED_DESIGN",
+  "authority": 0,
+  "t0_utc": null,
+  "first_eligible_data_available_utc": null,
+  "qualified_independent_days": 0,
+  "historical_source": "XVI 2025-02-01 through 2026-06-29 and all earlier tuning: consumed",
+  "hypotheses": {
+    "H1_ROLE": {
+      "question": "Does a frozen low-idiosyncratic-volatility sleeve independently reduce whole-fund expected shortfall beyond ex-ante core-risk reduction?",
+      "primary_baseline": "EQ2 with core exposure reduced ex ante to match forecast fund risk. Same gross, NAV and collateral constraints; infeasible dates classified consistently before outcomes.",
+      "secondary_controls": [
+        "actual EQ1 and EQ2",
+        "frozen static role weights",
+        "EQ2 plus same capital idle",
+        "fixed risk-matched EQ2 plus neutral residual exposure"
+      ],
+      "primary_endpoint": "ES95(control) - ES95(candidate), on paired daily net returns on preceding whole-fund NAV; positive improves tail risk",
+      "non_loss_gate": "Bound net-return sacrifice, collateral consumption and turnover before activation; require passed limits at base and doubled incremental costs",
+      "role_boundaries": "AF01 health is not a buy signal; a standalone negative month is not itself decay of its hedge role",
+      "draft_decision_margins_not_registered": {
+        "ES95_improvement_min_NAV_bp": 1,
+        "annual_net_noninferiority_margin_NAV_bp": -25,
+        "rule": "Draft only; confirm power, capital/risk feasibility, missingness and joint error control before freezing. Not selected on the XVI outcome."
+      }
+    },
+    "H2_TIMING": {
+      "status": "DEFERRED_NO_POLICY_SELECTION",
+      "question": "Does a causal risk or cost gate improve attainable cost-after funding/FX/collateral returns beyond static and exposure-matched control?",
+      "primary_endpoint": "Incremental paired net fund P&L scaled by common prior NAV against predeclared static control",
+      "noninferiority": "Frozen ES and collateral headroom bounds; compare with EQ1/EQ2 and neutral idle cash. Do not promote on improving one tail proxy alone.",
+      "deconfound": "One simple policy maximum per new cohort; exposure and timing ablations retained as diagnostic, no tuning on XVI."
+    }
+  },
+  "activation_requires": [
+    "Complete canonical input rights, session calendars, venue rules, quote staleness, FX and instrument-level quantity/fee/funding parity",
+    "Point-in-time manifest event_ts, receive_ts, available_at and actual decision timestamp; first full UTC day strictly after freeze and verified readiness",
+    "Freeze hashes for inputs, code, comparison policy, comparator, cost/frictions, minimum economically meaningful effect, dependence/power, fixed terminal time and infeasible-day rules",
+    "Confirm and reuse Lab collector ownership/vps, non-overlapping restart intervals, manifests and causal windows; no deploy or scheduler change under this contract",
+    "One primary endpoint per cohort. Pair and resample entire calendar blocks; multiplicity family defined before freeze; no interim performance peeking",
+    "Continue quality-only monitoring through terminal date; missing days are marked, never zero-filled or removed because of performance",
+    "A data/implementation/threshold/policy change creates new version and disjoint cohort; keep original endpoint, ledger and failures"
+  ],
+  "replay_grain": {
+    "net_key": [
+      "venue",
+      "wallet",
+      "instrument",
+      "contract",
+      "settlement_currency",
+      "executable_session"
+    ],
+    "quantities": "derive from prior marked NAV and actual contract rules, then net only fungible orders within lawful account/session keys",
+    "constraints": [
+      "FX and funding timestamps",
+      "minimum size/tick",
+      "partial execution and session transit",
+      "spread/depth/impact/fee",
+      "simultaneous margin and collateral haircuts",
+      "terminal unwind",
+      "restart-correct cash and position state"
+    ],
+    "missing_is": "UNKNOWN, not a zero; current T0 remains unset until all blocking inputs available"
+  }
+}
