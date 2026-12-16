@@ -1,0 +1,53 @@
+{
+  "uid": "Q38-S07-CROSSSESSION-P0",
+  "registered": "2026-12-16T07:05:44.053Z",
+  "parent": "d16e822c1e2af5dd4031bf685e08ff2d1eea1b78",
+  "instrument": [
+    "XAUUSDT",
+    "XAGUSDT",
+    "COPPERUSDT",
+    "CLUSDT",
+    "BZUSDT",
+    "NATGASUSDT",
+    "BTCUSDT",
+    "ETHUSDT"
+  ],
+  "groups": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "years": 2026,
+  "start": "2026-04-02",
+  "split": "2026-09-01",
+  "end": "2026-12-15",
+  "signal": "UTC 00→08 standardized using trailing 30 eligible weekdays population RMS, excluding current; cross = sign of average donor scores, equal weight of other two groups; own = sign of own score; paired no weighting or threshold tuning",
+  "clock": "Observe official 08 UTC close, skip full 08→12 bar; trade proxy 12→16 UTC, no return through gaps; alternate first 08→12 explicitly optimistic not used, unneeded. Mon-Fri UTC, exact contiguous 4h bars; not labeled London or CME session.",
+  "controls": [
+    "CROSS",
+    "OWN",
+    "AGREE",
+    "CROSS_REVERSE",
+    "LONG",
+    "CASH"
+  ],
+  "sampling": "fixed 1/8 notional each raw leg, cash retains allocation; each day closes. Funding where 12UTC strictly after entry and 16UTC at exit treated boundary ambiguity, both include/exclude exact exit sensitivity; report uncertainty, do not forward-fill funding. Gross price sample, separately funded if proven.",
+  "costBpPerSide": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "tiers": "Historical development diagnostic, chronological holdout only, nominal fixed notional, not prospective; no model selection; paired block 5 days bootstrap; report all registered policies."
+}

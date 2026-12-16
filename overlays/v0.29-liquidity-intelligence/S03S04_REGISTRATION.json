@@ -1,0 +1,30 @@
+{
+  "uid": "Q38-S03S04-OPENRANGE-P0",
+  "registered": "2026-12-16T07:10:40.840Z",
+  "symbol": [
+    "XAUUSDT",
+    "CLUSDT"
+  ],
+  "start": "2026-08-17",
+  "split": "2026-10-19",
+  "end": "2026-12-15",
+  "session": "New York civil weekdays; USDA/CME holiday/session regime not assumed. US equities opening time is an anchor, not these contracts' opening time. Actual EDT/EST timestamp conversion.",
+  "rule": "Opening range from sealed [09:30,10:00) and [10:00,10:30) ET highs/lows. Genuinely closed breakout if [10:30,11:00) close outside range. At 11:30 ET: continuation if previous 30m also closes outside on same side; failed if closed inside (strict interior) at 11:30. Next possible reference start 12:00, fixed exit at 14:00 ET, no same-bar fill. No opposite-side breakout treated as failure. Compare rule same facts opposite direction, simple own opening drift, matched-event always long, and cash.",
+  "family": [
+    "confirmed outside continuation",
+    "confirmed outside inverse control",
+    "failed breakout reversal",
+    "failed breakout same-direction control",
+    "simple opening drift",
+    "event-only long",
+    "cash"
+  ],
+  "feesBpSide": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "risk": "No stops implied from OHLC. Midpoint unavailable; bar opens are price proxies. Fixed unit per instrument (each symbol separate), longs and shorts symmetric before costs. Fetch actual funding and include times strictly after 12ET up to but not including 14ET; boundary sensitivity separate. Look at CPI-related clocks only if official, no parameter changes.",
+  "validation": "chronological later historical; 5- and 10-day blocks; all registered rules retain later evaluation; n activity and exposure. Report 10bp break-even sensitivity. No preregistered future T0."
+}

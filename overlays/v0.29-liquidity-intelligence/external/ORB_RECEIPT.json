@@ -1,0 +1,502 @@
+{
+  "study": "Q38.EXTERNAL.ORB.01",
+  "review_date_kst": "2026-12-16",
+  "evidence": "historical derived simulation outputs reanalyzed; NOT a replay of market prices, live trading or prospective evidence",
+  "source_author": "Ludwig J. Marx, Working Paper No. 01, v1.0",
+  "source_root": "https://github.com/LudwigJMarx/quant-research/tree/5df778945e19b25d9dea14de3f748e5c3c5745be/wp01-opening-gap-breakouts",
+  "manifest": [
+    {
+      "path": "results/qc_mnq/trades_v2.csv",
+      "git_blob_sha1": "edadf4befd2e07ef2df2f62bf7a0df5c5e05aaa0",
+      "bytes": 29339,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_mnq/trades_v3.csv",
+      "git_blob_sha1": "64b95626d3d50675e78695a79356c0718eb990db",
+      "bytes": 30092,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_mnq/trades_v4.csv",
+      "git_blob_sha1": "1e859b033dc48d4ed2054057f0a2034e3e76c65f",
+      "bytes": 31842,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_mnq/equity_v4.csv",
+      "git_blob_sha1": "b4894aba3fdd0ad529e536e13d6a6b8b5f9fcb41",
+      "bytes": 13475,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_mnq/exposure_v4.csv",
+      "git_blob_sha1": "1030a21754fbc5d0ee87f7a31e4bf999ceaeca6e",
+      "bytes": 13234,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_test_sample/daily_v51_2015_2019.txt",
+      "git_blob_sha1": "88547e68b8e61a59296f8cb735f386be42f0c857",
+      "bytes": 25457,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_variants/daily_v51.txt",
+      "git_blob_sha1": "ad2e88532ad17af2585ddd1f1c3c574164f21d6c",
+      "bytes": 35070,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_variants/var_qc.txt",
+      "git_blob_sha1": "93fc962b04a51a97f8c6badbaff5572c6a0157fd",
+      "bytes": 4436,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "results/qc_mnq/statistics_nq_test_sample.json",
+      "git_blob_sha1": "e5fb86cc9b048591fdde42415774d8df0c1e62bf",
+      "bytes": 1596,
+      "verified": true,
+      "role": "computational input"
+    },
+    {
+      "path": "qc/nq_orb_2015_2026/main.py",
+      "git_blob_sha1": "e2b7a51d27b03c2ab2a58f555067fb5e20698e12",
+      "bytes": 11630,
+      "verified": true,
+      "role": "inspected for context, not executed"
+    },
+    {
+      "path": "R/qc_exports.R",
+      "git_blob_sha1": "bf3f5ad49a26a72a0a90a962b249949d24ae2494",
+      "bytes": 4888,
+      "verified": true,
+      "role": "inspected for context, not executed"
+    },
+    {
+      "path": "qc/mnq_orb_v4/main.py",
+      "git_blob_sha1": "5dbc28b43baaadee5901baf7ba4ce822775a968d",
+      "bytes": 5918,
+      "verified": true,
+      "role": "inspected for context, not executed"
+    },
+    {
+      "path": "R/compare_replication.R",
+      "git_blob_sha1": "7c266612ea3fae0f8412feb6410dda630543d7d6",
+      "bytes": 5369,
+      "verified": true,
+      "role": "inspected for context, not executed"
+    },
+    {
+      "path": "qc/variants/main.py",
+      "git_blob_sha1": "1ad30212b0838750eab0a652ef98aa52f2a17458",
+      "bytes": 20828,
+      "verified": true,
+      "role": "inspected for context, not executed"
+    },
+    {
+      "path": "qc/mnq_orb_v2/main.py",
+      "git_blob_sha1": "f29a7f267782201ba4abad832071e3cc3d79e2f0",
+      "bytes": 5423,
+      "verified": true,
+      "role": "inspected for context, not executed"
+    },
+    {
+      "path": "qc/mnq_orb_v3/main.py",
+      "git_blob_sha1": "a273ee07d863cf1a78319ce438b55bfc0133dc12",
+      "bytes": 6177,
+      "verified": true,
+      "role": "inspected for context, not executed"
+    }
+  ],
+  "script": {
+    "filename": "ORB_REPLAY.mjs",
+    "bytes": 10186,
+    "git_blob_sha1": "cce8521e4d829d22260be4fdd23e7d6884d8f3f2",
+    "scope": "Calculation functions run in JavaScript with verified public derived files. Node file/download wrapper provided but not run here. No raw price, fill or licensed data redistribution."
+  },
+  "vendor_source": "https://quantstackai.com/reports/NQ-Stack-Backtest-Report.pdf",
+  "vendor_scope": "29 Nov 2026, manual aggregate transcription only. No proprietary code or daily ledger. Quantities inferred conditionally on $1.90 fee/contract/round turn. Not the same strategy as ORB.",
+  "tests": {
+    "exploratory": true,
+    "selection_adjusted": false,
+    "preregistered_by_QFOS": false,
+    "independent_future": false,
+    "licenses": "According to author README: code MIT; paper CC BY-NC-ND 4.0. No upstream source, tables or trades bundled.",
+    "trial_count": "1 external audit; 2 version contrasts; 2 economic samples per V51 comparison; 4 added cost points incl. zero, 2 winner-removal diagnostics, 3 block sensitivity summaries (cost subset). Not independent strategy candidates; upstream 51 reported variants, global search unknown."
+  },
+  "derived": {
+    "unit": "decimal return, ex post diagnostics only",
+    "v2": {
+      "n": 607,
+      "meanR": 0.10363227,
+      "sumR": 62.90478554,
+      "triggerR": 0.26505289,
+      "fillGapR": 0.16142063,
+      "entryPoints": 7.57413509,
+      "stopPoints_ifHit": 4.39948454
+    },
+    "v3": {
+      "n": 618,
+      "meanR": 0.17824198,
+      "sumR": 110.15354604,
+      "triggerR": 0.21691898,
+      "fillGapR": 0.038677,
+      "entryPoints": 1.28519417,
+      "stopPoints_ifHit": 1.62190594
+    },
+    "v4": {
+      "n": 649,
+      "meanR": 0.20982556,
+      "sumR": 136.17678706,
+      "triggerR": 0.2472808,
+      "fillGapR": 0.03745524,
+      "entryPoints": 1.30932203,
+      "stopPoints_ifHit": 1.69235437
+    },
+    "minuteToSecond": {
+      "commonA": {
+        "n": 607,
+        "meanR": 0.10363227,
+        "sumR": 62.90478554,
+        "triggerR": 0.26505289,
+        "fillGapR": 0.16142063,
+        "entryPoints": 7.57413509,
+        "stopPoints_ifHit": 4.39948454
+      },
+      "commonB": {
+        "n": 607,
+        "meanR": 0.20022806,
+        "sumR": 121.53843313,
+        "triggerR": 0.23897188,
+        "fillGapR": 0.03874382,
+        "entryPoints": 1.3014827,
+        "stopPoints_ifHit": 1.61259542
+      },
+      "deltaR": 0.0965958,
+      "nChanged": 586,
+      "onlyA": {
+        "n": 0,
+        "meanR": null,
+        "sumR": 0,
+        "triggerR": null,
+        "fillGapR": null,
+        "entryPoints": null,
+        "stopPoints_ifHit": null
+      },
+      "onlyB": {
+        "n": 11,
+        "meanR": -1.03498973,
+        "sumR": -11.38488708,
+        "triggerR": -1,
+        "fillGapR": 0.03498973,
+        "entryPoints": 0.38636364,
+        "stopPoints_ifHit": 1.95454545
+      },
+      "deltaSumR": 47.2487605,
+      "fromCommon": 58.63364758,
+      "fromComposition": -11.38488708
+    },
+    "through": "2026-08-12",
+    "volumeFilter": {
+      "commonA": {
+        "n": 552,
+        "meanR": 0.19244727,
+        "sumR": 106.23089098,
+        "triggerR": 0.22998385,
+        "fillGapR": 0.03753658,
+        "entryPoints": 1.30480072,
+        "stopPoints_ifHit": 1.61904762
+      },
+      "commonB": {
+        "n": 552,
+        "meanR": 0.19244727,
+        "sumR": 106.23089098,
+        "triggerR": 0.22998385,
+        "fillGapR": 0.03753658,
+        "entryPoints": 1.30480072,
+        "stopPoints_ifHit": 1.61904762
+      },
+      "deltaR": 0,
+      "nChanged": 0,
+      "onlyA": {
+        "n": 66,
+        "meanR": 0.05943417,
+        "sumR": 3.92265506,
+        "triggerR": 0.10764916,
+        "fillGapR": 0.048215,
+        "entryPoints": 1.12121212,
+        "stopPoints_ifHit": 1.64361702
+      },
+      "onlyB": {
+        "n": 70,
+        "meanR": 0.33780221,
+        "sumR": 23.64615475,
+        "triggerR": 0.37824632,
+        "fillGapR": 0.04044411,
+        "entryPoints": 1.23571429,
+        "stopPoints_ifHit": 2.30555556
+      },
+      "deltaSumR": 19.72349969,
+      "fromCommon": 0,
+      "fromComposition": 19.72349969
+    },
+    "qqq": {
+      "backward": {
+        "rows": 1258,
+        "active": 426,
+        "total": -0.1675651,
+        "mdd": -0.3314892,
+        "CAGR252": -0.0360717,
+        "SR252rf0": -0.17947403
+      },
+      "development": {
+        "rows": 1732,
+        "active": 648,
+        "total": 2.23410516,
+        "mdd": -0.17603756,
+        "CAGR252": 0.18622606,
+        "SR252rf0": 0.99713274
+      },
+      "variants": 51,
+      "reportedSR": 0.9971,
+      "above": 1
+    },
+    "mnq": {
+      "baseDiagnostics": {
+        "dailyReturnGainLossRatio": 1.29526637,
+        "meanActiveReturn": 0.001849,
+        "positiveActiveRate": 0.33281972,
+        "worstDay": -0.01458281,
+        "lower5Mean": -0.01083978,
+        "meanEntryLeverageActive": 2.54828012,
+        "bestMonth": "2022-10",
+        "dropBestMonth": {
+          "rows": 1732,
+          "active": 637,
+          "total": 1.32567035,
+          "mdd": -0.17212435,
+          "CAGR252": 0.13065859,
+          "SR252rf0": 0.78130327
+        }
+      },
+      "circularCAGR252": [
+        {
+          "bp": 0,
+          "block": 20,
+          "B": 4096,
+          "p025": 0.03605839,
+          "p975": 0.3391548
+        },
+        {
+          "bp": 5,
+          "block": 20,
+          "B": 4096,
+          "p025": -0.08129019,
+          "p975": 0.18943978
+        },
+        {
+          "bp": 10,
+          "block": 20,
+          "B": 4096,
+          "p025": -0.18654644,
+          "p975": 0.05500859
+        }
+      ],
+      "extraRTbp": [
+        {
+          "bp": 0,
+          "rows": 1732,
+          "active": 649,
+          "total": 1.9681272,
+          "mdd": -0.16648167,
+          "CAGR252": 0.17150614,
+          "SR252rf0": 0.95633857
+        },
+        {
+          "bp": 1,
+          "rows": 1732,
+          "active": 649,
+          "total": 1.51638602,
+          "mdd": -0.17438306,
+          "CAGR252": 0.1436989,
+          "SR252rf0": 0.82535498
+        },
+        {
+          "bp": 5,
+          "rows": 1732,
+          "active": 649,
+          "total": 0.29941972,
+          "mdd": -0.22234449,
+          "CAGR252": 0.03884356,
+          "SR252rf0": 0.29839265
+        },
+        {
+          "bp": 10,
+          "rows": 1732,
+          "active": 649,
+          "total": -0.43180377,
+          "mdd": -0.46062616,
+          "CAGR252": -0.07895604,
+          "SR252rf0": -0.36300229
+        }
+      ],
+      "incrementalBreakEvenRTbp": 6.58392822,
+      "removeBestTen": {
+        "rows": 1732,
+        "active": 639,
+        "total": 0.43431249,
+        "mdd": -0.23772556,
+        "CAGR252": 0.05387991,
+        "SR252rf0": 0.4109324
+      },
+      "annual": [
+        {
+          "year": 2020,
+          "rows": 253,
+          "active": 89,
+          "total": -0.0064152,
+          "mdd": -0.10350034,
+          "CAGR252": -0.00638992,
+          "SR252rf0": 0.0400696
+        },
+        {
+          "year": 2021,
+          "rows": 252,
+          "active": 104,
+          "total": 0.25353387,
+          "mdd": -0.14944814,
+          "CAGR252": 0.25353387,
+          "SR252rf0": 1.27586751
+        },
+        {
+          "year": 2022,
+          "rows": 251,
+          "active": 102,
+          "total": 0.40966326,
+          "mdd": -0.08450699,
+          "CAGR252": 0.41159291,
+          "SR252rf0": 1.75365213
+        },
+        {
+          "year": 2023,
+          "rows": 250,
+          "active": 83,
+          "total": -0.02413158,
+          "mdd": -0.15830239,
+          "CAGR252": -0.02432226,
+          "SR252rf0": -0.08728623
+        },
+        {
+          "year": 2024,
+          "rows": 252,
+          "active": 88,
+          "total": 0.44415575,
+          "mdd": -0.0468105,
+          "CAGR252": 0.44415575,
+          "SR252rf0": 2.06616131
+        },
+        {
+          "year": 2025,
+          "rows": 250,
+          "active": 96,
+          "total": 0.14944697,
+          "mdd": -0.12812301,
+          "CAGR252": 0.15072846,
+          "SR252rf0": 0.81154
+        },
+        {
+          "year": 2026,
+          "rows": 224,
+          "active": 87,
+          "total": 0.04359472,
+          "mdd": -0.12924696,
+          "CAGR252": 0.04917603,
+          "SR252rf0": 0.35998037
+        }
+      ]
+    },
+    "vendorEngineNQ2015_19": {
+      "trades": "426",
+      "SR": "-0.329",
+      "CAGR": "-3.966%",
+      "dd": "31.700%"
+    }
+  },
+  "vendor_arithmetic": {
+    "x": [
+      {
+        "id": "IS",
+        "n": 1374,
+        "pf": 3.192641,
+        "net": 198616,
+        "per_trade": 144.55312955,
+        "q_inferred": 5146,
+        "mean_qty": 3.74526929,
+        "net_per_contract_weighted": 38.59619122,
+        "net_per_contract_equal_trade_proxy": 45.3,
+        "extra_slippage_be_points": 19.29809561,
+        "extra_4_ticks_net": 188324,
+        "extra_12_ticks_net": 167740
+      },
+      {
+        "id": "OOS",
+        "n": 417,
+        "pf": 2.14195273,
+        "net": 44012,
+        "per_trade": 105.54436451,
+        "q_inferred": 1132,
+        "mean_qty": 2.7146283,
+        "net_per_contract_weighted": 38.87985866,
+        "net_per_contract_equal_trade_proxy": 43.1,
+        "extra_slippage_be_points": 19.43992933,
+        "extra_4_ticks_net": 41748,
+        "extra_12_ticks_net": 37220
+      },
+      {
+        "id": "all",
+        "n": 1791,
+        "pf": 2.87903101,
+        "net": 242628,
+        "per_trade": 135.47068677,
+        "q_inferred": 6278,
+        "mean_qty": 3.5053043,
+        "net_per_contract_weighted": 38.64733992,
+        "net_per_contract_equal_trade_proxy": 44.9,
+        "extra_slippage_be_points": 19.32366996,
+        "extra_4_ticks_net": 230072,
+        "extra_12_ticks_net": 204960
+      }
+    ],
+    "feeAssumed": 1.9,
+    "delta": {
+      "oos_trade_share": 23.28308208,
+      "pf_percent": -32.90969065,
+      "per_trade_percent": -26.98576306,
+      "qty_percent": -27.51847492,
+      "unit_percent": 0.73496226,
+      "unweighted_unit_pct": -4.85651214,
+      "per_trade_change": -39.00876504,
+      "contribution_qty": -39.92499635,
+      "contribution_unit": 0.91623131
+    },
+    "dollar_share_trades_2p": 90.87450748,
+    "dollar_share_short": 61.21222612,
+    "dollar_share_target": 131.89656594,
+    "nontarget_net": -77390,
+    "calmarDollar5y": 16.51092208,
+    "one_contract_reweight_trade_mean": 44.9,
+    "impliedSameVolumeNetAtEqualFractionalSize": 281882.2,
+    "netGapAtEqualNonIntegerQuantity": -39254.2,
+    "sharpe": 5.8107632
+  }
+}

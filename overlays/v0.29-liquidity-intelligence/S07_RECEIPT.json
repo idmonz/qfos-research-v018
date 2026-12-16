@@ -1,0 +1,83 @@
+{
+  "uid": "Q38-S07-CROSSSESSION-P0",
+  "raw": [
+    {
+      "s": "XAUUSDT",
+      "countsAndFNV32": [
+        1542,
+        1541,
+        "f4bf22df",
+        "76088ba5"
+      ]
+    },
+    {
+      "s": "XAGUSDT",
+      "countsAndFNV32": [
+        1542,
+        1541,
+        "8f2a4221",
+        "176f0c0b"
+      ]
+    },
+    {
+      "s": "COPPERUSDT",
+      "countsAndFNV32": [
+        1542,
+        1541,
+        "6e984db2",
+        "4b05399e"
+      ]
+    },
+    {
+      "s": "CLUSDT",
+      "countsAndFNV32": [
+        1542,
+        1541,
+        "ab3cafd3",
+        "bea235c1"
+      ]
+    },
+    {
+      "s": "BZUSDT",
+      "countsAndFNV32": [
+        1542,
+        1541,
+        "02f8cf8b",
+        "b87c2f8e"
+      ]
+    },
+    {
+      "s": "NATGASUSDT",
+      "countsAndFNV32": [
+        1542,
+        1541,
+        "f60655c6",
+        "0fb64da7"
+      ]
+    },
+    {
+      "s": "BTCUSDT",
+      "countsAndFNV32": [
+        1542,
+        771,
+        "ce37b799",
+        "2dec8d1f"
+      ]
+    },
+    {
+      "s": "ETHUSDT",
+      "countsAndFNV32": [
+        1542,
+        771,
+        "a6bbcbdb",
+        "29864de1"
+      ]
+    }
+  ],
+  "earlyZero": 0,
+  "lateZero": 0,
+  "method": "UTC windows 00–08 signal / 12 open to 16 open. No fill/holiday claims. Runtime causal eligibility needs live session check. Effective notional funding at entry/exit. Boundary sensitivity codes 0 neither, 1 entry, 2 exit, 3 both. Bootstrap CI is mean daily bp, 5-day circular blocks; descriptive, not selection adjusted.",
+  "confirmedIdenticalReplay": true,
+  "bars": 12336,
+  "funding": 10788
+}

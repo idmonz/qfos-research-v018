@@ -1,0 +1,23 @@
+{
+  "authority": 0,
+  "schedule_changes": 0,
+  "existing": {
+    "uid": "Q37-T28-TRI-GROUP-P0",
+    "t0_utc": null,
+    "eligible_days": 0,
+    "authority": 0,
+    "policy_freeze_planned": "2026-12-27T11:00:00Z",
+    "first_possible_shadow": "2026-12-28T00:00:00Z",
+    "fixed_end": "2027-06-28T00:00:00Z",
+    "decision_requirements": "24 of 26 valid weekly decisions; paired 14/28d lower bounds both > 0, minimum +1pp vs net LONG_RISK, positive vs no trade at 10/20bp and no ES/MDD degradation, concentration tests reported",
+    "baseline": "same risk-weighted long and zero",
+    "status": "PREPARED_NOT_ACTIVATED",
+    "existing_cohort": "XVI/F2 unchanged",
+    "unchanged": true,
+    "source_ref": "d16e822c1e2af5dd4031bf685e08ff2d1eea1b78",
+    "source_path": "overlays/v0.28-economic-discovery/PROSPECTIVE_CONTRACT.json"
+  },
+  "new_v38_registered_prospective": [],
+  "new_v38_observations": 0,
+  "note": "Qualifying inputs and a separately frozen forward design are required to register a new prospective T0. All v3.8 numeric outputs so far are historical, or point-in-time snapshot execution research without an order. Do not substitute schedule setup for observed data. Do not backfill or modify existing markets, official model, or alpha status. Existing weekly/onetime research checks remain unchanged."
+}

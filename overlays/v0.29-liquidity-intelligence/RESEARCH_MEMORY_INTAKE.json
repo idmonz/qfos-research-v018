@@ -1,0 +1,224 @@
+{
+  "checkedAt": "2026-12-16T07:09:19.532Z",
+  "repo": "idmonz/qfos-research-v018",
+  "private": true,
+  "main": "d16e822c1e2af5dd4031bf685e08ff2d1eea1b78",
+  "mainTree": "6999a6d8c2f39099c11e91f69eccfe9feaa26cce",
+  "branches": [
+    [
+      "main",
+      "d16e822c1e2af5dd4031bf685e08ff2d1eea1b78"
+    ],
+    [
+      "research/foundation-r1",
+      "456f976d92ab1b0804a97d82c8d3fc4752559e7d"
+    ],
+    [
+      "research/v019-vault-bridge",
+      "46e16087ea35553f88b4c80037a1a28b4d886b20"
+    ],
+    [
+      "research/v020-astra",
+      "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c"
+    ],
+    [
+      "research/v021-review",
+      "a12f9e68720035dd18e66dccc00eca8822a3d1a2"
+    ],
+    [
+      "research/v022-convergence",
+      "6938780b6242e6ccee0806838df5a73c50212b87"
+    ],
+    [
+      "research/v023-frontier",
+      "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+    ],
+    [
+      "research/v024-portfolio",
+      "476ee632c26c3874907ba8dc324733caa2d26d9a"
+    ],
+    [
+      "research/v025-economic-breadth",
+      "b018c4501d6d93f667e249b0f805d270eeae12d2"
+    ],
+    [
+      "research/v026-executable",
+      "86ae8a4f767cac7aa71f4cded91bfec325f98978"
+    ]
+  ],
+  "tags": [
+    [
+      "refs/tags/research/v0.19",
+      "commit",
+      "46e16087ea35553f88b4c80037a1a28b4d886b20"
+    ],
+    [
+      "refs/tags/research/v0.20",
+      "commit",
+      "7916a431263c6d428aa9f00dea1bd5ed1cc3bd9c"
+    ],
+    [
+      "refs/tags/research/v0.21-foundation-r1",
+      "commit",
+      "456f976d92ab1b0804a97d82c8d3fc4752559e7d"
+    ],
+    [
+      "refs/tags/research/v0.21-review",
+      "commit",
+      "a12f9e68720035dd18e66dccc00eca8822a3d1a2"
+    ],
+    [
+      "refs/tags/research/v0.22",
+      "commit",
+      "6938780b6242e6ccee0806838df5a73c50212b87"
+    ],
+    [
+      "refs/tags/research/v0.23",
+      "commit",
+      "dda5cc8fc950ddccc0c43eb5ae074dcc79db4742"
+    ],
+    [
+      "refs/tags/research/v0.24",
+      "commit",
+      "85dc24dc13c1380ee719bc2efb2306517e4ff5e5"
+    ],
+    [
+      "refs/tags/research/v0.24.1",
+      "commit",
+      "476ee632c26c3874907ba8dc324733caa2d26d9a"
+    ],
+    [
+      "refs/tags/research/v0.25",
+      "commit",
+      "b018c4501d6d93f667e249b0f805d270eeae12d2"
+    ],
+    [
+      "refs/tags/v0.18",
+      "commit",
+      "789ae30801ad418b672cb60fbb31553d378726b9"
+    ]
+  ],
+  "prs": [
+    {
+      "name": "Q25 Economic Breadth · preserve preregistration, negative results and handoff",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/8",
+      "state": "closed",
+      "mergedAt": "2026-12-13T19:13:46Z"
+    },
+    {
+      "name": "Q24 · 포트폴리오 및 약한 알파 결합 검증, Q23 방법론 보완과 연구 기록 통합",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/7",
+      "state": "closed",
+      "mergedAt": "2026-12-13T18:39:27Z"
+    },
+    {
+      "name": "QFOS Q23 · 연구 계보 복구, 검색 CLI, 비용 후 포트폴리오 검정 8건",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/6",
+      "state": "closed",
+      "mergedAt": "2026-12-13T12:55:27Z"
+    },
+    {
+      "name": "QFOS v0.22 CONVERGENCE · 회계 패리티와 사전등록 경제성 검정 5건",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/5",
+      "state": "closed",
+      "mergedAt": null
+    },
+    {
+      "name": "Foundation R1 · offline adapters, integration tests and Q22 contract",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/4",
+      "state": "closed",
+      "mergedAt": null
+    },
+    {
+      "name": "Q21 · review derivative of the sealed evidence repair",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/3",
+      "state": "closed",
+      "mergedAt": null
+    },
+    {
+      "name": "QFOS v0.20 ASTRA | 체결 의미 검증과 비용·위험 통제 포트폴리오 연구",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/2",
+      "state": "closed",
+      "mergedAt": null
+    },
+    {
+      "name": "QFOS v0.19 Research Vault bridge and C13 integration",
+      "url": "https://github.com/idmonz/qfos-research-v018/pull/1",
+      "state": "closed",
+      "mergedAt": "2026-12-13T12:55:28Z"
+    }
+  ],
+  "q26": {
+    "sha": "86ae8a4f767cac7aa71f4cded91bfec325f98978",
+    "comparedAgainst": "main before v3.8",
+    "status": "DIVERGED_NOT_MERGED",
+    "common": "445ebca536b4fdcb40185eae6dcc73ac9324339f",
+    "q26Only": 3,
+    "mainOnly": 3
+  },
+  "contracts": [
+    [
+      "idmonz/quant_alpha_local_bootstrap",
+      "426b33b75c03f4b38715fb15b05f719fbbe01c1b",
+      "contracts/qfos_dual_artifact_contract_v2.json",
+      "73eefa5ca9c243674e6cb93807502efbd0f9a7e9"
+    ],
+    [
+      "idmonz/qfos_alpha_research_lab",
+      "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "research/MICROSTRUCTURE_OFI_DATA_PREFLIGHT_V1.json",
+      "40ddd2d359d6abac49b545122f9fdf21cedee85c"
+    ],
+    [
+      "idmonz/btc_deterministic_trader",
+      "76fb507d4d9d3c3687a792764ae3487564ddd3e0",
+      "src/btc_trader/microstructure.py",
+      "c544c7c5e30d91e4fdd72dfa993a66d7d3df235d"
+    ],
+    [
+      "idmonz/binance_fast_bot_lab",
+      "d77b7375568bba06ca7191906eb39a63cff13425",
+      "research/REGIME_ENGINE_V1_FREEZE.json",
+      "9417eaa186968b1b6fe572890e37a3547acd8eb6"
+    ],
+    [
+      "idmonz/quant-product-foundry",
+      "19934b1e96fe6cf08f4aa5661f5bae7680ad9b86",
+      "governance/PROJECT_STATUS.md",
+      "52471cd288c38e80cf0df0778583af33af299cd0"
+    ]
+  ],
+  "unchangedForwardContract": {
+    "uid": "Q37-T28-TRI-GROUP-P0",
+    "t0_utc": null,
+    "eligible_days": 0,
+    "authority": 0,
+    "policy_freeze_planned": "2026-12-27T11:00:00Z",
+    "first_possible_shadow": "2026-12-28T00:00:00Z",
+    "fixed_end": "2027-06-28T00:00:00Z",
+    "decision_requirements": "24 of 26 valid weekly decisions; paired 14/28d lower bounds both > 0, minimum +1pp vs net LONG_RISK, positive vs no trade at 10/20bp and no ES/MDD degradation, concentration tests reported",
+    "baseline": "same risk-weighted long and zero",
+    "status": "PREPARED_NOT_ACTIVATED",
+    "existing_cohort": "XVI/F2 unchanged"
+  },
+  "mainAncestry": [
+    {
+      "base": "61d5100802da1b99b02067ea69b84ed183b730c5",
+      "status": "ahead",
+      "mainAhead": 2,
+      "mainBehind": 0
+    },
+    {
+      "base": "31c472070b79c50141090a15530fa0a1ba2556a7",
+      "status": "ahead",
+      "mainAhead": 1,
+      "mainBehind": 0
+    },
+    {
+      "base": "d16e822c1e2af5dd4031bf685e08ff2d1eea1b78",
+      "status": "identical",
+      "mainAhead": 0,
+      "mainBehind": 0
+    }
+  ]
+}

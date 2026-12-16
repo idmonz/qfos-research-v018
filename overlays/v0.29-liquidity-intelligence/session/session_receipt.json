@@ -1,0 +1,85 @@
+{
+  "id": "Q38-SESSION-P0",
+  "cfg": {
+    "symbol": [
+      "BTCUSDT",
+      "ETHUSDT"
+    ],
+    "lo": "2022-07-01",
+    "hi": "2026-12-15",
+    "primaryBegin": "2022-09-01",
+    "windows": [
+      [
+        2025,
+        9,
+        1,
+        11,
+        30
+      ],
+      [
+        2026,
+        9,
+        1,
+        11,
+        30
+      ]
+    ]
+  },
+  "source": [
+    {
+      "symbol": "BTCUSDT",
+      "markFallbacks": 1462,
+      "boundaryChecks": 8,
+      "markDeviation": 0.09294362911305143,
+      "maxFundingOffsetMs": 29,
+      "counts": {
+        "h": 39072,
+        "s": 4320,
+        "f": 4884,
+        "q": 17280,
+        "m": 11760
+      },
+      "hashes": {
+        "h": "db34b6afadd722f54beae9269ac901ff9b167c77ae004a78885b86ad50867857",
+        "f": "ba66646b00b9ac4ca93baedeef1f6789c7158ab3fe2c7277b62ad50b88956b1e",
+        "m": "8c8f4129f6c3ced53681c3e2398e04302d1a3d6560c91696a279fb87a7e2526e",
+        "q": "1e90142eec94fea52caeb557ab62bd9e08402e48381db4e04e50b0d694cf3610",
+        "s": "d4bd1bc618b65252083b645b08fa40bbacdc56239e5f94f20507a488124de495"
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "markFallbacks": 1462,
+      "boundaryChecks": 8,
+      "markDeviation": 0.026246419777553598,
+      "maxFundingOffsetMs": 29,
+      "counts": {
+        "h": 39072,
+        "s": 4320,
+        "f": 4884,
+        "q": 17280,
+        "m": 11760
+      },
+      "hashes": {
+        "h": "182a3e1e60db5682f8a6f93907a613363ee93480b5edc1fec156fbcbe9584b0f",
+        "f": "81981acf9bb6ad335979683096d40b5a4e519184df86badd589928d4a49f9bdc",
+        "m": "3aebdc55fb39ebfdacba45938302c260d2a8914718dffc2656a4b4aadae6587f",
+        "q": "677dbe1e58c7644d9c0b1d2c2854dd4cc373bccf443135b16c95eec01c656a84",
+        "s": "2be9ffb4923e274477dba5f99475efe20c3c14e69c4be88d5eebc4959cd35cc0"
+      }
+    }
+  ],
+  "dataHashes": "SHA-256 of compact JSON array per symbol in ascending UTC order; h,q,m,s = complete exchange kline rows; f = [symbol,fundingTime,fundingRate,markPrice] with provider strings preserved.",
+  "outputs": {
+    "session_matrix": "c3904f75d7926c7e6d23b3afc02aa0ebac014dd4d56aadd78653f22221846bde",
+    "session_daily_full": "13759d59bd37b4a7791ac86cbc466e9aaf23f9a59251d0bb162a2b81609ad908",
+    "liquidity_map": "40d4edfdac15dcd94e1e9f2e7608dcb818d8492ca78c06bf8a80c9698c4092be"
+  },
+  "accountingMaxAbsError": 1.0755285551056204e-16,
+  "dates": 1566,
+  "clocksNY": {
+    "EDT": 727,
+    "EST": 391
+  },
+  "strategyCount": 20
+}

@@ -1,0 +1,113 @@
+{
+  "scope": "CROSS and OWN split 50/50 on identical eight symbols, timestamp and target base units. Netting is algebraic: same price and gross return, no L2 or orders. Agreement filter differs from true netting when one signal is zero. Explicitly no account collateral, actual quantity increments or execution. Both funding boundaries included as sensitivity.",
+  "results": [
+    {
+      "segment": "development",
+      "days": 78,
+      "turnSeparate": 155.86631252105778,
+      "turnNetted": 78.86849367127014,
+      "turnReductionPct": 49.39991047737471,
+      "grossPct": 0.7780500013764562,
+      "bothBoundaryFundingPct": -0.00926063144219022,
+      "maxDailyError": 4.0657581468206416e-20,
+      "agreement": {
+        "daysWithHalfUnits": 1,
+        "legsWithHalfUnits": 1,
+        "exactNettingMinusAgreeGrossPct": 0.01551968783256516,
+        "agreeTurn": 78.74364886814847
+      },
+      "stress": [
+        {
+          "feePerSideBp": 5,
+          "separatePct": -7.024526256118624,
+          "nettedPct": -3.1746353136292407,
+          "costSavingPct": 3.849890942489382
+        },
+        {
+          "feePerSideBp": 10,
+          "separatePct": -14.817841882171512,
+          "nettedPct": -7.118059997192748,
+          "costSavingPct": 7.699781884978764
+        },
+        {
+          "feePerSideBp": 20,
+          "separatePct": -30.404473134277293,
+          "nettedPct": -15.00490936431976,
+          "costSavingPct": 15.399563769957528
+        }
+      ]
+    },
+    {
+      "segment": "later historical",
+      "days": 75,
+      "turnSeparate": 149.67459619419137,
+      "turnNetted": 77.46805352481033,
+      "turnReductionPct": 48.24235007502446,
+      "grossPct": 9.58454172739524,
+      "bothBoundaryFundingPct": -0.23809683338775878,
+      "maxDailyError": 4.336808689942018e-19,
+      "agreement": {
+        "daysWithHalfUnits": 2,
+        "legsWithHalfUnits": 2,
+        "exactNettingMinusAgreeGrossPct": 0.07370503060158129,
+        "agreeTurn": 77.21879057511634
+      },
+      "stress": [
+        {
+          "feePerSideBp": 5,
+          "separatePct": 1.8627150842979125,
+          "nettedPct": 5.473042217766965,
+          "costSavingPct": 3.6103271334690517
+        },
+        {
+          "feePerSideBp": 10,
+          "separatePct": -5.621014725411657,
+          "nettedPct": 1.5996395415264486,
+          "costSavingPct": 7.220654266938103
+        },
+        {
+          "feePerSideBp": 20,
+          "separatePct": -20.588474344830793,
+          "nettedPct": -6.147165810954585,
+          "costSavingPct": 14.441308533876207
+        }
+      ]
+    },
+    {
+      "segment": "all",
+      "days": 153,
+      "turnSeparate": 305.54090871524903,
+      "turnNetted": 156.33654719608043,
+      "turnReductionPct": 48.83285912402017,
+      "grossPct": 10.362591728771696,
+      "bothBoundaryFundingPct": -0.24735746482994897,
+      "maxDailyError": 4.336808689942018e-19,
+      "agreement": {
+        "daysWithHalfUnits": 3,
+        "legsWithHalfUnits": 3,
+        "exactNettingMinusAgreeGrossPct": 0.08922471843414645,
+        "agreeTurn": 155.96243944326477
+      },
+      "stress": [
+        {
+          "feePerSideBp": 5,
+          "separatePct": -5.1618111718207045,
+          "nettedPct": 2.2984069041377246,
+          "costSavingPct": 7.46021807595843
+        },
+        {
+          "feePerSideBp": 10,
+          "separatePct": -20.438856607583155,
+          "nettedPct": -5.518420455666298,
+          "costSavingPct": 14.92043615191686
+        },
+        {
+          "feePerSideBp": 20,
+          "separatePct": -50.992947479108054,
+          "nettedPct": -21.152075175274344,
+          "costSavingPct": 29.84087230383372
+        }
+      ]
+    }
+  ]
+}

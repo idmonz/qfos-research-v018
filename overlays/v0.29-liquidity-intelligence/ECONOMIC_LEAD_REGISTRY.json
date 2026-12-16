@@ -1,0 +1,69 @@
+{
+  "authority": 0,
+  "previousDecisionsModified": false,
+  "entries": [
+    {
+      "uid": "Q37-T28-TRI-GROUP-P0",
+      "research": "PREPARED_NOT_ACTIVATED",
+      "health": "WATCH",
+      "signal": "original 26-week period preserved; no T0 yet",
+      "followup": "paired always-short and fixed-exposure are new explanatory controls; no contract change"
+    },
+    {
+      "uid": "Q38-SESSION-RVOL",
+      "research": "EXPLORATORY_NOT_QUALIFIED",
+      "health": "WATCH",
+      "evidence": "RVOL filter avoided losing turnover, prior-only median 5.03 bp break-even. No reliable absolute edge or best-day robustness.",
+      "followup": "separate signal clock, liquidity and collection timestamps, same-signal time shifts with fixed controls; only after market-data quality"
+    },
+    {
+      "uid": "Q38-S07-CROSSSESSION-P0",
+      "research": "HISTORICAL_NOT_SUPPORTED",
+      "health": "WATCH",
+      "evidence": "Cross group alone lost against own signal point estimate, directional contrast inconclusive; netting modeled turnover reduction does not rescue aggregate return.",
+      "followup": "repeat only on new economically distinct data/clock cohorts; preserve all prior trials"
+    },
+    {
+      "uid": "Q38-S03S04-OPENRANGE-P0",
+      "research": "EXPLORATORY_NOT_QUALIFIED",
+      "health": "WATCH",
+      "evidence": "Confirmation continuation net losses in both commodity perps; WTI reverse control positive at 10bp but unstable/incidental.",
+      "followup": "a new event definition or held-out economically distinct cohort, never post-hoc switch"
+    },
+    {
+      "uid": "Q38-I38-SWEEP",
+      "research": "EXECUTION_DIAGNOSTIC",
+      "health": "DATA_BLOCKED",
+      "evidence": "Current static L2 depth is measured; dynamic impacts and fills unobserved.",
+      "followup": "verify sequence continuity, venue normalisation, quote/trade clocks and excluded rows first"
+    },
+    {
+      "uid": "Q38-STACK-EQ",
+      "research": "DEVELOPMENT_NOT_QUALIFIED",
+      "health": "WATCH",
+      "evidence": "Aligned fixed-notional comparison changes portfolio risk but failed to beat both full EQ cash comparators on fixed-notional net P&L; clock-matched sleeves can net nominal orders",
+      "followup": "retain source allocation, quantity ledger and time matching; independently validate wallet capital"
+    },
+    {
+      "uid": "M28",
+      "research": "PRIOR_NOT_ADOPTED",
+      "health": "DECAYING",
+      "evidence": "Prior 514d positive; later 168d loss, expanded universe negative, ETH/XRP concentration",
+      "followup": "only recover under newly evidenced economic driver, not a short winning window"
+    },
+    {
+      "uid": "ALWAYS_CARRY",
+      "research": "PRIOR_NOT_ADOPTED",
+      "health": "WATCH",
+      "evidence": "Positive nominal fixed basket, negative relative to prior $5,000 cash proxy; wallet-specific cash term unverified.",
+      "followup": "new contract/collateral and cash opportunity cost verified independently"
+    },
+    {
+      "uid": "OU",
+      "research": "PRIOR_NOT_ADOPTED",
+      "health": "DORMANT",
+      "evidence": "Negative costs-inclusive result and slope-speed filter close to shuffle.",
+      "followup": "orthogonal data/mechanism and prior-only calibration, no search for a favourable window"
+    }
+  ]
+}

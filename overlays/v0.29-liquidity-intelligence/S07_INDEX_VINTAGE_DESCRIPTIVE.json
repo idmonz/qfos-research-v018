@@ -1,0 +1,74 @@
+{
+  "scope": "Unregistered post-hoc sensitivity at published introduction of USDT/USD conversion in some equity and commodity TradFi index calculations; 2026-07-16 UTC 08:00 change day excluded. No causal inference, altered candidate or test selection.",
+  "source": "https://www.binance.com/en-KZ/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+  "order": [
+    "CROSS",
+    "OWN",
+    "AGREE",
+    "CROSS_REVERSE",
+    "LONG",
+    "CASH"
+  ],
+  "diag": [
+    {
+      "s": "until 2026-07-15 UTC",
+      "n": 45,
+      "p": [
+        {
+          "grossPct": -7.746834473075658,
+          "net10Pct": -16.743971948521587
+        },
+        {
+          "grossPct": 8.646878790448815,
+          "net10Pct": -0.27932440634349076
+        },
+        {
+          "grossPct": 0.4500221586865777,
+          "net10Pct": -3.76606115085216
+        },
+        {
+          "grossPct": 7.746834473075658,
+          "net10Pct": -1.2470628426344526
+        },
+        {
+          "grossPct": -4.482604421979699,
+          "net10Pct": -13.56471008029308
+        },
+        {
+          "grossPct": 0,
+          "net10Pct": 0
+        }
+      ]
+    },
+    {
+      "s": "from 2026-07-17 UTC",
+      "n": 107,
+      "p": [
+        {
+          "grossPct": 10.214096557582534,
+          "net10Pct": -10.77272643211149
+        },
+        {
+          "grossPct": 8.70737923027813,
+          "net10Pct": -13.583462730898416
+        },
+        {
+          "grossPct": 9.371513175496187,
+          "net10Pct": -2.087110304578913
+        },
+        {
+          "grossPct": -10.214096557582534,
+          "net10Pct": -32.02021617828134
+        },
+        {
+          "grossPct": -3.528694803591241,
+          "net10Pct": -24.91498908740372
+        },
+        {
+          "grossPct": 0,
+          "net10Pct": 0
+        }
+      ]
+    }
+  ]
+}
