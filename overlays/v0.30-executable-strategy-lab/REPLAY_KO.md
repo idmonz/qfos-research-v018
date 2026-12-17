@@ -1,0 +1,5 @@
+# 재현
+1. `node VERIFY.mjs`은 결과와 코드의 SHA-256 확인이며 원자료 재취득 또는 공식 승격이 아니다.
+2. `DATA_MANIFEST.json` 각 페이지로 공개 REST 시장 자료를 읽는다. h=USD-M klines 1h, q=USD-M klines 15m, s=Spot klines 1h, f 및 ibsFunding=USD-M fundingRate. Binance 공식 REST base: https://api.binance.com 와 https://fapi.binance.com. startTime=t, endTime=end (없으면 t+n*step−1), limit=n (ibsFunding=800). 받은 배열을 각 페이지 객체의 `data`에 붙인다. 집계체결은 USD-M aggTrades, 시작과 종료를 사용한 첫 페이지 뒤 aggregate ID+1로 limit 1,000, 최대 15 페이지. 계획된 종료 이후는 제외하고 배열을 `d`에 붙인다. 실패와 빈 응답은 별도 상태이며 데이터의 0 대체가 아니다.
+3. 원자료는 data manifest SHA256과 대조한다. `inputs.json`: `{marketPages,ibsFunding,aggregateTrades,matrices}`; 3개 배열은 각각 manifest 형태에 데이터를 추가, matrices는 핀된 원본 STACK 두 파일의 경로 키와 CSV 문자열. 공급자의 응답 스키마·시계·보존기간이 달라 재취득 불가할 수 있다. 일부 창은 실제로 차단됐다.
+4. `node REPLAY.mjs inputs.json`은 순수 연구 계산. 시장가 체결이나 자산 배정 없음. ML 일별 필드는 UTC 체결 날짜, 심볼, 정책, 2bp P&L bp/건수, 5bp P&L bp/건수. SESSION 행은 날짜·심볼·spot/perp/mom 방향 뒤 [entry,exit,funding,boundary,missing,boundMissing] 8칸; 시계 순서 10시,10:15,11시,12시, 각 exit13→hold2h.

@@ -1,0 +1,46 @@
+{
+  "originals": [
+    {
+      "id": "FS13",
+      "name": "IBS USATECHIDXUSD",
+      "note": "Original proprietary execution not verified",
+      "status": "DATA_BLOCKED",
+      "syntheticTest": true,
+      "qualification": "UNCHANGED"
+    },
+    {
+      "id": "FS14",
+      "name": "Turnaround Tuesday DEUIDXEUR",
+      "note": "Broker clock UTC+2/+3 via New York+7h. SMA variants declared",
+      "status": "DATA_BLOCKED",
+      "syntheticTest": true,
+      "qualification": "UNCHANGED"
+    },
+    {
+      "id": "FS15",
+      "name": "USD/JPY Range Breakout",
+      "note": "Same timestamp ties fail; configured midpoint range proxy. Need original quote semantics.",
+      "status": "DATA_BLOCKED",
+      "syntheticTest": true,
+      "qualification": "UNCHANGED"
+    },
+    {
+      "id": "FS16",
+      "name": "Friday Range Monday Short",
+      "note": "Strict containment and strict < variant, opening anchor default, explicit statuses",
+      "status": "DATA_BLOCKED",
+      "syntheticTest": true,
+      "qualification": "UNCHANGED"
+    }
+  ],
+  "priorFS": "FS01–FS12 read from v3.8 registry; not newly replayed.",
+  "pine": "21 indicators source set DATA_BLOCKED after scoped repository search; no parity or license inference.",
+  "alpha": {
+    "IBS_TRANSFER": "WATCH_EXPLORATORY",
+    "SESSION": "COST_AND_CLOCK_SENSITIVE",
+    "ML": "NO_INCREMENTAL_VALUE_THIS_RUN",
+    "FLOW": "NO_COST_ROBUST_EDGE",
+    "EQ_BLEND": "DIVERSIFICATION_NOT_CONFIRMED",
+    "official": "UNCHANGED"
+  }
+}

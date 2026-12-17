@@ -1,0 +1,7 @@
+{"uid":"Q39-SESSION-FIXED-DURATION","n":96,"status":"HISTORICAL_REPRODUCTION_AND_CONSUMED_FOLLOWUP","noTune":true}
+{"uid":"Q39-IBS-BINANCE-TRANSFER-P1","n":64,"status":"PROXY_ONLY_MIXED","noTune":true}
+{"uid":"Q39-MICRO-AGG","causalSessionCells":96,"pairedClockCells":48,"factoryFixture":4,"ibsCells":64,"mlRows":10,"microWindows":16,"microComplete":8,"portfolioEligible":8,"portfolioBlocked":4,"status":"PARTIAL_MARKOUT_NO_QUOTE"}
+{"uid":"Q39-MICRO-NEXTDAY-P1","n":2,"status":"NEGATIVE_OUT_OF_SAMPLE_DAY"}
+{"uid":"Q39-ML-AR30-COND","n":10,"status":"NEGATIVE_INCREMENTAL_METRIC","funding":"not modeled"}
+{"uid":"Q39-COMMON-SLEEVE-EXPLORATORY","n":8,"blocked":4,"status":"NO_CONFIRMED_DIVERSIFICATION"}
+{"uid":"Q39-FACTORY","n":4,"status":"SYNTHETIC_ONLY_REAL_DATA_BLOCKED","failures":["Longbridge history quota 0","Alpaca IEX read error","reference CFD/FX tick data unavailable for hosted route"]}

@@ -1,0 +1,54 @@
+{
+  "state": "PARTIAL",
+  "baseline": "984117c456a2c9ce367914fdbad2b7b2b2c9b115",
+  "model": "UNKNOWN",
+  "mode": "NATIVE_CHECKPOINTED_RESEARCH",
+  "specs": [
+    {
+      "uid": "Q39-PILOT-01",
+      "start_utc": "2026-12-17T16:59:26.548Z",
+      "baseline": "984117c456a2c9ce367914fdbad2b7b2b2c9b115",
+      "actual_model": null,
+      "actual_mode": "NATIVE_CHECKPOINTED_RESEARCH",
+      "execution_surface": "DOT_NATIVE_ONLY",
+      "usage_route": "NATIVE_EXEMPT_CONFIRMED_FOR_DIRECT_DOT_BY_OFFICIAL_HELP",
+      "quota_before": null,
+      "quota_after": null,
+      "runtime_evidence": "Official Persistent for Dot unconfirmed; model overrides rejected before execution; no further agent/Work/Codex/API route.",
+      "spec": {
+        "factory": "QQQ unadjusted USD IEX M5 bars proxy, 2025-01-02 through 2026-12-16, all regular full sessions only, no calendar gaps bridged without flag. IBS 09:30–15:55 NY (last completed 15:50 bar), entry/exit proxy next 15:55 open; compare fixed same-clock one-day exposures on IBS entry dates and all eligible days; 0/2/5/10/20 bp one way, fixed notional. Monday prior Thursday Friday RTH and first M5 proxy; prior ATR14 complete contiguous RTH, both intrabar stop+target resolves stop first, unfavorable gap at open, no potential before signal; compare same eligible Monday all-short with identical stops, conditional rule strict <, plus descriptive realized data limits. 2025/2026 year splits locked; no parameter fitting.",
+        "session": "Pinned v3.8 event matrix first, reconstruct if endpoints/fields permit, isolate equal horizon from equal exit and spot/perp signal sets with same events and funding rules. Existing data historical/consumed.",
+        "micro": "BTCUSDT and ETHUSDT public USD-M aggTrades, fixed six five-minute windows starting 00:00, 08:00, 14:30 UTC each on 2026-12-15 and 2026-12-16, require pagination coverage through exact end and contiguous agg IDs or record gaps; pair samples via UTC; signed USD flow and trade-price changes, Roll trade-to-trade and 1/5/30 second markout; no quote or own-order impact claim.",
+        "ml": "Same actual hourly BTC/ETH return panel, fixed 2023–2024 fitting, 2025+ untouched evaluation in this trial only; naive price persistence/zero/always-up vs ridge AR30 and low-dimensional ridge with OHLCV+lagged cross-asset features, fixed lambda and cost thresholds. Purge one-hour labels across boundaries. No whole-sample fitting or future independent claim."
+      },
+      "publication": "add-only if valuable; no protected files, official status, deployment or schedules."
+    },
+    {
+      "utc": "2026-12-17T17:04:05.806Z",
+      "uid": "Q39-IBS-BINANCE-TRANSFER-P1",
+      "reason": "Original data gated; separate test of transfer, not original or comparable fills",
+      "spec": "BTCUSDT and ETHUSDT USD-M 1h 2023-2026; completed UTC bars 00–22 form IBS; transition at next 23:00 open with same threshold <.10 >.50. Added one-hour latency diagnostic next day 00:00, cannot switch policy based on outcomes. Compare always long and 1d conditional overnight at same clock and cash, fixed notional, isolated yearly historical tranches, include timestamped actual 8h funding when complete, otherwise explicitly omit as price-only; costs 0/2/5/10/20 bp per side. No position carried across annual split; liquidation at final verified open separately tagged.No tuning, no conclusions about Nasdaq.",
+      "portfolio": "Q39-COMMON-SLEEVE-EXPLORATORY: pinned STACK daily EQ1/EQ2 and independently reconstructed two-perp session held 11–13 NY (perp signal), date inner join, weekdays+full covered weekend zero, source no zero-fill missing dates. 75% core + 25% session standalone vs 75% core/cash and 100% core, plus separately variance-matched 25% sleeve: trailing 28 calendar returns through t−1 scaled to core vol, capped 2x, floor zero variance -> zero size; costs 5/10bp and tail, cannot model net orders without timestamped positions/contracts. Preserve original results."
+    },
+    {
+      "uid": "Q39-MICRO-NEXTDAY-P1",
+      "time": "2026-12-17T17:05:52.240Z",
+      "because": "12/15 endpoint returned empty and 12/16 14:30 hit page cap; retain both failures",
+      "plan": "Use complete 12/16 00:00 and 08:00 windows as calibration, 12/17 same UTC 5m windows as previously unread history held out. Reuse 15-page cap. Hold only 5 seconds after one full 5s signal bar, realized reference first trade in next interval, no entry/exit within signal bar. Predict sign from zero-intercept OLS slope on valid complete rows; paired compare no-trade, raw sign-flow, reversed sign and always long; 0/0.5/2/5bp per side. Derive only a price model, no execution/funding claims. Block snapshots adjacency."
+    }
+  ],
+  "tally": {
+    "causalSessionCells": 96,
+    "pairedClockCells": 48,
+    "factoryFixture": 4,
+    "ibsCells": 64,
+    "mlRows": 10,
+    "microWindows": 16,
+    "microComplete": 8,
+    "portfolioEligible": 8,
+    "portfolioBlocked": 4
+  },
+  "remainingNativeQuota": null,
+  "stopReason": "No verified original ticks, Pine and overlap; initial batch tested, not native limit exhaustion.",
+  "next": "Get exact same-venue BBO and replay frozen event clocks. No activation or paid source."
+}

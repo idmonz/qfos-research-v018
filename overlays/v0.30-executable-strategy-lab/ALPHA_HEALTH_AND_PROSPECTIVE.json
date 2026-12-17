@@ -1,0 +1,15 @@
+{
+  "health": {
+    "IBS_TRANSFER": "WATCH_EXPLORATORY",
+    "SESSION": "COST_AND_CLOCK_SENSITIVE",
+    "ML": "NO_INCREMENTAL_VALUE_THIS_RUN",
+    "FLOW": "NO_COST_ROBUST_EDGE",
+    "EQ_BLEND": "DIVERSIFICATION_NOT_CONFIRMED",
+    "official": "UNCHANGED"
+  },
+  "old": "Q37-T28-TRI-GROUP-P0",
+  "status": "PREPARED_NOT_ACTIVATED",
+  "T0": null,
+  "qualifiedDays": 0,
+  "newActivation": false
+}

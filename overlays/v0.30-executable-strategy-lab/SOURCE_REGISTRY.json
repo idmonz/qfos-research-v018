@@ -1,0 +1,15 @@
+{
+  "templates": "https://algotradinghub.io/docs/templates",
+  "marketData": "https://algotradinghub.io/docs/how-it-works/market-data",
+  "costs": "https://algotradinghub.io/docs/how-it-works/costs-and-account",
+  "binance": "https://github.com/binance/binance-public-data",
+  "methods": {
+    "OFI": "https://doi.org/10.1093/jjfinec/nbt003",
+    "AvellanedaStoikov": "https://doi.org/10.1080/14697680701381228",
+    "Roll": "https://doi.org/10.1111/j.1540-6261.1984.tb03897.x",
+    "GlostenMilgrom": "https://doi.org/10.1016/0304-405X(85)90044-3",
+    "Kyle": "https://doi.org/10.2307/1913210",
+    "AlmgrenChriss": "https://www.math.nyu.edu/~chriss/optliq_f.pdf"
+  },
+  "metadataOnlyNotes": "Named theory references do not assert exact paper recalibration or original data license."
+}

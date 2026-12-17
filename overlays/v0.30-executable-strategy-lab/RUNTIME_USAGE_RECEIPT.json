@@ -1,0 +1,21 @@
+{
+  "requested_model": "GPT-6.3 Astra",
+  "actual_model": "UNKNOWN",
+  "requested_mode": "OFFICIAL_PERSISTENT",
+  "actual_mode": "NATIVE_CHECKPOINTED_RESEARCH",
+  "execution_surface": "DOT_NATIVE_ONLY (completed experiments)",
+  "usage_route": "NATIVE_EXEMPT_CONFIRMED for direct Dot work by published policy; actual counters inaccessible",
+  "runtime_evidence": [
+    "Official release documents Codex and Responses API Persistent Mode, no confirmed Dot route with required options.",
+    "Astra native selection appeared in a catalog; override launch was rejected before running. No model claim, no alternate Work/ChatGPT/Codex task or paid API ran."
+  ],
+  "scope": "Hosted JavaScript plus authorized GitHub and public market-data read connectors; no local computer or shell",
+  "sources": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+    "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+  ],
+  "start_utc": "2026-12-17T16:59:26.548Z",
+  "quota_before": null,
+  "quota_after": null
+}

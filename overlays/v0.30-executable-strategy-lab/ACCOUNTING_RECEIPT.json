@@ -1,0 +1,23 @@
+{
+  "intakeHashes": 54,
+  "matchIntake": true,
+  "sessionAccountingMaxAbs": 4.3076653355456074e-14,
+  "causalSession": true,
+  "causalMicro": true,
+  "modelTests": {
+    "acConservation": true,
+    "acFrontLoads": true,
+    "asReservation": true,
+    "ofiSynthetic": true,
+    "squareRoot": true
+  },
+  "factoryFixtures": {
+    "ibs": true,
+    "monday": true,
+    "turnaround": true,
+    "range": true
+  },
+  "manifestSha256": "5e636cb64b3dc9e74bebe023d34bb6abd22a07d63b9e3a07d7b0d14130b44d1c",
+  "priorSessionResultSections": [],
+  "portfolioMaxAccountingError": 8.673617379884035e-19
+}
