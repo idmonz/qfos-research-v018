@@ -1,0 +1,132 @@
+[
+  {
+    "id": "GEXFLOW_H00",
+    "mechanism": "GEX strike proximity × order-flow state",
+    "design": "Compare location-only, flow-only, combined and matched placebo.",
+    "source": "User-provided educational illustrations attributed @ouztrade; original permalink not supplied",
+    "evidence_class": "USER_PROVIDED_ILLUSTRATION_UNVALIDATED",
+    "market_context": "Illustrative ES futures; not authenticated historical trade data",
+    "authority": 0,
+    "decision": "HYPOTHESIS_ONLY",
+    "new_trial_authorized": false,
+    "requirements": [
+      "PIT option chain, publication/receive timestamp, strike/expiry/multiplier, basis alignment; unknown dealer side scenarios",
+      "M3 MBP reconstruction + signed trades; M4 only for true queue/order-specific claims",
+      "Deribit 2026-11-10 OI delayed 8h; no backdating; delayed Block RFQ publication order audit",
+      "Fixed observation then future labels, quote-based execution, matching, cost/latency and family multiplicity"
+    ],
+    "references": [
+      "https://arxiv.org/abs/1011.6402",
+      "https://www.abarbon.com/papers/gamma-fragility",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=519044",
+      "https://www.cboe.com/insights/posts/volatility-insights-evaluating-the-market-impact-of-spx-0-dte-options",
+      "https://docs.deribit.com/api-reference/market-data/public-ticker",
+      "https://support.deribit.com/hc/en-us/articles/40275495462301-10-November-2026",
+      "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+    ]
+  },
+  {
+    "id": "GEXFLOW_H01",
+    "mechanism": "Aggressive sells, bid resiliency near put-strike concentration",
+    "design": "Observe completed-window signed trades, executed volume relative to displayed depth, replenishment, penetration; later rejection is outcome, not feature.",
+    "source": "User-provided educational illustrations attributed @ouztrade; original permalink not supplied",
+    "evidence_class": "USER_PROVIDED_ILLUSTRATION_UNVALIDATED",
+    "market_context": "Illustrative ES futures; not authenticated historical trade data",
+    "authority": 0,
+    "decision": "HYPOTHESIS_ONLY",
+    "new_trial_authorized": false,
+    "requirements": [
+      "PIT option chain, publication/receive timestamp, strike/expiry/multiplier, basis alignment; unknown dealer side scenarios",
+      "M3 MBP reconstruction + signed trades; M4 only for true queue/order-specific claims",
+      "Deribit 2026-11-10 OI delayed 8h; no backdating; delayed Block RFQ publication order audit",
+      "Fixed observation then future labels, quote-based execution, matching, cost/latency and family multiplicity"
+    ],
+    "references": [
+      "https://arxiv.org/abs/1011.6402",
+      "https://www.abarbon.com/papers/gamma-fragility",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=519044",
+      "https://www.cboe.com/insights/posts/volatility-insights-evaluating-the-market-impact-of-spx-0-dte-options",
+      "https://docs.deribit.com/api-reference/market-data/public-ticker",
+      "https://support.deribit.com/hc/en-us/articles/40275495462301-10-November-2026",
+      "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+    ]
+  },
+  {
+    "id": "GEXFLOW_H02",
+    "mechanism": "Bid depth depletion and persistent sell aggression near put-strike concentration",
+    "design": "Distinguish executions vs net unexplained depth reduction; MBP cannot establish order-owner intent. Test conditional continuation.",
+    "source": "User-provided educational illustrations attributed @ouztrade; original permalink not supplied",
+    "evidence_class": "USER_PROVIDED_ILLUSTRATION_UNVALIDATED",
+    "market_context": "Illustrative ES futures; not authenticated historical trade data",
+    "authority": 0,
+    "decision": "HYPOTHESIS_ONLY",
+    "new_trial_authorized": false,
+    "requirements": [
+      "PIT option chain, publication/receive timestamp, strike/expiry/multiplier, basis alignment; unknown dealer side scenarios",
+      "M3 MBP reconstruction + signed trades; M4 only for true queue/order-specific claims",
+      "Deribit 2026-11-10 OI delayed 8h; no backdating; delayed Block RFQ publication order audit",
+      "Fixed observation then future labels, quote-based execution, matching, cost/latency and family multiplicity"
+    ],
+    "references": [
+      "https://arxiv.org/abs/1011.6402",
+      "https://www.abarbon.com/papers/gamma-fragility",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=519044",
+      "https://www.cboe.com/insights/posts/volatility-insights-evaluating-the-market-impact-of-spx-0-dte-options",
+      "https://docs.deribit.com/api-reference/market-data/public-ticker",
+      "https://support.deribit.com/hc/en-us/articles/40275495462301-10-November-2026",
+      "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+    ]
+  },
+  {
+    "id": "GEXFLOW_H03",
+    "mechanism": "Offer resiliency and failed upward flow near put-strike concentration",
+    "design": "Test failed rebound vs matched non-wall events; completed-window features, future markout separately.",
+    "source": "User-provided educational illustrations attributed @ouztrade; original permalink not supplied",
+    "evidence_class": "USER_PROVIDED_ILLUSTRATION_UNVALIDATED",
+    "market_context": "Illustrative ES futures; not authenticated historical trade data",
+    "authority": 0,
+    "decision": "HYPOTHESIS_ONLY",
+    "new_trial_authorized": false,
+    "requirements": [
+      "PIT option chain, publication/receive timestamp, strike/expiry/multiplier, basis alignment; unknown dealer side scenarios",
+      "M3 MBP reconstruction + signed trades; M4 only for true queue/order-specific claims",
+      "Deribit 2026-11-10 OI delayed 8h; no backdating; delayed Block RFQ publication order audit",
+      "Fixed observation then future labels, quote-based execution, matching, cost/latency and family multiplicity"
+    ],
+    "references": [
+      "https://arxiv.org/abs/1011.6402",
+      "https://www.abarbon.com/papers/gamma-fragility",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=519044",
+      "https://www.cboe.com/insights/posts/volatility-insights-evaluating-the-market-impact-of-spx-0-dte-options",
+      "https://docs.deribit.com/api-reference/market-data/public-ticker",
+      "https://support.deribit.com/hc/en-us/articles/40275495462301-10-November-2026",
+      "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+    ]
+  },
+  {
+    "id": "GEXFLOW_H04",
+    "mechanism": "Aggressive buys and offer resiliency near call-strike concentration",
+    "design": "Test upper rejection vs flow-only and round-number placebo; call wall not automatically resistance.",
+    "source": "User-provided educational illustrations attributed @ouztrade; original permalink not supplied",
+    "evidence_class": "USER_PROVIDED_ILLUSTRATION_UNVALIDATED",
+    "market_context": "Illustrative ES futures; not authenticated historical trade data",
+    "authority": 0,
+    "decision": "HYPOTHESIS_ONLY",
+    "new_trial_authorized": false,
+    "requirements": [
+      "PIT option chain, publication/receive timestamp, strike/expiry/multiplier, basis alignment; unknown dealer side scenarios",
+      "M3 MBP reconstruction + signed trades; M4 only for true queue/order-specific claims",
+      "Deribit 2026-11-10 OI delayed 8h; no backdating; delayed Block RFQ publication order audit",
+      "Fixed observation then future labels, quote-based execution, matching, cost/latency and family multiplicity"
+    ],
+    "references": [
+      "https://arxiv.org/abs/1011.6402",
+      "https://www.abarbon.com/papers/gamma-fragility",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=519044",
+      "https://www.cboe.com/insights/posts/volatility-insights-evaluating-the-market-impact-of-spx-0-dte-options",
+      "https://docs.deribit.com/api-reference/market-data/public-ticker",
+      "https://support.deribit.com/hc/en-us/articles/40275495462301-10-November-2026",
+      "https://www.cmegroup.com/articles/faqs/market-by-order-mbo.html"
+    ]
+  }
+]

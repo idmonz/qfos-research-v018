@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "EARLY_M_1",
+    "source": {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pr": 114,
+      "head": "092c839980f91160295760fdf33df54d8819a881",
+      "base": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "state_at_intake": "OPEN_UNMERGED",
+      "files": [
+        {
+          "path": "research/binance_weekly/expr.json",
+          "blob": "1e5c98007262083b1fea2ea2e79997ab6ab35f77"
+        },
+        {
+          "path": "research/binance_weekly/stat.json",
+          "blob": "b3224c7552ff2e33fe6bfdbfd84fc51ac3729370"
+        },
+        {
+          "path": "research/binance_weekly/backtest.json",
+          "blob": "a5bd724dbd5d65c673e8de8260d3effa41328e65"
+        }
+      ]
+    },
+    "decision": "RETROSPECTIVE_RESEARCH_ONLY",
+    "authority": 0,
+    "execution_authority": false,
+    "pool_eligible": false,
+    "portfolio_weight": null,
+    "portfolio_increment": "NOT_COMPUTABLE_WITH_AGGREGATES",
+    "family": "EARLY_M",
+    "family_status": "provisional expression similarity; not proven statistical independence",
+    "market": "USD-M perpetual futures",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision_time": "Monday 00:00 UTC using completed observations",
+    "inputs": "Per-asset signed votes in {-1, 0, 1}. Missing inputs are unknown. They do not count as zero.",
+    "direction_expr": "sign(score) if abs(score) >= threshold else 0",
+    "expression": {
+      "expr": "liquidity_reversal + 4×lot_inv_18_16 + 2×rate.168.pair.pos + rate.24.both.pos + rv_shift.72.single.neg + 2×rv_trend.72.single.pos + 2×taker.72.pair.pos + taker_change.24.single.neg",
+      "threshold": 1,
+      "weights": {
+        "liquidity_reversal": 1,
+        "lot_inv_18_16": 4,
+        "rate.168.pair.pos": 2,
+        "rate.24.both.pos": 1,
+        "rv_shift.72.single.neg": 1,
+        "rv_trend.72.single.pos": 2,
+        "taker.72.pair.pos": 2,
+        "taker_change.24.single.neg": 1
+      }
+    },
+    "leaf_descriptions": {
+      "liquidity_reversal": "Fade an unusually large 48h move on low volume.",
+      "lot_inv_18_16": "21/25/28/31/35-day trend vote with asymmetry and price-ratio filters. Vacant sides can use the reversed 24h taker imbalance change.",
+      "rate.168.pair.pos": "Long the higher 168h cumulative funding side and short the lower side.",
+      "rate.24.both.pos": "Sign of 24h cumulative funding per asset.",
+      "rv_shift.72.single.neg": "Fade the larger absolute log change in high-low range RMS between adjacent 72h windows.",
+      "rv_trend.72.single.pos": "Multiply the 72h range RMS log change by the 72h return sign. Follow the larger absolute score.",
+      "taker.72.pair.pos": "Long the higher 72h taker imbalance side and short the lower side.",
+      "taker_change.24.single.neg": "Fade the larger absolute change in taker imbalance across consecutive 24h windows."
+    },
+    "historical_simulation": {
+      "start_utc": "2023-12-12",
+      "end_utc": "2026-12-11",
+      "calendar_days": 1096,
+      "result_type": "Historical simulation on Binance prices and funding using non-Binance order constraints.",
+      "simulation": {
+        "rebalance": "Weekly on Monday UTC",
+        "initial_equity_index": 100,
+        "one_way_assumed_cost_bp": 10,
+        "historical_funding_included": true,
+        "cost_basis": "Historical assumption, independent of the current Binance fee schedule.",
+        "order_constraint_details": "Excluded. The historical results have not been rerun with Binance order filters.",
+        "selection": "Approximately 360000 configurations screened. All reported periods have already been observed."
+      },
+      "metrics_definitions": {
+        "net_sharpe": "Mean of daily net returns including flat days divided by sample standard deviation, annualized by sqrt(365) with zero risk-free rate.",
+        "cagr_reported_pct": "Rounded annualized growth in the original seven-candidate summary.",
+        "cagr_365_pct": "100 * ((1 + cumulative_return_pct / 100) ** (365 / 1096) - 1), computed from the source returns.",
+        "hourly_mdd_pct": "Maximum peak-to-trough decline in hourly closing equity, reported as a positive percentage.",
+        "sharpe_p025_p975": "2.5th and 97.5th percentiles of 4000 circular block draws of 28 daily returns per block. No search-bias correction."
+      },
+      "metrics": {
+        "net_sharpe": 2.32289079,
+        "cagr_reported_pct": 27.7,
+        "cagr_365_pct": 27.6948973,
+        "hourly_mdd_pct": 6.43111243,
+        "sharpe_p025_p975": [
+          1.20435189,
+          3.39654563
+        ]
+      },
+      "backtest": {
+        "selection_end_utc": "2025-12-07",
+        "selection_days": 727,
+        "last_369d_used_for_selection": false,
+        "cumulative_return_pct": 108.35864088,
+        "final_equity_index": 208.35864088,
+        "net_sharpe_years_1_to_3": [
+          2.22766947,
+          3.42372314,
+          1.47165706
+        ],
+        "net_sharpe_by_window": {
+          "last_369d": 1.37326022,
+          "last_691d": 2.94019201,
+          "long_2532d": 1.6065884
+        },
+        "net_sharpe_by_cost_and_delay": {
+          "15bp": 2.30125335,
+          "10bp_1min": 2.32322509,
+          "15bp_3min": 2.28723391
+        }
+      },
+      "comparison_windows": {
+        "last_369d": {
+          "start_utc": "2025-12-08",
+          "end_utc": "2026-12-11"
+        },
+        "last_691d": {
+          "start_utc": "2025-01-20",
+          "end_utc": "2026-12-11"
+        },
+        "long_2532d": {
+          "start_utc": "2020-01-06",
+          "end_utc": "2026-12-11"
+        }
+      },
+      "source_file_reported": "Alpha_3Y_27.csv",
+      "source_csv_in_pr": false,
+      "binance_execution_verified": false
+    },
+    "required_before_integration": [
+      "raw leaf implementation and timestamp/unit/sign parity",
+      "source daily/hourly return, target position, order and funding ledger",
+      "venue-native quantity tick/min-notional/contract/fee/latency replay",
+      "approximately 360000 searched configurations: selection-adjusted Quant review, all samples consumed",
+      "EQ1/EQ2 aligned incremental net PnL and matched risk/cash/T-bill controls"
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "new_trial_authorized": false
+  },
+  {
+    "id": "EARLY_M_3",
+    "source": {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pr": 114,
+      "head": "092c839980f91160295760fdf33df54d8819a881",
+      "base": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "state_at_intake": "OPEN_UNMERGED",
+      "files": [
+        {
+          "path": "research/binance_weekly/expr.json",
+          "blob": "1e5c98007262083b1fea2ea2e79997ab6ab35f77"
+        },
+        {
+          "path": "research/binance_weekly/stat.json",
+          "blob": "b3224c7552ff2e33fe6bfdbfd84fc51ac3729370"
+        },
+        {
+          "path": "research/binance_weekly/backtest.json",
+          "blob": "a5bd724dbd5d65c673e8de8260d3effa41328e65"
+        }
+      ]
+    },
+    "decision": "RETROSPECTIVE_RESEARCH_ONLY",
+    "authority": 0,
+    "execution_authority": false,
+    "pool_eligible": false,
+    "portfolio_weight": null,
+    "portfolio_increment": "NOT_COMPUTABLE_WITH_AGGREGATES",
+    "family": "EARLY_M",
+    "family_status": "provisional expression similarity; not proven statistical independence",
+    "market": "USD-M perpetual futures",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision_time": "Monday 00:00 UTC using completed observations",
+    "inputs": "Per-asset signed votes in {-1, 0, 1}. Missing inputs are unknown. They do not count as zero.",
+    "direction_expr": "sign(score) if abs(score) >= threshold else 0",
+    "expression": {
+      "expr": "2×absorption + 4×lot_inv_18_16 + 2×rate.168.pair.pos + rate.24.both.pos + rv_shift.72.single.neg + 2×rv_trend.72.single.pos + 2×taker.72.pair.pos + taker_change.24.single.neg",
+      "threshold": 1,
+      "weights": {
+        "absorption": 2,
+        "lot_inv_18_16": 4,
+        "rate.168.pair.pos": 2,
+        "rate.24.both.pos": 1,
+        "rv_shift.72.single.neg": 1,
+        "rv_trend.72.single.pos": 2,
+        "taker.72.pair.pos": 2,
+        "taker_change.24.single.neg": 1
+      }
+    },
+    "leaf_descriptions": {
+      "absorption": "Trade imbalance and the 48h price move have opposite signs. The directional convention is unverified.",
+      "lot_inv_18_16": "21/25/28/31/35-day trend vote with asymmetry and price-ratio filters. Vacant sides can use the reversed 24h taker imbalance change.",
+      "rate.168.pair.pos": "Long the higher 168h cumulative funding side and short the lower side.",
+      "rate.24.both.pos": "Sign of 24h cumulative funding per asset.",
+      "rv_shift.72.single.neg": "Fade the larger absolute log change in high-low range RMS between adjacent 72h windows.",
+      "rv_trend.72.single.pos": "Multiply the 72h range RMS log change by the 72h return sign. Follow the larger absolute score.",
+      "taker.72.pair.pos": "Long the higher 72h taker imbalance side and short the lower side.",
+      "taker_change.24.single.neg": "Fade the larger absolute change in taker imbalance across consecutive 24h windows."
+    },
+    "historical_simulation": {
+      "start_utc": "2023-12-12",
+      "end_utc": "2026-12-11",
+      "calendar_days": 1096,
+      "result_type": "Historical simulation on Binance prices and funding using non-Binance order constraints.",
+      "simulation": {
+        "rebalance": "Weekly on Monday UTC",
+        "initial_equity_index": 100,
+        "one_way_assumed_cost_bp": 10,
+        "historical_funding_included": true,
+        "cost_basis": "Historical assumption, independent of the current Binance fee schedule.",
+        "order_constraint_details": "Excluded. The historical results have not been rerun with Binance order filters.",
+        "selection": "Approximately 360000 configurations screened. All reported periods have already been observed."
+      },
+      "metrics_definitions": {
+        "net_sharpe": "Mean of daily net returns including flat days divided by sample standard deviation, annualized by sqrt(365) with zero risk-free rate.",
+        "cagr_reported_pct": "Rounded annualized growth in the original seven-candidate summary.",
+        "cagr_365_pct": "100 * ((1 + cumulative_return_pct / 100) ** (365 / 1096) - 1), computed from the source returns.",
+        "hourly_mdd_pct": "Maximum peak-to-trough decline in hourly closing equity, reported as a positive percentage.",
+        "sharpe_p025_p975": "2.5th and 97.5th percentiles of 4000 circular block draws of 28 daily returns per block. No search-bias correction."
+      },
+      "metrics": {
+        "net_sharpe": 2.33113304,
+        "cagr_reported_pct": 27.32,
+        "cagr_365_pct": 27.32430094,
+        "hourly_mdd_pct": 6.43111243,
+        "sharpe_p025_p975": [
+          1.1831792,
+          3.45008893
+        ]
+      },
+      "backtest": {
+        "selection_end_utc": "2025-12-07",
+        "selection_days": 727,
+        "last_369d_used_for_selection": false,
+        "cumulative_return_pct": 106.54815948,
+        "final_equity_index": 206.54815948,
+        "net_sharpe_years_1_to_3": [
+          2.36357353,
+          3.28402718,
+          1.47210246
+        ],
+        "net_sharpe_by_window": {
+          "last_369d": 1.37326022,
+          "last_691d": 2.84684528,
+          "long_2532d": 1.56194496
+        },
+        "net_sharpe_by_cost_and_delay": {
+          "15bp": 2.30955768,
+          "10bp_1min": 2.33145295,
+          "15bp_3min": 2.2958406
+        }
+      },
+      "comparison_windows": {
+        "last_369d": {
+          "start_utc": "2025-12-08",
+          "end_utc": "2026-12-11"
+        },
+        "last_691d": {
+          "start_utc": "2025-01-20",
+          "end_utc": "2026-12-11"
+        },
+        "long_2532d": {
+          "start_utc": "2020-01-06",
+          "end_utc": "2026-12-11"
+        }
+      },
+      "source_file_reported": "Alpha_3Y_27.csv",
+      "source_csv_in_pr": false,
+      "binance_execution_verified": false
+    },
+    "required_before_integration": [
+      "raw leaf implementation and timestamp/unit/sign parity",
+      "source daily/hourly return, target position, order and funding ledger",
+      "venue-native quantity tick/min-notional/contract/fee/latency replay",
+      "approximately 360000 searched configurations: selection-adjusted Quant review, all samples consumed",
+      "EQ1/EQ2 aligned incremental net PnL and matched risk/cash/T-bill controls"
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "new_trial_authorized": false
+  },
+  {
+    "id": "EARLY_M_4",
+    "source": {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pr": 114,
+      "head": "092c839980f91160295760fdf33df54d8819a881",
+      "base": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "state_at_intake": "OPEN_UNMERGED",
+      "files": [
+        {
+          "path": "research/binance_weekly/expr.json",
+          "blob": "1e5c98007262083b1fea2ea2e79997ab6ab35f77"
+        },
+        {
+          "path": "research/binance_weekly/stat.json",
+          "blob": "b3224c7552ff2e33fe6bfdbfd84fc51ac3729370"
+        },
+        {
+          "path": "research/binance_weekly/backtest.json",
+          "blob": "a5bd724dbd5d65c673e8de8260d3effa41328e65"
+        }
+      ]
+    },
+    "decision": "RETROSPECTIVE_RESEARCH_ONLY",
+    "authority": 0,
+    "execution_authority": false,
+    "pool_eligible": false,
+    "portfolio_weight": null,
+    "portfolio_increment": "NOT_COMPUTABLE_WITH_AGGREGATES",
+    "family": "EARLY_M",
+    "family_status": "provisional expression similarity; not proven statistical independence",
+    "market": "USD-M perpetual futures",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision_time": "Monday 00:00 UTC using completed observations",
+    "inputs": "Per-asset signed votes in {-1, 0, 1}. Missing inputs are unknown. They do not count as zero.",
+    "direction_expr": "sign(score) if abs(score) >= threshold else 0",
+    "expression": {
+      "expr": "absorption + 4×lot_inv_18_16 + 2×rate.168.pair.pos + rate.24.both.pos + rv_shift.72.single.neg + 2×rv_trend.72.single.pos + 2×taker.72.pair.pos + taker_change.24.single.neg",
+      "threshold": 1,
+      "weights": {
+        "absorption": 1,
+        "lot_inv_18_16": 4,
+        "rate.168.pair.pos": 2,
+        "rate.24.both.pos": 1,
+        "rv_shift.72.single.neg": 1,
+        "rv_trend.72.single.pos": 2,
+        "taker.72.pair.pos": 2,
+        "taker_change.24.single.neg": 1
+      }
+    },
+    "leaf_descriptions": {
+      "absorption": "Trade imbalance and the 48h price move have opposite signs. The directional convention is unverified.",
+      "lot_inv_18_16": "21/25/28/31/35-day trend vote with asymmetry and price-ratio filters. Vacant sides can use the reversed 24h taker imbalance change.",
+      "rate.168.pair.pos": "Long the higher 168h cumulative funding side and short the lower side.",
+      "rate.24.both.pos": "Sign of 24h cumulative funding per asset.",
+      "rv_shift.72.single.neg": "Fade the larger absolute log change in high-low range RMS between adjacent 72h windows.",
+      "rv_trend.72.single.pos": "Multiply the 72h range RMS log change by the 72h return sign. Follow the larger absolute score.",
+      "taker.72.pair.pos": "Long the higher 72h taker imbalance side and short the lower side.",
+      "taker_change.24.single.neg": "Fade the larger absolute change in taker imbalance across consecutive 24h windows."
+    },
+    "historical_simulation": {
+      "start_utc": "2023-12-12",
+      "end_utc": "2026-12-11",
+      "calendar_days": 1096,
+      "result_type": "Historical simulation on Binance prices and funding using non-Binance order constraints.",
+      "simulation": {
+        "rebalance": "Weekly on Monday UTC",
+        "initial_equity_index": 100,
+        "one_way_assumed_cost_bp": 10,
+        "historical_funding_included": true,
+        "cost_basis": "Historical assumption, independent of the current Binance fee schedule.",
+        "order_constraint_details": "Excluded. The historical results have not been rerun with Binance order filters.",
+        "selection": "Approximately 360000 configurations screened. All reported periods have already been observed."
+      },
+      "metrics_definitions": {
+        "net_sharpe": "Mean of daily net returns including flat days divided by sample standard deviation, annualized by sqrt(365) with zero risk-free rate.",
+        "cagr_reported_pct": "Rounded annualized growth in the original seven-candidate summary.",
+        "cagr_365_pct": "100 * ((1 + cumulative_return_pct / 100) ** (365 / 1096) - 1), computed from the source returns.",
+        "hourly_mdd_pct": "Maximum peak-to-trough decline in hourly closing equity, reported as a positive percentage.",
+        "sharpe_p025_p975": "2.5th and 97.5th percentiles of 4000 circular block draws of 28 daily returns per block. No search-bias correction."
+      },
+      "metrics": {
+        "net_sharpe": 2.32270238,
+        "cagr_reported_pct": 27.33,
+        "cagr_365_pct": 27.33535192,
+        "hourly_mdd_pct": 6.43111243,
+        "sharpe_p025_p975": [
+          1.18305206,
+          3.4409762
+        ]
+      },
+      "backtest": {
+        "selection_end_utc": "2025-12-07",
+        "selection_days": 727,
+        "last_369d_used_for_selection": false,
+        "cumulative_return_pct": 106.60199471,
+        "final_equity_index": 206.60199471,
+        "net_sharpe_years_1_to_3": [
+          2.35000977,
+          3.28405068,
+          1.4720891
+        ],
+        "net_sharpe_by_window": {
+          "last_369d": 1.37326022,
+          "last_691d": 2.84684528,
+          "long_2532d": 1.56151666
+        },
+        "net_sharpe_by_cost_and_delay": {
+          "15bp": 2.30117889,
+          "10bp_1min": 2.32355031,
+          "15bp_3min": 2.28701684
+        }
+      },
+      "comparison_windows": {
+        "last_369d": {
+          "start_utc": "2025-12-08",
+          "end_utc": "2026-12-11"
+        },
+        "last_691d": {
+          "start_utc": "2025-01-20",
+          "end_utc": "2026-12-11"
+        },
+        "long_2532d": {
+          "start_utc": "2020-01-06",
+          "end_utc": "2026-12-11"
+        }
+      },
+      "source_file_reported": "Alpha_3Y_27.csv",
+      "source_csv_in_pr": false,
+      "binance_execution_verified": false
+    },
+    "required_before_integration": [
+      "raw leaf implementation and timestamp/unit/sign parity",
+      "source daily/hourly return, target position, order and funding ledger",
+      "venue-native quantity tick/min-notional/contract/fee/latency replay",
+      "approximately 360000 searched configurations: selection-adjusted Quant review, all samples consumed",
+      "EQ1/EQ2 aligned incremental net PnL and matched risk/cash/T-bill controls"
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "new_trial_authorized": false
+  },
+  {
+    "id": "FIT_K_1",
+    "source": {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pr": 114,
+      "head": "092c839980f91160295760fdf33df54d8819a881",
+      "base": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "state_at_intake": "OPEN_UNMERGED",
+      "files": [
+        {
+          "path": "research/binance_weekly/expr.json",
+          "blob": "1e5c98007262083b1fea2ea2e79997ab6ab35f77"
+        },
+        {
+          "path": "research/binance_weekly/stat.json",
+          "blob": "b3224c7552ff2e33fe6bfdbfd84fc51ac3729370"
+        },
+        {
+          "path": "research/binance_weekly/backtest.json",
+          "blob": "a5bd724dbd5d65c673e8de8260d3effa41328e65"
+        }
+      ]
+    },
+    "decision": "RETROSPECTIVE_RESEARCH_ONLY",
+    "authority": 0,
+    "execution_authority": false,
+    "pool_eligible": false,
+    "portfolio_weight": null,
+    "portfolio_increment": "NOT_COMPUTABLE_WITH_AGGREGATES",
+    "family": "FIT_K",
+    "family_status": "provisional expression similarity; not proven statistical independence",
+    "market": "USD-M perpetual futures",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision_time": "Monday 00:00 UTC using completed observations",
+    "inputs": "Per-asset signed votes in {-1, 0, 1}. Missing inputs are unknown. They do not count as zero.",
+    "direction_expr": "sign(score) if abs(score) >= threshold else 0",
+    "expression": {
+      "expr": "M_pullback + N_pullback + N_revert + Z_core_both_half + absorption + adapt + crowd_fade + rate.72.pair.neg + shock + taker_change.24.single.neg",
+      "threshold": 2,
+      "weights": {
+        "M_pullback": 1,
+        "N_pullback": 1,
+        "N_revert": 1,
+        "Z_core_both_half": 1,
+        "absorption": 1,
+        "adapt": 1,
+        "crowd_fade": 1,
+        "rate.72.pair.neg": 1,
+        "shock": 1,
+        "taker_change.24.single.neg": 1
+      }
+    },
+    "leaf_descriptions": {
+      "M_pullback": "Follow the weekly move if the 24h move agrees and the 4h move opposes it.",
+      "N_pullback": "Long the weekly relative leader after a 24h pullback and 4h recovery. Short the other leg.",
+      "N_revert": "Fade a BTC/ETH log-ratio deviation of at least one prior 28-day standard deviation with 4h reversion.",
+      "Z_core_both_half": "Veto core votes aligned with a short reversal and fill previously empty legs with weekly direction. Veto and fill order is unverified.",
+      "absorption": "Trade imbalance and the 48h price move have opposite signs. The directional convention is unverified.",
+      "adapt": "Switch between trend following and mean reversion based on 28-day directional efficiency.",
+      "crowd_fade": "Fade a large 48h move when settled funding agrees with its direction.",
+      "rate.72.pair.neg": "Long the lower 72h cumulative funding side and short the higher side.",
+      "shock": "Follow a 7-day log move of at least the prior 28-day daily sample volatility times sqrt(7).",
+      "taker_change.24.single.neg": "Fade the larger absolute change in taker imbalance across consecutive 24h windows."
+    },
+    "historical_simulation": {
+      "start_utc": "2023-12-12",
+      "end_utc": "2026-12-11",
+      "calendar_days": 1096,
+      "result_type": "Historical simulation on Binance prices and funding using non-Binance order constraints.",
+      "simulation": {
+        "rebalance": "Weekly on Monday UTC",
+        "initial_equity_index": 100,
+        "one_way_assumed_cost_bp": 10,
+        "historical_funding_included": true,
+        "cost_basis": "Historical assumption, independent of the current Binance fee schedule.",
+        "order_constraint_details": "Excluded. The historical results have not been rerun with Binance order filters.",
+        "selection": "Approximately 360000 configurations screened. All reported periods have already been observed."
+      },
+      "metrics_definitions": {
+        "net_sharpe": "Mean of daily net returns including flat days divided by sample standard deviation, annualized by sqrt(365) with zero risk-free rate.",
+        "cagr_reported_pct": "Rounded annualized growth in the original seven-candidate summary.",
+        "cagr_365_pct": "100 * ((1 + cumulative_return_pct / 100) ** (365 / 1096) - 1), computed from the source returns.",
+        "hourly_mdd_pct": "Maximum peak-to-trough decline in hourly closing equity, reported as a positive percentage.",
+        "sharpe_p025_p975": "2.5th and 97.5th percentiles of 4000 circular block draws of 28 daily returns per block. No search-bias correction."
+      },
+      "metrics": {
+        "net_sharpe": 2.16382311,
+        "cagr_reported_pct": 21.62,
+        "cagr_365_pct": 21.62350175,
+        "hourly_mdd_pct": 5.99339332,
+        "sharpe_p025_p975": [
+          1.16032164,
+          3.14115634
+        ]
+      },
+      "backtest": {
+        "selection_end_utc": "2026-12-11",
+        "selection_days": 1096,
+        "last_369d_used_for_selection": true,
+        "cumulative_return_pct": 80.00535893,
+        "final_equity_index": 180.00535893,
+        "net_sharpe_years_1_to_3": [
+          1.52759999,
+          2.16718398,
+          3.37555386
+        ],
+        "net_sharpe_by_window": {
+          "last_369d": 3.18481872,
+          "last_691d": 2.80444814,
+          "long_2532d": 1.40371491
+        },
+        "net_sharpe_by_cost_and_delay": {
+          "15bp": 2.10883448,
+          "10bp_1min": 2.16189572,
+          "15bp_3min": 2.11398254
+        }
+      },
+      "comparison_windows": {
+        "last_369d": {
+          "start_utc": "2025-12-08",
+          "end_utc": "2026-12-11"
+        },
+        "last_691d": {
+          "start_utc": "2025-01-20",
+          "end_utc": "2026-12-11"
+        },
+        "long_2532d": {
+          "start_utc": "2020-01-06",
+          "end_utc": "2026-12-11"
+        }
+      },
+      "source_file_reported": "Alpha_3Y_27.csv",
+      "source_csv_in_pr": false,
+      "binance_execution_verified": false
+    },
+    "required_before_integration": [
+      "raw leaf implementation and timestamp/unit/sign parity",
+      "source daily/hourly return, target position, order and funding ledger",
+      "venue-native quantity tick/min-notional/contract/fee/latency replay",
+      "approximately 360000 searched configurations: selection-adjusted Quant review, all samples consumed",
+      "EQ1/EQ2 aligned incremental net PnL and matched risk/cash/T-bill controls"
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "new_trial_authorized": false
+  },
+  {
+    "id": "FIT_M_1",
+    "source": {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pr": 114,
+      "head": "092c839980f91160295760fdf33df54d8819a881",
+      "base": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "state_at_intake": "OPEN_UNMERGED",
+      "files": [
+        {
+          "path": "research/binance_weekly/expr.json",
+          "blob": "1e5c98007262083b1fea2ea2e79997ab6ab35f77"
+        },
+        {
+          "path": "research/binance_weekly/stat.json",
+          "blob": "b3224c7552ff2e33fe6bfdbfd84fc51ac3729370"
+        },
+        {
+          "path": "research/binance_weekly/backtest.json",
+          "blob": "a5bd724dbd5d65c673e8de8260d3effa41328e65"
+        }
+      ]
+    },
+    "decision": "RETROSPECTIVE_RESEARCH_ONLY",
+    "authority": 0,
+    "execution_authority": false,
+    "pool_eligible": false,
+    "portfolio_weight": null,
+    "portfolio_increment": "NOT_COMPUTABLE_WITH_AGGREGATES",
+    "family": "FIT_M",
+    "family_status": "provisional expression similarity; not proven statistical independence",
+    "market": "USD-M perpetual futures",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision_time": "Monday 00:00 UTC using completed observations",
+    "inputs": "Per-asset signed votes in {-1, 0, 1}. Missing inputs are unknown. They do not count as zero.",
+    "direction_expr": "sign(score) if abs(score) >= threshold else 0",
+    "expression": {
+      "expr": "2×absorption + liquidity_reversal + 4×lot_inv_18_16 + 2×rate.168.pair.pos + 2×rate.24.single.pos + 2×rv_trend.72.single.pos + taker_change.24.single.neg + taker_change.72.single.pos",
+      "threshold": 1,
+      "weights": {
+        "absorption": 2,
+        "liquidity_reversal": 1,
+        "lot_inv_18_16": 4,
+        "rate.168.pair.pos": 2,
+        "rate.24.single.pos": 2,
+        "rv_trend.72.single.pos": 2,
+        "taker_change.24.single.neg": 1,
+        "taker_change.72.single.pos": 1
+      }
+    },
+    "leaf_descriptions": {
+      "absorption": "Trade imbalance and the 48h price move have opposite signs. The directional convention is unverified.",
+      "liquidity_reversal": "Fade an unusually large 48h move on low volume.",
+      "lot_inv_18_16": "21/25/28/31/35-day trend vote with asymmetry and price-ratio filters. Vacant sides can use the reversed 24h taker imbalance change.",
+      "rate.168.pair.pos": "Long the higher 168h cumulative funding side and short the lower side.",
+      "rate.24.single.pos": "Follow 24h cumulative funding on the asset with larger absolute funding.",
+      "rv_trend.72.single.pos": "Multiply the 72h range RMS log change by the 72h return sign. Follow the larger absolute score.",
+      "taker_change.24.single.neg": "Fade the larger absolute change in taker imbalance across consecutive 24h windows.",
+      "taker_change.72.single.pos": "Follow the larger absolute change in taker imbalance across consecutive 72h windows."
+    },
+    "historical_simulation": {
+      "start_utc": "2023-12-12",
+      "end_utc": "2026-12-11",
+      "calendar_days": 1096,
+      "result_type": "Historical simulation on Binance prices and funding using non-Binance order constraints.",
+      "simulation": {
+        "rebalance": "Weekly on Monday UTC",
+        "initial_equity_index": 100,
+        "one_way_assumed_cost_bp": 10,
+        "historical_funding_included": true,
+        "cost_basis": "Historical assumption, independent of the current Binance fee schedule.",
+        "order_constraint_details": "Excluded. The historical results have not been rerun with Binance order filters.",
+        "selection": "Approximately 360000 configurations screened. All reported periods have already been observed."
+      },
+      "metrics_definitions": {
+        "net_sharpe": "Mean of daily net returns including flat days divided by sample standard deviation, annualized by sqrt(365) with zero risk-free rate.",
+        "cagr_reported_pct": "Rounded annualized growth in the original seven-candidate summary.",
+        "cagr_365_pct": "100 * ((1 + cumulative_return_pct / 100) ** (365 / 1096) - 1), computed from the source returns.",
+        "hourly_mdd_pct": "Maximum peak-to-trough decline in hourly closing equity, reported as a positive percentage.",
+        "sharpe_p025_p975": "2.5th and 97.5th percentiles of 4000 circular block draws of 28 daily returns per block. No search-bias correction."
+      },
+      "metrics": {
+        "net_sharpe": 2.5938669,
+        "cagr_reported_pct": 29.93,
+        "cagr_365_pct": 29.93393772,
+        "hourly_mdd_pct": 9.71769171,
+        "sharpe_p025_p975": [
+          1.35094367,
+          3.80324643
+        ]
+      },
+      "backtest": {
+        "selection_end_utc": "2026-12-11",
+        "selection_days": 1096,
+        "last_369d_used_for_selection": true,
+        "cumulative_return_pct": 119.52266646,
+        "final_equity_index": 219.52266646,
+        "net_sharpe_years_1_to_3": [
+          2.43623329,
+          2.61049054,
+          2.98231023
+        ],
+        "net_sharpe_by_window": {
+          "last_369d": 2.79593836,
+          "last_691d": 3.4423685,
+          "long_2532d": 1.66818369
+        },
+        "net_sharpe_by_cost_and_delay": {
+          "15bp": 2.54491559,
+          "10bp_1min": 2.60225781,
+          "15bp_3min": 2.53832814
+        }
+      },
+      "comparison_windows": {
+        "last_369d": {
+          "start_utc": "2025-12-08",
+          "end_utc": "2026-12-11"
+        },
+        "last_691d": {
+          "start_utc": "2025-01-20",
+          "end_utc": "2026-12-11"
+        },
+        "long_2532d": {
+          "start_utc": "2020-01-06",
+          "end_utc": "2026-12-11"
+        }
+      },
+      "source_file_reported": "Alpha_3Y_27.csv",
+      "source_csv_in_pr": false,
+      "binance_execution_verified": false
+    },
+    "required_before_integration": [
+      "raw leaf implementation and timestamp/unit/sign parity",
+      "source daily/hourly return, target position, order and funding ledger",
+      "venue-native quantity tick/min-notional/contract/fee/latency replay",
+      "approximately 360000 searched configurations: selection-adjusted Quant review, all samples consumed",
+      "EQ1/EQ2 aligned incremental net PnL and matched risk/cash/T-bill controls"
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "new_trial_authorized": false
+  },
+  {
+    "id": "FIT_M_2",
+    "source": {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pr": 114,
+      "head": "092c839980f91160295760fdf33df54d8819a881",
+      "base": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "state_at_intake": "OPEN_UNMERGED",
+      "files": [
+        {
+          "path": "research/binance_weekly/expr.json",
+          "blob": "1e5c98007262083b1fea2ea2e79997ab6ab35f77"
+        },
+        {
+          "path": "research/binance_weekly/stat.json",
+          "blob": "b3224c7552ff2e33fe6bfdbfd84fc51ac3729370"
+        },
+        {
+          "path": "research/binance_weekly/backtest.json",
+          "blob": "a5bd724dbd5d65c673e8de8260d3effa41328e65"
+        }
+      ]
+    },
+    "decision": "RETROSPECTIVE_RESEARCH_ONLY",
+    "authority": 0,
+    "execution_authority": false,
+    "pool_eligible": false,
+    "portfolio_weight": null,
+    "portfolio_increment": "NOT_COMPUTABLE_WITH_AGGREGATES",
+    "family": "FIT_M",
+    "family_status": "provisional expression similarity; not proven statistical independence",
+    "market": "USD-M perpetual futures",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision_time": "Monday 00:00 UTC using completed observations",
+    "inputs": "Per-asset signed votes in {-1, 0, 1}. Missing inputs are unknown. They do not count as zero.",
+    "direction_expr": "sign(score) if abs(score) >= threshold else 0",
+    "expression": {
+      "expr": "absorption + liquidity_reversal + 4×lot_inv_18_16 + 2×rate.168.pair.pos + 2×rate.24.single.pos + 2×rv_trend.72.single.pos + taker_change.24.single.neg + taker_change.72.single.pos",
+      "threshold": 1,
+      "weights": {
+        "absorption": 1,
+        "liquidity_reversal": 1,
+        "lot_inv_18_16": 4,
+        "rate.168.pair.pos": 2,
+        "rate.24.single.pos": 2,
+        "rv_trend.72.single.pos": 2,
+        "taker_change.24.single.neg": 1,
+        "taker_change.72.single.pos": 1
+      }
+    },
+    "leaf_descriptions": {
+      "absorption": "Trade imbalance and the 48h price move have opposite signs. The directional convention is unverified.",
+      "liquidity_reversal": "Fade an unusually large 48h move on low volume.",
+      "lot_inv_18_16": "21/25/28/31/35-day trend vote with asymmetry and price-ratio filters. Vacant sides can use the reversed 24h taker imbalance change.",
+      "rate.168.pair.pos": "Long the higher 168h cumulative funding side and short the lower side.",
+      "rate.24.single.pos": "Follow 24h cumulative funding on the asset with larger absolute funding.",
+      "rv_trend.72.single.pos": "Multiply the 72h range RMS log change by the 72h return sign. Follow the larger absolute score.",
+      "taker_change.24.single.neg": "Fade the larger absolute change in taker imbalance across consecutive 24h windows.",
+      "taker_change.72.single.pos": "Follow the larger absolute change in taker imbalance across consecutive 72h windows."
+    },
+    "historical_simulation": {
+      "start_utc": "2023-12-12",
+      "end_utc": "2026-12-11",
+      "calendar_days": 1096,
+      "result_type": "Historical simulation on Binance prices and funding using non-Binance order constraints.",
+      "simulation": {
+        "rebalance": "Weekly on Monday UTC",
+        "initial_equity_index": 100,
+        "one_way_assumed_cost_bp": 10,
+        "historical_funding_included": true,
+        "cost_basis": "Historical assumption, independent of the current Binance fee schedule.",
+        "order_constraint_details": "Excluded. The historical results have not been rerun with Binance order filters.",
+        "selection": "Approximately 360000 configurations screened. All reported periods have already been observed."
+      },
+      "metrics_definitions": {
+        "net_sharpe": "Mean of daily net returns including flat days divided by sample standard deviation, annualized by sqrt(365) with zero risk-free rate.",
+        "cagr_reported_pct": "Rounded annualized growth in the original seven-candidate summary.",
+        "cagr_365_pct": "100 * ((1 + cumulative_return_pct / 100) ** (365 / 1096) - 1), computed from the source returns.",
+        "hourly_mdd_pct": "Maximum peak-to-trough decline in hourly closing equity, reported as a positive percentage.",
+        "sharpe_p025_p975": "2.5th and 97.5th percentiles of 4000 circular block draws of 28 daily returns per block. No search-bias correction."
+      },
+      "metrics": {
+        "net_sharpe": 2.5912617,
+        "cagr_reported_pct": 30,
+        "cagr_365_pct": 29.99551319,
+        "hourly_mdd_pct": 9.72991168,
+        "sharpe_p025_p975": [
+          1.34346954,
+          3.79802912
+        ]
+      },
+      "backtest": {
+        "selection_end_utc": "2026-12-11",
+        "selection_days": 1096,
+        "last_369d_used_for_selection": true,
+        "cumulative_return_pct": 119.83519401,
+        "final_equity_index": 219.83519401,
+        "net_sharpe_years_1_to_3": [
+          2.40389103,
+          2.63607882,
+          3.00374121
+        ],
+        "net_sharpe_by_window": {
+          "last_369d": 2.81687995,
+          "last_691d": 3.47668768,
+          "long_2532d": 1.66904853
+        },
+        "net_sharpe_by_cost_and_delay": {
+          "15bp": 2.54119362,
+          "10bp_1min": 2.60027887,
+          "15bp_3min": 2.53408298
+        }
+      },
+      "comparison_windows": {
+        "last_369d": {
+          "start_utc": "2025-12-08",
+          "end_utc": "2026-12-11"
+        },
+        "last_691d": {
+          "start_utc": "2025-01-20",
+          "end_utc": "2026-12-11"
+        },
+        "long_2532d": {
+          "start_utc": "2020-01-06",
+          "end_utc": "2026-12-11"
+        }
+      },
+      "source_file_reported": "Alpha_3Y_27.csv",
+      "source_csv_in_pr": false,
+      "binance_execution_verified": false
+    },
+    "required_before_integration": [
+      "raw leaf implementation and timestamp/unit/sign parity",
+      "source daily/hourly return, target position, order and funding ledger",
+      "venue-native quantity tick/min-notional/contract/fee/latency replay",
+      "approximately 360000 searched configurations: selection-adjusted Quant review, all samples consumed",
+      "EQ1/EQ2 aligned incremental net PnL and matched risk/cash/T-bill controls"
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "new_trial_authorized": false
+  },
+  {
+    "id": "FIT_M_4",
+    "source": {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pr": 114,
+      "head": "092c839980f91160295760fdf33df54d8819a881",
+      "base": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "state_at_intake": "OPEN_UNMERGED",
+      "files": [
+        {
+          "path": "research/binance_weekly/expr.json",
+          "blob": "1e5c98007262083b1fea2ea2e79997ab6ab35f77"
+        },
+        {
+          "path": "research/binance_weekly/stat.json",
+          "blob": "b3224c7552ff2e33fe6bfdbfd84fc51ac3729370"
+        },
+        {
+          "path": "research/binance_weekly/backtest.json",
+          "blob": "a5bd724dbd5d65c673e8de8260d3effa41328e65"
+        }
+      ]
+    },
+    "decision": "RETROSPECTIVE_RESEARCH_ONLY",
+    "authority": 0,
+    "execution_authority": false,
+    "pool_eligible": false,
+    "portfolio_weight": null,
+    "portfolio_increment": "NOT_COMPUTABLE_WITH_AGGREGATES",
+    "family": "FIT_M",
+    "family_status": "provisional expression similarity; not proven statistical independence",
+    "market": "USD-M perpetual futures",
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision_time": "Monday 00:00 UTC using completed observations",
+    "inputs": "Per-asset signed votes in {-1, 0, 1}. Missing inputs are unknown. They do not count as zero.",
+    "direction_expr": "sign(score) if abs(score) >= threshold else 0",
+    "expression": {
+      "expr": "liquidity_reversal + 4×lot_inv_18_16 + 2×rate.168.pair.pos + 2×rate.24.single.pos + 2×rv_trend.72.single.pos + taker_change.24.single.neg + taker_change.72.single.pos",
+      "threshold": 1,
+      "weights": {
+        "liquidity_reversal": 1,
+        "lot_inv_18_16": 4,
+        "rate.168.pair.pos": 2,
+        "rate.24.single.pos": 2,
+        "rv_trend.72.single.pos": 2,
+        "taker_change.24.single.neg": 1,
+        "taker_change.72.single.pos": 1
+      }
+    },
+    "leaf_descriptions": {
+      "liquidity_reversal": "Fade an unusually large 48h move on low volume.",
+      "lot_inv_18_16": "21/25/28/31/35-day trend vote with asymmetry and price-ratio filters. Vacant sides can use the reversed 24h taker imbalance change.",
+      "rate.168.pair.pos": "Long the higher 168h cumulative funding side and short the lower side.",
+      "rate.24.single.pos": "Follow 24h cumulative funding on the asset with larger absolute funding.",
+      "rv_trend.72.single.pos": "Multiply the 72h range RMS log change by the 72h return sign. Follow the larger absolute score.",
+      "taker_change.24.single.neg": "Fade the larger absolute change in taker imbalance across consecutive 24h windows.",
+      "taker_change.72.single.pos": "Follow the larger absolute change in taker imbalance across consecutive 72h windows."
+    },
+    "historical_simulation": {
+      "start_utc": "2023-12-12",
+      "end_utc": "2026-12-11",
+      "calendar_days": 1096,
+      "result_type": "Historical simulation on Binance prices and funding using non-Binance order constraints.",
+      "simulation": {
+        "rebalance": "Weekly on Monday UTC",
+        "initial_equity_index": 100,
+        "one_way_assumed_cost_bp": 10,
+        "historical_funding_included": true,
+        "cost_basis": "Historical assumption, independent of the current Binance fee schedule.",
+        "order_constraint_details": "Excluded. The historical results have not been rerun with Binance order filters.",
+        "selection": "Approximately 360000 configurations screened. All reported periods have already been observed."
+      },
+      "metrics_definitions": {
+        "net_sharpe": "Mean of daily net returns including flat days divided by sample standard deviation, annualized by sqrt(365) with zero risk-free rate.",
+        "cagr_reported_pct": "Rounded annualized growth in the original seven-candidate summary.",
+        "cagr_365_pct": "100 * ((1 + cumulative_return_pct / 100) ** (365 / 1096) - 1), computed from the source returns.",
+        "hourly_mdd_pct": "Maximum peak-to-trough decline in hourly closing equity, reported as a positive percentage.",
+        "sharpe_p025_p975": "2.5th and 97.5th percentiles of 4000 circular block draws of 28 daily returns per block. No search-bias correction."
+      },
+      "metrics": {
+        "net_sharpe": 2.54044649,
+        "cagr_reported_pct": 29.56,
+        "cagr_365_pct": 29.55875557,
+        "hourly_mdd_pct": 9.88422631,
+        "sharpe_p025_p975": [
+          1.33680519,
+          3.6972009
+        ]
+      },
+      "backtest": {
+        "selection_end_utc": "2026-12-11",
+        "selection_days": 1096,
+        "last_369d_used_for_selection": true,
+        "cumulative_return_pct": 117.62482345,
+        "final_equity_index": 217.62482345,
+        "net_sharpe_years_1_to_3": [
+          2.27363281,
+          2.63528089,
+          3.00336889
+        ],
+        "net_sharpe_by_window": {
+          "last_369d": 2.81687995,
+          "last_691d": 3.47820939,
+          "long_2532d": 1.68165113
+        },
+        "net_sharpe_by_cost_and_delay": {
+          "15bp": 2.48938048,
+          "10bp_1min": 2.5494413,
+          "15bp_3min": 2.48205322
+        }
+      },
+      "comparison_windows": {
+        "last_369d": {
+          "start_utc": "2025-12-08",
+          "end_utc": "2026-12-11"
+        },
+        "last_691d": {
+          "start_utc": "2025-01-20",
+          "end_utc": "2026-12-11"
+        },
+        "long_2532d": {
+          "start_utc": "2020-01-06",
+          "end_utc": "2026-12-11"
+        }
+      },
+      "source_file_reported": "Alpha_3Y_27.csv",
+      "source_csv_in_pr": false,
+      "binance_execution_verified": false
+    },
+    "required_before_integration": [
+      "raw leaf implementation and timestamp/unit/sign parity",
+      "source daily/hourly return, target position, order and funding ledger",
+      "venue-native quantity tick/min-notional/contract/fee/latency replay",
+      "approximately 360000 searched configurations: selection-adjusted Quant review, all samples consumed",
+      "EQ1/EQ2 aligned incremental net PnL and matched risk/cash/T-bill controls"
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "new_trial_authorized": false
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "V40_COMPOUND_MDD_CORRECTION",
+    "decision": "METHOD_RECHECK_REQUIRED",
+    "authority": 0,
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/portfolio_common_ledger.py",
+    "source_blob": "f00fe78a6a8f2c7cecad5bb139acf8d1b72f9fcf",
+    "independent_recompute": {
+      "source_path": "overlays/v0.31-evidence-to-economic-alpha/PORTFOLIO_DAILY_MATRIX.csv",
+      "source_blob": "3d853fa4c2e934af77e868d584aa7241bc764ae1",
+      "period": "2025-01-01 through 2026-11-30",
+      "days": 699,
+      "method": "NAV=cumprod(1+r); max(1-NAV/running_peak) including initial NAV=1; CSV rounded daily returns",
+      "EQ1": {
+        "additive_dd_pct": 8.86364,
+        "compound_mdd_pct": 8.55748
+      },
+      "EQ2": {
+        "additive_dd_pct": 9.67562,
+        "compound_mdd_pct": 9.27716
+      },
+      "EQ1_75_TBILL": {
+        "additive_dd_pct": 6.1752,
+        "compound_mdd_pct": 6.03175
+      },
+      "EQ2_75_TBILL": {
+        "additive_dd_pct": 6.78419,
+        "compound_mdd_pct": 6.59078
+      }
+    },
+    "findings": [
+      "Published MDD computes max drawdown on additive cumsum, not relative compound NAV.",
+      "Join uses missing dmap.get(d,0.0) and gate .get(d,1.0); distinguish confirmed flat from unknown.",
+      "Accounting residual uses identity rearrangement; independently reconcile fills, cash, positions and funding.",
+      "DSR 98 heterogeneous rows and seven sleeve cross-sectional SR dispersion is diagnostic, not calibrated global search correction.",
+      "Free cash fraction availability and legal/operational yield access must be proven; lagged comparison required."
+    ],
+    "sample_status": "CONSUMED_HISTORICAL",
+    "official_promotion": false
+  }
+]

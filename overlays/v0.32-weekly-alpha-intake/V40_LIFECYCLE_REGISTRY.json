@@ -1,0 +1,302 @@
+[
+  {
+    "id": "EQ1_NPZ_CORE",
+    "result": {
+      "status": "WATCH",
+      "eight_drivers": {
+        "economic_mechanism": "Multi-factor 8-perp risk-budgeted cross-sectional/trend core",
+        "market_regime": "2024 (+14.15%) and 2025 (+12.26%) positive; 2026 YTD (-2.68%) choppy sideways drawdown",
+        "risk_premium": "Low net exposure vs static short; near market-neutral average exposure",
+        "transaction_cost": "5bp/side turnover already deducted in ledger",
+        "liquidity_capacity": "8 liquid Binance USD-M perps",
+        "crowding_competition": "Moderate factor compression in 2026 H1",
+        "execution_latency": "00:00 UTC daily close-to-open",
+        "sample_contamination": "CONSUMED_HISTORICAL (2024-2026-11)"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "EQ2_NPZ_CORE",
+    "result": {
+      "status": "WATCH",
+      "eight_drivers": {
+        "economic_mechanism": "Q24 C8 frozen portfolio variant (EQ2)",
+        "market_regime": "2024 +15.58%, 2025 +11.37%, 2026 YTD -2.68% (Sharpe 2.55 -> 1.80 -> -0.59)",
+        "risk_premium": "Controlled net exposure compared with historical 94%-short structural tilt",
+        "transaction_cost": "5bp/side rebalance & band hysteresis",
+        "liquidity_capacity": "8 liquid Binance USD-M perps",
+        "crowding_competition": "2026 alpha decay across short-horizon crypto factors",
+        "execution_latency": "00:00 UTC daily rebalance",
+        "sample_contamination": "CONSUMED_HISTORICAL (2024-2026-11)"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "N2_SPOT_PERP_CARRY",
+    "result": {
+      "status": "DECAYING",
+      "eight_drivers": {
+        "economic_mechanism": "BIS WP 1087 delta-neutral Spot long (2/3) + Perp short (1/3 margin) convenience yield",
+        "market_regime": "2024 bull funding (+7.79% comp) -> 2025-2026 funding compression (+1.50% hurdle / +3.91% static)",
+        "risk_premium": "Fell below US 3M T-Bill risk-free opportunity cost (+8.28% in 2025-2026)",
+        "transaction_cost": "Two-leg Spot 10bp + Perp 5bp + spread (~30bp RT on deployed 2/3 capital)",
+        "liquidity_capacity": "High on Spot+Perp, constrained in p05 thin-book regimes",
+        "crowding_competition": "Institutional basis arbitrage compressed annualized perp funding to ~1-4%",
+        "execution_latency": "Low sensitivity (1h close -> next 1h open); min MR 0.276, 0 liquidations",
+        "sample_contamination": "CONSUMED_HISTORICAL"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "N1_IDIO_NY_SESSION",
+    "result": {
+      "status": "NO_INCREMENTAL_EVIDENCE",
+      "eight_drivers": {
+        "economic_mechanism": "Single-asset abnormal NY hour volume continuation (10:00 NY, 2h hold)",
+        "market_regime": "Episodic: 2025 -8.36%, 2026 +8.18% (5bp) for frozen 1.25x pick",
+        "risk_premium": "Paired gain vs ungated (+30.33 pp) is +41.70 pp fee reduction and -11.37 pp gross edge",
+        "transaction_cost": "Taker 5bp/side absorbs gross intraday momentum; 7d CI [-22.19, +80.57] pp crosses 0",
+        "liquidity_capacity": "Good during NY RTH (BTC 1bp cap p50 ~$1.98M, p05 ~$36k)",
+        "crowding_competition": "NY open order-flow spikes arbitrage quickly",
+        "execution_latency": "Bar close -> first M3 BBO differs only -0.049..+0.017 pp vs bar open",
+        "sample_contamination": "CONSUMED_HISTORICAL"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "N1_FUND_REL_POST_UNWIND",
+    "result": {
+      "status": "WATCH",
+      "eight_drivers": {
+        "economic_mechanism": "Post-8h-funding unwind against crowded premium ([T_f, T_f+2h))",
+        "market_regime": "2023-24 -12.64% -> 2025 -0.89% -> 2026 +4.43% (net 5bp, n=66 events in 2025-26)",
+        "risk_premium": "Avoids pre-settlement adverse selection suffered by RECEIVER_2H (-15.93% net 5bp)",
+        "transaction_cost": "Small positive gross edge (+6.84% 25-26) compresses to +3.54% at 5bp/side",
+        "liquidity_capacity": "Moderate around 00:00/08:00/16:00 UTC transitions",
+        "crowding_competition": "Low event count in calm 2025 funding regime (19 events)",
+        "execution_latency": "Enters immediately after T_f settlement",
+        "sample_contamination": "CONSUMED_HISTORICAL"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "M3_5S_OFI_AND_NAIVE_MM",
+    "result": {
+      "status": "NO_INCREMENTAL_EVIDENCE",
+      "eight_drivers": {
+        "economic_mechanism": "Cont-Kukanov-Stoikov 5s OFI & 1s passive Avellaneda-Stoikov quoting (M3 upper bound)",
+        "market_regime": "484,458 non-overlapping 5s bins (Oct-Dec 2026)",
+        "risk_premium": "Strong 5s mid R2 (0.00251, 80x M0) and +0.1043 bp gross BBO, but zero taker margin",
+        "transaction_cost": "Break-even 0.052 bp/side; loses -1.90 bp at 1bp/side and -9.90 bp at 5bp/side",
+        "liquidity_capacity": "Small top-of-book depth relative to queue turnover; MM loses -$100.6k gross",
+        "crowding_competition": "HFT colocation speed (<10ms) vs research 1906ms p50 WS latency",
+        "execution_latency": "5s OFI evaluated at 0ms upper bound still fails at 1bp/side fee",
+        "sample_contamination": "CONSUMED_HISTORICAL_M3_ARCHIVE"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "PINE_21_CONTINUOUS_1H_TREND_REV",
+    "result": {
+      "status": "NO_INCREMENTAL_EVIDENCE",
+      "eight_drivers": {
+        "economic_mechanism": "21 Pine indicators (01=EMA 0.1552+hysteresis, 19 streak hazard, 20 causal NW kernel)",
+        "market_regime": "2023-24 trend (+56.56% LF) collapsed in 2025-26 choppy markets (-6.72% LS / -30.70% LF)",
+        "risk_premium": "Kernel (P3 STEP2) and trail (STEP3) add turnover and degrade net 5bp returns",
+        "transaction_cost": "Hysteresis cuts turnover 6.3x vs raw EMA, yet taker 5bp still yields negative net",
+        "liquidity_capacity": "Ample at 1h horizon",
+        "crowding_competition": "Retail Pine trend/oscillator signals lack proprietary edge",
+        "execution_latency": "1h bar close -> next 1h open",
+        "sample_contamination": "CONSUMED_HISTORICAL"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "PINE_P2_REAL_FLOW_M2_GATED",
+    "result": {
+      "status": "WATCH",
+      "eight_drivers": {
+        "economic_mechanism": "Binance 5m Taker+OI flow gated by M2 ±1% bookDepth & imbalance (66d sample)",
+        "market_regime": "Improves 2026 4h gross expectancy vs ungated flow (BTC +1.90->+6.34 bp, ETH +1.45->+8.60 bp)",
+        "risk_premium": "Maker-feasible (+2.34 bp BTC / +4.60 bp ETH at 2bp/side), taker-negative at 5bp/side",
+        "transaction_cost": "Requires maker/rebate queue execution (M4 MBO verification needed in v4.1)",
+        "liquidity_capacity": "Explicitly filtered by >= p25 M2 depth",
+        "crowding_competition": "Separates true exchange aggressor flow from 16.ps lookahead candle proxies",
+        "execution_latency": "Needs MBO fill probability modeling",
+        "sample_contamination": "CONSUMED_HISTORICAL (66d sampled dates)"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "FS10_GC_SI_PAIRS",
+    "result": {
+      "status": "NO_INCREMENTAL_EVIDENCE",
+      "eight_drivers": {
+        "economic_mechanism": "60m rolling beta residual pairs reversion on COMEX GC1!/SI1! (2024-2026 n=523)",
+        "market_regime": "Progressive deterioration: 2024 +1.22% -> 2025 -3.89% -> 2026 -6.37% gross",
+        "risk_premium": "No structural reversion edge (-9.04% gross, -29.97% at 2bp/side)",
+        "transaction_cost": "Two-leg execution doubles cost drag",
+        "liquidity_capacity": "EXPLORATORY_PROXY continuous TV export (no roll cost)",
+        "crowding_competition": "Precious metals ratio drifted structurally with macro trends",
+        "execution_latency": "60m close -> next open",
+        "sample_contamination": "CONSUMED_PROXY_DIAGNOSTIC"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "FS04_FS08_CRYPTO",
+    "result": {
+      "status": "DECAYING",
+      "eight_drivers": {
+        "economic_mechanism": "1h shock fade (FS04) & 4h low-RV range compression breakout (FS08)",
+        "market_regime": "FS04 fails gross (-19.38% 25-26); FS08 decayed from 2025 (+2.41% 5bp) to 2026 (-4.79% 5bp)",
+        "risk_premium": "FS08 gross (+6.26% 25-26) entirely consumed by 5bp/side fees (-2.39%)",
+        "transaction_cost": "Taker fees eliminate thin 4h breakout edge",
+        "liquidity_capacity": "Post-compression breakouts coincide with thinning p05 depth",
+        "crowding_competition": "Breakout bots compete at exact 24h high/low boundaries",
+        "execution_latency": "Breakout slippage underestimated by 1h bar open",
+        "sample_contamination": "CONSUMED_HISTORICAL"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "FS12_FS14_FS15_CFD_FX_EIA",
+    "result": {
+      "status": "DATA_BLOCKED",
+      "eight_drivers": {
+        "economic_mechanism": "EIA WTI event (FS12), DE40 Turnaround (FS14), USDJPY OCO & BoC FX Fixing (FS15)",
+        "market_regime": "Unobserved on true vendor tick quotes",
+        "risk_premium": "Unknown without PIT EIA surprises and Dukascopy bid/ask ticks",
+        "transaction_cost": "FX/CFD spreads & overnight swap blocked",
+        "liquidity_capacity": "External probe returned ReadTimeout (USDJPY, USATECHIDXUSD) & HTTP 503 (DEUIDXEUR)",
+        "crowding_competition": "Cannot test against placebo/fixing windows without tick archive",
+        "execution_latency": "Tick-level OCO bracket resolution blocked",
+        "sample_contamination": "UNCONSUMED_DUE_TO_DATA_BLOCK"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  },
+  {
+    "id": "N3_ML_LOGIT_DVOL_GATE",
+    "result": {
+      "status": "NO_INCREMENTAL_EVIDENCE",
+      "eight_drivers": {
+        "economic_mechanism": "5-feature L2 logistic gate predicting top-quartile chop (2023-24 fit -> 2025-26 eval)",
+        "market_regime": "2025-2026 ML gate (+1.69% comp, SR 0.14) underperformed 1-var RV24 p75 (+4.20% comp, SR 0.27)",
+        "risk_premium": "Zero incremental value over simple realized-volatility cutoff",
+        "transaction_cost": "Threshold gating only",
+        "liquidity_capacity": "N/A (daily filter)",
+        "crowding_competition": "DVOL implied vol lagged short-term realized chop",
+        "execution_latency": "00:00 UTC daily decision",
+        "sample_contamination": "CONSUMED_HISTORICAL"
+      }
+    },
+    "decision": "V4.0_HISTORICAL_RESEARCH_RECORD",
+    "source_repo": "idmonz/qfos-research-v018",
+    "source_commit": "9fd7e43157aaa8c0a3a5b39a2a676abfd2f54d72",
+    "source_path": "overlays/v0.31-evidence-to-economic-alpha/ALPHA_HEALTH_AND_PROSPECTIVE.json",
+    "source_blob": "37563adcca025a88b0b6c9a0b35314c337e3bef8",
+    "authority": 0,
+    "official_promotion": false,
+    "sample_status": "CONSUMED_HISTORICAL",
+    "evidence_limit": "Original research claim; not new independent validation or execution readiness"
+  }
+]
