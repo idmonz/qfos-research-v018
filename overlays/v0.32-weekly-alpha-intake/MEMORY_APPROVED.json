@@ -1,0 +1,38 @@
+{
+  "authority": 0,
+  "identity_note": "Research-only source catalog. Public release explicitly authorized by owner 2026-12-19 KST. Approval is for memory indexing and provenance only, not Quant validation, trial, promotion, allocator or execution. All old outcomes consumed.",
+  "sources": [
+    {
+      "name": "PR114_WEEKLY_ALPHA_REGISTRY.json",
+      "version": "Q41.INTAKE",
+      "group": "portfolio",
+      "commit": "12400f06e1a9c03e0a41f87f52c33813c662490c",
+      "sha256": "333a39361e0aa063b00b5b51108192db1a3fc274a114e7fdb4bd8ef660c935ed",
+      "blob": "9546a722aae4c2d8f95faa957decaa0207419e57"
+    },
+    {
+      "name": "V40_LIFECYCLE_REGISTRY.json",
+      "version": "Q41.V40_REVIEW",
+      "group": "portfolio",
+      "commit": "12400f06e1a9c03e0a41f87f52c33813c662490c",
+      "sha256": "1370c2363ecb2099cb62f6ce3cef97abbab2476adc354d20c4b8be05eb9e014d",
+      "blob": "048b35bf7fda99408711cfc64bcf48d40fd16dc8"
+    },
+    {
+      "name": "GEX_FLOW_HYPOTHESES.json",
+      "version": "Q41.INTAKE",
+      "group": "mechanism",
+      "commit": "12400f06e1a9c03e0a41f87f52c33813c662490c",
+      "sha256": "642d9f3e5355ebcac85cfed226060fb7ebf9eb396674a4066cd3c9d5f6186677",
+      "blob": "00e0c439e61c6626e1a0f5bb121cbe7cfd260ce9"
+    },
+    {
+      "name": "V40_AUDIT_REVIEW.json",
+      "version": "Q41.V40_REVIEW",
+      "group": "method",
+      "commit": "12400f06e1a9c03e0a41f87f52c33813c662490c",
+      "sha256": "fdedea17232a80ed2962bcce492cc9f25fc7ce9d42f93e2d009bd3e68490a19f",
+      "blob": "f2b55a5f438d44430d180c4fd67ff061134ccc0d"
+    }
+  ]
+}
