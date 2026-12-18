@@ -1,0 +1,106 @@
+{
+  "schema": "qfos-cross-repo-contract-map/v1",
+  "captured_at_kst": "2026-12-18T16:10:00+09:00",
+  "primary_repo": {
+    "url": "https://github.com/idmonz/qfos-research-v018",
+    "baseline_main_sha": "e1ab131ff8b1e01e0a6ea9d797cc31217d77e4ec",
+    "baseline_overlay": "overlays/v0.30-executable-strategy-lab/",
+    "local_research_branch": "research/v031-evidence-to-economic-alpha",
+    "lineage_refs": {
+      "v3.6": "31c472070b79c50141090a15530fa0a1ba2556a7",
+      "v3.7": "d16e822c1e2af5dd4031bf685e08ff2d1eea1b78",
+      "v3.8": "984117c456a2c9ce367914fdbad2b7b2b2c9b115",
+      "v3.9": "e1ab131ff8b1e01e0a6ea9d797cc31217d77e4ec",
+      "adaptive_xvi": "61d5100802da1b99b02067ea69b84ed183b730c5",
+      "q26_diverged_unmerged": "86ae8a4f767cac7aa71f4cded91bfec325f98978"
+    }
+  },
+  "dual_artifact_contract_rules": {
+    "transport": "IMMUTABLE_VERSIONED_ARTIFACTS",
+    "uncontrolled_cross_repo_runtime_imports": false,
+    "historical_decision_rewrite_allowed": false,
+    "research_forecast_is_execution_permission": false,
+    "authority": {
+      "allocation": 0,
+      "deploy": 0,
+      "live": 0,
+      "order": 0,
+      "position": 0,
+      "promotion": 0,
+      "register": 0,
+      "testnet": 0
+    }
+  },
+  "pinned_sibling_contracts": [
+    {
+      "repo": "idmonz/quant_alpha_local_bootstrap",
+      "pinned_commit": "426b33b75c03f4b38715fb15b05f719fbbe01c1b",
+      "path": "contracts/qfos_dual_artifact_contract_v2.json",
+      "expected_blob": "73eefa5ca9c243674e6cb93807502efbd0f9a7e9",
+      "verified_blob": "73eefa5ca9c243674e6cb93807502efbd0f9a7e9",
+      "sha256": "64ae44ae616e0d63dd57cd45d2c7b752a84e61906542089e093ca719739294eb",
+      "blob_match": true,
+      "role": "ECONOMIC_RESEARCH_TRUTH_AND_PORTFOLIO_AUTHORITY_SPEC",
+      "write_access": "READ_ONLY"
+    },
+    {
+      "repo": "idmonz/qfos_alpha_research_lab",
+      "pinned_commit": "3b0dde1f503fce1a2764d2d162d845ccab4f2347",
+      "path": "research/MICROSTRUCTURE_OFI_DATA_PREFLIGHT_V1.json",
+      "expected_blob": "40ddd2d359d6abac49b545122f9fdf21cedee85c",
+      "verified_blob": "40ddd2d359d6abac49b545122f9fdf21cedee85c",
+      "sha256": "ffccb0ab94b1ed1e9c1277bd91cd30bf5fa84e7a35f5f98275dacc74084fef9f",
+      "blob_match": true,
+      "role": "DATA_ONLY_OUTCOME_BLIND_OFI_PREFLIGHT_L0_TO_L3",
+      "write_access": "READ_ONLY"
+    },
+    {
+      "repo": "idmonz/btc_deterministic_trader",
+      "pinned_commit": "76fb507d4d9d3c3687a792764ae3487564ddd3e0",
+      "path": "src/btc_trader/microstructure.py",
+      "expected_blob": "c544c7c5e30d91e4fdd72dfa993a66d7d3df235d",
+      "verified_blob": "c544c7c5e30d91e4fdd72dfa993a66d7d3df235d",
+      "sha256": "e3732d7c87940186445bf74ea66b014793ada488f9787de4914fd75047ed3eca",
+      "blob_match": true,
+      "role": "M0_M4_MICROSTRUCTURE_CAPABILITY_AND_OMS_EVIDENCE_CONTRACT",
+      "write_access": "READ_ONLY"
+    },
+    {
+      "repo": "idmonz/binance_fast_bot_lab",
+      "pinned_commit": "d77b7375568bba06ca7191906eb39a63cff13425",
+      "path": "research/REGIME_ENGINE_V1_FREEZE.json",
+      "expected_blob": "9417eaa186968b1b6fe572890e37a3547acd8eb6",
+      "verified_blob": "9417eaa186968b1b6fe572890e37a3547acd8eb6",
+      "sha256": "51ff183c0dc66012a477944fdc469d599f5f916afd64dd208e2fc91e20a06fa0",
+      "blob_match": true,
+      "role": "LOCKED_REGIME_ENGINE_OOS_DO_NOT_OPEN",
+      "write_access": "READ_ONLY_LOCKED"
+    },
+    {
+      "repo": "idmonz/quant-product-foundry",
+      "pinned_commit": "19934b1e96fe6cf08f4aa5661f5bae7680ad9b86",
+      "path": "governance/PROJECT_STATUS.md",
+      "expected_blob": "52471cd288c38e80cf0df0778583af33af299cd0",
+      "verified_blob": "52471cd288c38e80cf0df0778583af33af299cd0",
+      "sha256": "69b2d644eef13c809ac9b1f8715b8dc45ebd3b409899d9606668c045126f3b46",
+      "blob_match": true,
+      "role": "PINE_AND_PRODUCT_GOVERNANCE_PRESERVATION",
+      "write_access": "READ_ONLY"
+    }
+  ],
+  "pine_handoff_21": {
+    "zip_sha256": "c0e42ae953db4a17f23baac97b70055c603a3da8a629c691894707154727023a",
+    "verified_file_count": 21,
+    "all_sha256_matched": true,
+    "storage_policy": "LOCAL_UNTRACKED_CACHE_ONLY_DO_NOT_COMMIT_ORIGINALS"
+  },
+  "unchanged_forward_contract": {
+    "uid": "Q37-T28-TRI-GROUP-P0",
+    "status": "PREPARED_NOT_ACTIVATED",
+    "t0_utc": null,
+    "eligible_days": 0,
+    "policy_freeze_planned": "2026-12-27T11:00:00Z",
+    "first_possible_shadow": "2026-12-28T00:00:00Z",
+    "fixed_end": "2027-06-28T00:00:00Z"
+  }
+}

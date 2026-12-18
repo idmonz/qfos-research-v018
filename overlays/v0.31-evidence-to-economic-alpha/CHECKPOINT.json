@@ -1,0 +1,46 @@
+{
+  "schema": "qfos-v031-checkpoint/v1",
+  "generated_at_utc": "2026-12-18T12:18:00Z",
+  "parent_repo": "https://github.com/idmonz/qfos-research-v018",
+  "parent_commit": "e1ab131ff8b1e01e0a6ea9d797cc31217d77e4ec",
+  "overlay_dir": "overlays/v0.31-evidence-to-economic-alpha",
+  "local_branch": "research/v031-evidence-to-economic-alpha",
+  "final_batch_status": "RESEARCH_BATCH_COMPLETE",
+  "live_trading_ready": false,
+  "authority": 0,
+  "official_promotions": 0,
+  "prospective_contract": {
+    "uid": "Q37-T28-TRI-GROUP-P0",
+    "status": "PREPARED_NOT_ACTIVATED",
+    "T0": null,
+    "eligible_days": 0,
+    "first_possible_shadow": "2026-12-28T00:00:00Z",
+    "fixed_end": "2027-06-28T00:00:00Z"
+  },
+  "global_trial_count": 98,
+  "domain_verification_matrix": {
+    "v030_p0_causality_and_raw_replay": "CONFIRMED (TEST_P0_ADVERSARIAL 22/22 PASS; 150-page preflight; 0.0..7.1e-15 parity)",
+    "binance_m3_quote_execution_and_capacity": "CONFIRMED (Q21 2,964-batch BTC M3 + 90s dual BTC/ETH M3 WS SYNCED + 66d M2 bookDepth)",
+    "local_data_lake_integrity": "CONFIRMED (C8 44,248 rows, F0 V2 160,603 rows 900s lag, F2 8-row tar SHA-verified; R2 env offline)",
+    "binance_vision_bookticker_2025_2026": "DATA_BLOCKED (discontinued 2023-05; HTTP 404)",
+    "dukascopy_cfd_fx_and_wmr_fx_fixing": "DATA_BLOCKED (USDJPY/USATECHIDXUSD ReadTimeout, DEUIDXEUR HTTP 503)",
+    "tardis_continuous_l2_and_cftc_cot_2025": "DATA_BLOCKED (Tardis first-of-month probe ReadTimeout; CFTC deafut2025.zip HTTP 404; PIT EIA consensus absent)",
+    "pine_21_math_and_causal_ablations": "CONFIRMED_NO_NET5BP_CONTINUOUS_ALPHA (01=EMA(0.1552) rel_diff=8.63e-16; ETH 66d P2 proxy decayed 6.7x)",
+    "fs01_to_fs16_futures_proxies": "CONFIRMED_EXPLORATORY_PROXY_ONLY (FS10 GC/SI rejected; FS03 gap-driven; FS04/FS08 cost-destroyed)",
+    "novel_economic_alphas_n1_n2_n3": "CONFIRMED (N2 zero liquidations/below T-Bill; N1 cost-savings not dir alpha; N3 ML rejected)",
+    "eq1_eq2_portfolio_2025_2026_integration": "CONFIRMED_NO_INCREMENTAL_OVER_TBILL (Panel A 514d + Panel B 1,065d; 00UTC S4 netting +26.06/+19.82bp; DSR=0.000)",
+    "alpha_health_and_short_bias_diagnostic": "CONFIRMED (explicit 12-group WATCH/DECAYING/NO_INC/DATA_BLOCKED + 94%-short comparison)",
+    "prospective_untouched_oos_and_trading_platform_parity": "UNCONFIRMED_BY_DESIGN (Q37 PREPARED_NOT_ACTIVATED; TV platform runtime & M4 MBO queue untouched)"
+  },
+  "empirical_verdicts": {
+    "p0_remediation": "PASS_22_ADVERSARIAL_TESTS_AND_RAW_REPLAY_PARITY",
+    "m3_quote_execution_q21_btc_session": "PASS_M3_BBO_SPREAD_0.014BP_DIFF_MINUS_0.049_TO_PLUS_0.017_PP",
+    "m3_ofi_5s_and_inventory_mm": "REJECTED_AT_TAKER_AND_NAIVE_MM_COSTS",
+    "pine_21_catalog_and_ablations": "21_VERIFIED_01_EQUALS_EMA_01552_NO_NET5BP_TREND_ALPHA_IN_2025_2026",
+    "fs01_to_fs16": "CFD_FX_ORIGINAL_BLOCKED_GC_SI_FS10_REJECTED_FS04_FS08_COST_DESTROYED",
+    "n1_idio_ny_session_and_funding_rel": "TURNOVER_SAVINGS_VALIDATED_DIR_ALPHA_UNPROVEN_OVER_CI",
+    "n2_constrained_spot_perp_carry": "ZERO_LIQUIDATIONS_MIN_MR_0.276_POSITIVE_ABS_BELOW_2025_2026_TBILL_YIELD",
+    "n3_dvol_ml_gate": "ML_REJECTED_FAILS_SIMPLE_RV24_GATE",
+    "eq1_eq2_portfolio_2025_2026": "NO_75_25_SLEEVE_BEATS_75_CORE_PLUS_25_US_TBILL_AND_DSR_IS_0_UNDER_98_TRIALS"
+  }
+}

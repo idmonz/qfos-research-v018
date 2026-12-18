@@ -1,0 +1,164 @@
+{
+  "schema": "qfos-v031-live-m3-dual-smoke/v1",
+  "capture_duration_sec": 90,
+  "raw_archive_cache_rel": ".qfos_v031_cache/m3_capture/dual_m3_smoke.jsonl.gz",
+  "raw_archive_sha256": "707a83979a72a546a389496ad1eec494189436f25b70d86715c46174c9c37016",
+  "symbols": {
+    "BTCUSDT": {
+      "capability_level": "M3_INCREMENTAL_MBP_EVENTS",
+      "sync_status": "SYNCED",
+      "depth_events_applied": 863,
+      "bookTicker_events": 30521,
+      "aggTrade_events": 0,
+      "depth_rx_minus_event_ms": {
+        "p50": 1906,
+        "p95": 1907,
+        "max": 2284
+      },
+      "bookTicker_rx_minus_event_ms": {
+        "p50": 1908,
+        "p95": 1930
+      },
+      "spread_bps": {
+        "mean": 0.022582388354623017,
+        "p50": 0.022299402934784454,
+        "p95": 0.02230328226220961,
+        "max": 0.2676056652112835
+      },
+      "top1_bid_usd_mean": 154919.4266267671,
+      "top1_ask_usd_mean": 148567.83843012745,
+      "top20_bid_usd_mean": 223834.87419258401,
+      "top20_ask_usd_mean": 205549.42723893395,
+      "depth_walk_slippage_from_top_bp": {
+        "buy": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.00018192560710630736,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 98.26187717265353,
+            "mean_bp": 0.0018843381627040286,
+            "p95_bp": 0.0
+          },
+          "100000": {
+            "filled_pct": 66.97566628041714,
+            "mean_bp": 0.015603356666112197,
+            "p95_bp": 0.0960663105908921
+          },
+          "1000000": {
+            "filled_pct": 0.11587485515643105,
+            "mean_bp": 0.11678279943305725,
+            "p95_bp": 0.11678279943305725
+          }
+        },
+        "sell": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.00012156663590032031,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.002991798648740439,
+            "p95_bp": 0.009296827228055804
+          },
+          "100000": {
+            "filled_pct": 78.3314020857474,
+            "mean_bp": 0.010646850320880854,
+            "p95_bp": 0.09902669903860684
+          },
+          "1000000": {
+            "filled_pct": 0.0,
+            "mean_bp": null,
+            "p95_bp": null
+          }
+        }
+      },
+      "ofi_5s_smoke": {
+        "n": 16,
+        "mid_r2_5s_lead": 0.046250216386340526,
+        "exec_bbo_0bp_mean_bp": 0.49344032278630934,
+        "exec_bbo_5bp_rt_mean_bp": -9.50655967721369
+      }
+    },
+    "ETHUSDT": {
+      "capability_level": "M3_INCREMENTAL_MBP_EVENTS",
+      "sync_status": "SYNCED",
+      "depth_events_applied": 856,
+      "bookTicker_events": 21383,
+      "aggTrade_events": 0,
+      "depth_rx_minus_event_ms": {
+        "p50": 1906,
+        "p95": 1908,
+        "max": 1989
+      },
+      "bookTicker_rx_minus_event_ms": {
+        "p50": 1908,
+        "p95": 1926
+      },
+      "spread_bps": {
+        "mean": 0.06992018882868835,
+        "p50": 0.06992053531155475,
+        "p95": 0.06993275965153138,
+        "max": 0.06994449903994814
+      },
+      "top1_bid_usd_mean": 109388.82873726636,
+      "top1_ask_usd_mean": 138511.15453419392,
+      "top20_bid_usd_mean": 295224.97543108644,
+      "top20_ask_usd_mean": 358942.67233446264,
+      "depth_walk_slippage_from_top_bp": {
+        "buy": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.0,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.000837126635889886,
+            "p95_bp": 0.0
+          },
+          "100000": {
+            "filled_pct": 99.88317757009347,
+            "mean_bp": 0.08543714041203071,
+            "p95_bp": 0.5255286547578564
+          },
+          "1000000": {
+            "filled_pct": 0.0,
+            "mean_bp": null,
+            "p95_bp": null
+          }
+        },
+        "sell": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.0,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 100.0,
+            "mean_bp": 8.747225662644872e-05,
+            "p95_bp": 0.0
+          },
+          "100000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.17081598134945306,
+            "p95_bp": 0.6830437768712283
+          },
+          "1000000": {
+            "filled_pct": 0.0,
+            "mean_bp": null,
+            "p95_bp": null
+          }
+        }
+      },
+      "ofi_5s_smoke": {
+        "n": 16,
+        "mid_r2_5s_lead": 0.08946136824976428,
+        "exec_bbo_0bp_mean_bp": 0.37581863848619446,
+        "exec_bbo_5bp_rt_mean_bp": -9.624181361513806
+      }
+    }
+  }
+}

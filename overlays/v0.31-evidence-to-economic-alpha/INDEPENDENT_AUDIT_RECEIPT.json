@@ -1,0 +1,38 @@
+{
+  "schema": "qfos-v031-independent-audit-receipt/v1",
+  "audited_at_utc": "2026-12-18T07:45:44Z",
+  "reaudited_at_utc": "2026-12-18T12:18:14Z",
+  "auditor_subagent_conversation_id": "14f7e062-6a45-4ab4-9db2-116750ab588c",
+  "auditor_role": "Independent Quant Integrity Auditor (read-only research subagent)",
+  "initial_audit_verdict": "FAIL (REPORT_KO.md numeric/prose reconciliation only; code causality, funding clocks, N2 math, 00UTC netting, SHA256 hygiene, and governance all PASS)",
+  "final_audit_verdict": "PASS",
+  "verified_code_and_governance_checks": {
+    "file_hygiene_and_sha256": "PASS (48 indexed files, 0 .ps/.zip/.env/secret/R6 artifacts)",
+    "p0_adversarial_suite": "PASS (22 passed, 0 failed)",
+    "causality_and_execution_lag": "PASS",
+    "funding_clocks_and_boundaries": "PASS",
+    "n2_spot_perp_carry": "PASS (0 liquidations, min MR 0.2770/0.2761)",
+    "portfolio_common_ledger": "PASS (0.0 accounting residual, 00UTC netting scoped to S4 only)",
+    "trial_ledger_and_checkpoint": "PASS (98 contiguous trials, dynamic -24.0236 MM entry, authority=0, official_promotions=0, Q37 PREPARED_NOT_ACTIVATED, RESEARCH_BATCH_COMPLETE)",
+    "report_ko_reconciliation": "PASS (Section 3, Section 6, and Section 7 exact numeric & claim parity across all JSON artifacts)"
+  },
+  "blocking_issues_found_and_resolved": [
+    {
+      "id": "DISCREPANCY-01",
+      "resolution": "Synchronized all Sharpe(5bp) values in Section 3 table of REPORT_KO.md directly to PINE_ABLATION_RESULTS.json ew_50_50['2025_2026']['sharpe']['5']."
+    },
+    {
+      "id": "DISCREPANCY-02",
+      "resolution": "Clarified continuous 1h Pine losses vs 66-day sampled P2 ETHUSDT CANDLE_CVD_PROXY (+38.00bp -> +5.70bp/trade at 5bp/side, 6.7x decay and 16.ps lookahead_on caveat) in Executive Summary and Section 3."
+    },
+    {
+      "id": "DISCREPANCY-03",
+      "resolution": "Synchronized all Panel B 2025_2026_699d Base75, Mix75, Free-Cash, MDD, Sharpe, and paired 7d CI values in Section 6 and Executive Summary of REPORT_KO.md directly to PORTFOLIO_COMMON_LEDGER_RESULTS.json."
+    }
+  ],
+  "minor_notes_resolved": [
+    "Replaced hardcoded -24.02 in portfolio_common_ledger.py TRIAL_LEDGER builder with dynamic calculation (-24.0236).",
+    "Added equivalent_rel_lt_1e12 (true at 8.63e-16 relative error) in pine_ablation_and_crypto_fs.py.",
+    "Removed duplicate dead definition of audit_local_lake_and_external_probes() in build_data_quality_and_cost.py (zero functional change)."
+  ]
+}

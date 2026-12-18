@@ -1,0 +1,239 @@
+{
+  "schema": "qfos-v031-raw-data-manifest/v1",
+  "retrieved_at_utc": "2026-12-18T07:21:30.606509+00:00",
+  "span_utc": [
+    "2023-01-01T00:00:00Z",
+    "2026-12-18T00:00:00Z"
+  ],
+  "datasets": {
+    "BTCUSDT_spot_1h": {
+      "file": ".qfos_v031_cache/historical/BTCUSDT_spot_1h.json",
+      "bytes": 6244873,
+      "sha256": "7cbb12f92271bffe365f151c606b40ae195f9e1bce3ca7d90a45c2522eacbff2",
+      "count": 34727
+    },
+    "BTCUSDT_perp_1h": {
+      "file": ".qfos_v031_cache/historical/BTCUSDT_perp_1h.json",
+      "bytes": 4975341,
+      "sha256": "2ac7abe60e024dd616b8a3ff9921c756b71d22293b2584e103456e7345ede7f4",
+      "count": 34728
+    },
+    "BTCUSDT_mark_1h": {
+      "file": ".qfos_v031_cache/historical/BTCUSDT_mark_1h.json",
+      "bytes": 4209453,
+      "sha256": "cee8656fd27e27321ef08a77b9159189639604937347f9c7188ae5834c1a3dca",
+      "count": 34728
+    },
+    "BTCUSDT_index_1h": {
+      "file": ".qfos_v031_cache/historical/BTCUSDT_index_1h.json",
+      "bytes": 4301536,
+      "sha256": "66ed5b2dd2be6dde5749712f38875fdfa159fed64433698cbe79312eab79b464",
+      "count": 34728
+    },
+    "BTCUSDT_prem_1h": {
+      "file": ".qfos_v031_cache/historical/BTCUSDT_prem_1h.json",
+      "bytes": 3791335,
+      "sha256": "e048ee4d4d9218512e5f8bd1e5ef1fa43a62bba423c843ec4fb2189941d33022",
+      "count": 34728
+    },
+    "BTCUSDT_perp_15m": {
+      "file": ".qfos_v031_cache/historical/BTCUSDT_perp_15m.json",
+      "bytes": 19458579,
+      "sha256": "aa851bc9f3ec2c4c17695e03545b918648a5708da335c3617abe273437ee0552",
+      "count": 138912
+    },
+    "BTCUSDT_funding": {
+      "file": ".qfos_v031_cache/historical/BTCUSDT_funding.json",
+      "bytes": 535464,
+      "sha256": "6df308db38a8132a56b9f8c1554c6fe374f18580227b66d38fbcb1a2d414e320",
+      "count": 4341
+    },
+    "ETHUSDT_spot_1h": {
+      "file": ".qfos_v031_cache/historical/ETHUSDT_spot_1h.json",
+      "bytes": 6139796,
+      "sha256": "1cfc1ab3098b2887484f31866219cf2506b6e5770fdd1afdc30925b921b167cd",
+      "count": 34727
+    },
+    "ETHUSDT_perp_1h": {
+      "file": ".qfos_v031_cache/historical/ETHUSDT_perp_1h.json",
+      "bytes": 4893970,
+      "sha256": "ed9dd4e56436f7386fbdca1b1d063ad15c20d0ffa1cefdfd1a32cd658b2cfdba",
+      "count": 34728
+    },
+    "ETHUSDT_mark_1h": {
+      "file": ".qfos_v031_cache/historical/ETHUSDT_mark_1h.json",
+      "bytes": 4123345,
+      "sha256": "3c7369872b6642ff2d1c295dd58094d96cf520c47346403ab6630be069ef25a9",
+      "count": 34728
+    },
+    "ETHUSDT_index_1h": {
+      "file": ".qfos_v031_cache/historical/ETHUSDT_index_1h.json",
+      "bytes": 4141900,
+      "sha256": "b86d9d959e4a0842f4b5c91b6b57f597b2d6bc906cd9a1895fee1f99804938c7",
+      "count": 34728
+    },
+    "ETHUSDT_prem_1h": {
+      "file": ".qfos_v031_cache/historical/ETHUSDT_prem_1h.json",
+      "bytes": 3782815,
+      "sha256": "41590f50a093e6c8ddf0133cb41161cdb8da63d932310eda5348f88a0719e5b3",
+      "count": 34728
+    },
+    "ETHUSDT_perp_15m": {
+      "file": ".qfos_v031_cache/historical/ETHUSDT_perp_15m.json",
+      "bytes": 19136930,
+      "sha256": "071d4b7f6a7228a648e8f5f7943fee0e25fffb2c7ba89d95abe0ac2c80b4e511",
+      "count": 138912
+    },
+    "ETHUSDT_funding": {
+      "file": ".qfos_v031_cache/historical/ETHUSDT_funding.json",
+      "bytes": 531422,
+      "sha256": "1284751484f173002b760078dd70e94785656357fd02fae83dafce229590dc6c",
+      "count": 4341
+    },
+    "BTC_deribit_dvol_1h": {
+      "file": ".qfos_v031_cache/historical/BTC_deribit_dvol_1h.json",
+      "bytes": 1375610,
+      "sha256": "5a88d4c958eadbba0fb4cd3679fec4eac5f2fdfa11b56bf09f3e084aa270f341",
+      "count": 34728
+    },
+    "ETH_deribit_dvol_1h": {
+      "file": ".qfos_v031_cache/historical/ETH_deribit_dvol_1h.json",
+      "bytes": 1375256,
+      "sha256": "1300fa40a443475d987ff423b6b6cbe54eea144380c83423eacbf9762ad7bc21",
+      "count": 34728
+    },
+    "sampled_bookDepth_M2": {
+      "file": ".qfos_v031_cache/historical/sampled_bookDepth_M2.json",
+      "bytes": 448052845,
+      "sha256": "3b128b36e6167281433adf5dd5996b68a1fe0001d2be475699036e45a0c45c27",
+      "count": {
+        "BTCUSDT": 2011778,
+        "ETHUSDT": 2011778
+      }
+    },
+    "sampled_metrics_5m": {
+      "file": ".qfos_v031_cache/historical/sampled_metrics_5m.json",
+      "bytes": 12816250,
+      "sha256": "8e55b53515a3bbd7858aa71a2a64abfb286bd2b26acf8b5ed26c6f27d63de7c7",
+      "count": {
+        "BTCUSDT": 19008,
+        "ETHUSDT": 19008
+      }
+    }
+  },
+  "dukascopy_probe": [
+    {
+      "symbol": "USDJPY",
+      "url": "https://datafeed.dukascopy.com/datafeed/USDJPY/2025/09/15/03h_ticks.bi5",
+      "http_status": null,
+      "bytes": 0,
+      "status": "DATA_BLOCKED_NETWORK_ReadTimeout",
+      "error": "HTTPSConnectionPool(host='datafeed.dukascopy.com', port=443): Read timed out. (read timeout=8)"
+    },
+    {
+      "symbol": "USATECHIDXUSD",
+      "url": "https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/2025/09/15/15h_ticks.bi5",
+      "http_status": null,
+      "bytes": 0,
+      "status": "DATA_BLOCKED_NETWORK_ReadTimeout",
+      "error": "HTTPSConnectionPool(host='datafeed.dukascopy.com', port=443): Read timed out. (read timeout=8)"
+    },
+    {
+      "symbol": "DEUIDXEUR",
+      "url": "https://datafeed.dukascopy.com/datafeed/DEUIDXEUR/2025/09/15/09h_ticks.bi5",
+      "http_status": 503,
+      "bytes": 107,
+      "status": "DATA_BLOCKED_HTTP_503"
+    }
+  ],
+  "binance_vision_bookticker_2025_2026_check": "HTTP_404_UNAVAILABLE_ARCHIVES_STOPPED_2023_05",
+  "local_verified_archives": {
+    "q21_m3_btcusdt": {
+      "pin": ".qfos_v021_work/pin.json",
+      "pin_sha256": "c53e856fbb7744670bbec99c99cdae03a2d547eef8371fa1ed1f1433c511ee59",
+      "eligible_batches": 2964,
+      "capability": "M3_INCREMENTAL_MBP_EVENTS"
+    },
+    "q24_c8_portfolio": {
+      "file": "overlays/v0.24/internal/portfolio.npz",
+      "sha256": "98d3cf8fb0e776c75b378020095ded5020f72aade9b36d5a530efeb3f321de43",
+      "days": 1065
+    },
+    "v025_treasury_rates": {
+      "dir": "overlays/v0.25/internal/public",
+      "note": "US Treasury daily par yield curve 2024-2026"
+    },
+    "tv_export_futures": {
+      "dir": "data/TV export",
+      "capability": "M0_TRADES_BARS_LOCAL_TV_PROXY"
+    }
+  },
+  "sampled_m2_dates": [
+    "2025-01-15",
+    "2025-02-15",
+    "2025-03-15",
+    "2025-04-15",
+    "2025-05-15",
+    "2025-06-15",
+    "2025-07-15",
+    "2025-08-15",
+    "2025-09-01",
+    "2025-09-04",
+    "2025-09-10",
+    "2025-09-15",
+    "2025-09-16",
+    "2025-09-19",
+    "2025-09-22",
+    "2025-09-25",
+    "2025-10-01",
+    "2025-10-07",
+    "2025-10-10",
+    "2025-10-13",
+    "2025-10-15",
+    "2025-10-16",
+    "2025-10-22",
+    "2025-10-28",
+    "2025-10-31",
+    "2025-11-04",
+    "2025-11-07",
+    "2025-11-10",
+    "2025-11-13",
+    "2025-11-15",
+    "2025-11-19",
+    "2025-11-25",
+    "2025-11-28",
+    "2025-12-15",
+    "2026-01-15",
+    "2026-02-15",
+    "2026-03-15",
+    "2026-04-15",
+    "2026-05-15",
+    "2026-06-15",
+    "2026-07-15",
+    "2026-08-15",
+    "2026-09-01",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-09-10",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-22",
+    "2026-09-25",
+    "2026-09-28",
+    "2026-10-01",
+    "2026-10-07",
+    "2026-10-13",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-22",
+    "2026-10-28",
+    "2026-11-04",
+    "2026-11-10",
+    "2026-11-13",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-19",
+    "2026-11-25"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "qfos-v031-accounting-receipt/v1",
+  "generated_at_utc": "2026-12-18T07:42:00Z",
+  "p0_remediation_and_replay": {
+    "adversarial_test_suite": "TEST_P0_ADVERSARIAL.mjs",
+    "passed": 22,
+    "failed": 0,
+    "v030_factory_falsifications_reproduced": 3,
+    "raw_preflight_pages_checked": 150,
+    "exact_sha256_matches": 148,
+    "aggtrades_vision_archive_recovered_counts": [13319, 8082],
+    "raw_to_output_parity": {
+      "session2025_maxAbsDiff": 0,
+      "session2026_maxAbsDiff": 0,
+      "ibs_exactJsonMatch": true,
+      "portfolio_exactJsonMatch": true,
+      "lead_maxAbsDiff": 0,
+      "ml_maxAbsDiff": 7.105427357601002e-15
+    }
+  },
+  "funding_and_execution_clocks": {
+    "settlement_rule": "Each 8h funding settlement T_f (00:00/08:00/16:00 UTC) is mapped once to open_ms[k] + 3600000 == T_f; positions opening at T_f are excluded, zero double-counting.",
+    "spot_missing_bars_2023_2026": 1,
+    "perp_mark_index_prem_funding_missing_bars": 0
+  },
+  "n2_two_leg_collateral_and_margin": {
+    "capital_split": "2/3 Spot long +Q + 1/3 USD-M Perp margin short -Q (2.0x initial Perp leverage)",
+    "spot_10_perp_5_btc_min_hourly_margin_ratio": 0.276980822851082,
+    "spot_10_perp_5_eth_min_hourly_margin_ratio": 0.27612518060783836,
+    "forced_liquidations": 0,
+    "spot_10_perp_5_btc_entries_exits_rebalances": [5, 4, 9],
+    "spot_10_perp_5_eth_entries_exits_rebalances": [5, 5, 11]
+  },
+  "portfolio_common_ledger": {
+    "panel_a_vs_panel_b_514d_eq1_corr": 0.9987309489919833,
+    "panel_a_vs_panel_b_514d_eq2_corr": 0.9991635408429177,
+    "panel_a_eq1_sum_pct": 8.48624904,
+    "panel_b_eq1_sum_pct": 8.453149221445134,
+    "max_accounting_residual_mix_minus_base_minus_sleeve": 0.0,
+    "free_cash_overlay_min_remaining_buffer_positive": true,
+    "contract_netting_scope": "Exact 00:00 UTC USD-M contract netting applied only to S4_PINE_00UTC_DAILY_5BP (+26.06 bp on EQ1 / +19.82 bp on EQ2 over 699d); intraday NY and two-wallet Carry kept strictly un-netted (0.0 bp)."
+  }
+}

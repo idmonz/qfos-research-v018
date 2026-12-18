@@ -1,0 +1,267 @@
+{
+  "schema": "qfos-v031-execution-cost-and-capacity/v1",
+  "generated_at_utc": "2026-12-18T12:16:52.292466+00:00",
+  "non_double_counted_cost_equation": {
+    "formula": "total_round_turn_cost_bp = 2 * venue_fee_bp + (half_spread_entry_bp + half_spread_exit_bp) + (walk_impact_entry_bp(Q) + walk_impact_exit_bp(Q)) + arrival_delay_bp(dt) + settled_funding_bp",
+    "bar_open_proxy_justification": "Bar-open mid/last avoids synthetic half-spread double-counting on top of conservative 5bp/side taker fee when empirically BBO half-spread is ~0.007 bp (BTC) to ~0.035 bp (ETH), i.e., <0.14% of a 5bp taker fee.",
+    "quote_stress_multiplier_under_p05_book": "In p05 thin-book regimes (\u00b10.2% min-side depth drops 55-77x vs p50: BTC $39.70M->$721.6k, ETH $18.23M->$237.0k), large orders ($100k-$1M) incur depth walk outside top-20, whereas small research sizes ($1k-$10k) stay within <0.02 bp of BBO."
+  },
+  "venue_fee_benchmarks_per_side_bp": {
+    "usdm_perp_vip0_taker_default": 5.0,
+    "usdm_perp_maker_rebate_tier": 0.0,
+    "usdm_perp_aggressive_stress": 10.0,
+    "spot_standard_taker": 10.0,
+    "spot_bnb_or_institutional_taker": 7.5,
+    "spot_perp_combined_two_leg_per_entry_bp": 15.0
+  },
+  "q21_btc_m3_session_comparison": {
+    "ny_weekdays_covered": 44,
+    "ny_clock_spread_bp_10_to_12": {
+      "10": 0.0133140277796371,
+      "10.25": 0.014498194995474905,
+      "11": 0.013334632673908471,
+      "12": 0.013355545111374163
+    },
+    "bar_open_vs_m3_bbo_diff_range_pp": [
+      -0.04874111183498042,
+      0.01646832090144823
+    ],
+    "note": "Exact Q21 M3 BBO fills differed from bar-open fills by -0.049 pp to +0.017 pp cumulative over 15-44 trades."
+  },
+  "q21_btc_m3_ofi_vs_fee_breakeven": {
+    "5s": {
+      "ofi_l1": {
+        "n_non_overlap": 484458,
+        "n_active": 484445,
+        "mid_r2": 0.00250904578496738,
+        "exec_bbo_0bp_mean_bp": 0.10432910462722045,
+        "exec_bbo_1bp_rt_mean_bp": -1.8956708953727794,
+        "exec_bbo_5bp_rt_mean_bp": -9.89567089537278,
+        "exec_bbo_0bp_sum_bp": 50541.71309113381
+      },
+      "ofi_l20": {
+        "n_non_overlap": 484458,
+        "n_active": 484455,
+        "mid_r2": 0.002295461556201202,
+        "exec_bbo_0bp_mean_bp": 0.10447133697901047,
+        "exec_bbo_1bp_rt_mean_bp": -1.8955286630209895,
+        "exec_bbo_5bp_rt_mean_bp": -9.89552866302099,
+        "exec_bbo_0bp_sum_bp": 50611.66155616652
+      },
+      "m0_signed_trade": {
+        "n_non_overlap": 484458,
+        "n_active": 484169,
+        "mid_r2": 3.042819257810057e-05,
+        "exec_bbo_0bp_mean_bp": 0.053285530873635654,
+        "exec_bbo_1bp_rt_mean_bp": -1.9467144691263643,
+        "exec_bbo_5bp_rt_mean_bp": -9.946714469126364,
+        "exec_bbo_0bp_sum_bp": 25799.2021975573
+      }
+    },
+    "30s": {
+      "ofi_l1": {
+        "n_non_overlap": 79215,
+        "n_active": 79215,
+        "mid_r2": 9.053189769483581e-06,
+        "exec_bbo_0bp_mean_bp": 0.011017962750784385,
+        "exec_bbo_1bp_rt_mean_bp": -1.9889820372492155,
+        "exec_bbo_5bp_rt_mean_bp": -9.988982037249215,
+        "exec_bbo_0bp_sum_bp": 872.787919303385
+      },
+      "ofi_l20": {
+        "n_non_overlap": 79215,
+        "n_active": 79215,
+        "mid_r2": 1.27382271894811e-05,
+        "exec_bbo_0bp_mean_bp": 0.014175770901655324,
+        "exec_bbo_1bp_rt_mean_bp": -1.9858242290983448,
+        "exec_bbo_5bp_rt_mean_bp": -9.985824229098345,
+        "exec_bbo_0bp_sum_bp": 1122.9336919746265
+      },
+      "m0_signed_trade": {
+        "n_non_overlap": 79215,
+        "n_active": 79215,
+        "mid_r2": 3.1454574098334975e-06,
+        "exec_bbo_0bp_mean_bp": 0.0038122292573016057,
+        "exec_bbo_1bp_rt_mean_bp": -1.9961877707426985,
+        "exec_bbo_5bp_rt_mean_bp": -9.996187770742699,
+        "exec_bbo_0bp_sum_bp": 301.9857406171467
+      }
+    },
+    "300s": {
+      "ofi_l1": {
+        "n_non_overlap": 7141,
+        "n_active": 7141,
+        "mid_r2": 1.428082263410035e-05,
+        "exec_bbo_0bp_mean_bp": -0.12364751245845935,
+        "exec_bbo_1bp_rt_mean_bp": -2.1236475124584593,
+        "exec_bbo_5bp_rt_mean_bp": -10.12364751245846,
+        "exec_bbo_0bp_sum_bp": -882.9668864658582
+      },
+      "ofi_l20": {
+        "n_non_overlap": 7141,
+        "n_active": 7141,
+        "mid_r2": 4.230805180438143e-05,
+        "exec_bbo_0bp_mean_bp": -0.09697845935158185,
+        "exec_bbo_1bp_rt_mean_bp": -2.0969784593515817,
+        "exec_bbo_5bp_rt_mean_bp": -10.096978459351583,
+        "exec_bbo_0bp_sum_bp": -692.523178229646
+      },
+      "m0_signed_trade": {
+        "n_non_overlap": 7141,
+        "n_active": 7141,
+        "mid_r2": 0.0004826183912134275,
+        "exec_bbo_0bp_mean_bp": -0.09083501422741157,
+        "exec_bbo_1bp_rt_mean_bp": -2.0908350142274115,
+        "exec_bbo_5bp_rt_mean_bp": -10.090835014227412,
+        "exec_bbo_0bp_sum_bp": -648.652836597946
+      }
+    }
+  },
+  "q21_btc_m3_fs09_eval": {
+    "n_events": 4,
+    "mean_bbo_0bp": 3.12896840371113,
+    "mean_bbo_2bp_rt_bp": -0.8710315962888702,
+    "mean_bbo_5bp_rt_bp": -6.87103159628887,
+    "win_rate_0bp": 0.5
+  },
+  "q21_btc_m3_inventory_mm_eval": {
+    "days": 29,
+    "total_fills": 208738,
+    "gross_pnl_0bp_usd": -100613.74130430003,
+    "net_2bp_maker_fee_usd": -240235.52113833293,
+    "warning": "M3_NO_MBO_QUEUE_UPPER_BOUND_NO_OWN_IMPACT"
+  },
+  "asset_depth_and_capacity": {
+    "BTCUSDT": {
+      "live_m3_mean_spread_bp": 0.022582388354623017,
+      "live_m3_half_spread_bp": 0.011291194177311508,
+      "live_m3_top1_min_side_usd": 148567.83843012745,
+      "live_m3_top20_min_side_usd": 205549.42723893395,
+      "live_m3_depth_walk_slippage_from_top_bp": {
+        "buy": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.00018192560710630736,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 98.26187717265353,
+            "mean_bp": 0.0018843381627040286,
+            "p95_bp": 0.0
+          },
+          "100000": {
+            "filled_pct": 66.97566628041714,
+            "mean_bp": 0.015603356666112197,
+            "p95_bp": 0.0960663105908921
+          },
+          "1000000": {
+            "filled_pct": 0.11587485515643105,
+            "mean_bp": 0.11678279943305725,
+            "p95_bp": 0.11678279943305725
+          }
+        },
+        "sell": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.00012156663590032031,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.002991798648740439,
+            "p95_bp": 0.009296827228055804
+          },
+          "100000": {
+            "filled_pct": 78.3314020857474,
+            "mean_bp": 0.010646850320880854,
+            "p95_bp": 0.09902669903860684
+          },
+          "1000000": {
+            "filled_pct": 0.0,
+            "mean_bp": null,
+            "p95_bp": null
+          }
+        }
+      },
+      "m2_2025_min_side_02pct_p50_usd": null,
+      "m2_2026_min_side_02pct_p50_usd": 39697977.3057,
+      "m2_2026_min_side_02pct_p05_usd": 721574.7079,
+      "m2_1bp_impact_capacity_p50_usd": 1984898.8652849998,
+      "m2_1bp_impact_capacity_p05_stress_usd": 36078.735395
+    },
+    "ETHUSDT": {
+      "live_m3_mean_spread_bp": 0.06992018882868835,
+      "live_m3_half_spread_bp": 0.034960094414344174,
+      "live_m3_top1_min_side_usd": 109388.82873726636,
+      "live_m3_top20_min_side_usd": 295224.97543108644,
+      "live_m3_depth_walk_slippage_from_top_bp": {
+        "buy": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.0,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.000837126635889886,
+            "p95_bp": 0.0
+          },
+          "100000": {
+            "filled_pct": 99.88317757009347,
+            "mean_bp": 0.08543714041203071,
+            "p95_bp": 0.5255286547578564
+          },
+          "1000000": {
+            "filled_pct": 0.0,
+            "mean_bp": null,
+            "p95_bp": null
+          }
+        },
+        "sell": {
+          "1000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.0,
+            "p95_bp": 0.0
+          },
+          "10000": {
+            "filled_pct": 100.0,
+            "mean_bp": 8.747225662644872e-05,
+            "p95_bp": 0.0
+          },
+          "100000": {
+            "filled_pct": 100.0,
+            "mean_bp": 0.17081598134945306,
+            "p95_bp": 0.6830437768712283
+          },
+          "1000000": {
+            "filled_pct": 0.0,
+            "mean_bp": null,
+            "p95_bp": null
+          }
+        }
+      },
+      "m2_2025_min_side_02pct_p50_usd": null,
+      "m2_2026_min_side_02pct_p50_usd": 18226397.23151,
+      "m2_2026_min_side_02pct_p05_usd": 236992.49989,
+      "m2_1bp_impact_capacity_p50_usd": 911319.8615754999,
+      "m2_1bp_impact_capacity_p05_stress_usd": 11849.6249945
+    }
+  },
+  "strategy_horizon_cost_survival": {
+    "hft_ofi_5s": {
+      "gross_bbo_0bp_per_trade_bp": 0.10432910462722045,
+      "breakeven_fee_per_side_bp": 0.052,
+      "verdict": "UNTRADABLE_AT_TAKER_FEES"
+    },
+    "intraday_session_2h": {
+      "typical_gross_per_active_trade_bp": "15-35 bp when surge-filtered",
+      "breakeven_fee_per_side_bp": "7.5-17.5 bp",
+      "capacity_p05_usd": 11849.6249945
+    },
+    "spot_perp_carry_multiweek": {
+      "round_turn_two_leg_fee_bp": 30.0,
+      "required_annualized_funding_to_breakeven_30d_pct": 3.65,
+      "empirical_hurdle_pct": 10.0
+    }
+  }
+}

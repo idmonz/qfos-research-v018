@@ -1,0 +1,127 @@
+{
+  "schema": "qfos-external-research-registry/v1",
+  "accessed_at_utc": "2026-12-18T07:20:00Z",
+  "policy": "Tier A/B/C/D classification separates peer-reviewed/official specs (A) and reproducible public code/ledgers (B) from vendor/blog claims (C) and community hypotheses (D). Tier A/B does NOT imply profitability without cost-adjusted causal validation.",
+  "sources": [
+    {
+      "source_uid": "EXT-A-01",
+      "tier": "A",
+      "title": "Periodicity in Cryptocurrency Volatility and Liquidity",
+      "authors": "Peter Reinhard Hansen, Chan Kim, Wade Kimbrough",
+      "venue_year": "Journal of Financial Econometrics, 22(1), 224-251 (2024)",
+      "url": "https://academic.oup.com/jfec/article-abstract/22/1/224/6759403",
+      "exact_claim": "BTC/ETH volatility, volume, and liquidity display systematic day-of-week, hour-of-day, and within-hour periodicities driven by algorithmic execution and 8h perpetual funding schedules; price discovery leads on centralized exchanges.",
+      "linked_qfos_uid": "Q40-FUNDING-RELATIVE-AND-IDIO-SESSION-P1",
+      "positive_evidence": "Strong intraday periodicity in activity and liquidity.",
+      "negative_evidence_and_falsifier": "Liquidity/volume periodicity alone does not guarantee directional return alpha net of taker fees."
+    },
+    {
+      "source_uid": "EXT-A-02",
+      "tier": "A",
+      "title": "Crypto Carry",
+      "authors": "Maik Schmeling, Andreas Schrimpf, Karamfil Todorov",
+      "venue_year": "BIS Working Papers No. 1087 (2023) / Management Science (2026)",
+      "url": "https://www.bis.org/publications/working-paper-1087-crypto-carry",
+      "exact_claim": "Cash-and-carry futures/spot basis and perp funding represent a volatile convenience yield averaging >10% annually historically, driven by retail leverage demand and limits to arbitrage (margin, liquidation, and crash risk).",
+      "linked_qfos_uid": "Q40-SPOT-PERP-CONSTRAINED-CARRY-P1",
+      "positive_evidence": "Structural positive average carry premium in bull/normal regimes.",
+      "negative_evidence_and_falsifier": "Not risk-free; negative funding regimes, leg slippage, two-leg fees, margin buffers, and opportunity cost (T-bills) can erase static carry."
+    },
+    {
+      "source_uid": "EXT-A-03",
+      "tier": "A",
+      "title": "Foreign Exchange Fixings and Returns Around the Clock",
+      "authors": "Ingomar Krohn, Philippe Mueller, Paul Whelan",
+      "venue_year": "Bank of Canada Staff Working Paper 2021-48",
+      "url": "https://www.bankofcanada.ca/2021/10/staff-working-paper-2021-48/",
+      "exact_claim": "Currencies show systematic pre-fixing drifts followed by sharp post-fixing reversals around WMR/ECB institutional benchmark fixings due to order-flow inventory shifts.",
+      "linked_qfos_uid": "Q40-FX-FIXING-DATA-BLOCKED",
+      "positive_evidence": "Strong institutional fixing drift/reversal documented in inter-dealer FX quotes.",
+      "negative_evidence_and_falsifier": "Requires exact bid/ask FX tick data and DST/holiday fixing calendar; blocked in this run (Dukascopy HTTP 503/timeout)."
+    },
+    {
+      "source_uid": "EXT-A-04",
+      "tier": "A",
+      "title": "Market Intraday Momentum",
+      "authors": "Lei Gao, Yufeng Han, Sophia Zhengzi Li, Guofu Zhou",
+      "venue_year": "Journal of Financial Economics, 129(2), 394-414 (2018)",
+      "url": "https://doi.org/10.1016/j.jfineco.2018.05.009",
+      "exact_claim": "First half-hour return (prior close to 10:00 ET) positively predicts last half-hour return (15:30-16:00 ET) on US equity index ETFs, amplified in high volatility/volume.",
+      "linked_qfos_uid": "FS03",
+      "positive_evidence": "Economically intuitive late-day rebalancing/informed-trading mechanism.",
+      "negative_evidence_and_falsifier": "Decomposing overnight gap vs intraday 09:30-10:00 move often reveals sample-period sensitivity and cost decay."
+    },
+    {
+      "source_uid": "EXT-A-05",
+      "tier": "A",
+      "title": "The Price Impact of Order Book Events",
+      "authors": "Rama Cont, Arseniy Kukanov, Sasha Stoikov",
+      "venue_year": "Journal of Financial Econometrics, 12(1), 47-88 (2014)",
+      "url": "https://arxiv.org/abs/1011.6402",
+      "exact_claim": "Short-horizon mid-price changes are linearly explained by Order Flow Imbalance (OFI) inversely scaled by book depth, with far higher explanatory power than trade volume alone.",
+      "linked_qfos_uid": "Q40-BTC-M3-OFI-AND-RESILIENCY-P1",
+      "positive_evidence": "Confirmed on Q21 BTCUSDT M3: L1/L20 OFI achieves ~80x higher 5s predictive R2 than M0 signed trades.",
+      "negative_evidence_and_falsifier": "Contemporaneous/5s mid R2 does NOT imply net taker profitability after BBO spread and exchange fees."
+    },
+    {
+      "source_uid": "EXT-A-06",
+      "tier": "A",
+      "title": "Assessing the profitability of intraday opening range breakout strategies",
+      "authors": "Ulf Holmberg, Carl Lonnbark, Christian Lundstrom",
+      "venue_year": "Finance Research Letters, 10(1), 27-33 (2013)",
+      "url": "https://doi.org/10.1016/j.frl.2012.09.001",
+      "exact_claim": "Mechanical ORB rules on US crude oil futures exhibit statistically significant gross expansion returns, conditional on volatility regimes.",
+      "linked_qfos_uid": "Q40-ENERGY-CL-EXPANSION-PROXY",
+      "positive_evidence": "Intraday volatility expansion channel on CL.",
+      "negative_evidence_and_falsifier": "Continuous TV export CL1! lacks roll/slippage/tick precision; tested strictly as exploratory proxy."
+    },
+    {
+      "source_uid": "EXT-A-07",
+      "tier": "A",
+      "title": "The IBS Effect: Mean Reversion in Equity ETFs",
+      "authors": "Alexander Soffronow Pagonidis",
+      "venue_year": "Working Paper / NAAIM (2014)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2412475",
+      "exact_claim": "Equity ETFs closing in the bottom decile of their daily high-low range (IBS < 0.2) mean-revert positively over the next session.",
+      "linked_qfos_uid": "FS13",
+      "positive_evidence": "Well-documented daily equity/ETF mean-reversion anomaly.",
+      "negative_evidence_and_falsifier": "Does not automatically transfer to 24/7 crypto perpetuals or survive post-2020 crowded execution without cost checks."
+    },
+    {
+      "source_uid": "EXT-A-08",
+      "tier": "A",
+      "title": "High-frequency trading in a limit order book",
+      "authors": "Marco Avellaneda, Sasha Stoikov",
+      "venue_year": "Quantitative Finance, 8(3), 217-224 (2008)",
+      "url": "https://doi.org/10.1080/14697680701381228",
+      "exact_claim": "Optimal market-making quotes center around an inventory-adjusted reservation price r = s - q*gamma*sigma^2*(T-t) with optimal spread depending on arrival intensity k.",
+      "linked_qfos_uid": "Q40-INVENTORY-MM-M3-DIAGNOSTIC",
+      "positive_evidence": "Principled stochastic control for inventory skew.",
+      "negative_evidence_and_falsifier": "Requires MBO queue-position & adverse-selection calibration; naive M3 passive simulation suffers heavy adverse selection."
+    },
+    {
+      "source_uid": "EXT-A-09",
+      "tier": "A",
+      "title": "The Deflated Sharpe Ratio & Optimal Execution / Roll Spread Foundations",
+      "authors": "Bailey & Lopez de Prado (2014); Almgren & Chriss (2000); Roll (1984); Kyle (1985); Glosten & Milgrom (1985)",
+      "venue_year": "Journal of Portfolio Management (2014); Journal of Risk (2000); JF (1984); Econometrica (1985); JFE (1985)",
+      "url": "https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf",
+      "exact_claim": "Multiple-testing selection bias requires Deflated Sharpe adjustments; execution incurs temporary/permanent impact and adverse-selection costs.",
+      "linked_qfos_uid": "GLOBAL_TRIAL_ACCOUNTING_AND_COST_MODEL",
+      "positive_evidence": "Provides exact mathematical baselines for DSR and impact attribution.",
+      "negative_evidence_and_falsifier": "None; foundational statistical & microstructure guardrails."
+    },
+    {
+      "source_uid": "EXT-A-10",
+      "tier": "A",
+      "title": "Binance USD-M Local Order Book Sync & TradingView Pine Script Repainting Docs",
+      "authors": "Binance Official API Docs; TradingView Official Docs",
+      "venue_year": "2025-2026 Official Specifications",
+      "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/How-to-manage-a-local-order-book-correctly",
+      "exact_claim": "Local book sync requires buffering WS depth updates, REST snapshot lastUpdateId bridging (U <= lastUpdateId+1 <= u), and strict pu==prev_u continuity; Pine indicators repaint via unconfirmed bars, lookahead_on, and pivot backdating.",
+      "linked_qfos_uid": "M3_CAPTURE_AND_PINE_21_AUDIT",
+      "positive_evidence": "Directly enforced in CAPTURE_BINANCE_M3_SMOKE.py and PINE_PROVENANCE_AND_CAUSALITY_CATALOG.json.",
+      "negative_evidence_and_falsifier": "Official specs only."
+    }
+  ]
+}

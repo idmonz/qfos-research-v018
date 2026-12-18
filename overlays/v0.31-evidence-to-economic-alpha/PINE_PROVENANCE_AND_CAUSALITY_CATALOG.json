@@ -1,0 +1,372 @@
+{
+  "schema": "qfos-v031-pine-provenance-catalog/v1",
+  "source_zip_sha256": "c0e42ae953db4a17f23baac97b70055c603a3da8a629c691894707154727023a",
+  "verified_count": 21,
+  "all_indicators_not_strategies": true,
+  "platform_parity_note": "Python/JS ports verify internal mathematical equivalence only; exact TradingView platform runtime parity requires TradingView chart bar exports.",
+  "catalog": [
+    {
+      "name": "01-Price-Memory-Trend.ps",
+      "bytes": 16080,
+      "sha256": "7cd0c1c5e9044ebada7195cf93fe387891c2daabd068475c812fe09ab5dd90ef",
+      "lines": 383,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "trend_adaptive_ema",
+      "role": "SIGNAL_OR_OVERLAY",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Exact algebra: m1 = m_{t-1} + s*(p_t - m_{t-1}); m_t = d*m1 + (1-d)*p_t => m_t = d*(1-s)*m_{t-1} + (1 - d*(1-s))*p_t. With defaults memoryStrength=0.12, memoryDecay=0.96, equals single EMA with alpha = 1 - 0.96*0.88 = 0.1552 (N_eq = 11.887), plus EMA(|p - m|, 34) * 1.6 hysteresis bands.",
+      "repaint_hazards": [
+        "None on bar close; barstate.islast used only for HUD table."
+      ],
+      "ablation_group": "Q40-PINE-MEMORY-KERNEL-ABLATION-P1"
+    },
+    {
+      "name": "02-AI-Predictive-Flow.ps",
+      "bytes": 10886,
+      "sha256": "c23e57f805ffb732151f5238477689ae688dd4a981a3498368ac6ac869734106",
+      "lines": 270,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "knn_pattern_oscillator",
+      "role": "SIGNAL_EXPERIMENTAL",
+      "causal_status": "CAUSAL_CONFIRMED_WITH_NORMALIZATION_BUG",
+      "math_equivalence": "Rolling memory matrix (mem=500, len=10) storing 4 normalized features and ahead=2 log-base target y = log(ema14[0]/ema14[2]); kNN weights w_i = 1 - d_i/sum(d) sum to (k-1) instead of 1.0, amplifying oscillator scale by (k-1).",
+      "repaint_hazards": [
+        "barstate.isconfirmed guards mutation; unnormalized kNN weights distort magnitude."
+      ],
+      "ablation_group": "CATALOG_AUDITED_BUG_IDENTIFIED"
+    },
+    {
+      "name": "03-Acceleration-Shifts.ps",
+      "bytes": 8010,
+      "sha256": "279ceb770a9f29a5ad2e44ef17063d4717d0c5969113ed7199c2246bb481cc35",
+      "lines": 188,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "second_derivative_momentum",
+      "role": "SIGNAL",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Normalized price velocity/acceleration relative to SMA/EMA(50) trend filter with threshold=2.5 and pyramiding flags.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "FS07_CATALOG_CANDIDATE"
+    },
+    {
+      "name": "04-Volatility-Aggregation-Model.ps",
+      "bytes": 11846,
+      "sha256": "ddf5a5dd3056c4d3453d31b734fc962ff403e9332d312726825de0cc5fed85cc",
+      "lines": 216,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "volatility_regime_envelope",
+      "role": "RISK_FILTER_OR_BANDS",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Aggregated multi-horizon volatility envelope with 2018-01-01 start-date gate.",
+      "repaint_hazards": [
+        "None on bar close; barstate.isfirst initializes buffers."
+      ],
+      "ablation_group": "VOLATILITY_OVERLAY"
+    },
+    {
+      "name": "05-Universal-Z-Score-Valuation.ps",
+      "bytes": 13332,
+      "sha256": "f74cdfddd6b6413dc348034072109c5db7a44bdbae67a32a30076a9176cc0810",
+      "lines": 286,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "zscore_mean_reversion",
+      "role": "SIGNAL",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Composite Z-score across price/oscillator series over lookback=100; equivalent to standardized multi-oscillator mean-reversion score.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "Q40-PINE-HAZARD-REV-P1 (simple Z-score baseline)"
+    },
+    {
+      "name": "06-SuperTrend-Cluster-.ps",
+      "bytes": 16063,
+      "sha256": "6a0a2b911008033df9c4bce0b568b732947219778a2123a0f0a1bc0afc1d5c45",
+      "lines": 294,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "supertrend_ensemble",
+      "role": "REGIME_FILTER_OR_EXIT",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Weighted consensus vote across 5 ATR-SuperTrend parameterizations.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "FS07_CATALOG_CANDIDATE"
+    },
+    {
+      "name": "07-Volatility-Adjusted-Trail.ps",
+      "bytes": 5162,
+      "sha256": "98f9b13e3bb35a48dbed74e7f7a081bcf450bf7724aa050dc03c16e0e396c9e8",
+      "lines": 154,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "volatility_adaptive_trailing_stop",
+      "role": "EXIT_TRAIL",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "EMA(8) +/- dynMult * ATR(14) where dynMult = clamp(baseMult * (ATR/SMA(ATR))^sensExp * (1 + persGain*|EMA(sign(slope))|)), forming a state-ratcheting trailing stop.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "Q40-PINE-MEMORY-KERNEL-ABLATION-P1"
+    },
+    {
+      "name": "08-Quantum-Divergence-Oscillator.ps",
+      "bytes": 49198,
+      "sha256": "e47fe69ce5bb3416da9a7dc5fd3a6ca0d1b40d5f395c8a053747123e5ad73b4d",
+      "lines": 763,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "multi_tf_pivot_divergence",
+      "role": "NON_CAUSAL_VISUAL_WARNING",
+      "causal_status": "REPAINT_RISK_PIVOT_BACKDATE_AND_HTF",
+      "math_equivalence": "Composite oscillator + ta.pivotlow/ta.pivothigh divergence detection + request.security(60/240/D).",
+      "repaint_hazards": [
+        "ta.pivothigh/pivotlow confirms only i_bullRight/i_bearRight bars AFTER the pivot, backdating plotted lines/labels onto historical bars.",
+        "request.security HTF calls require explicit [1] + lookahead_off for strict realtime bar-close parity."
+      ],
+      "ablation_group": "EXCLUDED_FROM_DIRECT_SIGNALS_WITHOUT_DELAY_SHIFT"
+    },
+    {
+      "name": "09-Fusion-Trend-Reversion-System.ps",
+      "bytes": 4693,
+      "sha256": "22f8479c43902c0a21420fe19eec6944540f447f2b43b62e1c5f88456fc75675",
+      "lines": 137,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "hybrid_trend_reversion",
+      "role": "SIGNAL",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Blends trend filter with extreme mean-reversion trigger.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "FS02_FS04_COMPARISON"
+    },
+    {
+      "name": "10-Z-Trend-Bands.ps",
+      "bytes": 8717,
+      "sha256": "5b35d31354dff5201d0b0f15ec3f71f7f83cd5dbee86db085386dabe4b6e0854",
+      "lines": 240,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "zscore_trend_bands",
+      "role": "SIGNAL_OR_BANDS",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Trend-conditioned Z-score breakout/reversion bands.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "Q40-PINE-HAZARD-REV-P1"
+    },
+    {
+      "name": "11-Z-Score-Flow.ps",
+      "bytes": 6886,
+      "sha256": "bab764495d0d887cb79dae1fa11cbf512627f5a49a3836393ad9d7219658edae",
+      "lines": 185,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "zscore_flow_oscillator",
+      "role": "SIGNAL",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Z-scored smoothed price/volume flow oscillator.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "FLOW_PROXY_CATALOG"
+    },
+    {
+      "name": "12-Liquidity-Structure-Order-Flow_LIQ_RC2.ps",
+      "bytes": 71456,
+      "sha256": "683b7cffa33c24b1fee425461a8d55a45d0d1f7bde0897007fb09bc7eecc6a2f",
+      "lines": 1198,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [
+        "import TradingView/ta/10 as tvta"
+      ],
+      "family": "ltf_volume_and_oi_proxy_zones",
+      "role": "ORDER_FLOW_PROXY_WARNING",
+      "causal_status": "PROXY_ONLY_AND_LTF_HIST_REALTIME_ASYMMETRY",
+      "math_equivalence": "Uses request.security_lower_tf candle-direction volume/OI proxy to label 'order flow' zones; not true L2/L3 MBP OFI.",
+      "repaint_hazards": [
+        "Candle-sign volume is an M0 bar proxy, not signed exchange trades or L2 order book events.",
+        "Historical LTF array stride vs realtime intrabar updates can diverge across barstate.isrealtime."
+      ],
+      "ablation_group": "Q40-PINE-FLOW-PROXY-VS-REAL-P1"
+    },
+    {
+      "name": "13-Supply-Demand-Cumulative-Volume-Delta-Flow.ps",
+      "bytes": 11339,
+      "sha256": "bd4c2a8de6de0690fecb854203e719337548e9ef06232bee2044f5c65162ec86",
+      "lines": 278,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "candle_sign_cvd_zones",
+      "role": "ORDER_FLOW_PROXY",
+      "causal_status": "CAUSAL_BAR_CLOSE_BUT_CANDLE_PROXY",
+      "math_equivalence": "Breakout candle body >= momMult*ATR(14); zone CVD computed from close>open ? volume : close<open ? -volume : 0 (pure OHLCV sign proxy, zero tick/taker data).",
+      "repaint_hazards": [
+        "Polylines redraw dynamically on historical bars back to zone birth; candle-sign delta != true taker CVD."
+      ],
+      "ablation_group": "Q40-PINE-FLOW-PROXY-VS-REAL-P1"
+    },
+    {
+      "name": "14-Dynamic-Z-Score-Divergence.ps",
+      "bytes": 19052,
+      "sha256": "1f30cecf40fcb8558eab7b862d8353fe73f4135e5b16bb23d9eb3ea44c9edd04",
+      "lines": 510,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "zscore_pivot_divergence",
+      "role": "NON_CAUSAL_VISUAL_WARNING",
+      "causal_status": "REPAINT_RISK_PIVOT_BACKDATE",
+      "math_equivalence": "ta.pivotlow / ta.pivothigh on dynamic Z-score line.",
+      "repaint_hazards": [
+        "Pivot detection lags by lookbackRight bars; visual markers are backdated to pivot bar."
+      ],
+      "ablation_group": "EXCLUDED_WITHOUT_LOOKBACK_RIGHT_SHIFT"
+    },
+    {
+      "name": "15-Volume-Weighted-Bands.ps",
+      "bytes": 10132,
+      "sha256": "862dad514099a43a34b3677961abb6d53b15794d93992711d3f39ea3bef4bda8",
+      "lines": 257,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "vwap_band_deviation",
+      "role": "SIGNAL_OR_BANDS",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "24-bar volume-weighted moving average +/- 1.0*ATR smoothed bands.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "FS05_FS06_BASELINE"
+    },
+    {
+      "name": "16-CVD-Profiles-.ps",
+      "bytes": 24699,
+      "sha256": "e1cad21d932448a59e72759b33186b19410fc96d760301624e48c98b8e1f7b21",
+      "lines": 643,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "ltf_cvd_profile",
+      "role": "ORDER_FLOW_PROXY_WARNING",
+      "causal_status": "LOOKAHEAD_ON_DAY_BOUNDARY_AND_CANDLE_PROXY",
+      "math_equivalence": "Aggregates lower-timeframe candle-direction volume into price buckets; uses request.security('1D', [last_bar_time, time_close], lookahead=barmerge.lookahead_on) for daily session anchors.",
+      "repaint_hazards": [
+        "Explicit lookahead = barmerge.lookahead_on on 1D [last_bar_time, time_close]!",
+        "Uses LTF bar direction rather than true trade aggressor flags."
+      ],
+      "ablation_group": "Q40-PINE-FLOW-PROXY-VS-REAL-P1"
+    },
+    {
+      "name": "17-Volatility-Weighted-Cloud.ps",
+      "bytes": 5580,
+      "sha256": "57c81aa4a6b2c7dcc2227041c1e20388611a434e980996e2977bc889d00aea54",
+      "lines": 129,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "volatility_weighted_ma_cloud",
+      "role": "REGIME_FILTER",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Volatility-weighted moving average cloud.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "VOLATILITY_OVERLAY"
+    },
+    {
+      "name": "18-Dynamic-Z-Score-Deviation.ps",
+      "bytes": 7886,
+      "sha256": "d3e31d9ceed46bff3cfd7513534e1a6b7b65b0a197690d488bf906f7a14a1062",
+      "lines": 211,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "zscore_deviation_reversion",
+      "role": "SIGNAL",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "ALMA+ZLMA combo MA + RSI(14) Z-score deviation (|z_price|>2.0, |z_rsi|>threshold, confirmation close > close[1]).",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "Q40-PINE-HAZARD-REV-P1"
+    },
+    {
+      "name": "19-Time-Based-Reversion.ps",
+      "bytes": 14841,
+      "sha256": "44129950ac801be19c95fa4b284e9ad272df5322074399ee17085658d2ef578d",
+      "lines": 300,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "duration_hazard_reversion",
+      "role": "SIGNAL",
+      "causal_status": "CAUSAL_BAR_CLOSE",
+      "math_equivalence": "Counts consecutive bars close > MA(50) (streakUp) and close < MA(50) (streakDown); compares to rolling SMA(streak + 1, 50). Extreme hazard when streak > 2.0 * streakAvg; Safe Uptrend/Downtrend transition when returning to neutral.",
+      "repaint_hazards": [
+        "None on bar close."
+      ],
+      "ablation_group": "Q40-PINE-HAZARD-REV-P1"
+    },
+    {
+      "name": "20-ML-Kernel-Regression.ps",
+      "bytes": 17951,
+      "sha256": "4743325066ef989bf7d511ca9caca21ae39c09bf42b5af06d6871341812ad1d9",
+      "lines": 499,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "causal_nadaraya_watson_kernel",
+      "role": "SMOOTHER_AND_BREAKOUT_BANDS",
+      "causal_status": "CAUSAL_BACKWARD_SMOOTHER_NOT_FORECAST",
+      "math_equivalence": "Backward-only Gaussian Nadaraya-Watson smoother sum_{i=0}^{L-1} exp(-i^2/(2h^2))*close[i] / sum K(i) with adaptive ATR bandwidth, EMA residual bands, and state hysteresis. Smooths past closes rather than forecasting future returns.",
+      "repaint_hazards": [
+        "barstate.isconfirmed guards state; strictly causal backward kernel (not centered non-causal Watson!)."
+      ],
+      "ablation_group": "Q40-PINE-MEMORY-KERNEL-ABLATION-P1"
+    },
+    {
+      "name": "21-Open-Interest-Footprint.ps",
+      "bytes": 21344,
+      "sha256": "844e76c40926559285bd309b2552f786527e0055847382be3ba255260bab3ff3",
+      "lines": 544,
+      "pine_version": "//@version=6",
+      "is_indicator_only": true,
+      "imports": [],
+      "family": "ltf_oi_delta_footprint",
+      "role": "ORDER_FLOW_PROXY_WARNING",
+      "causal_status": "NON_IDENTIFIED_OI_DIRECTION_AND_NESTED_SECURITY",
+      "math_equivalence": "Requests lower-timeframe OI change and assigns direction from candle close-close[1]; OI delta cannot identify buyer vs seller aggressor or open-vs-close mix without trader-level books.",
+      "repaint_hazards": [
+        "Nested request.security inside request.security_lower_tf.",
+        "OI change signed by price move is not causal order flow."
+      ],
+      "ablation_group": "FLOW_PROXY_CATALOG"
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "schema": "qfos-v031-data-quality-and-capability-receipt/v1",
+  "generated_at_utc": "2026-12-18T12:16:52.291634+00:00",
+  "capability_classification": {
+    "M3_INCREMENTAL_MBP_EVENTS": [
+      {
+        "id": "Q21_FROZEN_M3_ARCHIVE_BTCUSDT",
+        "batches": 2964,
+        "span_utc": [
+          "2026-08-16T17:40:45Z",
+          "2026-12-12T07:54:53Z"
+        ],
+        "clock": "causal_1s_received_at_ms_bin",
+        "pin_sha256": "c53e856fbb7744670bbec99c99cdae03a2d547eef8371fa1ed1f1433c511ee59"
+      },
+      {
+        "id": "V031_LIVE_DUAL_M3_CAPTURE",
+        "symbols": [
+          "BTCUSDT",
+          "ETHUSDT"
+        ],
+        "duration_sec": 90,
+        "raw_sha256": "707a83979a72a546a389496ad1eec494189436f25b70d86715c46174c9c37016",
+        "btc_depth_updates": 863,
+        "eth_depth_updates": 856,
+        "btc_rx_minus_event_p50_ms": 1906,
+        "eth_rx_minus_event_p50_ms": 1906
+      }
+    ],
+    "M2_MULTI_LEVEL_SNAPSHOTS": {
+      "id": "BINANCE_VISION_BOOKDEPTH_SAMPLED_66D_2025_2026",
+      "dates_count": 66,
+      "bands": [
+        "\u00b10.2%",
+        "\u00b11.0%",
+        "\u00b12.0%",
+        "\u00b13.0%",
+        "\u00b14.0%",
+        "\u00b15.0%"
+      ],
+      "summary": {
+        "BTCUSDT": {
+          "snapshots_total": 183602,
+          "by_period": {
+            "2025": {
+              "n_snapshots": 94881,
+              "bid_02pct_usd": {
+                "p05": null,
+                "p50": null,
+                "mean": null
+              },
+              "ask_02pct_usd": {
+                "p05": null,
+                "p50": null,
+                "mean": null
+              },
+              "bid_1pct_usd": {
+                "p05": 2142547.0931,
+                "p50": 207867213.7052,
+                "mean": 224238487.20443746
+              },
+              "ask_1pct_usd": {
+                "p05": 124995060.946,
+                "p50": 196061505.3981,
+                "mean": 230529208.78808188
+              },
+              "bid_5pct_usd": {
+                "p05": 347861232.597,
+                "p50": 680343654.1164
+              },
+              "ask_5pct_usd": {
+                "p05": 348483300.2015,
+                "p50": 574024499.5505
+              },
+              "min_side_02pct_usd": {
+                "p05": null,
+                "p50": null,
+                "mean": null
+              },
+              "min_side_1pct_usd": {
+                "p05": 2142547.0931,
+                "p50": 169938947.5362,
+                "mean": 176007106.85287672
+              }
+            },
+            "2026": {
+              "n_snapshots": 88721,
+              "bid_02pct_usd": {
+                "p05": 23989964.38437,
+                "p50": 45198681.5665,
+                "mean": 63362919.39661094
+              },
+              "ask_02pct_usd": {
+                "p05": 924670.3609,
+                "p50": 43742321.4806,
+                "mean": 43378246.940428525
+              },
+              "bid_1pct_usd": {
+                "p05": 122319757.5804,
+                "p50": 194337531.0055,
+                "mean": 211215056.95478064
+              },
+              "ask_1pct_usd": {
+                "p05": 7076035.6284,
+                "p50": 175868917.3991,
+                "mean": 174856131.99610484
+              },
+              "bid_5pct_usd": {
+                "p05": 412228540.7267,
+                "p50": 673566685.416
+              },
+              "ask_5pct_usd": {
+                "p05": 428492354.3162,
+                "p50": 571103560.0794
+              },
+              "min_side_02pct_usd": {
+                "p05": 721574.7079,
+                "p50": 39697977.3057,
+                "mean": 36813574.349282436
+              },
+              "min_side_1pct_usd": {
+                "p05": 7076035.6284,
+                "p50": 162028525.2755,
+                "mean": 154127296.32351264
+              }
+            },
+            "all": {
+              "n_snapshots": 183602,
+              "bid_02pct_usd": {
+                "p05": 23989964.38437,
+                "p50": 45198681.5665,
+                "mean": 63362919.39661094
+              },
+              "ask_02pct_usd": {
+                "p05": 924670.3609,
+                "p50": 43742321.4806,
+                "mean": 43378246.940428525
+              },
+              "bid_1pct_usd": {
+                "p05": 117029319.02187,
+                "p50": 198842152.2137,
+                "mean": 217945245.5448706
+              },
+              "ask_1pct_usd": {
+                "p05": 109657346.1403,
+                "p50": 185615159.05525,
+                "mean": 203626609.43698007
+              },
+              "bid_5pct_usd": {
+                "p05": 378701579.092655,
+                "p50": 676068740.6315999
+              },
+              "ask_5pct_usd": {
+                "p05": 373538582.05238503,
+                "p50": 572202793.39905
+              },
+              "min_side_02pct_usd": {
+                "p05": 721574.7079,
+                "p50": 39697977.3057,
+                "mean": 36813574.349282436
+              },
+              "min_side_1pct_usd": {
+                "p05": 2142547.0931,
+                "p50": 164615350.7442,
+                "mean": 165434244.5203547
+              }
+            }
+          }
+        },
+        "ETHUSDT": {
+          "snapshots_total": 183602,
+          "by_period": {
+            "2025": {
+              "n_snapshots": 94881,
+              "bid_02pct_usd": {
+                "p05": null,
+                "p50": null,
+                "mean": null
+              },
+              "ask_02pct_usd": {
+                "p05": null,
+                "p50": null,
+                "mean": null
+              },
+              "bid_1pct_usd": {
+                "p05": 419382.95975,
+                "p50": 78587187.78413,
+                "mean": 76610574.30365281
+              },
+              "ask_1pct_usd": {
+                "p05": 53373895.06476,
+                "p50": 119354003.53288,
+                "mean": 162098333.23201808
+              },
+              "bid_5pct_usd": {
+                "p05": 419382.95975,
+                "p50": 256516719.11833
+              },
+              "ask_5pct_usd": {
+                "p05": 173506748.0881,
+                "p50": 321308739.28042
+              },
+              "min_side_02pct_usd": {
+                "p05": null,
+                "p50": null,
+                "mean": null
+              },
+              "min_side_1pct_usd": {
+                "p05": 419382.95975,
+                "p50": 70013151.24584,
+                "mean": 62495122.863889076
+              }
+            },
+            "2026": {
+              "n_snapshots": 88721,
+              "bid_02pct_usd": {
+                "p05": 10231132.707834998,
+                "p50": 22008389.70628,
+                "mean": 36986067.63494291
+              },
+              "ask_02pct_usd": {
+                "p05": 236992.49989,
+                "p50": 20209461.25322,
+                "mean": 19352760.432414465
+              },
+              "bid_1pct_usd": {
+                "p05": 54523968.17547,
+                "p50": 89812664.95569,
+                "mean": 105805472.14816357
+              },
+              "ask_1pct_usd": {
+                "p05": 263951.95988,
+                "p50": 82725234.34152,
+                "mean": 77167328.90970246
+              },
+              "bid_5pct_usd": {
+                "p05": 227125486.51666,
+                "p50": 343395874.65496
+              },
+              "ask_5pct_usd": {
+                "p05": 227243310.96973,
+                "p50": 302756753.44391
+              },
+              "min_side_02pct_usd": {
+                "p05": 236992.49989,
+                "p50": 18226397.23151,
+                "mean": 17264043.541298065
+              },
+              "min_side_1pct_usd": {
+                "p05": 263951.95988,
+                "p50": 77665170.89082,
+                "mean": 70927945.0314661
+              }
+            },
+            "all": {
+              "n_snapshots": 183602,
+              "bid_02pct_usd": {
+                "p05": 10231132.707834998,
+                "p50": 22008389.70628,
+                "mean": 36986067.63494291
+              },
+              "ask_02pct_usd": {
+                "p05": 236992.49989,
+                "p50": 20209461.25322,
+                "mean": 19352760.432414465
+              },
+              "bid_1pct_usd": {
+                "p05": 419382.95975,
+                "p50": 86918045.50633499,
+                "mean": 90718266.65810885
+              },
+              "ask_1pct_usd": {
+                "p05": 40823529.684596,
+                "p50": 92895993.5151,
+                "mean": 121057584.03277099
+              },
+              "bid_5pct_usd": {
+                "p05": 419382.95975,
+                "p50": 322592651.41283
+              },
+              "ask_5pct_usd": {
+                "p05": 190026772.57031652,
+                "p50": 308500431.87034
+              },
+              "min_side_02pct_usd": {
+                "p05": 236992.49989,
+                "p50": 18226397.23151,
+                "mean": 17264043.541298065
+              },
+              "min_side_1pct_usd": {
+                "p05": 419382.95975,
+                "p50": 75781545.9965,
+                "mean": 66570069.84447534
+              }
+            }
+          }
+        }
+      }
+    },
+    "M0_TRADES_BARS": [
+      "2023-2026 Binance Spot/Perp/Mark/Index/Premium 1h & Perp 15m klines",
+      "2023-2026 Binance 8h Funding settlement ledger",
+      "2023-2026 Deribit BTC & ETH DVOL 1h",
+      "2025-2026 Sampled 5m Binance USD-M Metrics (OI & Taker Long/Short Vol Ratio)",
+      "Local TradingView export futures proxies (CME/COMEX/NYMEX)"
+    ],
+    "DATA_BLOCKED": {
+      "binance_vision_bookticker_2025_2026": "HTTP_404_UNAVAILABLE_ARCHIVES_STOPPED_2023_05",
+      "dukascopy_cfd_fx_bi5": [
+        {
+          "symbol": "USDJPY",
+          "url": "https://datafeed.dukascopy.com/datafeed/USDJPY/2025/09/15/03h_ticks.bi5",
+          "http_status": null,
+          "bytes": 0,
+          "status": "DATA_BLOCKED_NETWORK_ReadTimeout",
+          "error": "HTTPSConnectionPool(host='datafeed.dukascopy.com', port=443): Read timed out. (read timeout=8)"
+        },
+        {
+          "symbol": "USATECHIDXUSD",
+          "url": "https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/2025/09/15/15h_ticks.bi5",
+          "http_status": null,
+          "bytes": 0,
+          "status": "DATA_BLOCKED_NETWORK_ReadTimeout",
+          "error": "HTTPSConnectionPool(host='datafeed.dukascopy.com', port=443): Read timed out. (read timeout=8)"
+        },
+        {
+          "symbol": "DEUIDXEUR",
+          "url": "https://datafeed.dukascopy.com/datafeed/DEUIDXEUR/2025/09/15/09h_ticks.bi5",
+          "http_status": 503,
+          "bytes": 107,
+          "status": "DATA_BLOCKED_HTTP_503"
+        }
+      ]
+    }
+  },
+  "series_integrity_audits": {
+    "BTCUSDT_spot_1h": {
+      "rows": 34727,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 1,
+      "total_missing_bars": 1,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "BTCUSDT_perp_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "BTCUSDT_mark_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "BTCUSDT_index_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "BTCUSDT_prem_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "BTCUSDT_perp_15m": {
+      "rows": 138912,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:45:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 900000ms (close_time + 1ms)"
+    },
+    "BTCUSDT_funding": {
+      "rows": 4341,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T16:00:00+00:00",
+      "duplicates": 0,
+      "max_settlement_clock_skew_ms": 29,
+      "non_8h_gaps": 0,
+      "mean_rate_bp": 0.649305689933195,
+      "min_rate_bp": -1.5177999999999998,
+      "max_rate_bp": 8.8148,
+      "event_vs_available_rule": "exact settlement timestamp round(fundingTime/1h)*1h; position open at T_f+ms is NOT settled on T_f"
+    },
+    "ETHUSDT_spot_1h": {
+      "rows": 34727,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 1,
+      "total_missing_bars": 1,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "ETHUSDT_perp_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "ETHUSDT_mark_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "ETHUSDT_index_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "ETHUSDT_prem_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "ETHUSDT_perp_15m": {
+      "rows": 138912,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T23:45:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 0,
+      "total_missing_bars": 0,
+      "event_vs_available_rule": "bar_open_ms + 900000ms (close_time + 1ms)"
+    },
+    "ETHUSDT_funding": {
+      "rows": 4341,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-17T16:00:00+00:00",
+      "duplicates": 0,
+      "max_settlement_clock_skew_ms": 29,
+      "non_8h_gaps": 0,
+      "mean_rate_bp": 0.652675397373877,
+      "min_rate_bp": -3.6526,
+      "max_rate_bp": 10.1724,
+      "event_vs_available_rule": "exact settlement timestamp round(fundingTime/1h)*1h; position open at T_f+ms is NOT settled on T_f"
+    },
+    "BTC_deribit_dvol_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-18T00:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 1,
+      "total_missing_bars": 1,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    },
+    "ETH_deribit_dvol_1h": {
+      "rows": 34728,
+      "first_utc": "2023-01-01T00:00:00+00:00",
+      "last_utc": "2026-12-18T00:00:00+00:00",
+      "duplicates": 0,
+      "non_monotonic": 0,
+      "missing_bar_intervals": 1,
+      "total_missing_bars": 1,
+      "event_vs_available_rule": "bar_open_ms + 3600000ms (close_time + 1ms)"
+    }
+  },
+  "sampled_metrics_5m_summary": {
+    "BTCUSDT": {
+      "rows": 19008,
+      "first_ts": "2025-01-15 00:25:00",
+      "last_ts": "2026-11-25 23:05:00",
+      "mean_taker_ls_vol_ratio": 1.116615567813552,
+      "p05_taker_ls_vol_ratio": 0.41462390000000005,
+      "p95_taker_ls_vol_ratio": 2.2572083499999995,
+      "mean_oi_usd": 8363523364.0962305,
+      "p05_oi_usd": 5992148826.963637
+    },
+    "ETHUSDT": {
+      "rows": 19008,
+      "first_ts": "2025-01-15 04:20:00",
+      "last_ts": "2026-11-25 21:50:00",
+      "mean_taker_ls_vol_ratio": 1.0874149841645624,
+      "p05_taker_ls_vol_ratio": 0.4717225500000001,
+      "p95_taker_ls_vol_ratio": 2.0455165999999965,
+      "mean_oi_usd": 5930390886.844697,
+      "p05_oi_usd": 3592806999.085619
+    }
+  },
+  "local_data_lake_and_external_probes": {
+    "local_lake_c8_manifest": {
+      "path": "QFOS_Research_v0.18/datasets/C8/manifest.json",
+      "sha256": "4f1e4e0d334abd987ae77e1367337c7ea4e8fe8cebd1e9c07db16a51a4f695f0",
+      "lake_id": "d91b37338ad80765e6021dd950f53f41efbbb829e11d2e8b6cfa747677fe5be9",
+      "row_count": 44248,
+      "symbols_count": 8,
+      "records_count": 20
+    },
+    "local_lake_f0_15m_v2": {
+      "path": "qfos_alpha_research_lab/automation/foundation/F0_BTC_SPOT_PERP_15M_V2/foundation.csv.gz",
+      "rows": 160603,
+      "first_open_utc": "2022-01-01T00:00:00+00:00",
+      "last_open_utc": "2026-07-31T23:45:00+00:00",
+      "sample_available_minus_open_ms_min_max": [
+        900000,
+        900000
+      ]
+    },
+    "local_lake_f2_tar_sample": {
+      "path": ".qfos_v019_work/private_evidence/f2_input_stream.tar",
+      "observed_at_utc": "2026-12-12T04:35:47.250611Z",
+      "asset_sha256": "a387f05e20a236890c354c282f3297a7784cb6fa7365c837d77df6f2fcd00ba2",
+      "sha256_verified": true,
+      "rows": 8,
+      "venues": [
+        "BINANCE",
+        "BYBIT",
+        "OKX"
+      ],
+      "cross_venue_close_spread_bp_mean": 0.7905347639808324
+    },
+    "lab_state_snapshots": {
+      "m3_catalog": {
+        "observed_at_utc": "2026-11-04T09:31:31.532477Z",
+        "manifest_count": 1924,
+        "research_eligible_manifest_count": 1905
+      },
+      "f2_foundation_readiness": {
+        "observed_at_utc": "2026-11-03T23:02:40.599119Z",
+        "accepted_manifest_count": 7048,
+        "total_history_unique_exact_aligned_bars": 6142,
+        "unique_exact_aligned_bars": 672
+      }
+    },
+    "r2_read_only_env_status": "OFFLINE_ENV_NOT_CONFIGURED_LOCAL_Q21_FROZEN_ARCHIVE_USED",
+    "external_archive_probes_tardis_cftc": [
+      {
+        "id": "TARDIS_L2_FIRST_OF_MONTH_SAMPLE",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/incremental_book_L2/2025/09/01/BTCUSDT.csv.gz",
+        "http_status": null,
+        "status": "PROBE_BLOCKED_ReadTimeout",
+        "error": "HTTPSConnectionPool(host='datasets.tardis.dev', port=443): Read timed out. (read timeout=8)",
+        "caveat": "FIRST_OF_MONTH_SAMPLE_BIASED_NOT_CONTINUOUS_OOS"
+      },
+      {
+        "id": "CFTC_COT_HISTORICAL_COMPRESSED",
+        "url": "https://www.cftc.gov/files/dea/history/deafut2025.zip",
+        "http_status": 404,
+        "content_length": null,
+        "status": "HTTP_404",
+        "caveat": "WEEKLY_FRIDAY_1530_ET_RELEASE_LAG_VS_TUESDAY_CUTOFF"
+      }
+    ]
+  }
+}

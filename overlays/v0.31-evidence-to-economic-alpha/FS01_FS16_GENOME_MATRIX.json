@@ -1,0 +1,101 @@
+{
+  "schema": "qfos-v031-fs01-fs16-genome-matrix/v1",
+  "strategies": [
+    {
+      "id": "FS01",
+      "name": "5m ORB Continuation",
+      "status": "TESTED_FUTURES_PROXY_SMALL_N",
+      "asset": "NQ1!/ES1!"
+    },
+    {
+      "id": "FS02",
+      "name": "5m Failed-ORB Reversion",
+      "status": "TESTED_FUTURES_PROXY_SMALL_N",
+      "asset": "NQ1!/ES1!"
+    },
+    {
+      "id": "FS03",
+      "name": "Gao et al. Intraday Momentum",
+      "status": "TESTED_FUTURES_PROXY_SMALL_N",
+      "asset": "NQ1!/ES1!"
+    },
+    {
+      "id": "FS04",
+      "name": "1h Shock + Liquidity Recovery",
+      "status": "TESTED_BINANCE_2023_2026_IN_PINE_NOVEL",
+      "asset": "BTCUSDT/ETHUSDT"
+    },
+    {
+      "id": "FS05",
+      "name": "Session VWAP Slope Continuation",
+      "status": "TESTED_FUTURES_PROXY_SMALL_N",
+      "asset": "NQ1!/ES1!"
+    },
+    {
+      "id": "FS06",
+      "name": "Session VWAP Deviation Reversion",
+      "status": "TESTED_FUTURES_PROXY_SMALL_N",
+      "asset": "NQ1!/ES1!"
+    },
+    {
+      "id": "FS07",
+      "name": "Trend Pullback Re-alignment",
+      "status": "TESTED_IN_PINE_MEMORY_KERNEL_ABLATION",
+      "asset": "BTCUSDT/ETHUSDT"
+    },
+    {
+      "id": "FS08",
+      "name": "Vol Compression Range Breakout",
+      "status": "TESTED_BINANCE_2023_2026_IN_PINE_NOVEL",
+      "asset": "BTCUSDT/ETHUSDT"
+    },
+    {
+      "id": "FS09",
+      "name": "L2 Book Depletion & Recovery",
+      "status": "TESTED_ON_Q21_M3_ARCHIVE",
+      "asset": "BTCUSDT"
+    },
+    {
+      "id": "FS10",
+      "name": "60d-Beta Residual Pairs Reversion",
+      "status": "TESTED_TWO_LEG_2_5YR_PROXY",
+      "asset": "GC1!/SI1!"
+    },
+    {
+      "id": "FS11",
+      "name": "T28 Frozen Core Reference",
+      "status": "PRESERVED_FROZEN_REFERENCE",
+      "asset": "C8"
+    },
+    {
+      "id": "FS12",
+      "name": "WTI EIA Surprise Event",
+      "status": "DATA_BLOCKED_NO_PIT_EIA_CONSENSUS",
+      "asset": "CL"
+    },
+    {
+      "id": "FS13",
+      "name": "IBS US100 (Original CFD Blocked -> NQ1! Proxy)",
+      "status": "ORIGINAL_DATA_BLOCKED_PROXY_TESTED",
+      "asset": "USATECHIDXUSD->NQ1!"
+    },
+    {
+      "id": "FS14",
+      "name": "Turnaround Tuesday DE40",
+      "status": "DATA_BLOCKED_DUKASCOPY_PROBE_FAILED",
+      "asset": "DEUIDXEUR"
+    },
+    {
+      "id": "FS15",
+      "name": "USD/JPY 03-06 Range OCO",
+      "status": "DATA_BLOCKED_DUKASCOPY_PROBE_FAILED",
+      "asset": "USDJPY"
+    },
+    {
+      "id": "FS16",
+      "name": "Friday Range Monday Short (NQ1! Proxy)",
+      "status": "ORIGINAL_DATA_BLOCKED_PROXY_TESTED",
+      "asset": "US100->NQ1!"
+    }
+  ]
+}

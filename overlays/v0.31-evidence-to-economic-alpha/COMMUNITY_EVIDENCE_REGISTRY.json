@@ -1,0 +1,79 @@
+{
+  "schema": "qfos-community-evidence-registry/v1",
+  "accessed_at_utc": "2026-12-18T07:20:00Z",
+  "policy": "Community threads, open-source engines, and vendor templates are cataloged for hypothesis discovery, engineering pitfalls, and OOS failure evidence. Social equity-curve images or vendor marketing claims are NEVER accepted as alpha proof.",
+  "entries": [
+    {
+      "source_uid": "COM-B-01",
+      "tier": "B",
+      "platform": "QuantConnect Forum",
+      "title": "Opening Range Breakout on Nasdaq 100 Futures — Pre-registered, Replicated with Real Orders, Failed Out-of-Sample",
+      "url": "https://www.quantconnect.com/forum/discussion/21814/opening-range-breakout-on-nasdaq-100-futures-pre-registered-replicated-with-real-orders-failed-out-of-sample/",
+      "exact_claim": "51 variants tuned on 2020-2026 showed ~16.8% in-sample return on NQ/MNQ ORB with volume filter, but failed completely (-4.0%) on untouched locked 2015-2019 out-of-sample period.",
+      "duplicate_lineage": "Derived from Zarattini & Aziz (2023) ORB literature",
+      "linked_qfos_uid": "FS01_FS02_ORB_PROXY",
+      "positive_evidence": "Transparent pre-registration and real-order replication design.",
+      "negative_evidence": "Direct empirical OOS failure on Nasdaq 100 futures ORB."
+    },
+    {
+      "source_uid": "COM-B-02",
+      "tier": "B",
+      "platform": "QuantConnect Research",
+      "title": "Opening Range Breakout for Stocks in Play (#18444) & Dual Thrust (#15258)",
+      "url": "https://www.quantconnect.com/research/18444/opening-range-breakout-for-stocks-in-play/p1",
+      "exact_claim": "ORB works selectively on idiosyncratic 'stocks in play' with abnormal relative volume; Dual Thrust uses prior H/L/C range breakout bands.",
+      "duplicate_lineage": "Zarattini/Aziz equity ORB; classic Dual Thrust",
+      "linked_qfos_uid": "FS01_FS08",
+      "positive_evidence": "Relative-volume conditioning separates idiosyncratic catalysts from index noise (paralleling v0.29 idiosyncratic BTC/ETH volume hypothesis).",
+      "negative_evidence": "Requires single-stock catalyst universe and intraday margin/slippage discipline."
+    },
+    {
+      "source_uid": "COM-D-03",
+      "tier": "D",
+      "platform": "Reddit r/algotrading",
+      "title": "Backtest results for the Opening Range Breakout (1j9pxsr) & Aggressive Entries Update (1po7w8e)",
+      "url": "https://www.reddit.com/r/algotrading/comments/1j9pxsr/backtest_results_for_the_opening_range_breakout/",
+      "exact_claim": "15m NY ORB with 1.5R TP and morning-only cutoff improved historical metrics, while immediate entries increased both gross return and drawdowns with sharp 2016-2020 vs 2022-2026 regime divergence.",
+      "duplicate_lineage": "Independent retail futures ORB experimentation",
+      "linked_qfos_uid": "FS01_FS02",
+      "positive_evidence": "Highlights intraday time-window sensitivity and regime instability.",
+      "negative_evidence": "No audited slippage/tick-level fill verification; forum self-report only."
+    },
+    {
+      "source_uid": "COM-B-04",
+      "tier": "B",
+      "platform": "GitHub / Engineering Docs",
+      "title": "HftBacktest (nkaz001), Hummingbot, and Freqtrade Lookahead Analysis",
+      "url": "https://github.com/nkaz001/hftbacktest",
+      "exact_claim": "HftBacktest models L3/MBO queue position and feed/order latency; Freqtrade lookahead-analysis detects dataframe shift leakage and startup candle bias; Hummingbot implements inventory-skewed MM.",
+      "duplicate_lineage": "Open-source execution engineering references",
+      "linked_qfos_uid": "P0_CAUSALITY_AND_M3_MM_BOUND",
+      "positive_evidence": "Confirms QFOS v0.31 separation between M3 MBP upper bounds and true M4 MBO queue simulation.",
+      "negative_evidence": "Library/methodology references only; not trading alpha."
+    },
+    {
+      "source_uid": "COM-C-05",
+      "tier": "C",
+      "platform": "AlgoTradingHub & QuantStack / Ludwig J. Marx Audit Lineage",
+      "title": "AlgoTradingHub Templates (FS13-16 Specs) vs Ludwig J. Marx wp01 vs QuantStack NQ-Stack",
+      "url": "https://algotradinghub.io/docs/templates",
+      "exact_claim": "AlgoTradingHub documents FS13 IBS, FS14 Turnaround Tuesday, FS15 USDJPY 03-06 OCO, FS16 Friday Range Monday Short; v0.29 FRONTIER_AUDIT_KO separated QuantStack vendor marketing from Ludwig J. Marx's reproducible CSVs.",
+      "duplicate_lineage": "Preserved from v0.29/v0.30 registry without merging vendor claims",
+      "linked_qfos_uid": "FS13_TO_FS16",
+      "positive_evidence": "Exact parameter specifications allow causal adapter reconstruction.",
+      "negative_evidence": "Vendor win-rate/PF screenshots rejected as unverified; original Dukascopy CFD/FX ticks blocked (HTTP 503/timeout)."
+    },
+    {
+      "source_uid": "COM-D-06",
+      "tier": "D",
+      "platform": "Instagram / Social Media Quant Marketing",
+      "title": "Public Quant / Auto-trading Equity Curve & Indicator Reels Claims",
+      "url": "N/A_NO_VERIFIED_PUBLIC_RAW_DATA_SOURCE",
+      "exact_claim": "Social posts frequently showcase high-win-rate Pine indicator overlays (e.g., pivot divergence, CVD/AI labels) without execution logs, spread, or OOS provenance.",
+      "duplicate_lineage": "Generic retail social marketing",
+      "linked_qfos_uid": "PINE_21_REPAINTING_AUDIT",
+      "positive_evidence": "Useful only to identify candidate indicator families (e.g., 21 user Pine files) for causal deconstruction.",
+      "negative_evidence": "Zero verifiable raw data or audited performance; explicitly excluded from alpha certification."
+    }
+  ]
+}

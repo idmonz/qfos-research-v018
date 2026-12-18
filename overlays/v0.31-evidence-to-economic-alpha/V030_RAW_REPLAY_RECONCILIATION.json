@@ -1,0 +1,551 @@
+{
+  "schema": "qfos-v031-raw-replay-reconciliation/v1",
+  "preflight": {
+    "passed": true,
+    "stackSha256": "c3db53b6f5118e49713f73c312dce81c07e7a3436514cfde5f4472038ee7eb24",
+    "totalPagesChecked": 150,
+    "exactHashMatches": 148,
+    "driftPages": [
+      {
+        "kind": "aggregateTrades",
+        "index": 6,
+        "symbol": "BTCUSDT",
+        "t": 1797379200000,
+        "end": 1797379500000,
+        "stop": "end covered",
+        "expectedStop": "end covered",
+        "count": 13319,
+        "expectedCount": 13319,
+        "exactMatch": false,
+        "sha256": "fac5ba9ac0f8594ca730248e460e6a3846dd7a3f1d80982607baf7e43e5fcd07",
+        "expectedSha256": "5e5ec1046fce6f2f9b19369ca30bebaddc8434586383a67cfddbb3812a9ca441"
+      },
+      {
+        "kind": "aggregateTrades",
+        "index": 7,
+        "symbol": "ETHUSDT",
+        "t": 1797379200000,
+        "end": 1797379500000,
+        "stop": "end covered",
+        "expectedStop": "end covered",
+        "count": 8082,
+        "expectedCount": 8082,
+        "exactMatch": false,
+        "sha256": "cb7323bdf70c22d00bd2c241383f7cf11e03e050710ce980b08059d4436c921e",
+        "expectedSha256": "9f990549606e87f646d9534131506f4b2865a46c6b082088ee403745f9ef7d36"
+      }
+    ]
+  },
+  "v030_raw_to_output_parity": {
+    "session2025_maxAbsDiff": 0,
+    "session2026_maxAbsDiff": 0,
+    "ibs_maxAbsDiff": 0,
+    "ibs_exactJsonMatch": true,
+    "ml_maxAbsDiff": 7.105427357601002e-15,
+    "ml_exactJsonMatch": false,
+    "micro_maxAbsDiff": null,
+    "lead_maxAbsDiff": 0,
+    "portfolio_exactJsonMatch": true,
+    "portfolio_maxAbsDiff": 0
+  },
+  "v031_funding_boundary_and_micro_stress": {
+    "session_coverage": [
+      {
+        "symbol": "BTCUSDT",
+        "y": 2025,
+        "q": 8640,
+        "s": 2160,
+        "f": 270,
+        "days": 45,
+        "missingMarks": 0,
+        "entryBoundaries": 90,
+        "exitBoundaries": 25
+      },
+      {
+        "symbol": "BTCUSDT",
+        "y": 2026,
+        "q": 8640,
+        "s": 2160,
+        "f": 270,
+        "days": 44,
+        "missingMarks": 0,
+        "entryBoundaries": 88,
+        "exitBoundaries": 24
+      },
+      {
+        "symbol": "ETHUSDT",
+        "y": 2025,
+        "q": 8640,
+        "s": 2160,
+        "f": 270,
+        "days": 45,
+        "missingMarks": 0,
+        "entryBoundaries": 90,
+        "exitBoundaries": 25
+      },
+      {
+        "symbol": "ETHUSDT",
+        "y": 2026,
+        "q": 8640,
+        "s": 2160,
+        "f": 270,
+        "days": 44,
+        "missingMarks": 0,
+        "entryBoundaries": 88,
+        "exitBoundaries": 24
+      }
+    ],
+    "session_2026_eth_10_vs_12_boundary_stress": [
+      {
+        "symbol": "ETHUSDT",
+        "y": 2026,
+        "signal": "perp",
+        "mode": "hold2h",
+        "clock": 10,
+        "n": 17,
+        "grossPct": 8.945899296945592,
+        "fundInteriorPct": 0.0017196936942083098,
+        "entryBoundPct": 0,
+        "exitBoundPct": -0.001987458021192333,
+        "turn": 33.968909498320656,
+        "netPctInterior": [
+          8.9476189906398,
+          8.268240800673386,
+          7.249173515723767,
+          5.550728040807734,
+          2.153837090975669
+        ],
+        "netPctAdverseBound": [
+          8.930294594792858,
+          8.250916404826446,
+          7.231849119876826,
+          5.533403644960794,
+          2.1365126951287285
+        ],
+        "netPctFavorableBound": [
+          8.962955928465549,
+          8.283577738499135,
+          7.264510453549517,
+          5.5660649786334835,
+          2.169174028801418
+        ]
+      },
+      {
+        "symbol": "ETHUSDT",
+        "y": 2026,
+        "signal": "perp",
+        "mode": "hold2h",
+        "clock": 10.25,
+        "n": 17,
+        "grossPct": 6.9784182325377975,
+        "fundInteriorPct": 0.00006146077895637336,
+        "entryBoundPct": 0,
+        "exitBoundPct": 0,
+        "turn": 33.99524183349188,
+        "netPctInterior": [
+          6.978479693316754,
+          6.2985748566469155,
+          5.2787176016421595,
+          3.5789555099675656,
+          0.17943132661837752
+        ],
+        "netPctAdverseBound": [
+          6.978479693316754,
+          6.2985748566469155,
+          5.2787176016421595,
+          3.5789555099675656,
+          0.17943132661837752
+        ],
+        "netPctFavorableBound": [
+          6.978479693316754,
+          6.2985748566469155,
+          5.2787176016421595,
+          3.5789555099675656,
+          0.17943132661837752
+        ]
+      },
+      {
+        "symbol": "ETHUSDT",
+        "y": 2026,
+        "signal": "perp",
+        "mode": "hold2h",
+        "clock": 11,
+        "n": 17,
+        "grossPct": 2.5845905519389367,
+        "fundInteriorPct": -0.0020511599604293215,
+        "entryBoundPct": 0.0022794986006712333,
+        "exitBoundPct": 0,
+        "turn": 34.02081295408963,
+        "netPctInterior": [
+          2.582539391978507,
+          1.9021231328967148,
+          0.8814987442740257,
+          -0.8195419034304559,
+          -4.221623198839419
+        ],
+        "netPctAdverseBound": [
+          2.5658489519723737,
+          1.8854326928905814,
+          0.8648083042678923,
+          -0.8362323434365891,
+          -4.238313638845552
+        ],
+        "netPctFavorableBound": [
+          2.601509330585312,
+          1.9210930715035195,
+          0.9004686828808305,
+          -0.8005719648236511,
+          -4.202653260232614
+        ]
+      },
+      {
+        "symbol": "ETHUSDT",
+        "y": 2026,
+        "signal": "perp",
+        "mode": "hold2h",
+        "clock": 12,
+        "n": 17,
+        "grossPct": 3.5943447498767322,
+        "fundInteriorPct": 0,
+        "entryBoundPct": -0.0021213910067127053,
+        "exitBoundPct": 0,
+        "turn": 33.99033243167889,
+        "netPctInterior": [
+          3.5943447498767322,
+          2.9145381012431546,
+          1.894828128292788,
+          0.19531150670884373,
+          -3.2037217364590447
+        ],
+        "netPctAdverseBound": [
+          3.577150075689038,
+          2.8973434270554606,
+          1.8776334541050939,
+          0.17811683252114963,
+          -3.2209164106467387
+        ],
+        "netPctFavorableBound": [
+          3.6094180330577137,
+          2.9296113844241365,
+          1.9099014114737696,
+          0.21038478988982534,
+          -3.1886484532780632
+        ]
+      }
+    ],
+    "ibs_2026_eth_lag0_vs_lag1_boundary_stress": [
+      {
+        "s": "ETHUSDT",
+        "y": 2026,
+        "lag": 0,
+        "policy": "IBS",
+        "days": 350,
+        "n": 11,
+        "exposureFraction": 0.04297994269340974,
+        "grossPct": 27.235538264119196,
+        "turn": 22.27235538264119,
+        "fundInteriorPct": -0.13465455467579648,
+        "entryBoundaryPct": 0,
+        "exitBoundaryPct": 0,
+        "fundingMissingMarks": 0,
+        "verifiedInteriorNetPct": [
+          27.1008837094434,
+          26.655436601790576,
+          25.987265940311342,
+          24.873648171179283,
+          22.646412632915165
+        ],
+        "verifiedAdverseBoundNetPct": [
+          27.1008837094434,
+          26.655436601790576,
+          25.987265940311342,
+          24.873648171179283,
+          22.646412632915165
+        ],
+        "verifiedFavorableBoundNetPct": [
+          27.1008837094434,
+          26.655436601790576,
+          25.987265940311342,
+          24.873648171179283,
+          22.646412632915165
+        ],
+        "priceOnlyNetPct": [
+          27.235538264119196,
+          26.79009115646637,
+          26.121920494987137,
+          25.00830272585508,
+          22.78106718759096
+        ],
+        "forced": 0
+      },
+      {
+        "s": "ETHUSDT",
+        "y": 2026,
+        "lag": 1,
+        "policy": "IBS",
+        "days": 349,
+        "n": 11,
+        "exposureFraction": 0.04310344827586207,
+        "grossPct": 25.45858082139455,
+        "turn": 22.254585808213946,
+        "fundInteriorPct": -0.11447773043592496,
+        "entryBoundaryPct": -0.020244436668457478,
+        "exitBoundaryPct": -0.04550330830546742,
+        "fundingMissingMarks": 0,
+        "verifiedInteriorNetPct": [
+          25.344103090958626,
+          24.89901137479435,
+          24.231373800547928,
+          23.11864451013723,
+          20.893185929315834
+        ],
+        "verifiedAdverseBoundNetPct": [
+          25.25880456067473,
+          24.81371284451045,
+          24.146075270264035,
+          23.033345979853337,
+          20.80788739903194
+        ],
+        "verifiedFavorableBoundNetPct": [
+          25.3636538762686,
+          24.918562160104322,
+          24.250924585857902,
+          23.138195295447204,
+          20.912736714625808
+        ],
+        "priceOnlyNetPct": [
+          25.45858082139455,
+          25.01348910523027,
+          24.345851530983854,
+          23.233122240573156,
+          21.00766365975176
+        ],
+        "forced": 1
+      }
+    ],
+    "micro_v2_summary": [
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797292800000,
+        "n": 0,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_fetch_error: HTTP 400 on https://fapi.binance.com/fapi/v1/aggTrades?symbol=BTCUSDT&startTime=1797292800000&endTime=1797293099999&limit=1000: {\"code\":-4166,\"msg\":\"Search window is restricted to recent 2 days only.\"}",
+          "SEQ_OR_VALUE_FAILURE",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 300000,
+        "endGapMs": 300000,
+        "maxInternalGapMs": 0
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797292800000,
+        "n": 0,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_fetch_error: HTTP 400 on https://fapi.binance.com/fapi/v1/aggTrades?symbol=ETHUSDT&startTime=1797292800000&endTime=1797293099999&limit=1000: {\"code\":-4166,\"msg\":\"Search window is restricted to recent 2 days only.\"}",
+          "SEQ_OR_VALUE_FAILURE",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 300000,
+        "endGapMs": 300000,
+        "maxInternalGapMs": 0
+      },
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797321600000,
+        "n": 0,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_fetch_error: HTTP 400 on https://fapi.binance.com/fapi/v1/aggTrades?symbol=BTCUSDT&startTime=1797321600000&endTime=1797321899999&limit=1000: {\"code\":-4166,\"msg\":\"Search window is restricted to recent 2 days only.\"}",
+          "SEQ_OR_VALUE_FAILURE",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 300000,
+        "endGapMs": 300000,
+        "maxInternalGapMs": 0
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797321600000,
+        "n": 0,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_fetch_error: HTTP 400 on https://fapi.binance.com/fapi/v1/aggTrades?symbol=ETHUSDT&startTime=1797321600000&endTime=1797321899999&limit=1000: {\"code\":-4166,\"msg\":\"Search window is restricted to recent 2 days only.\"}",
+          "SEQ_OR_VALUE_FAILURE",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 300000,
+        "endGapMs": 300000,
+        "maxInternalGapMs": 0
+      },
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797345000000,
+        "n": 0,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_fetch_error: HTTP 400 on https://fapi.binance.com/fapi/v1/aggTrades?symbol=BTCUSDT&startTime=1797345000000&endTime=1797345299999&limit=1000: {\"code\":-4166,\"msg\":\"Search window is restricted to recent 2 days only.\"}",
+          "SEQ_OR_VALUE_FAILURE",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 300000,
+        "endGapMs": 300000,
+        "maxInternalGapMs": 0
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797345000000,
+        "n": 0,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_fetch_error: HTTP 400 on https://fapi.binance.com/fapi/v1/aggTrades?symbol=ETHUSDT&startTime=1797345000000&endTime=1797345299999&limit=1000: {\"code\":-4166,\"msg\":\"Search window is restricted to recent 2 days only.\"}",
+          "SEQ_OR_VALUE_FAILURE",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 300000,
+        "endGapMs": 300000,
+        "maxInternalGapMs": 0
+      },
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797379200000,
+        "n": 13319,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 15,
+        "endGapMs": 269,
+        "maxInternalGapMs": 1125
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797379200000,
+        "n": 8082,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 2,
+        "endGapMs": 60,
+        "maxInternalGapMs": 1370
+      },
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797408000000,
+        "n": 10483,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 59,
+        "endGapMs": 148,
+        "maxInternalGapMs": 858
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797408000000,
+        "n": 4518,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 112,
+        "endGapMs": 725,
+        "maxInternalGapMs": 1751
+      },
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797431400000,
+        "n": 15000,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_page limit",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 87,
+        "endGapMs": 249914,
+        "maxInternalGapMs": 223
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797431400000,
+        "n": 15000,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": false,
+        "rejectReasons": [
+          "STOP_STATUS_page limit",
+          "BOUNDARY_OR_INTERNAL_GAP_EXCEEDED"
+        ],
+        "startGapMs": 93,
+        "endGapMs": 206335,
+        "maxInternalGapMs": 212
+      },
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797465600000,
+        "n": 7481,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 3,
+        "endGapMs": 114,
+        "maxInternalGapMs": 1597
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797465600000,
+        "n": 4664,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 3,
+        "endGapMs": 672,
+        "maxInternalGapMs": 1441
+      },
+      {
+        "symbol": "BTCUSDT",
+        "t": 1797494400000,
+        "n": 13724,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 22,
+        "endGapMs": 38,
+        "maxInternalGapMs": 575
+      },
+      {
+        "symbol": "ETHUSDT",
+        "t": 1797494400000,
+        "n": 5734,
+        "capability": "M0_TRADES_BARS",
+        "timingNote": "SIMULATED_LATENCY_NO_HISTORICAL_RECEIVE_TS",
+        "coverageAccepted": true,
+        "rejectReasons": [],
+        "startGapMs": 164,
+        "endGapMs": 638,
+        "maxInternalGapMs": 823
+      }
+    ]
+  }
+}

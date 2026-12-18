@@ -1,0 +1,38 @@
+{
+  "schema": "qfos-v031-runtime-usage-receipt/v1",
+  "generated_at_utc": "2026-12-18T12:18:00Z",
+  "research_mode": "OFFLINE_AND_PUBLIC_READONLY_RESEARCH",
+  "orchestrator_and_delegation": {
+    "planner_and_executor_modes": "Antigravity Plan/Execution Orchestrator (Gemini 4 Carbon High & Claude Opus 5.5 High transitions preserved in conversation transcript)",
+    "independent_adversarial_auditor": {
+      "subagent_id": "14f7e062-6a45-4ab4-9db2-116750ab588c",
+      "role": "Independent Quant Integrity Auditor (read-only research subagent)",
+      "audit_passes": "Initial FAIL on REPORT_KO sync -> reconciled and re-audited to PASS"
+    },
+    "swarm_used": false,
+    "overages_disabled": true
+  },
+  "paid_apis_used": 0,
+  "api_keys_or_secrets_accessed": 0,
+  "live_or_testnet_orders_submitted": 0,
+  "remote_git_pushes_or_prs": 0,
+  "environments_used": [
+    "Node.js ESM/CJS for v0.30/v0.31 P0 causality, preflight, replay, and SHA256 verification",
+    "Python 3.14.5 (numpy 2.4.6, pandas 2.3.3, scipy 1.17.1, requests 2.34.2, websockets 16.0) for historical acquisition, live M3 smoke capture, Pine ablations, N1-N3 research, and portfolio ledger",
+    "Local Q20 Python venv (.qfos_v020_work/env/Scripts/python.exe) for Q21 zstandard/zlib .grid M3 quote replay"
+  ],
+  "public_and_local_data_sources": {
+    "binance_public_rest_and_vision": "2023-01-01..2026-12-17 BTCUSDT/ETHUSDT Spot/Perp/Mark/Index/Premium/Funding + 66 sampled days M2 bookDepth (4,023,556 rows) & 5m metrics (38,016 rows)",
+    "binance_public_websocket_m3_smoke": "90s dual BTCUSDT/ETHUSDT M3 incremental depth+bookTicker (.qfos_v031_cache/m3_capture/dual_m3_smoke.jsonl.gz)",
+    "deribit_public_dvol": "2023-01-01..2026-12-18 hourly BTC & ETH DVOL (34,728 rows each)",
+    "q21_local_m3_archive": ".qfos_v021_work/pin.json (2,964 BTCUSDT M3 batches, 68.21 GB, read-only)",
+    "q24_local_c8_portfolio": "overlays/v0.24/internal/portfolio.npz (1,065 days, read-only)",
+    "local_data_lake_manifests": "QFOS_Research_v0.18/datasets/C8/manifest.json (44,248 rows), F0_BTC_SPOT_PERP_15M_V2 (160,603 rows), .qfos_v019_work/private_evidence/f2_input_stream.tar (8 rows), M3_CATALOG & F2_FOUNDATION_READINESS",
+    "v025_treasury_yields": "overlays/v0.25/internal/public/yield2024..2026.csv (read-only)",
+    "tv_export_futures_proxies": "data/TV export (read-only)",
+    "dukascopy_tardis_cftc_probes": "Single bounded HTTP checks: Dukascopy ReadTimeout/503, Tardis ReadTimeout, CFTC deafut2025.zip HTTP 404 -> blocked/excluded cleanly"
+  },
+  "forbidden_paths_untouched": [
+    "(.env, credentials, secrets, R6, holdout, sealed, protected, binance_fast_bot_lab/research/REGIME_ENGINE_V1_FREEZE.json OOS, prior overlays v0.19..v0.30, Q37-T28-TRI-GROUP-P0, unrelated sibling dirty worktrees)"
+  ]
+}

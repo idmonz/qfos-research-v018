@@ -1,0 +1,13 @@
+{
+  "schema": "qfos-v031-ml-portfolio-audit/v1",
+  "ml_code_findings": [
+    "v0.30/ml.mjs line 229 defines unused dead helper `sd=a=>Math.sqrt(avg(a.map(x=>(x-avg(a.slice(0,0)))**2)))` (returns NaN if called; not invoked in main loop).",
+    "v0.30/ml.mjs enforces 1h decision-to-execution lag (`p=x[i+2][1]`, `q=x[i+3][1]`) and purges `train` at `t+3H < T` and `test` at `t+H >= T`, which is causally clean for OHLCV, but omits 8h funding rates across holding periods and assumes additive fixed-notional bps rather than compounded NAV."
+  ],
+  "portfolio_code_findings": [
+    "v0.30/portfolio.mjs uses additive daily returns (`s+=v`) rather than compounded NAV, uses fixed 75/25 notional mix without contract-level order netting or collateral checks, and reports ES05 over n=61 (tail k=4) and n=33 (tail k=2) where small-sample quantile variance is very large.",
+    "v0.30/portfolio.mjs missed 2026 overlap because it only joined Sep-Nov session dates (when v0.29 STACK had EQ1/EQ2 empty after 2026-06-29), whereas v0.29 STACK has 2026 H1 (180 days) and v0.24 portfolio.npz covers all of 2026-01-01..2026-11-30."
+  ],
+  "mlAudit": [],
+  "pfAudit": []
+}

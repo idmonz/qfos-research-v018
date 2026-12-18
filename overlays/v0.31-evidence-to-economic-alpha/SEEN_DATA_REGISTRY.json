@@ -1,0 +1,89 @@
+{
+  "schema": "qfos-seen-data-registry/v1",
+  "policy": "No historical period previously viewed, fitted, or audited under any vendor alias may be presented as untouched out-of-sample (OOS). True OOS requires strictly post-cutoff untouched timestamps or separate prospective no-order observation.",
+  "locked_protected_do_not_open": [
+    {
+      "id": "REGIME_ENGINE_V1_LOCKED_OOS",
+      "repo": "binance_fast_bot_lab",
+      "path": "research/REGIME_ENGINE_V1_FREEZE.json",
+      "status": "LOCKED_UNOPENED"
+    },
+    {
+      "id": "R6_SEALED_FILES",
+      "pattern": "(?i)(?:^|[/_.-])r6(?:[/_.-]|$)|hold.?out|sealed|protected|credentials?|secret|\\.env",
+      "status": "FORBIDDEN_UNOPENED"
+    }
+  ],
+  "consumed_historical_datasets": [
+    {
+      "dataset_id": "C8_BINANCE_USDM_DAILY_2024_2026",
+      "universe": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT", "ADAUSDT", "DOGEUSDT", "LINKUSDT"],
+      "span_utc": ["2024-01-01", "2026-12-01"],
+      "consumed_by": ["Q22", "Q23", "Q24", "Q24.1", "EQ1", "EQ2", "v0.29 STACK"],
+      "status": "CONSUMED_HISTORICAL"
+    },
+    {
+      "dataset_id": "V029_T29_SESSION_AND_STACK_2025_2026",
+      "universe": ["BTCUSDT", "ETHUSDT", "8-perp STACK"],
+      "span_utc": ["2025-01-27", "2026-12-14"],
+      "consumed_by": ["v0.29-liquidity-intelligence", "v0.30-executable-strategy-lab"],
+      "status": "CONSUMED_HISTORICAL"
+    },
+    {
+      "dataset_id": "V030_SESSION_SEP_NOV_2025_2026",
+      "universe": ["BTCUSDT", "ETHUSDT"],
+      "span_utc": ["2025-09-01..2025-11-30", "2026-09-01..2026-11-30"],
+      "consumed_by": ["Q39-SESSION-FIXED-DURATION", "Q39-COMMON-SLEEVE-EXPLORATORY"],
+      "status": "CONSUMED_HISTORICAL"
+    },
+    {
+      "dataset_id": "V030_BINANCE_HOURLY_2023_2026",
+      "universe": ["BTCUSDT", "ETHUSDT"],
+      "span_utc": ["2023-01-01", "2026-12-17"],
+      "consumed_by": ["Q39-IBS-BINANCE-TRANSFER-P1", "Q39-ML-AR30-COND"],
+      "status": "CONSUMED_HISTORICAL"
+    },
+    {
+      "dataset_id": "V030_MICRO_AGGTRADES_2026_12_15_TO_17",
+      "universe": ["BTCUSDT", "ETHUSDT"],
+      "span_utc": ["2026-12-15", "2026-12-17"],
+      "consumed_by": ["Q39-MICRO-AGG", "Q39-MICRO-NEXTDAY-P1"],
+      "status": "CONSUMED_HISTORICAL"
+    },
+    {
+      "dataset_id": "LOCAL_TV_EXPORT_FUTURES_AND_PERP",
+      "universe": ["CME_MINI_NQ1!", "CME_MINI_ES1!", "COMEX_GC1!", "COMEX_SI1!", "NYMEX_CL1!", "BINANCE_BTCUSDT.P", "BINANCE_ETHUSDT.P"],
+      "span_utc": "2021..2026 (varies by timeframe)",
+      "consumed_by": ["v0.22-v0.28 exploratory", "v0.31 FS proxy & Pine evaluation"],
+      "status": "CONSUMED_PROXY_DIAGNOSTIC"
+    },
+    {
+      "dataset_id": "LOCAL_Q21_FROZEN_M3_ARCHIVE_2964_BATCHES",
+      "universe": ["BTCUSDT"],
+      "span_utc": ["2026-08-16T17:40:45Z", "2026-12-12T07:54:53Z"],
+      "consumed_by": ["Q21", "v0.31 M3 quote-aware session & OFI replay"],
+      "status": "CONSUMED_HISTORICAL_M3_ARCHIVE"
+    },
+    {
+      "dataset_id": "LOCAL_F0_F1_BTC_15M_2022_2026",
+      "universe": ["BTCUSDT"],
+      "span_utc": ["2022-01-01", "2026-07"],
+      "consumed_by": ["qfos_alpha_research_lab F0/F1", "v0.31 cross-checks"],
+      "status": "CONSUMED_HISTORICAL"
+    },
+    {
+      "dataset_id": "V031_LIVE_M3_CAPTURE_2026_12_18",
+      "universe": ["BTCUSDT", "ETHUSDT"],
+      "span_utc": ["2026-12-18 (90s bounded dual-asset capture)"],
+      "consumed_by": ["v0.31 M3/M1/M0 quote-aware execution proof & ETHUSDT depth calibration"],
+      "status": "NEW_BOUNDED_LIVE_RESEARCH_SAMPLE_SINGLE_WINDOW"
+    }
+  ],
+  "prospective_untouched_windows": {
+    "Q37-T28-TRI-GROUP-P0": {
+      "status": "PREPARED_NOT_ACTIVATED",
+      "first_possible_shadow": "2026-12-28T00:00:00Z",
+      "fixed_end": "2027-06-28T00:00:00Z"
+    }
+  }
+}
